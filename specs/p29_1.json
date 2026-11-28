@@ -1,0 +1,82 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/frase_sin_filtro.jpg",
+"pos": [
+0.5,
+0.55
+],
+"chip": "POV",
+"titulo": "Tu amiga habla sin filtro… y tú le regalas esto",
+"resaltar": [
+"sin filtro"
+],
+"sub": "Etiqueta a la amiga que es así"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/frase_achorada.jpg",
+"pos": [
+0.5,
+0.55
+],
+"chip": "Opción 1",
+"titulo": "Achorada pero adorable",
+"resaltar": [
+"adorable"
+],
+"sub": "Para la que reta, pero con cariño."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/frase_no_soy_yo.jpg",
+"pos": [
+0.5,
+0.55
+],
+"chip": "Opción 2",
+"titulo": "No soy yo. Eres tú.",
+"resaltar": [
+"Eres tú"
+],
+"sub": "Para la que siempre tiene la razón."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/frase_chakras.jpg",
+"pos": [
+0.5,
+0.55
+],
+"chip": "Opción 3",
+"titulo": "No me desalineen los chakras",
+"resaltar": [
+"chakras"
+],
+"sub": "Para la más zen del grupo (hasta que no)."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/frase_conmigo_misma.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "O con SU frase",
+"titulo": "La frase que solo ella diría",
+"resaltar": [
+"solo ella"
+],
+"sub": "Polera, polerón o bolsa: tú eliges. Te mostramos la maqueta antes."
+},
+{
+"tipo": "cta",
+"titulo": "¿Cuál le regalarías? Comenta 1, 2 o 3",
+"resaltar": [
+"1, 2 o 3"
+],
+"sub": "Y etiquétala. Cotiza por WhatsApp y pide con tiempo para Navidad."
+}
+]
+}

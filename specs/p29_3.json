@@ -1,0 +1,86 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/educadora_parvulos.jpg",
+"pos": [
+0.25,
+0.4
+],
+"chip": "POV lunes",
+"titulo": "Llegas a la pega con tu profesión en el polerón",
+"resaltar": [
+"tu profesión"
+],
+"sub": "¿Cuál es la tuya?"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/asistente_parvulos.jpg",
+"pos": [
+0.5,
+0.4
+],
+"chip": "1",
+"titulo": "Asistente de párvulos",
+"resaltar": [
+"párvulos"
+],
+"sub": "Su nombre adelante y la profesión en la espalda.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/psicologa.jpg",
+"pos": [
+0.5,
+0.45
+],
+"chip": "2",
+"titulo": "Psicóloga",
+"resaltar": [
+"Psicóloga"
+],
+"sub": "Con los colores y detalles que la representan.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/fonoaudiologa.jpg",
+"pos": [
+0.5,
+0.45
+],
+"chip": "3",
+"titulo": "Fonoaudióloga",
+"resaltar": [
+"Fonoaudióloga"
+],
+"sub": "Y si tu profesión no está, la diseñamos contigo.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/prof_diferencial_top.jpg",
+"pos": [
+0.5,
+0.4
+],
+"chip": "4",
+"titulo": "Profesora de diferencial",
+"resaltar": [
+"diferencial"
+],
+"sub": "Imágenes referenciales. Te mostramos la maqueta antes de estampar.",
+"ajuste": "completa"
+},
+{
+"tipo": "cta",
+"titulo": "Comenta tu profesión",
+"resaltar": [
+"tu profesión"
+],
+"sub": "Y te contamos cómo quedaría tu polerón. Cotiza por WhatsApp y pide con tiempo."
+}
+]
+}

@@ -1,0 +1,69 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/egresados_magali.jpg",
+"pos": [
+0.5,
+0.45
+],
+"chip": "Licenciaturas",
+"titulo": "¿Tu curso se licencia y aún no tiene polerón?",
+"resaltar": [
+"aún no"
+],
+"sub": "Mira cómo quedó uno de nuestros pedidos"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/egresados_crop.jpg",
+"pos": [
+0.5,
+0.3
+],
+"chip": "En la espalda",
+"titulo": "La generación en grande",
+"resaltar": [
+"en grande"
+],
+"sub": "El año y el diseño que elija el curso."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/egresados_crop.jpg",
+"pos": [
+0.5,
+0.85
+],
+"chip": "El detalle",
+"titulo": "El nombre de cada uno",
+"resaltar": [
+"cada uno"
+],
+"sub": "Mismo diseño, un nombre distinto en cada polerón."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/cuarto_medio_morado.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Tu diseño",
+"titulo": "El color y el dibujo que los represente",
+"resaltar": [
+"los represente"
+],
+"sub": "Frente, espalda y mangas. Te mostramos la maqueta antes de producir.",
+"ajuste": "completa"
+},
+{
+"tipo": "cta",
+"titulo": "¿De qué color sería el polerón de tu curso?",
+"resaltar": [
+"tu curso"
+],
+"sub": "Coméntalo. Cotiza por WhatsApp para todo el curso. Pide con tiempo."
+}
+]
+}
