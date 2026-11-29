@@ -1,0 +1,71 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/pareja_te_veo_amo_vert.jpg",
+"pos": [
+0.5,
+0.3
+],
+"chip": "Navidad en pareja",
+"titulo": "¿No sabes qué regalarle a tu pareja?",
+"resaltar": [
+"tu pareja"
+],
+"sub": "Regalen algo a juego. ¿Cuál eligen: 1, 2 o 3?"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/pareja_te_veo_amo_crop.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Opción 1",
+"titulo": "Teee… veo Amooo",
+"resaltar": [
+"Amooo"
+],
+"sub": "Polerones que se completan cuando están juntos.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/pareja_bendecidos.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Opción 2",
+"titulo": "Bendecido y Bendecida",
+"resaltar": [
+"Bendecida"
+],
+"sub": "Para los que llevan años regaloneándose.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/nav_mr_mrs.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Opción 3",
+"titulo": "Mr. y Mrs. navideño",
+"resaltar": [
+"navideño"
+],
+"sub": "Para la foto de la cena del 24.",
+"ajuste": "completa"
+},
+{
+"tipo": "cta",
+"titulo": "¿1, 2 o 3? Comenta y etiqueta a tu amor",
+"resaltar": [
+"etiqueta"
+],
+"sub": "Tu frase, sus nombres o su fecha. Te mostramos la maqueta antes de estampar. Pide con tiempo."
+}
+]
+}

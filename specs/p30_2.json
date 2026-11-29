@@ -1,0 +1,69 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/taller.jpg",
+"pos": [
+0.5,
+0.15
+],
+"chip": "Pymes · fin de año",
+"titulo": "¿Qué le regalas a tu equipo este fin de año?",
+"resaltar": [
+"tu equipo"
+],
+"sub": "Algo que usen todo el 2027 (y que haga publicidad)"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/taller2.jpg",
+"pos": [
+0.5,
+0.3
+],
+"chip": "Pedido real",
+"titulo": "Polera piqué con tu logo",
+"resaltar": [
+"tu logo"
+],
+"sub": "Logo chico en el pecho, como este taller mecánico."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/taller.jpg",
+"pos": [
+0.75,
+0.45
+],
+"chip": "En la espalda",
+"titulo": "Tu marca en grande",
+"resaltar": [
+"en grande"
+],
+"sub": "Con tu WhatsApp o tu web: el uniforme también vende."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/cat_pique_hombre.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Tu color",
+"titulo": "El color de tu marca",
+"resaltar": [
+"tu marca"
+],
+"sub": "Poleras, polerones, delantales y jockeys.",
+"ajuste": "completa"
+},
+{
+"tipo": "cta",
+"titulo": "Y también: tazas, termos y cuadernos con tu logo",
+"resaltar": [
+"con tu logo"
+],
+"sub": "Estampado UV DTF para armar el kit de tu equipo. ¿De qué rubro es tu pyme? Coméntalo. Pide con tiempo."
+}
+]
+}

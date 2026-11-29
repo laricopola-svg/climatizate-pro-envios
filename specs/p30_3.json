@@ -1,0 +1,7 @@
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/nav_nombres_gorro.jpg","pos":[0.5,0.45],"chip":"Faltan 24 días","titulo":"La foto de la cena del 24, toda la familia a juego","resaltar":["a juego"],"sub":"Con el nombre de cada uno"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/nav_familia_gomez.jpg","pos":[0.5,0.5],"chip":"Idea 1","titulo":"El apellido de la familia","resaltar":["apellido"],"sub":"Un diseño para todos, con gorro navideño.","ajuste":"completa"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/nav_nombres_gorro.jpg","pos":[0.5,0.5],"chip":"Idea 2","titulo":"Un nombre en cada polera","resaltar":["cada polera"],"sub":"Mismo diseño, el color que elija cada uno.","ajuste":"completa"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/nav_merry_christmas.jpg","pos":[0.5,0.5],"chip":"Idea 3","titulo":"Merry + Christmas","resaltar":["Christmas"],"sub":"Para las parejas y los hermanos.","ajuste":"completa"},
+{"tipo":"cta","titulo":"¿Cuántos son en tu familia? Comenta el número","resaltar":["Comenta"],"sub":"Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad."}
+]}
