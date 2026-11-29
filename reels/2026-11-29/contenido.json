@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-11-29",
+ "fecha": "2026-11-29",
+ "hora": "19:00",
+ "pilar": "Tips Midea (serie «Tu Midea puede más #9»)",
+ "tema": "Tu Midea puede más #9: 3 botones del control que casi nadie toca (el 3 es para dormir)",
+ "audio_ig": "Vice City Neon Dust",
+ "tiktok_title": "Midea Airvolution: 3 botones del control que casi nadie usa (Follow Me, Timer y Silence)",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Quieres un Midea bien instalado en tu casa? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Tu Midea puede más #9", "titulo": "3 botones que nadie toca", "sub": "El 3 es para dormir.",
+   "voz": "¿Tu control tiene botones que nunca tocas? Mira estos tres.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "1 · Follow Me", "titulo": "Mide donde estás tú", "sub": "El control toma la temperatura.",
+   "voz": "Uno: Follow Me… mide el calor donde estás tú.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.6, 0.35], "ajuste": "auto",
+   "chip": "2 · Timer", "titulo": "Prende y apaga solito", "sub": "Programa la hora.",
+   "voz": "Dos: el Timer, que se prenda antes de que llegues.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "3 · Silence", "titulo": "Para dormir sin ruido", "sub": "Según modelo.",
+   "voz": "Y tres, ojo… Silence, para dormir sin ruido.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Instalación real", "titulo": "Bien instalado, rinde más", "sub": "Ordenado y con garantía.",
+   "voz": "Y bien instalado, ordenadito… tu Midea rinde harto más.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "Tu Midea puede más", "titulo": "¿Cuál no conocías?", "sub": "Escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál no conocías? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution: 3 botones del control que casi nadie toca 🎛️ 1) Follow Me, mide la temperatura donde estás tú; 2) Timer, que se prenda o apague solito; 3) Silence, para dormir sin ruido. Funciones según modelo y control. ¿Cuál no conocías? Comenta el número. Mándaselo a quien tiene un Midea en la casa. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #MideaAirvolution #santiago #inverter #hogar",
+  "facebook": "¿Tu control del aire tiene botones que nunca has tocado? 🎛️ En el Midea Airvolution hay tres que casi nadie usa: Follow Me, que mide la temperatura donde está el control (o sea, donde estás tú); el Timer, para que se prenda antes de que llegues o se apague solito; y Silence, para dormir sin ruido. Funciones según modelo y control. Y ojo: un equipo bien instalado, en el lugar correcto y con el recorrido ordenado, rinde harto más. Nosotros instalamos equipos Inverter frío/calor con terminaciones limpias y 6 meses de garantía de instalación, y puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás? 👇 Escríbenos AIRE por WhatsApp 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution: 3 botones del control que casi nadie usa. Follow Me, Timer y Silence (según modelo y control). Aire acondicionado Santiago, instalación con garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #MideaAirvolution #santiago #instalación #tips"
+ }
+}
