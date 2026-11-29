@@ -36,17 +36,21 @@
    "carpeta": "publicaciones/2026-11-29-1100-condicion-corporal-bully",
    "metricool": [
     {
-     "id": 446240676,
+     "id": 446492904,
      "uuid": "8714329476164636239",
      "redes": [
       "facebook",
       "instagram",
       "tiktok"
      ],
-     "draft": true
+     "draft": false,
+     "id_anterior": 446240676
     }
    ],
-   "estado": "borrador"
+   "estado": "programada",
+   "aprobacion": "OK del dueño por correo (msg 1a227a701bab4bd3, 29-nov 11:12 -03)",
+   "hora_real": "12:17",
+   "nota": "Aprobada después de las 11:00; reprogramada a 12:17 (ahora+10 min)."
   },
   {
    "n": 2,
@@ -66,7 +70,7 @@
    ],
    "metricool": [
     {
-     "id": 446240851,
+     "id": 446492912,
      "uuid": "-3227146421775285583",
      "redes": [
       "facebook",
@@ -74,10 +78,12 @@
       "tiktok"
      ],
      "isAiGenerated": true,
-     "draft": true
+     "draft": false,
+     "id_anterior": 446240851
     }
    ],
-   "estado": "borrador"
+   "estado": "programada",
+   "aprobacion": "OK del dueño por correo (msg 1a227a701bab4bd3, 29-nov 11:12 -03)"
   },
   {
    "n": 3,
@@ -96,25 +102,29 @@
    ],
    "metricool": [
     {
-     "id": 446241026,
+     "id": 446492924,
      "uuid": "7003574998803369565",
      "redes": [
       "instagram",
       "facebook"
      ],
-     "draft": true
+     "draft": false,
+     "id_anterior": 446241026
     },
     {
-     "id": 446241034,
+     "id": 446492934,
      "uuid": "-6481539861386935255",
      "redes": [
       "tiktok"
      ],
      "autoPublish": false,
-     "draft": true
+     "draft": false,
+     "id_anterior": 446241034
     }
    ],
-   "estado": "borrador"
+   "estado": "programada",
+   "aprobacion": "OK del dueño por correo (msg 1a227a701bab4bd3, 29-nov 11:12 -03)",
+   "nota": "TikTok con autoPublish false: llega notificación a la app de Metricool para publicar a mano con sonido."
   }
  ],
  "incidencias": [
@@ -154,6 +164,10 @@
   {
    "hora": "2026-11-29T11:05-03:00",
    "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo la propuesta). Sin cambios; las 3 siguen en borrador."
+  },
+  {
+   "hora": "2026-11-29T12:06-03:00",
+   "resultado": "Respuesta 'Ok' de fcosotog7@gmail.com (11:12) = aprobar las 3. draft:false en Metricool: #1 reprogramada 12:17 (hora pasada), #2 15:00, #3 IG/FB 20:30 + TikTok 20:30 (autoPublish false). Las 3 en estado 'programada'."
   }
  ],
  "especiales": [
