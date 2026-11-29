@@ -4,13 +4,15 @@
  "correo_aprobacion": "1a2297de06add339",
  "enviado": "2026-11-29T19:47:32-03:00",
  "modo": "automatico",
- "ultima_revision": null,
+ "ultima_revision": "2026-11-29T20:07:00-03:00",
  "aprendizaje": "Semana 22–29/11 (Metricool, 7 días; las piezas del 29/11 aún sin datos). MEJORES: TikTok 'amigo secreto' 626 vistas, 'POV dibujo del sobrino' 441, 'cuidados DTF' 272, 'uniforme taller mecánico' (empresas) 239 con 1 compartido; Facebook despegó desde que los Reels llevan voz: 'Black Friday frases' 236, 'mamá desde' 225, 'POV papá' 211 (antes 0–3). PEORES: TikTok 'mamá desde' 44 (formato video), 'Viejito Pascuero' 89, 'inicial con gorro' 94, 'mochilas por alumno' 95, 'Zeus' 99. Instagram: Metricool solo devolvió datos de 1 Reel (guía de prendas 29 vistas / 17 alcance / 5 interacciones / skip 27,8 %); guardados y compartidos siguen en 0. Patrón: ganan regalos con destinatario claro y fácil de etiquetar + preguntas 1-2-3; el uniforme real fue la mejor pieza de empresas; en TikTok las fotos (papá 187) le ganaron al video (mamá 44) en la única comparación con datos. Aplicado al 30/11 (lunes, 2 personas + 1 empresas): gancho con destinatario (tu pareja, tu equipo, tu familia), pregunta concreta (1-2-3, rubro, número de familia), empresas a las 15:00 con el pedido real del taller + merch UV DTF, voz en off en las 3, A/B TikTok video (10:00 y 19:30) vs fotos (15:00).",
  "canva_ia": "sin cupo (generate-image devolvió quota_exceeded el 29-11 ~19:40 al primer intento; no se reintentó ni se intentó create-video). Voz local Supertonic (tools/voz.py).",
  "investigacion": "Fin de clases 4 dic (JEC) y 18 dic; Navidad en 24 días; cierre de año de empresas (regalos corporativos personalizados en alza según prensa de negocios). Audio en alza (SocialPilot 17-11 y CreatorDB 18-11, últimas actualizaciones disponibles): Housewife (Tate McRae), Stop the Wedding! (Ashe), Last Christmas, All I Want for Christmas Is You, It's Beginning to Look a Lot like Christmas, Christmas Market (Eoneun, instrumental), November (Past Day, instrumental), Time (Pink Floyd), Blue Danube Waltz (instrumental). Formatos: soft launch con reveal en el coro, then-and-now con 'Time', transformación navideña. Sin métricas de cuentas locales citables.",
  "drive": "Sin archivos nuevos (últimos modificados 02-11). Nuevas usadas: Día del amor/3.jpeg (Bendecido/Bendecida) y 8.jpeg (Teee… veo Amooo, recortada). Reusadas por falta de material: Taller y Taller 2 (25-11), Navidad familia Gómez/nombres con gorro/Merry Christmas/Mr-Mrs (20-11 y 26-11). Descartadas hoy: Día del padre 1-5 (Homero, cerveza Corona, personaje Flork), Día del amor 7 y 9 (guante y orejas tipo Disney), catálogos de proveedor con precios (Polerón canguro adulto 1, Short dryfit adulto, Polera cuello V), frases 1/4/7/11 (tema usado el 29-11; 1 y 4 con lenguaje grosero).",
  "respuestas_procesadas": [],
- "cambios": [],
+ "cambios": [
+  "29-11 20:07: sin respuestas de Sara. Programadas #1 (10:00), #2 (15:00), #3 (19:30) en IG/FB/TikTok con URLs raw del commit 9167cf94717a25296900233f32481ff08663d6e9. Voz verificada (-19,4/-19,2/-18,2 dB), contacto OK. Audio IG: #1 Rose Petal Love, #2 Holiday Bells; #3 'Christmas Market Eoneun' no está en la biblioteca (devolvió otras pistas), se usó Holiday Bells. Correo 'Publicación programada' enviado en el hilo del 30-11."
+ ],
  "publicaciones": [
   {
    "numero": 1,
@@ -30,14 +32,14 @@
      "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/4x5_05.jpg"
     ],
     "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_05.jpg"
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_05.jpg"
     ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/portada.jpg"
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1000-parejas-a-juego/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1000-parejas-a-juego/portada.jpg"
    },
    "captions": {
     "instagram": "¿No sabes qué regalarle a tu pareja esta Navidad? 🎄💕\n\nRegalen algo a juego 👇\n\n1️⃣ \"Teee… veo Amooo\": polerones que se completan cuando están juntos\n2️⃣ Bendecido y Bendecida: para los que llevan años regaloneándose\n3️⃣ Mr. y Mrs. navideño: para la foto de la cena del 24\n\n¿Cuál eligen? Comenta 1, 2 o 3 y etiqueta a tu amor 👇\n\nTu frase, sus nombres o su fecha especial, en polera o polerón. Te mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regalosparapareja #poleronpersonalizado #saravibes #santiagochile",
@@ -60,8 +62,28 @@
    "ia": false,
    "fuente": "real (Drive: Día del amor 3.jpeg y 8.jpeg, Navidad/Mr-Mrs) mejorada con IA local (luz, ruido, superresolución); recorte para ocultar rostros y una gorra con logo",
    "aviso": "La foto 'Teee… veo Amooo' (Día del amor/8.jpeg) parece una imagen de referencia de internet (modelos y gorra de los Yankees): la recortamos para no mostrar rostros ni la gorra. Confirma que es un diseño que tú haces; si no, responde NO 1.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 446932947,
+     "uuid": "5559649150993319929",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5559649150993319929"
+    },
+    {
+     "id": 446933130,
+     "uuid": "-6261062305604613316",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6261062305604613316"
+    },
+    {
+     "id": 446933143,
+     "uuid": "3645668942570930202",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3645668942570930202"
+    }
+   ],
+   "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
   },
   {
    "numero": 2,
@@ -81,14 +103,14 @@
      "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/4x5_05.jpg"
     ],
     "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_05.jpg"
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_05.jpg"
     ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/portada.jpg"
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1500-pymes-regalo-equipo/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1500-pymes-regalo-equipo/portada.jpg"
    },
    "captions": {
     "instagram": "¿Tienes una pyme y no sabes qué regalarle a tu equipo este fin de año? 🎁\n\nUn regalo que usen todo el 2027 (y que además haga publicidad 😉):\n\n✅ Polera piqué con tu logo en el pecho, como este pedido de un taller mecánico\n✅ Tu marca en grande en la espalda, con tu WhatsApp o tu web\n✅ El color de tu marca: poleras, polerones, delantales y jockeys\n✅ Y también tazas, termos y cuadernos con tu logo (estampado UV DTF) para armar el kit de fin de año\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿De qué rubro es tu pyme? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regaloscorporativos #uniformesempresa #pymechile #estampadodtf #santiagochile",
@@ -111,8 +133,28 @@
    "ia": false,
    "fuente": "real (Drive: Taller.jpeg y Taller 2.jpeg, catálogo piqué) mejorada con IA local",
    "aviso": "Muestra el logo del cliente 'Taller F.G.S.' (ya publicado el 25-11) y vuelve a usar esas fotos porque el Drive no tiene fotos nuevas de empresas. Si no quieres repetirlo, responde NO 2.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 446933664,
+     "uuid": "3747165043914917275",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3747165043914917275"
+    },
+    {
+     "id": 446933673,
+     "uuid": "-4588295350677454025",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4588295350677454025"
+    },
+    {
+     "id": 446933690,
+     "uuid": "-4699385559384045709",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4699385559384045709"
+    }
+   ],
+   "audio_ig_usado": "Holiday Bells – Scott Dugdale (193842924859531)"
   },
   {
    "numero": 3,
@@ -132,14 +174,14 @@
      "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/4x5_05.jpg"
     ],
     "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_05.jpg"
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_05.jpg"
     ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/portada.jpg"
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1930-familia-a-juego-24/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9167cf94717a25296900233f32481ff08663d6e9/publicaciones/2026-11-30-1930-familia-a-juego-24/portada.jpg"
    },
    "captions": {
     "instagram": "Faltan 24 días para la cena del 24 🎄 ¿Ya pensaste en la foto familiar?\n\nToda la familia a juego, con el nombre de cada uno 👇\n\n1️⃣ El apellido de la familia con gorro navideño\n2️⃣ Un nombre en cada polera, en el color que elija cada uno\n3️⃣ Merry + Christmas, para parejas y hermanos\n\n¿Cuántos son en tu familia? Comenta el número 👇 y etiqueta a quien organiza la Navidad.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #poleranavideña #familiaajuego #saravibes #santiagochile",
@@ -162,9 +204,30 @@
    "ia": false,
    "fuente": "real (Drive: carpeta Navidad, usadas el 20-11 y 26-11) mejorada con IA local",
    "aviso": "Las poleras muestran nombres (Daniel, Emma, Lisa, familia Gómez): si son de clientes, confirma que tienes su autorización; si no, responde NO 3. Esta pieza no muestra personas (sin fotos nuevas y sin cupo de IA en Canva).",
-   "estado": "pendiente_programar",
-   "metricool": [],
-   "porque_ajuste": "texto del correo ajustado: tema del mes"
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 446934261,
+     "uuid": "5204760475518125721",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5204760475518125721"
+    },
+    {
+     "id": 446934272,
+     "uuid": "-8639537781394617362",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8639537781394617362"
+    },
+    {
+     "id": 446934289,
+     "uuid": "-8722637919513260381",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8722637919513260381"
+    }
+   ],
+   "porque_ajuste": "texto del correo ajustado: tema del mes",
+   "audio_ig_usado": "Holiday Bells – Scott Dugdale (193842924859531)"
   }
- ]
+ ],
+ "correo_programada": "1a2298f79f55ecc4"
 }

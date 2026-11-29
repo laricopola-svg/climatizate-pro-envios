@@ -1,253 +1,254 @@
 {
-  "fecha": "2026-11-29",
-  "gmail_threadId": "1a22455d410565ff",
-  "correo_aprobacion": "1a22455d410565ff",
-  "enviado": "2026-11-28T19:45:42-03:00",
-  "modo": "automatico",
-  "ultima_revision": "2026-11-29T19:03:00-03:00",
-  "aprendizaje": "Semana 21–28/11 (Metricool, 7 días; las piezas del 28/11 aún sin datos). MEJORES (TikTok, vistas): 'amigo secreto' 620, 'regalo para la tía/profe' 537, 'POV dibujo del sobrino' 441, '¿cuál regalarías?' 349, 'cuidados DTF' 272. Instagram: 'regalo tía/profe' 34 vistas / 26 alcance / 3 interacciones (skip 80 %). PEORES: TikTok 'Viejito Pascuero' 79, 'inicial con gorro' 90, 'mochilas por alumno' 90, 'Zeus' 99; Facebook 0–3 vistas en todo; guardados y compartidos en IG = 0. Patrón: ganan los regalos con destinatario claro y fácil de etiquetar (amigo secreto, la tía, el sobrino) y las preguntas 1-2-3; pierden las piezas de catálogo/temporada genérica sin destinatario. Aplicado al 29/11 (domingo, 3 para personas): las 3 piezas nombran a quién le hablan en el gancho (tu amiga sin filtro, tu curso que se licencia, tú el lunes en la pega), piden comentar algo concreto (1-2-3, color, profesión) y etiquetar; voz en off en todas; A/B TikTok fotos (10:00 y 19:30) vs video (15:00). Limitación: Canva sin cupo de IA y el Drive no tiene fotos nuevas con personas (sin archivos nuevos desde 02-11), así que solo 1 de 3 piezas muestra personas (modelos de la pieza de profesiones).",
-  "canva_ia": "sin cupo (generate-image devolvió quota_exceeded el 28-11 ~19:40; no se reintentó ni se intentó create-video). Voz local Supertonic (tools/voz.py).",
-  "investigacion": "Fin de clases 2026: 4 dic (JEC) y 18 dic (sin JEC) según El Mostrador/BioBio; licenciaturas en diciembre. Reels en alza (SocialPilot 17–25 nov, última actualización disponible): Time – Pink Floyd, Last Christmas, Christmas Market – Eoneun (instrumental), November – Past Day, Stop The Wedding! – Ashe. TikTok: My Moon My Man (niki), You're Under Arrest (ILLIT); formatos 'same spot, years apart', 'soft launch' con reveal en el coro. Sin métricas de cuentas locales citables.",
-  "drive": "Sin archivos nuevos (últimos modificados 02-11). Nuevas usadas: frases 6, 8, 9, 10, 12. Descartadas hoy: AC/DC 5 y 8 (marca y rostros de la banda), MOM 1 (foto de stock con menor), pareja LOVE 11 (stock), 'No soy flojo' con Homero (licencia).",
-  "publicaciones": [
+ "fecha": "2026-11-29",
+ "gmail_threadId": "1a22455d410565ff",
+ "correo_aprobacion": "1a22455d410565ff",
+ "enviado": "2026-11-28T19:45:42-03:00",
+ "modo": "automatico",
+ "ultima_revision": "2026-11-29T20:07:00-03:00",
+ "aprendizaje": "Semana 21–28/11 (Metricool, 7 días; las piezas del 28/11 aún sin datos). MEJORES (TikTok, vistas): 'amigo secreto' 620, 'regalo para la tía/profe' 537, 'POV dibujo del sobrino' 441, '¿cuál regalarías?' 349, 'cuidados DTF' 272. Instagram: 'regalo tía/profe' 34 vistas / 26 alcance / 3 interacciones (skip 80 %). PEORES: TikTok 'Viejito Pascuero' 79, 'inicial con gorro' 90, 'mochilas por alumno' 90, 'Zeus' 99; Facebook 0–3 vistas en todo; guardados y compartidos en IG = 0. Patrón: ganan los regalos con destinatario claro y fácil de etiquetar (amigo secreto, la tía, el sobrino) y las preguntas 1-2-3; pierden las piezas de catálogo/temporada genérica sin destinatario. Aplicado al 29/11 (domingo, 3 para personas): las 3 piezas nombran a quién le hablan en el gancho (tu amiga sin filtro, tu curso que se licencia, tú el lunes en la pega), piden comentar algo concreto (1-2-3, color, profesión) y etiquetar; voz en off en todas; A/B TikTok fotos (10:00 y 19:30) vs video (15:00). Limitación: Canva sin cupo de IA y el Drive no tiene fotos nuevas con personas (sin archivos nuevos desde 02-11), así que solo 1 de 3 piezas muestra personas (modelos de la pieza de profesiones).",
+ "canva_ia": "sin cupo (generate-image devolvió quota_exceeded el 28-11 ~19:40; no se reintentó ni se intentó create-video). Voz local Supertonic (tools/voz.py).",
+ "investigacion": "Fin de clases 2026: 4 dic (JEC) y 18 dic (sin JEC) según El Mostrador/BioBio; licenciaturas en diciembre. Reels en alza (SocialPilot 17–25 nov, última actualización disponible): Time – Pink Floyd, Last Christmas, Christmas Market – Eoneun (instrumental), November – Past Day, Stop The Wedding! – Ashe. TikTok: My Moon My Man (niki), You're Under Arrest (ILLIT); formatos 'same spot, years apart', 'soft launch' con reveal en el coro. Sin métricas de cuentas locales citables.",
+ "drive": "Sin archivos nuevos (últimos modificados 02-11). Nuevas usadas: frases 6, 8, 9, 10, 12. Descartadas hoy: AC/DC 5 y 8 (marca y rostros de la banda), MOM 1 (foto de stock con menor), pareja LOVE 11 (stock), 'No soy flojo' con Homero (licencia).",
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel POV con historia (frases para regalar a la amiga) con voz en off",
+   "tema": "POV: tu amiga habla sin filtro… y le regalas la polera que la describe (Hablo sin filtro, Achorada pero adorable, No soy yo eres tú, Chakras) — comenta 1, 2 o 3 y etiquétala",
+   "carpeta": "2026-11-29-1000-pov-amiga-sin-filtro",
+   "spec": "specs/p29_1.json",
+   "voz_en_off": "¿Tienes una amiga que habla sin filtro? ¡Esta polera es para ella! ¿O es más achorada pero adorable? Comenta cuál le regalarías y etiquétala. ¡Escríbenos al WhatsApp de Sara Vibes!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_06.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_06.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/portada.jpg"
+   },
+   "captions": {
+    "instagram": "POV: tu amiga habla sin filtro… y tú le regalas esto 😅🎁\n\n1️⃣ \"Achorada pero adorable\" → para la que reta, pero con cariño\n2️⃣ \"No soy yo. Eres tú.\" → para la que siempre tiene la razón\n3️⃣ \"No me desalineen los chakras\" → para la más zen del grupo (hasta que no)\n✨ O la frase que solo ella diría, en polera, polerón o bolsa\n\n¿Cuál le regalarías? Comenta 1, 2 o 3 y etiquétala 👇\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalospersonalizados #polerapersonalizada #amigosecreto #saravibes #santiagochile",
+    "facebook": "POV: tu amiga habla sin filtro… y tú le regalas esto 😅🎁\n\n1️⃣ \"Achorada pero adorable\" → para la que reta, pero con cariño\n2️⃣ \"No soy yo. Eres tú.\" → para la que siempre tiene la razón\n3️⃣ \"No me desalineen los chakras\" → para la más zen del grupo (hasta que no)\n✨ O la frase que solo ella diría, en polera, polerón o bolsa\n\n¿Cuál le regalarías? Comenta 1, 2 o 3 y etiquétala 👇\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalospersonalizados #polerapersonalizada #amigosecreto #saravibes #santiagochile",
+    "tiktok": "POV: tu amiga habla sin filtro… y tú le regalas esto 😅🎁\n1️⃣ \"Achorada pero adorable\" → para la que reta, pero con cariño\n2️⃣ \"No soy yo. Eres tú.\" → para la que siempre tiene la razón\n3️⃣ \"No me desalineen los chakras\" → para la más zen del grupo (hasta que no)\n✨ O la frase que solo ella diría, en polera, polerón o bolsa\n¿Cuál le regalarías? Comenta 1, 2 o 3 y etiquétala 👇\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n(Imágenes referenciales)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#regalospersonalizados #polerapersonalizada #amigosecreto #saravibes #santiagochile"
+   },
+   "audio_ig": "Happy Days Giulio Cercato",
+   "audio_candidatos": [
+    "Happy Days Giulio Cercato",
+    "Hello Sunshine Trout Recording",
+    "Level Up Giulio Cercato",
+    "Christmas Market Eoneun",
+    "Rose Petal Love (Instrumental) Shuba"
+   ],
+   "audio_respaldo": "happy",
+   "audio_motivo": "Instrumental alegre de la biblioteca comercial (ya resolvió en la cuenta de empresa) para un tono de humor entre amigas, sin competir con la voz. Las canciones en tendencia de la semana (Time, Last Christmas, Stop The Wedding!) traen voz o no están en la biblioteca de empresa.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Maquetas de frases del Drive (carpeta de frases 6, 8, 9, 10 y 12.jpeg), mejoradas con IA (ruido/superresolución/nitidez). Nunca publicadas.",
+   "aviso": "Son maquetas de diseño (sin personas). Confirma que las frases son diseños tuyos/libres de uso.",
+   "estado": "programada",
+   "metricool": [
     {
-      "numero": 1,
-      "hora": "10:00",
-      "publico": "personas",
-      "formato": "reel POV con historia (frases para regalar a la amiga) con voz en off",
-      "tema": "POV: tu amiga habla sin filtro… y le regalas la polera que la describe (Hablo sin filtro, Achorada pero adorable, No soy yo eres tú, Chakras) — comenta 1, 2 o 3 y etiquétala",
-      "carpeta": "2026-11-29-1000-pov-amiga-sin-filtro",
-      "spec": "specs/p29_1.json",
-      "voz_en_off": "¿Tienes una amiga que habla sin filtro? ¡Esta polera es para ella! ¿O es más achorada pero adorable? Comenta cuál le regalarías y etiquétala. ¡Escríbenos al WhatsApp de Sara Vibes!",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_05.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/4x5_06.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_05.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/9x16_06.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1000-pov-amiga-sin-filtro/portada.jpg"
-      },
-      "captions": {
-        "instagram": "POV: tu amiga habla sin filtro… y tú le regalas esto 😅🎁\n\n1️⃣ \"Achorada pero adorable\" → para la que reta, pero con cariño\n2️⃣ \"No soy yo. Eres tú.\" → para la que siempre tiene la razón\n3️⃣ \"No me desalineen los chakras\" → para la más zen del grupo (hasta que no)\n✨ O la frase que solo ella diría, en polera, polerón o bolsa\n\n¿Cuál le regalarías? Comenta 1, 2 o 3 y etiquétala 👇\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalospersonalizados #polerapersonalizada #amigosecreto #saravibes #santiagochile",
-        "facebook": "POV: tu amiga habla sin filtro… y tú le regalas esto 😅🎁\n\n1️⃣ \"Achorada pero adorable\" → para la que reta, pero con cariño\n2️⃣ \"No soy yo. Eres tú.\" → para la que siempre tiene la razón\n3️⃣ \"No me desalineen los chakras\" → para la más zen del grupo (hasta que no)\n✨ O la frase que solo ella diría, en polera, polerón o bolsa\n\n¿Cuál le regalarías? Comenta 1, 2 o 3 y etiquétala 👇\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalospersonalizados #polerapersonalizada #amigosecreto #saravibes #santiagochile",
-        "tiktok": "POV: tu amiga habla sin filtro… y tú le regalas esto 😅🎁\n1️⃣ \"Achorada pero adorable\" → para la que reta, pero con cariño\n2️⃣ \"No soy yo. Eres tú.\" → para la que siempre tiene la razón\n3️⃣ \"No me desalineen los chakras\" → para la más zen del grupo (hasta que no)\n✨ O la frase que solo ella diría, en polera, polerón o bolsa\n¿Cuál le regalarías? Comenta 1, 2 o 3 y etiquétala 👇\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n(Imágenes referenciales)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#regalospersonalizados #polerapersonalizada #amigosecreto #saravibes #santiagochile"
-      },
-      "audio_ig": "Happy Days Giulio Cercato",
-      "audio_candidatos": [
-        "Happy Days Giulio Cercato",
-        "Hello Sunshine Trout Recording",
-        "Level Up Giulio Cercato",
-        "Christmas Market Eoneun",
-        "Rose Petal Love (Instrumental) Shuba"
-      ],
-      "audio_respaldo": "happy",
-      "audio_motivo": "Instrumental alegre de la biblioteca comercial (ya resolvió en la cuenta de empresa) para un tono de humor entre amigas, sin competir con la voz. Las canciones en tendencia de la semana (Time, Last Christmas, Stop The Wedding!) traen voz o no están en la biblioteca de empresa.",
-      "con_voz": true,
-      "tiktok_formato": "fotos",
-      "instagram_como_reel": true,
-      "ia": false,
-      "fuente": "Maquetas de frases del Drive (carpeta de frases 6, 8, 9, 10 y 12.jpeg), mejoradas con IA (ruido/superresolución/nitidez). Nunca publicadas.",
-      "aviso": "Son maquetas de diseño (sin personas). Confirma que las frases son diseños tuyos/libres de uso.",
-      "estado": "programada",
-      "metricool": [
-        {
-          "red": "instagram",
-          "id": 445907760,
-          "uuid": "-9036154729520152009",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-9036154729520152009"
-        },
-        {
-          "red": "facebook",
-          "id": 445908127,
-          "uuid": "-4592050420147401291",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4592050420147401291"
-        },
-        {
-          "red": "tiktok",
-          "id": 445908143,
-          "uuid": "-3867165577066624172",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3867165577066624172"
-        }
-      ],
-      "audio_ig_usado": "Happy Days – Giulio Cercato (1388161098514399)",
-      "media_commit": "90b2a3a6ce3c3f4d9cca1799e42f50f771537c7d",
-      "voz_verificada": "-18.2 dB"
+     "red": "instagram",
+     "id": 445907760,
+     "uuid": "-9036154729520152009",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-9036154729520152009"
     },
     {
-      "numero": 2,
-      "hora": "15:00",
-      "publico": "personas",
-      "formato": "reel antes de la licenciatura: detalle de pedido real (espalda → nombre → diseño) con voz en off",
-      "tema": "Licenciaturas de diciembre: ¿tu curso aún no tiene polerón de generación? Pedido real 'Egresados' con el nombre de cada uno",
-      "carpeta": "2026-11-29-1500-polerones-generacion",
-      "spec": "specs/p29_2.json",
-      "voz_en_off": "¿Tu curso se licencia en diciembre y todavía no tienen polerón? Mira: la generación en la espalda, el nombre de cada uno y tu diseño. ¡Cotiza por WhatsApp con Sara Vibes!",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_05.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_05.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/portada.jpg"
-      },
-      "captions": {
-        "instagram": "¿Tu curso se licencia en diciembre y todavía no tiene polerón? 🎓\n\nAsí quedó uno de nuestros pedidos de generación 💜\n\n✅ La generación en grande en la espalda\n✅ El nombre de cada uno (mismo diseño, un nombre distinto en cada polerón)\n✅ El color, el dibujo y los detalles en las mangas que elija el curso\n✅ Te mostramos la maqueta antes de producir\n\n¿De qué color sería el polerón de tu curso? Coméntalo 👇 y mándaselo a la directiva.\n\nPide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #poleronpersonalizado #egresados2026 #saravibes #santiagochile",
-        "facebook": "¿Tu curso se licencia en diciembre y todavía no tiene polerón? 🎓\n\nAsí quedó uno de nuestros pedidos de generación 💜\n\n✅ La generación en grande en la espalda\n✅ El nombre de cada uno (mismo diseño, un nombre distinto en cada polerón)\n✅ El color, el dibujo y los detalles en las mangas que elija el curso\n✅ Te mostramos la maqueta antes de producir\n\n¿De qué color sería el polerón de tu curso? Coméntalo 👇 y mándaselo a la directiva.\n\nPide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #poleronpersonalizado #egresados2026 #saravibes #santiagochile",
-        "tiktok": "¿Tu curso se licencia en diciembre y todavía no tiene polerón? 🎓\nAsí quedó uno de nuestros pedidos de generación 💜\n✅ La generación en grande en la espalda\n✅ El nombre de cada uno (mismo diseño, un nombre distinto en cada polerón)\n✅ El color, el dibujo y los detalles en las mangas que elija el curso\n✅ Te mostramos la maqueta antes de producir\n¿De qué color sería el polerón de tu curso? Coméntalo 👇 y mándaselo a la directiva.\nPide con tiempo.\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#licenciatura #poleronpersonalizado #egresados2026 #saravibes #santiagochile"
-      },
-      "audio_ig": "Level Up Giulio Cercato",
-      "audio_candidatos": [
-        "Level Up Giulio Cercato",
-        "Happy Days Giulio Cercato",
-        "Hello Sunshine Trout Recording",
-        "Time Pink Floyd",
-        "Belles cloud cover"
-      ],
-      "audio_respaldo": "upbeat",
-      "audio_motivo": "Instrumental con energía de logro/celebración para la licenciatura, bajo la voz. 'Time' (Pink Floyd) está en alza en Reels, pero tiene voz y probablemente no está en la biblioteca de empresa.",
-      "con_voz": true,
-      "tiktok_formato": "video",
-      "instagram_como_reel": true,
-      "ia": false,
-      "fuente": "Fotos reales del Drive (Polerones cuarto medio: egresados Magali y polerón 4° medio morado, usadas el 20-11), mejoradas con IA.",
-      "aviso": "Se ven los nombres 'Magali' y 'Martina' (pedidos de clientes): confirma que tienes autorización para mostrarlos (ya salieron el 20-11).",
-      "estado": "programada",
-      "metricool": [
-        {
-          "red": "instagram",
-          "id": 445908439,
-          "uuid": "-3376081697068724310",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3376081697068724310"
-        },
-        {
-          "red": "facebook",
-          "id": 445908447,
-          "uuid": "8297461699436105127",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8297461699436105127"
-        },
-        {
-          "red": "tiktok",
-          "id": 445908454,
-          "uuid": "-8377733895375731512",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8377733895375731512"
-        }
-      ],
-      "audio_ig_usado": "Level Up – Giulio Cercato (849342490718599)",
-      "media_commit": "90b2a3a6ce3c3f4d9cca1799e42f50f771537c7d",
-      "voz_verificada": "-18.7 dB"
+     "red": "facebook",
+     "id": 445908127,
+     "uuid": "-4592050420147401291",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4592050420147401291"
     },
     {
-      "numero": 3,
-      "hora": "19:30",
-      "publico": "personas",
-      "formato": "reel POV lunes con modelos (frente y espalda por profesión) + pregunta para comentar, con voz en off",
-      "tema": "POV: llegas el lunes a la pega con tu profesión en el polerón (educadora, asistente de párvulos, psicóloga, fonoaudióloga, profesora de diferencial) — comenta tu profesión",
-      "carpeta": "2026-11-29-1930-poleron-profesion",
-      "spec": "specs/p29_3.json",
-      "voz_en_off": "¿Y si este lunes llegas a la pega con tu profesión en el polerón? Educadora, psicóloga, fonoaudióloga… con tu nombre y tu estilo. ¡Comenta la tuya y escríbenos al WhatsApp!",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_05.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_06.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_05.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_06.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/portada.jpg"
-      },
-      "captions": {
-        "instagram": "POV: llegas el lunes a la pega con tu profesión en el polerón 💪💖\n\n1️⃣ Educadora y asistente de párvulos\n2️⃣ Psicóloga\n3️⃣ Fonoaudióloga\n4️⃣ Profesora de diferencial\n\nTu nombre adelante, tu profesión en la espalda y los detalles que te representan en las mangas. ¿Tu profesión no está? La diseñamos contigo.\n\nComenta tu profesión 👇 y te contamos cómo quedaría tu polerón. Ideal para regalar a la colega en el amigo secreto 🎁\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#poleronpersonalizado #regalospersonalizados #educadoradeparvulos #saravibes #santiagochile",
-        "facebook": "POV: llegas el lunes a la pega con tu profesión en el polerón 💪💖\n\n1️⃣ Educadora y asistente de párvulos\n2️⃣ Psicóloga\n3️⃣ Fonoaudióloga\n4️⃣ Profesora de diferencial\n\nTu nombre adelante, tu profesión en la espalda y los detalles que te representan en las mangas. ¿Tu profesión no está? La diseñamos contigo.\n\nComenta tu profesión 👇 y te contamos cómo quedaría tu polerón. Ideal para regalar a la colega en el amigo secreto 🎁\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#poleronpersonalizado #regalospersonalizados #educadoradeparvulos #saravibes #santiagochile",
-        "tiktok": "POV: llegas el lunes a la pega con tu profesión en el polerón 💪💖\n1️⃣ Educadora y asistente de párvulos\n2️⃣ Psicóloga\n3️⃣ Fonoaudióloga\n4️⃣ Profesora de diferencial\nTu nombre adelante, tu profesión en la espalda y los detalles que te representan en las mangas. ¿Tu profesión no está? La diseñamos contigo.\nComenta tu profesión 👇 y te contamos cómo quedaría tu polerón. Ideal para regalar a la colega en el amigo secreto 🎁\nTe mostramos la maqueta antes de estampar. Pide con tiempo.\n(Imágenes referenciales)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#poleronpersonalizado #regalospersonalizados #educadoradeparvulos #saravibes #santiagochile"
-      },
-      "audio_ig": "Hello Sunshine Trout Recording",
-      "audio_candidatos": [
-        "Hello Sunshine Trout Recording",
-        "Happy Days Giulio Cercato",
-        "Romantic (Reels Sound - Photo Dump) Sugartapes",
-        "Christmas Market Eoneun",
-        "Holiday Bells Scott Dugdale"
-      ],
-      "audio_respaldo": "happy",
-      "audio_motivo": "Pista luminosa y positiva para un domingo en la noche con mirada al lunes; instrumental, va bien bajo la voz.",
-      "con_voz": true,
-      "tiktok_formato": "fotos",
-      "instagram_como_reel": true,
-      "ia": false,
-      "fuente": "Maquetas con modelo del Drive (Educadora de párvulos, Asistente de párvulos, Psicóloga, Fonoaudióloga, Profesora de diferencial; usadas el 21-11 en una pieza que NO se publicó/vencida), mejoradas con IA.",
-      "aviso": "Aparecen modelos (parecen maquetas de catálogo) y nombres 'Miss Erika' y 'Miss Katy': confirma que puedes usar esas imágenes.",
-      "estado": "programada",
-      "metricool": [
-        {
-          "red": "instagram",
-          "id": 445908475,
-          "uuid": "-1849406161895143498",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1849406161895143498"
-        },
-        {
-          "red": "facebook",
-          "id": 445908657,
-          "uuid": "147907364525655219",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=147907364525655219"
-        },
-        {
-          "red": "tiktok",
-          "id": 445908675,
-          "uuid": "6333512121169301277",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6333512121169301277"
-        }
-      ],
-      "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819)",
-      "media_commit": "90b2a3a6ce3c3f4d9cca1799e42f50f771537c7d",
-      "voz_verificada": "-18.4 dB"
+     "red": "tiktok",
+     "id": 445908143,
+     "uuid": "-3867165577066624172",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3867165577066624172"
     }
-  ],
-  "respuestas_procesadas": [],
-  "cambios": [
-    "28-11 20:05: sin respuestas de Sara. Programadas #1 (10:00), #2 (15:00), #3 (19:30) en IG/FB/TikTok con URLs raw del commit 90b2a3a6ce3c3f4d9cca1799e42f50f771537c7d. Voz verificada en los 3 videos. Audio IG: primer candidato en las 3 (versión 'music').",
-    "28-11 21:03: sin respuestas de Sara; las 9 publicaciones (#1 10:00, #2 15:00, #3 19:30 en IG/FB/TikTok) siguen PENDING en Metricool. Sin cambios.",
-    "29-11 09:05: sin respuestas de Sara; las 9 publicaciones siguen PENDING en Metricool (10:00, 15:00, 19:30), contacto OK. Sin cambios.",
-    "29-11 11:05: sin respuestas de Sara. #1 (10:00) ya PUBLISHED en IG (https://www.instagram.com/reel/DgU5IcvlXRv/), FB (https://facebook.com/reel/1499053895437734) y TikTok (https://www.tiktok.com/@sara.vibespersonaliza/video/7713578805494861076); #2 (15:00) y #3 (19:30) siguen PENDING. Sin cambios; se marcará 'publicada' en la revisión de las 21:00.",
-    "29-11 12:03: sin respuestas de Sara. #2 (15:00) y #3 (19:30) siguen programadas; sin cambios.",
-    "29-11 13:03: sin respuestas de Sara. #2 (15:00) y #3 (19:30) siguen programadas; sin cambios.",
-    "29-11 14:03: sin respuestas de Sara; #1 ya salió a las 10:00 (se confirma a las 21:00), #2 (15:00) y #3 (19:30) siguen programadas. Sin cambios.",
-    "29-11 15:03: sin respuestas de Sara; #1 ya salió a las 10:00, #2 (15:00) en su hora de salida y #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
-    "29-11 16:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
-    "29-11 17:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
-    "29-11 18:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
-    "29-11 19:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00."
-  ],
-  "correo_programada": "1a224685b3a83b82"
+   ],
+   "audio_ig_usado": "Happy Days – Giulio Cercato (1388161098514399)",
+   "media_commit": "90b2a3a6ce3c3f4d9cca1799e42f50f771537c7d",
+   "voz_verificada": "-18.2 dB"
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "personas",
+   "formato": "reel antes de la licenciatura: detalle de pedido real (espalda → nombre → diseño) con voz en off",
+   "tema": "Licenciaturas de diciembre: ¿tu curso aún no tiene polerón de generación? Pedido real 'Egresados' con el nombre de cada uno",
+   "carpeta": "2026-11-29-1500-polerones-generacion",
+   "spec": "specs/p29_2.json",
+   "voz_en_off": "¿Tu curso se licencia en diciembre y todavía no tienen polerón? Mira: la generación en la espalda, el nombre de cada uno y tu diseño. ¡Cotiza por WhatsApp con Sara Vibes!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1500-polerones-generacion/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tu curso se licencia en diciembre y todavía no tiene polerón? 🎓\n\nAsí quedó uno de nuestros pedidos de generación 💜\n\n✅ La generación en grande en la espalda\n✅ El nombre de cada uno (mismo diseño, un nombre distinto en cada polerón)\n✅ El color, el dibujo y los detalles en las mangas que elija el curso\n✅ Te mostramos la maqueta antes de producir\n\n¿De qué color sería el polerón de tu curso? Coméntalo 👇 y mándaselo a la directiva.\n\nPide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #poleronpersonalizado #egresados2026 #saravibes #santiagochile",
+    "facebook": "¿Tu curso se licencia en diciembre y todavía no tiene polerón? 🎓\n\nAsí quedó uno de nuestros pedidos de generación 💜\n\n✅ La generación en grande en la espalda\n✅ El nombre de cada uno (mismo diseño, un nombre distinto en cada polerón)\n✅ El color, el dibujo y los detalles en las mangas que elija el curso\n✅ Te mostramos la maqueta antes de producir\n\n¿De qué color sería el polerón de tu curso? Coméntalo 👇 y mándaselo a la directiva.\n\nPide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #poleronpersonalizado #egresados2026 #saravibes #santiagochile",
+    "tiktok": "¿Tu curso se licencia en diciembre y todavía no tiene polerón? 🎓\nAsí quedó uno de nuestros pedidos de generación 💜\n✅ La generación en grande en la espalda\n✅ El nombre de cada uno (mismo diseño, un nombre distinto en cada polerón)\n✅ El color, el dibujo y los detalles en las mangas que elija el curso\n✅ Te mostramos la maqueta antes de producir\n¿De qué color sería el polerón de tu curso? Coméntalo 👇 y mándaselo a la directiva.\nPide con tiempo.\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#licenciatura #poleronpersonalizado #egresados2026 #saravibes #santiagochile"
+   },
+   "audio_ig": "Level Up Giulio Cercato",
+   "audio_candidatos": [
+    "Level Up Giulio Cercato",
+    "Happy Days Giulio Cercato",
+    "Hello Sunshine Trout Recording",
+    "Time Pink Floyd",
+    "Belles cloud cover"
+   ],
+   "audio_respaldo": "upbeat",
+   "audio_motivo": "Instrumental con energía de logro/celebración para la licenciatura, bajo la voz. 'Time' (Pink Floyd) está en alza en Reels, pero tiene voz y probablemente no está en la biblioteca de empresa.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Fotos reales del Drive (Polerones cuarto medio: egresados Magali y polerón 4° medio morado, usadas el 20-11), mejoradas con IA.",
+   "aviso": "Se ven los nombres 'Magali' y 'Martina' (pedidos de clientes): confirma que tienes autorización para mostrarlos (ya salieron el 20-11).",
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 445908439,
+     "uuid": "-3376081697068724310",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3376081697068724310"
+    },
+    {
+     "red": "facebook",
+     "id": 445908447,
+     "uuid": "8297461699436105127",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8297461699436105127"
+    },
+    {
+     "red": "tiktok",
+     "id": 445908454,
+     "uuid": "-8377733895375731512",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8377733895375731512"
+    }
+   ],
+   "audio_ig_usado": "Level Up – Giulio Cercato (849342490718599)",
+   "media_commit": "90b2a3a6ce3c3f4d9cca1799e42f50f771537c7d",
+   "voz_verificada": "-18.7 dB"
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel POV lunes con modelos (frente y espalda por profesión) + pregunta para comentar, con voz en off",
+   "tema": "POV: llegas el lunes a la pega con tu profesión en el polerón (educadora, asistente de párvulos, psicóloga, fonoaudióloga, profesora de diferencial) — comenta tu profesión",
+   "carpeta": "2026-11-29-1930-poleron-profesion",
+   "spec": "specs/p29_3.json",
+   "voz_en_off": "¿Y si este lunes llegas a la pega con tu profesión en el polerón? Educadora, psicóloga, fonoaudióloga… con tu nombre y tu estilo. ¡Comenta la tuya y escríbenos al WhatsApp!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/4x5_06.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/9x16_06.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-29-1930-poleron-profesion/portada.jpg"
+   },
+   "captions": {
+    "instagram": "POV: llegas el lunes a la pega con tu profesión en el polerón 💪💖\n\n1️⃣ Educadora y asistente de párvulos\n2️⃣ Psicóloga\n3️⃣ Fonoaudióloga\n4️⃣ Profesora de diferencial\n\nTu nombre adelante, tu profesión en la espalda y los detalles que te representan en las mangas. ¿Tu profesión no está? La diseñamos contigo.\n\nComenta tu profesión 👇 y te contamos cómo quedaría tu polerón. Ideal para regalar a la colega en el amigo secreto 🎁\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#poleronpersonalizado #regalospersonalizados #educadoradeparvulos #saravibes #santiagochile",
+    "facebook": "POV: llegas el lunes a la pega con tu profesión en el polerón 💪💖\n\n1️⃣ Educadora y asistente de párvulos\n2️⃣ Psicóloga\n3️⃣ Fonoaudióloga\n4️⃣ Profesora de diferencial\n\nTu nombre adelante, tu profesión en la espalda y los detalles que te representan en las mangas. ¿Tu profesión no está? La diseñamos contigo.\n\nComenta tu profesión 👇 y te contamos cómo quedaría tu polerón. Ideal para regalar a la colega en el amigo secreto 🎁\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#poleronpersonalizado #regalospersonalizados #educadoradeparvulos #saravibes #santiagochile",
+    "tiktok": "POV: llegas el lunes a la pega con tu profesión en el polerón 💪💖\n1️⃣ Educadora y asistente de párvulos\n2️⃣ Psicóloga\n3️⃣ Fonoaudióloga\n4️⃣ Profesora de diferencial\nTu nombre adelante, tu profesión en la espalda y los detalles que te representan en las mangas. ¿Tu profesión no está? La diseñamos contigo.\nComenta tu profesión 👇 y te contamos cómo quedaría tu polerón. Ideal para regalar a la colega en el amigo secreto 🎁\nTe mostramos la maqueta antes de estampar. Pide con tiempo.\n(Imágenes referenciales)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#poleronpersonalizado #regalospersonalizados #educadoradeparvulos #saravibes #santiagochile"
+   },
+   "audio_ig": "Hello Sunshine Trout Recording",
+   "audio_candidatos": [
+    "Hello Sunshine Trout Recording",
+    "Happy Days Giulio Cercato",
+    "Romantic (Reels Sound - Photo Dump) Sugartapes",
+    "Christmas Market Eoneun",
+    "Holiday Bells Scott Dugdale"
+   ],
+   "audio_respaldo": "happy",
+   "audio_motivo": "Pista luminosa y positiva para un domingo en la noche con mirada al lunes; instrumental, va bien bajo la voz.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Maquetas con modelo del Drive (Educadora de párvulos, Asistente de párvulos, Psicóloga, Fonoaudióloga, Profesora de diferencial; usadas el 21-11 en una pieza que NO se publicó/vencida), mejoradas con IA.",
+   "aviso": "Aparecen modelos (parecen maquetas de catálogo) y nombres 'Miss Erika' y 'Miss Katy': confirma que puedes usar esas imágenes.",
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 445908475,
+     "uuid": "-1849406161895143498",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1849406161895143498"
+    },
+    {
+     "red": "facebook",
+     "id": 445908657,
+     "uuid": "147907364525655219",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=147907364525655219"
+    },
+    {
+     "red": "tiktok",
+     "id": 445908675,
+     "uuid": "6333512121169301277",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6333512121169301277"
+    }
+   ],
+   "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819)",
+   "media_commit": "90b2a3a6ce3c3f4d9cca1799e42f50f771537c7d",
+   "voz_verificada": "-18.4 dB"
+  }
+ ],
+ "respuestas_procesadas": [],
+ "cambios": [
+  "28-11 20:05: sin respuestas de Sara. Programadas #1 (10:00), #2 (15:00), #3 (19:30) en IG/FB/TikTok con URLs raw del commit 90b2a3a6ce3c3f4d9cca1799e42f50f771537c7d. Voz verificada en los 3 videos. Audio IG: primer candidato en las 3 (versión 'music').",
+  "28-11 21:03: sin respuestas de Sara; las 9 publicaciones (#1 10:00, #2 15:00, #3 19:30 en IG/FB/TikTok) siguen PENDING en Metricool. Sin cambios.",
+  "29-11 09:05: sin respuestas de Sara; las 9 publicaciones siguen PENDING en Metricool (10:00, 15:00, 19:30), contacto OK. Sin cambios.",
+  "29-11 11:05: sin respuestas de Sara. #1 (10:00) ya PUBLISHED en IG (https://www.instagram.com/reel/DgU5IcvlXRv/), FB (https://facebook.com/reel/1499053895437734) y TikTok (https://www.tiktok.com/@sara.vibespersonaliza/video/7713578805494861076); #2 (15:00) y #3 (19:30) siguen PENDING. Sin cambios; se marcará 'publicada' en la revisión de las 21:00.",
+  "29-11 12:03: sin respuestas de Sara. #2 (15:00) y #3 (19:30) siguen programadas; sin cambios.",
+  "29-11 13:03: sin respuestas de Sara. #2 (15:00) y #3 (19:30) siguen programadas; sin cambios.",
+  "29-11 14:03: sin respuestas de Sara; #1 ya salió a las 10:00 (se confirma a las 21:00), #2 (15:00) y #3 (19:30) siguen programadas. Sin cambios.",
+  "29-11 15:03: sin respuestas de Sara; #1 ya salió a las 10:00, #2 (15:00) en su hora de salida y #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
+  "29-11 16:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
+  "29-11 17:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
+  "29-11 18:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
+  "29-11 19:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
+  "29-11 20:07: sin respuestas de Sara; #1 y #2 ya salieron, #3 (19:30) en su hora de salida. Se confirma 'publicada' a las 21:00."
+ ],
+ "correo_programada": "1a224685b3a83b82"
 }
