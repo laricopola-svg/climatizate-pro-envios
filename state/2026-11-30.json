@@ -1,0 +1,170 @@
+{
+ "fecha": "2026-11-30",
+ "gmail_threadId": "1a2297de06add339",
+ "correo_aprobacion": "1a2297de06add339",
+ "enviado": "2026-11-29T19:47:32-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 22–29/11 (Metricool, 7 días; las piezas del 29/11 aún sin datos). MEJORES: TikTok 'amigo secreto' 626 vistas, 'POV dibujo del sobrino' 441, 'cuidados DTF' 272, 'uniforme taller mecánico' (empresas) 239 con 1 compartido; Facebook despegó desde que los Reels llevan voz: 'Black Friday frases' 236, 'mamá desde' 225, 'POV papá' 211 (antes 0–3). PEORES: TikTok 'mamá desde' 44 (formato video), 'Viejito Pascuero' 89, 'inicial con gorro' 94, 'mochilas por alumno' 95, 'Zeus' 99. Instagram: Metricool solo devolvió datos de 1 Reel (guía de prendas 29 vistas / 17 alcance / 5 interacciones / skip 27,8 %); guardados y compartidos siguen en 0. Patrón: ganan regalos con destinatario claro y fácil de etiquetar + preguntas 1-2-3; el uniforme real fue la mejor pieza de empresas; en TikTok las fotos (papá 187) le ganaron al video (mamá 44) en la única comparación con datos. Aplicado al 30/11 (lunes, 2 personas + 1 empresas): gancho con destinatario (tu pareja, tu equipo, tu familia), pregunta concreta (1-2-3, rubro, número de familia), empresas a las 15:00 con el pedido real del taller + merch UV DTF, voz en off en las 3, A/B TikTok video (10:00 y 19:30) vs fotos (15:00).",
+ "canva_ia": "sin cupo (generate-image devolvió quota_exceeded el 29-11 ~19:40 al primer intento; no se reintentó ni se intentó create-video). Voz local Supertonic (tools/voz.py).",
+ "investigacion": "Fin de clases 4 dic (JEC) y 18 dic; Navidad en 24 días; cierre de año de empresas (regalos corporativos personalizados en alza según prensa de negocios). Audio en alza (SocialPilot 17-11 y CreatorDB 18-11, últimas actualizaciones disponibles): Housewife (Tate McRae), Stop the Wedding! (Ashe), Last Christmas, All I Want for Christmas Is You, It's Beginning to Look a Lot like Christmas, Christmas Market (Eoneun, instrumental), November (Past Day, instrumental), Time (Pink Floyd), Blue Danube Waltz (instrumental). Formatos: soft launch con reveal en el coro, then-and-now con 'Time', transformación navideña. Sin métricas de cuentas locales citables.",
+ "drive": "Sin archivos nuevos (últimos modificados 02-11). Nuevas usadas: Día del amor/3.jpeg (Bendecido/Bendecida) y 8.jpeg (Teee… veo Amooo, recortada). Reusadas por falta de material: Taller y Taller 2 (25-11), Navidad familia Gómez/nombres con gorro/Merry Christmas/Mr-Mrs (20-11 y 26-11). Descartadas hoy: Día del padre 1-5 (Homero, cerveza Corona, personaje Flork), Día del amor 7 y 9 (guante y orejas tipo Disney), catálogos de proveedor con precios (Polerón canguro adulto 1, Short dryfit adulto, Polera cuello V), frases 1/4/7/11 (tema usado el 29-11; 1 y 4 con lenguaje grosero).",
+ "respuestas_procesadas": [],
+ "cambios": [],
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel 'elige 1, 2 o 3' con voz en off (polerones de pareja con personas + poleras a juego)",
+   "tema": "Navidad en pareja: ¿no sabes qué regalarle a tu pareja? Regalen algo a juego — Teee… veo Amooo / Bendecido y Bendecida / Mr. y Mrs. navideño (comenta 1, 2 o 3 y etiqueta a tu amor)",
+   "carpeta": "2026-11-30-1000-parejas-a-juego",
+   "spec": "specs/p30_1.json",
+   "voz_en_off": "¿No sabes qué regalarle a tu pareja esta Navidad? ¡Regalen algo a juego! Uno, dos o tres: ¿cuál elegirías tú? Coméntalo y etiqueta a tu amor. Cotiza por WhatsApp con Sara Vibes.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1000-parejas-a-juego/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿No sabes qué regalarle a tu pareja esta Navidad? 🎄💕\n\nRegalen algo a juego 👇\n\n1️⃣ \"Teee… veo Amooo\": polerones que se completan cuando están juntos\n2️⃣ Bendecido y Bendecida: para los que llevan años regaloneándose\n3️⃣ Mr. y Mrs. navideño: para la foto de la cena del 24\n\n¿Cuál eligen? Comenta 1, 2 o 3 y etiqueta a tu amor 👇\n\nTu frase, sus nombres o su fecha especial, en polera o polerón. Te mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regalosparapareja #poleronpersonalizado #saravibes #santiagochile",
+    "facebook": "¿No sabes qué regalarle a tu pareja esta Navidad? 🎄💕\n\nRegalen algo a juego 👇\n\n1️⃣ \"Teee… veo Amooo\": polerones que se completan cuando están juntos\n2️⃣ Bendecido y Bendecida: para los que llevan años regaloneándose\n3️⃣ Mr. y Mrs. navideño: para la foto de la cena del 24\n\n¿Cuál eligen? Comenta 1, 2 o 3 y etiqueta a tu amor 👇\n\nTu frase, sus nombres o su fecha especial, en polera o polerón. Te mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regalosparapareja #poleronpersonalizado #saravibes #santiagochile",
+    "tiktok": "¿No sabes qué regalarle a tu pareja esta Navidad? 🎄💕\nRegalen algo a juego 👇\n1️⃣ \"Teee… veo Amooo\": polerones que se completan cuando están juntos\n2️⃣ Bendecido y Bendecida: para los que llevan años regaloneándose\n3️⃣ Mr. y Mrs. navideño: para la foto de la cena del 24\n¿Cuál eligen? Comenta 1, 2 o 3 y etiqueta a tu amor 👇\nTu frase, sus nombres o su fecha especial, en polera o polerón. Te mostramos la maqueta antes de estampar. Pide con tiempo.\n(Imágenes referenciales)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#regalosdenavidad #regalosparapareja #poleronpersonalizado #saravibes #santiagochile"
+   },
+   "audio_ig": "Rose Petal Love (Instrumental) Shuba",
+   "audio_candidatos": [
+    "Rose Petal Love (Instrumental) Shuba",
+    "Christmas Market Eoneun",
+    "November Past Day",
+    "Romantic Sugartapes",
+    "Bonito, Bonito Thiago Navarro Music"
+   ],
+   "audio_respaldo": "romantic",
+   "audio_motivo": "Instrumental romántico y suave bajo la voz para un regalo de pareja; Christmas Market y November están en alza en Reels (SocialPilot/CreatorDB, 17–18 nov) y son instrumentales.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real (Drive: Día del amor 3.jpeg y 8.jpeg, Navidad/Mr-Mrs) mejorada con IA local (luz, ruido, superresolución); recorte para ocultar rostros y una gorra con logo",
+   "aviso": "La foto 'Teee… veo Amooo' (Día del amor/8.jpeg) parece una imagen de referencia de internet (modelos y gorra de los Yankees): la recortamos para no mostrar rostros ni la gorra. Confirma que es un diseño que tú haces; si no, responde NO 1.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "empresas",
+   "formato": "reel checklist para pymes (pedido real + catálogo) con voz en off",
+   "tema": "Pymes: ¿qué le regalas a tu equipo este fin de año? Polera piqué con tu logo (pedido real del taller) + también tazas, termos y cuadernos con UV DTF",
+   "carpeta": "2026-11-30-1500-pymes-regalo-equipo",
+   "spec": "specs/p30_2.json",
+   "voz_en_off": "¿Tienes una pyme y no sabes qué regalarle a tu equipo este fin de año? Poleras con tu logo, y también tazas, termos y cuadernos personalizados. ¡Cotiza por WhatsApp con Sara Vibes!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1500-pymes-regalo-equipo/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tienes una pyme y no sabes qué regalarle a tu equipo este fin de año? 🎁\n\nUn regalo que usen todo el 2027 (y que además haga publicidad 😉):\n\n✅ Polera piqué con tu logo en el pecho, como este pedido de un taller mecánico\n✅ Tu marca en grande en la espalda, con tu WhatsApp o tu web\n✅ El color de tu marca: poleras, polerones, delantales y jockeys\n✅ Y también tazas, termos y cuadernos con tu logo (estampado UV DTF) para armar el kit de fin de año\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿De qué rubro es tu pyme? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regaloscorporativos #uniformesempresa #pymechile #estampadodtf #santiagochile",
+    "facebook": "¿Tienes una pyme y no sabes qué regalarle a tu equipo este fin de año? 🎁\n\nUn regalo que usen todo el 2027 (y que además haga publicidad 😉):\n\n✅ Polera piqué con tu logo en el pecho, como este pedido de un taller mecánico\n✅ Tu marca en grande en la espalda, con tu WhatsApp o tu web\n✅ El color de tu marca: poleras, polerones, delantales y jockeys\n✅ Y también tazas, termos y cuadernos con tu logo (estampado UV DTF) para armar el kit de fin de año\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿De qué rubro es tu pyme? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regaloscorporativos #uniformesempresa #pymechile #estampadodtf #santiagochile",
+    "tiktok": "¿Tienes una pyme y no sabes qué regalarle a tu equipo este fin de año? 🎁\nUn regalo que usen todo el 2027 (y que además haga publicidad 😉):\n✅ Polera piqué con tu logo en el pecho, como este pedido de un taller mecánico\n✅ Tu marca en grande en la espalda, con tu WhatsApp o tu web\n✅ El color de tu marca: poleras, polerones, delantales y jockeys\n✅ Y también tazas, termos y cuadernos con tu logo (estampado UV DTF) para armar el kit de fin de año\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n¿De qué rubro es tu pyme? Cuéntanos en los comentarios 👇\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#regaloscorporativos #uniformesempresa #pymechile #estampadodtf #santiagochile"
+   },
+   "audio_ig": "Holiday Bells Scott Dugdale",
+   "audio_candidatos": [
+    "Holiday Bells Scott Dugdale",
+    "Christmas Market Eoneun",
+    "November Past Day",
+    "Bonito, Bonito Thiago Navarro Music",
+    "Level Up Giulio Cercato"
+   ],
+   "audio_respaldo": "upbeat corporate",
+   "audio_motivo": "Instrumental festivo de fin de año (Holiday Bells ya resolvió en la biblioteca comercial el 27-11) que no tapa la voz; tono de cierre de año para empresas.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real (Drive: Taller.jpeg y Taller 2.jpeg, catálogo piqué) mejorada con IA local",
+   "aviso": "Muestra el logo del cliente 'Taller F.G.S.' (ya publicado el 25-11) y vuelve a usar esas fotos porque el Drive no tiene fotos nuevas de empresas. Si no quieres repetirlo, responde NO 2.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel cuenta regresiva + pregunta para comentar (ideas navideñas a juego) con voz en off",
+   "tema": "Faltan 24 días para la cena del 24: toda la familia a juego (apellido con gorro, un nombre en cada polera, Merry + Christmas) — comenta cuántos son en tu familia",
+   "carpeta": "2026-11-30-1930-familia-a-juego-24",
+   "spec": "specs/p30_3.json",
+   "voz_en_off": "¡Quedan menos de cuatro semanas para la cena del veinticuatro! Imagínate la foto familiar con poleras a juego y el nombre de cada uno. ¿Cuántos son en tu familia? ¡Coméntalo! Cotiza por WhatsApp.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/saravibes-media/publicaciones/2026-11-30-1930-familia-a-juego-24/portada.jpg"
+   },
+   "captions": {
+    "instagram": "Faltan 24 días para la cena del 24 🎄 ¿Ya pensaste en la foto familiar?\n\nToda la familia a juego, con el nombre de cada uno 👇\n\n1️⃣ El apellido de la familia con gorro navideño\n2️⃣ Un nombre en cada polera, en el color que elija cada uno\n3️⃣ Merry + Christmas, para parejas y hermanos\n\n¿Cuántos son en tu familia? Comenta el número 👇 y etiqueta a quien organiza la Navidad.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #poleranavideña #familiaajuego #saravibes #santiagochile",
+    "facebook": "Faltan 24 días para la cena del 24 🎄 ¿Ya pensaste en la foto familiar?\n\nToda la familia a juego, con el nombre de cada uno 👇\n\n1️⃣ El apellido de la familia con gorro navideño\n2️⃣ Un nombre en cada polera, en el color que elija cada uno\n3️⃣ Merry + Christmas, para parejas y hermanos\n\n¿Cuántos son en tu familia? Comenta el número 👇 y etiqueta a quien organiza la Navidad.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #poleranavideña #familiaajuego #saravibes #santiagochile",
+    "tiktok": "Faltan 24 días para la cena del 24 🎄 ¿Ya pensaste en la foto familiar?\nToda la familia a juego, con el nombre de cada uno 👇\n1️⃣ El apellido de la familia con gorro navideño\n2️⃣ Un nombre en cada polera, en el color que elija cada uno\n3️⃣ Merry + Christmas, para parejas y hermanos\n¿Cuántos son en tu familia? Comenta el número 👇 y etiqueta a quien organiza la Navidad.\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n(Imágenes referenciales)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#regalosdenavidad #poleranavideña #familiaajuego #saravibes #santiagochile"
+   },
+   "audio_ig": "Christmas Market Eoneun",
+   "audio_candidatos": [
+    "Christmas Market Eoneun",
+    "Holiday Bells Scott Dugdale",
+    "It's Beginning to Look a Lot like Christmas Michael Bublé",
+    "Last Christmas Wham!",
+    "Jingle Bells"
+   ],
+   "audio_respaldo": "christmas",
+   "audio_motivo": "Christmas Market (Eoneun) es instrumental navideño en alza en Reels esta temporada y calza con la cuenta regresiva a la cena del 24.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real (Drive: carpeta Navidad, usadas el 20-11 y 26-11) mejorada con IA local",
+   "aviso": "Las poleras muestran nombres (Daniel, Emma, Lisa, familia Gómez): si son de clientes, confirma que tienes su autorización; si no, responde NO 3. Esta pieza no muestra personas (sin fotos nuevas y sin cupo de IA en Canva).",
+   "estado": "pendiente_programar",
+   "metricool": [],
+   "porque_ajuste": "texto del correo ajustado: tema del mes"
+  }
+ ]
+}
