@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a22455d410565ff",
   "enviado": "2026-11-28T19:45:42-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-11-29T18:03:00-03:00",
+  "ultima_revision": "2026-11-29T19:03:00-03:00",
   "aprendizaje": "Semana 21–28/11 (Metricool, 7 días; las piezas del 28/11 aún sin datos). MEJORES (TikTok, vistas): 'amigo secreto' 620, 'regalo para la tía/profe' 537, 'POV dibujo del sobrino' 441, '¿cuál regalarías?' 349, 'cuidados DTF' 272. Instagram: 'regalo tía/profe' 34 vistas / 26 alcance / 3 interacciones (skip 80 %). PEORES: TikTok 'Viejito Pascuero' 79, 'inicial con gorro' 90, 'mochilas por alumno' 90, 'Zeus' 99; Facebook 0–3 vistas en todo; guardados y compartidos en IG = 0. Patrón: ganan los regalos con destinatario claro y fácil de etiquetar (amigo secreto, la tía, el sobrino) y las preguntas 1-2-3; pierden las piezas de catálogo/temporada genérica sin destinatario. Aplicado al 29/11 (domingo, 3 para personas): las 3 piezas nombran a quién le hablan en el gancho (tu amiga sin filtro, tu curso que se licencia, tú el lunes en la pega), piden comentar algo concreto (1-2-3, color, profesión) y etiquetar; voz en off en todas; A/B TikTok fotos (10:00 y 19:30) vs video (15:00). Limitación: Canva sin cupo de IA y el Drive no tiene fotos nuevas con personas (sin archivos nuevos desde 02-11), así que solo 1 de 3 piezas muestra personas (modelos de la pieza de profesiones).",
   "canva_ia": "sin cupo (generate-image devolvió quota_exceeded el 28-11 ~19:40; no se reintentó ni se intentó create-video). Voz local Supertonic (tools/voz.py).",
   "investigacion": "Fin de clases 2026: 4 dic (JEC) y 18 dic (sin JEC) según El Mostrador/BioBio; licenciaturas en diciembre. Reels en alza (SocialPilot 17–25 nov, última actualización disponible): Time – Pink Floyd, Last Christmas, Christmas Market – Eoneun (instrumental), November – Past Day, Stop The Wedding! – Ashe. TikTok: My Moon My Man (niki), You're Under Arrest (ILLIT); formatos 'same spot, years apart', 'soft launch' con reveal en el coro. Sin métricas de cuentas locales citables.",
@@ -246,7 +246,8 @@
     "29-11 15:03: sin respuestas de Sara; #1 ya salió a las 10:00, #2 (15:00) en su hora de salida y #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
     "29-11 16:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
     "29-11 17:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
-    "29-11 18:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00."
+    "29-11 18:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00.",
+    "29-11 19:03: sin respuestas de Sara; #1 (10:00) y #2 (15:00) ya en su hora de salida, #3 (19:30) programada. Sin cambios; se confirma 'publicada' a las 21:00."
   ],
   "correo_programada": "1a224685b3a83b82"
 }
