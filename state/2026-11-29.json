@@ -151,5 +151,36 @@
    "hora": "2026-11-29T10:05-03:00",
    "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo la propuesta). Sin cambios; las 3 siguen en borrador."
   }
+ ],
+ "especiales": [
+  {
+   "tema": "BULLY CITY: la manada (Ragnar, Bella, Kopito) en modo videojuego de mundo abierto, pedido directo del dueño en chat 29-nov",
+   "estilo": "composición con fotos reales recortadas + escena e interfaz de diseño (IA de imágenes sin cuota: Canva quota_exceeded, Vercel AI Gateway 401)",
+   "carpeta": "publicaciones/especial-gta-manada",
+   "hora": "18:00",
+   "musica": "beat original sintetizado (music.py), incrustado en el video",
+   "metricool": [
+    {
+     "id": 446386098,
+     "uuid": "6216342287896825278",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "formato": "carrusel 5",
+     "draft": true
+    },
+    {
+     "id": 446386117,
+     "uuid": "-1704634573428735532",
+     "redes": [
+      "tiktok"
+     ],
+     "formato": "video 20 s",
+     "draft": true
+    }
+   ],
+   "estado": "borrador (aprobación en el chat, no por correo)"
+  }
  ]
 }
