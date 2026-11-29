@@ -180,8 +180,13 @@
      "draft": false
     }
    ],
-   "estado": "programada",
-   "aprobacion": "Aprobada por el dueño en el chat (\"publicar en redes\") 29-nov ~10:09; programada para 10:19."
+   "estado": "publicada",
+   "aprobacion": "Aprobada por el dueño en el chat (\"publicar en redes\") 29-nov ~10:09; programada para 10:19.",
+   "urls": {
+    "instagram": "https://www.instagram.com/p/DgU7CKHFaCF/",
+    "facebook": "https://facebook.com/1103332355844185/posts/1144004895110264",
+    "tiktok": "https://www.tiktok.com/@teamfs_bullkennelclub/video/7713582417172303110"
+   }
   }
  ]
 }
