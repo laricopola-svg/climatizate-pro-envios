@@ -1,0 +1,138 @@
+{
+ "fecha": "2026-11-29",
+ "dia": "domingo (impar: Bully 11:00 y 20:30, Cane Corso 15:00)",
+ "threadId": "1a226adb9f785a22",
+ "messageId": "1a226adb9f785a22",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-11-29 – responde OK para publicar"
+ },
+ "gmail": {
+  "threadId": "1a226adb9f785a22",
+  "messageId": "1a226adb9f785a22"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (ayer Reel)",
+  "15:00": "imagen única IA (ayer carrusel)",
+  "20:30": "Reel foto real fichas (ayer carrusel IA)"
+ },
+ "tendencias_usadas": [
+  "Diciembre/fiestas y asados: sobrepeso en fiestas -> test condición corporal 11:00",
+  "Diciembre visitas/cenas/delivery -> 'a tu cama' 15:00",
+  "Spotify Wrapped (inicios de diciembre) -> 'TeamFS Wrapped 2026' manada 20:30"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "¿Tu Bully está fuerte o guatón? Test condición corporal 30 s (costillas como nudillos, de lado guata recogida, desde arriba cintura, musculoso≠gordo) + Dato diciembre engorda, premios ≤10%, bajar peso/cambiar alimento -> veterinario; CTA ATLETA o GUATÓN",
+   "raza": "American Bully",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_051, bully_047, bully_004, bully_039",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-11-29-1100-condicion-corporal-bully",
+   "metricool": [
+    {
+     "id": 446240676,
+     "uuid": "8714329476164636239",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Llegan visitas y tu Cane Corso se cree el portero: '¡a tu cama!' en 4 pasos (elegir su lugar, guiar+premio, sumar tiempo/timbre, visita = cama + mordedor) + Dato 50 kg tranquilos = visitas felices / tenso -> educador profesional; CTA ANFITRIÓN o PORTERO",
+   "raza": "Cane Corso",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cartoon (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZSTprTIk (generate-image quota_exceeded 29-nov)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/3vFrtgbzryijLdj (diseño DAHcSWKu-3o, copia de DAHcGTYO7rI)",
+   "carpeta": "(imagen solo en Metricool; el proxy bloquea descargar el export de Canva)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202611/7551690-file-5400334673899380590.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 446240851,
+     "uuid": "-3227146421775285583",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "TeamFS Wrapped 2026 edición manada: Ragnar sonido N°1 bolsa de comida, Kopito (7 meses) artista revelación zapatillas, Bella minutos posando, Krypto pose campeón, Dakota antojo pollo (camada con Ragnar) + Dato registro ABKC/KCC, padres y crianza a la vista; CTA Top 1 del Wrapped de tu perro, síguenos Wrapped 2027 con cachorros",
+   "raza": "American Bully (manada)",
+   "formato": "Reel 20 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas)",
+   "voz": false,
+   "fuente": "repo marca/fichas (ragnar_dakota, ragnar_poster, kopito_poster, bella_poster, krypto_vs_bella, dakota_poster, camada_abkc)",
+   "isAiGenerated": false,
+   "audio": "IG: Dame Hombro – Bulin 47, Kevin Wai, Breyco, audioId 878191945283147 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-11-29-2030-wrapped-manada-bully",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202611/7551690-file-15898718488352091095.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 446241026,
+     "uuid": "7003574998803369565",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 446241034,
+     "uuid": "-6481539861386935255",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "incidencias": [
+  {
+   "detalle": "add_repo no disponible como herramienta; clone/push funcionaron (repo ya en alcance)."
+  },
+  {
+   "detalle": "Drive TeamFS: sin imágenes/videos nuevos desde 20-nov. Se pidió material al dueño en el correo."
+  },
+  {
+   "detalle": "Canva generate-image: quota_exceeded (29-nov). Pieza IA 15:00 hecha reutilizando MAHZSTprTIk."
+  },
+  {
+   "detalle": "Descarga del export de Canva bloqueada por el proxy (403); la imagen 15:00 queda solo en Metricool (static.metricool.com)."
+  },
+  {
+   "detalle": "fotos.py revisar exige 30 días para todas las fotos: bully_064 y bully_066 rechazadas, se usaron bully_051 y bully_004."
+  }
+ ],
+ "revisiones": []
+}
