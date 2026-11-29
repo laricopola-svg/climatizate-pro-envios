@@ -916,6 +916,11 @@
    "fecha": "2026-11-13",
    "carpeta": "publicaciones/2026-11-13-1100-charcos-leptospirosis-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-11-29",
+   "carpeta": "publicaciones/2026-11-29-1100-condicion-corporal-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_023.jpg": [
@@ -969,6 +974,11 @@
    "fecha": "2026-11-14",
    "carpeta": "publicaciones/2026-11-14-1500-helado-casero-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-11-29",
+   "carpeta": "publicaciones/2026-11-29-1100-condicion-corporal-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_051.jpg": [
@@ -980,6 +990,11 @@
   {
    "fecha": "2026-11-14",
    "carpeta": "publicaciones/2026-11-14-1500-helado-casero-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-11-29",
+   "carpeta": "publicaciones/2026-11-29-1100-condicion-corporal-bully",
    "portada": false
   }
  ],
@@ -1028,6 +1043,11 @@
   {
    "fecha": "2026-11-14",
    "carpeta": "publicaciones/2026-11-14-1500-helado-casero-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-11-29",
+   "carpeta": "publicaciones/2026-11-29-1100-condicion-corporal-bully",
    "portada": false
   }
  ],
