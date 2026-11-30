@@ -1,0 +1,101 @@
+{
+ "tipo": "reel",
+ "id": "2026-11-30",
+ "fecha": "2026-11-30",
+ "hora": "19:00",
+ "pilar": "Mitos (serie «¿Mito o verdad?»: antes de comprar)",
+ "tema": "¿Mito o verdad? Último día de Black Friday: 3 mitos antes de comprar tu aire (el 3 te ahorra sorpresas)",
+ "audio_ig": "Grand Theft Auto: San Andreas (Official Theme Song) Michael Hunter",
+ "tiktok_title": "¿Mito o verdad? 3 mitos antes de comprar aire acondicionado en Black Friday",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Instalación básica: lo que trae la caja. Adicionales se cotizan según tu muro.",
+ "primer_comentario": "📲 ¿Vas a comprar aire? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con los m² de tu pieza, una foto del muro y tu comuna.",
+ "escenas": [
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg",
+   "pos": [
+    0.35,
+    0.25
+   ],
+   "ajuste": "auto",
+   "chip": "¿Mito o verdad?",
+   "titulo": "3 mitos antes de comprar",
+   "sub": "El 3 te ahorra sorpresas.",
+   "voz": "¿Black Friday? Ojo… tres mitos antes de comprar aire.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": [
+    0.55,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "Mito 1",
+   "titulo": "¿Más grande enfría mejor?",
+   "sub": "Mito: tiene que calzar con tu pieza.",
+   "voz": "Uno: más grande, mejor… mito. Va según tu pieza.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": [
+    0.6,
+    0.35
+   ],
+   "ajuste": "auto",
+   "chip": "Mito 2",
+   "titulo": "¿La instalación da lo mismo?",
+   "sub": "Mito: de ahí depende cómo rinde.",
+   "voz": "Dos: la instalación da lo mismo… mito.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": [
+    0.5,
+    0.0
+   ],
+   "ajuste": "completa",
+   "chip": "Mito 3",
+   "titulo": "¿«Instalación incluida» es todo?",
+   "sub": "Depende de tu muro.",
+   "voz": "Y tres… la básica trae dos metros de tubería.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg",
+   "pos": [
+    0.75,
+    0.4
+   ],
+   "ajuste": "completa",
+   "chip": "Instalación real",
+   "titulo": "Míralo antes de pagar",
+   "sub": "Simulador + garantía de 6 meses.",
+   "voz": "Míralo antes en tu muro, con el simulador.",
+   "zoom": "in"
+  },
+  {
+   "foto": null,
+   "pos": [
+    0.5,
+    0.5
+   ],
+   "ajuste": "auto",
+   "chip": "¿Mito o verdad?",
+   "titulo": "¿Cuál creías tú?",
+   "sub": "Escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál creías tú? Comenta el número… o escríbenos AIRE.",
+   "zoom": "out"
+  }
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado en Black Friday: ¿mito o verdad? 🤔 1) Más grande enfría mejor: mito, tiene que calzar con tu pieza. 2) La instalación da lo mismo: mito, ahí se juega cómo rinde. 3) «Instalación incluida» es todo: depende, la básica trae lo de la caja (aprox. 2 m de tubería). ¿Cuál creías tú? Comenta el número. Mándaselo a quien está por comprar. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #blackfriday #santiago #inverter #hogar",
+  "facebook": "Hoy es el último día del Black Friday 🛒 y si estás mirando aire acondicionado, ojo con estos 3 mitos: 1) «Más grande enfría mejor»: mito, la capacidad tiene que calzar con los m² de tu pieza. 2) «La instalación da lo mismo»: mito, de la ubicación y el recorrido depende cómo enfría y cuánto trabaja. 3) «Instalación incluida es todo»: depende de tu muro. La instalación básica es lo que trae la caja (aprox. 2 m de tubería de cobre y 2 m de cordones). Si tu casa pide más: canaleta blanca 100×50 de 2 m $35.000, soporte muro o piso $35.000 y punto eléctrico a más de 1,5 m $12.000 por metro adicional; bomba de condensado y extensión de tuberías se evalúan. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias y 6 meses de garantía de instalación, y puedes verlo antes en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "¿Mito o verdad? 3 mitos antes de comprar aire acondicionado en Black Friday: capacidad, instalación y qué incluye. Aire acondicionado Santiago, instalación con garantía, Midea Airvolution entre otros. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #blackfriday #instalación #MideaAirvolution"
+ }
+}
