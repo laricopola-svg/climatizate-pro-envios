@@ -1,168 +1,232 @@
 {
- "fecha": "2026-12-01",
- "gmail_threadId": "1a22ea04bcddbd9e",
- "correo_aprobacion": "1a22ea04bcddbd9e",
- "enviado": "2026-11-30T19:43:11-03:00",
- "modo": "automatico",
- "ultima_revision": null,
- "aprendizaje": "Semana 23–30/11 (Metricool, 7 días; piezas del 30/11 aún sin datos). MEJORES TikTok (vistas): '¿cuál regalarías? 1-2-3' 839, 'amigo secreto' 628, 'POV dibujo del sobrino' 442, 'POV papá' 341 (fotos), 'cuidados DTF' 308, 'uniforme taller' (empresas) 242. Facebook (vistas Reel): 'Black Friday frases' 236, 'mamá desde' 229, 'POV papá' 213, 'amiga sin filtro' 199. PEORES TikTok: 'mamá desde' 79 (video), 'Viejito Pascuero' 90, 'inicial con gorro' 99, 'mochilas por alumno' 99, 'Zeus' 100, 'polerón de generación' 114 (video). Instagram: Metricool solo devolvió 1 Reel (guía de prendas 31 vistas/19 alcance/7 interacciones/skip 35 %); guardados y compartidos en 0; FB 'cuidados DTF' 0 y 'Zeus' 2. Patrón: ganan las preguntas 1-2-3 con destinatario claro (papá, amiga, amigo secreto) y el humor; en TikTok el formato FOTOS le gana al video con voz en las 2 comparaciones (papá 341 vs mamá 79; profesión 178 vs generación 114). Aplicado al 01/12 (martes, 2 personas + 1 empresas): 15:00 combina el formato ganador '¿cuál regalarías? 1-2-3' con papá (fotos en TikTok); 10:00 humor 'tengo 3 hijos' con pregunta de número (video en TikTok, para seguir midiendo); 19:30 empresas con nicho nuevo (jardines/consultas) y persona usando la prenda (fotos en TikTok). Empresas rota a 19:30 (28/11 10:00, 30/11 15:00).",
- "canva_ia": "sin cupo (generate-image devolvió quota_exceeded el 30-11 ~19:45 al primer intento; no se reintentó ni se intentó create-video). Voz local Supertonic (tools/voz.py). Piezas con fotos reales del Drive.",
- "investigacion": "Último día de clases 2026 (Mineduc vía El Mostrador 17-11): viernes 4 dic (JEC) y viernes 18 dic (sin JEC); 4° medio antes según cada colegio. Navidad en 24 días, cierre de año de empresas (regalos corporativos personalizados). Audio Reels (SocialPilot, actualización 17–25/11, la última disponible): Time (Pink Floyd), Last Christmas (Wham!), It's Beginning to Look a Lot like Christmas (Bublé), Christmas Market (Eoneun, instrumental), November (Past Day, instrumental), Coming Up Roses (Harry Styles), Stop the Wedding! (Ashe), I Knew It, I Knew You (Taylor Swift), Beauty and a Beat x Cola (Altégo), Mr. Brightside, Blue Danube Waltz (instrumental). TikTok (Buffer 18-11): casi todo 'original sound' (no usable: trae voces) y 'Oh yeah?' de Steve Lacy. Sin métricas de cuentas locales citables.",
- "drive": "Sin archivos nuevos en el Drive (últimas modificaciones 29-10). Nuevas usadas: carpeta Papá 6, 10, 17 y 19. Reusadas por falta de material de empresas: Matrona, Miss Pabla, Matrona 2 (21 y 25-11) y Polera pique Mujer (22 y 24-11). Descartadas hoy: Papá 13 (personaje Flork y lata con marca), 14 y 21 (Spider-Man/Marvel), 7 (puños con colores de superhéroes).",
- "publicaciones": [
-  {
-   "numero": 1,
-   "hora": "10:00",
-   "publico": "personas",
-   "formato": "reel prueba de prenda con humor + pregunta de número (etiqueta), con voz en off",
-   "tema": "Humor para mamás y papás: 'Nada me asusta, tengo 3 hijos' — polerón con tu número, tu frase o sus nombres (comenta cuántos hijos irían en el tuyo)",
-   "carpeta": "2026-12-01-1000-nada-me-asusta-hijos",
-   "spec": "specs/p01_1.json",
-   "voz_en_off": "Si tienes tres hijos, ¡este polerón es tuyo! Nada te asusta: ya lo viviste todo. Cambia el número, la frase o agrega sus nombres. ¿Cuántos irían en el tuyo? ¡Cotiza por WhatsApp con Sara Vibes!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/4x5_04.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/9x16_04.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/portada.jpg"
-   },
-   "captions": {
-    "instagram": "Si tienes 3 hijos… este polerón es tuyo 😅💪\n\n\"Nada me asusta. Tengo 3 hijos.\" Porque después de las tareas, los cumpleaños y el fin de año escolar, ya lo viviste todo.\n\n✨ Cambia el número (1, 2, 4… o 5)\n✨ Cambia la frase o agrega sus nombres en la manga\n✨ En polerón o polera, en el color que quieras\n\n¿Cuántos hijos irían en el tuyo? Comenta el número 👇 y etiqueta a la mamá o al papá que lo necesita 🎁\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #poleronpersonalizado #regaloparamama #saravibes #santiagochile",
-    "facebook": "Si tienes 3 hijos… este polerón es tuyo 😅💪\n\n\"Nada me asusta. Tengo 3 hijos.\" Porque después de las tareas, los cumpleaños y el fin de año escolar, ya lo viviste todo.\n\n✨ Cambia el número (1, 2, 4… o 5)\n✨ Cambia la frase o agrega sus nombres en la manga\n✨ En polerón o polera, en el color que quieras\n\n¿Cuántos hijos irían en el tuyo? Comenta el número 👇 y etiqueta a la mamá o al papá que lo necesita 🎁\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #poleronpersonalizado #regaloparamama #saravibes #santiagochile",
-    "tiktok": "Si tienes 3 hijos… este polerón es tuyo 😅💪\n\"Nada me asusta. Tengo 3 hijos.\" Porque después de las tareas, los cumpleaños y el fin de año escolar, ya lo viviste todo.\n✨ Cambia el número (1, 2, 4… o 5)\n✨ Cambia la frase o agrega sus nombres en la manga\n✨ En polerón o polera, en el color que quieras\n¿Cuántos hijos irían en el tuyo? Comenta el número 👇 y etiqueta a la mamá o al papá que lo necesita 🎁\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n(Imagen referencial)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#regalosdenavidad #poleronpersonalizado #regaloparamama #saravibes #santiagochile"
-   },
-   "audio_ig": "Happy Days Giulio Cercato",
-   "audio_candidatos": [
-    "Happy Days Giulio Cercato",
-    "Hello Sunshine Trout Recording",
-    "Holiday Bells Scott Dugdale",
-    "November Past Day",
-    "Christmas Market Eoneun"
-   ],
-   "audio_respaldo": "happy",
-   "audio_motivo": "Pieza de humor: pista alegre y liviana bajo la voz; 'Happy Days' rindió bien el 29-11 (amiga sin filtro, FB 199) y no se usó a esta hora.",
-   "con_voz": true,
-   "tiktok_formato": "video",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "real (mockup del Drive de Sara, mejorado con IA: nitidez/luz/superresolución)",
-   "por_que": "Humor + destinatario clarísimo (la mamá o el papá de 3) y pregunta de un número fácil de comentar y etiquetar, el patrón de 'frases con humor' (FB 236) y '¿cuál regalarías?' (TikTok 839).",
-   "avisos": "Sin rostros ni nombres de clientes. Es un mockup (imagen referencial).",
-   "estado": "pendiente_programar",
-   "metricool": []
-  },
-  {
-   "numero": 2,
-   "hora": "15:00",
-   "publico": "personas",
-   "formato": "reel 'elige 1, 2 o 3' con modelo (prenda puesta) y voz en off",
-   "tema": "Parte 2 de Navidad para papá: ¿cuál le regalarías? 1) El mejor papá del mundo mundial 2) Su puño y el de cada hijo con nombres 3) 'No hay un padre como tú' en polerón canguro",
-   "carpeta": "2026-12-01-1500-cual-le-regalarias-papa",
-   "spec": "specs/p01_2.json",
-   "voz_en_off": "¿Cuál le regalarías a tu papá esta Navidad? ¿El mejor papá del mundo mundial, su puño con el de cada hijo, o no hay un padre como tú? ¡Comenta uno, dos o tres!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Cuál le regalarías a tu papá esta Navidad? 🎄👇\n\n1️⃣ \"Eres el mejor papá del mundo mundial\" → para el que anda con los niños en los hombros\n2️⃣ Su puño y el de cada hijo, con el nombre de todos (y de los nietos) 👊\n3️⃣ \"En todo el mundo no hay un padre como tú\" → en polerón canguro, para las noches frescas\n\nComenta 1, 2 o 3 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile",
-    "facebook": "¿Cuál le regalarías a tu papá esta Navidad? 🎄👇\n\n1️⃣ \"Eres el mejor papá del mundo mundial\" → para el que anda con los niños en los hombros\n2️⃣ Su puño y el de cada hijo, con el nombre de todos (y de los nietos) 👊\n3️⃣ \"En todo el mundo no hay un padre como tú\" → en polerón canguro, para las noches frescas\n\nComenta 1, 2 o 3 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile",
-    "tiktok": "¿Cuál le regalarías a tu papá esta Navidad? 🎄👇\n1️⃣ \"Eres el mejor papá del mundo mundial\" → para el que anda con los niños en los hombros\n2️⃣ Su puño y el de cada hijo, con el nombre de todos (y de los nietos) 👊\n3️⃣ \"En todo el mundo no hay un padre como tú\" → en polerón canguro, para las noches frescas\nComenta 1, 2 o 3 y etiqueta a tus hermanos para organizarse 😉\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n(Imágenes referenciales)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile"
-   },
-   "audio_ig": "Christmas Market Eoneun",
-   "audio_candidatos": [
-    "Christmas Market Eoneun",
-    "Holiday Bells Scott Dugdale",
-    "It's Beginning to Look a Lot like Christmas Michael Bublé",
-    "Last Christmas Wham!",
-    "Rose Petal Love (Instrumental) Shuba"
-   ],
-   "audio_respaldo": "christmas",
-   "audio_motivo": "Regalo navideño: villancico instrumental en tendencia (Christmas Market, SocialPilot 17–25/11) que acompaña sin tapar la voz.",
-   "con_voz": true,
-   "tiktok_formato": "fotos",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "real (mockups del Drive de Sara, 2 con modelo, mejorados con IA)",
-   "por_que": "Junta los dos ganadores de la semana: el formato '¿cuál regalarías? 1-2-3' (TikTok 839, el mejor) y el regalo para papá (TikTok 341, el mejor en formato fotos). Personas usando la prenda en 2 de 3 opciones.",
-   "avisos": "Modelos de mockup (rostro cortado, sin identificar). La opción 2 muestra la palabra 'Nombre' como plantilla. Confirma que los diseños 17 y 19 son tuyos o de uso libre.",
-   "estado": "pendiente_programar",
-   "metricool": []
-  },
-  {
-   "numero": 3,
-   "hora": "19:30",
-   "publico": "empresas",
-   "formato": "reel B2B 'mismo diseño, un nombre en cada uno' (persona usando el polerón + catálogo de colores) con voz en off",
-   "tema": "Jardines infantiles, consultas y pymes: el polerón del equipo con el nombre de cada una, la vocación del rubro y el color de tu marca (piqué o polerón con logo)",
-   "carpeta": "2026-12-01-1930-equipo-con-nombre",
-   "spec": "specs/p01_3.json",
-   "voz_en_off": "¿Tienes un jardín, una consulta o una pyme? Dale a tu equipo su polerón: mismo diseño, el nombre de cada una y el color de tu marca. ¡Cotiza por WhatsApp con Sara Vibes!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Tu equipo cierra el año sin polerón? 👩‍⚕️👩‍🏫\n\nPara jardines infantiles, colegios, consultas, centros de salud y pymes:\n\n✅ Mismo diseño para todo el equipo, con el nombre de cada una\n✅ La vocación de tu rubro en el frente, la espalda y las mangas\n✅ Polera piqué o polerón en el color de tu marca, con tu logo en el pecho\n✅ Te mostramos la maqueta antes de producir\n\nUn regalo de fin de año que el equipo usa todo el 2027 (y que además hace marca 😉). Pide con tiempo.\n\n¿De qué rubro es tu equipo? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #poleronpersonalizado #santiagochile",
-    "facebook": "¿Tu equipo cierra el año sin polerón? 👩‍⚕️👩‍🏫\n\nPara jardines infantiles, colegios, consultas, centros de salud y pymes:\n\n✅ Mismo diseño para todo el equipo, con el nombre de cada una\n✅ La vocación de tu rubro en el frente, la espalda y las mangas\n✅ Polera piqué o polerón en el color de tu marca, con tu logo en el pecho\n✅ Te mostramos la maqueta antes de producir\n\nUn regalo de fin de año que el equipo usa todo el 2027 (y que además hace marca 😉). Pide con tiempo.\n\n¿De qué rubro es tu equipo? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #poleronpersonalizado #santiagochile",
-    "tiktok": "¿Tu equipo cierra el año sin polerón? 👩‍⚕️👩‍🏫\nPara jardines infantiles, colegios, consultas, centros de salud y pymes:\n✅ Mismo diseño para todo el equipo, con el nombre de cada una\n✅ La vocación de tu rubro en el frente, la espalda y las mangas\n✅ Polera piqué o polerón en el color de tu marca, con tu logo en el pecho\n✅ Te mostramos la maqueta antes de producir\nUn regalo de fin de año que el equipo usa todo el 2027 (y que además hace marca 😉). Pide con tiempo.\n¿De qué rubro es tu equipo? Cuéntanos en los comentarios 👇\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#uniformesempresa #regaloscorporativos #pymechile #poleronpersonalizado #santiagochile"
-   },
-   "audio_ig": "Level Up Giulio Cercato",
-   "audio_candidatos": [
-    "Level Up Giulio Cercato",
-    "November Past Day",
-    "The Blue Danube Waltz Royal Symphony Orchestra",
-    "Happy Days Giulio Cercato",
-    "Hello Sunshine Trout Recording"
-   ],
-   "audio_respaldo": "upbeat",
-   "audio_motivo": "Pieza para empresas: instrumental optimista y 'profesional' que deja la voz al frente; 'Level Up' no se usa a las 19:30 desde el 28-11.",
-   "con_voz": true,
-   "tiktok_formato": "fotos",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "real (fotos y mockups del Drive de Sara, mejorados con IA)",
-   "por_que": "La mejor pieza de empresas fue el uniforme real del taller (TikTok 242, 1 compartido). Hoy le hablamos a un nicho nuevo (jardines, consultas, salud) con prenda puesta y el gancho 'tu equipo', a la hora en que más rindió Facebook (19:30).",
-   "avisos": "⚠️ La portada muestra a una persona de espalda (sin rostro) con el polerón 'Matrona' y aparece el nombre 'Miss Pabla': confirma que la clienta autorizó publicarlos. Fotos ya usadas el 21 y 25-11 (no hay material nuevo de empresas en el Drive).",
-   "estado": "pendiente_programar",
-   "metricool": []
-  }
- ]
+  "fecha": "2026-12-01",
+  "gmail_threadId": "1a22ea04bcddbd9e",
+  "correo_aprobacion": "1a22ea04bcddbd9e",
+  "enviado": "2026-11-30T19:43:11-03:00",
+  "modo": "automatico",
+  "ultima_revision": "2026-11-30T20:06:00-03:00",
+  "aprendizaje": "Semana 23–30/11 (Metricool, 7 días; piezas del 30/11 aún sin datos). MEJORES TikTok (vistas): '¿cuál regalarías? 1-2-3' 839, 'amigo secreto' 628, 'POV dibujo del sobrino' 442, 'POV papá' 341 (fotos), 'cuidados DTF' 308, 'uniforme taller' (empresas) 242. Facebook (vistas Reel): 'Black Friday frases' 236, 'mamá desde' 229, 'POV papá' 213, 'amiga sin filtro' 199. PEORES TikTok: 'mamá desde' 79 (video), 'Viejito Pascuero' 90, 'inicial con gorro' 99, 'mochilas por alumno' 99, 'Zeus' 100, 'polerón de generación' 114 (video). Instagram: Metricool solo devolvió 1 Reel (guía de prendas 31 vistas/19 alcance/7 interacciones/skip 35 %); guardados y compartidos en 0; FB 'cuidados DTF' 0 y 'Zeus' 2. Patrón: ganan las preguntas 1-2-3 con destinatario claro (papá, amiga, amigo secreto) y el humor; en TikTok el formato FOTOS le gana al video con voz en las 2 comparaciones (papá 341 vs mamá 79; profesión 178 vs generación 114). Aplicado al 01/12 (martes, 2 personas + 1 empresas): 15:00 combina el formato ganador '¿cuál regalarías? 1-2-3' con papá (fotos en TikTok); 10:00 humor 'tengo 3 hijos' con pregunta de número (video en TikTok, para seguir midiendo); 19:30 empresas con nicho nuevo (jardines/consultas) y persona usando la prenda (fotos en TikTok). Empresas rota a 19:30 (28/11 10:00, 30/11 15:00).",
+  "canva_ia": "sin cupo (generate-image devolvió quota_exceeded el 30-11 ~19:45 al primer intento; no se reintentó ni se intentó create-video). Voz local Supertonic (tools/voz.py). Piezas con fotos reales del Drive.",
+  "investigacion": "Último día de clases 2026 (Mineduc vía El Mostrador 17-11): viernes 4 dic (JEC) y viernes 18 dic (sin JEC); 4° medio antes según cada colegio. Navidad en 24 días, cierre de año de empresas (regalos corporativos personalizados). Audio Reels (SocialPilot, actualización 17–25/11, la última disponible): Time (Pink Floyd), Last Christmas (Wham!), It's Beginning to Look a Lot like Christmas (Bublé), Christmas Market (Eoneun, instrumental), November (Past Day, instrumental), Coming Up Roses (Harry Styles), Stop the Wedding! (Ashe), I Knew It, I Knew You (Taylor Swift), Beauty and a Beat x Cola (Altégo), Mr. Brightside, Blue Danube Waltz (instrumental). TikTok (Buffer 18-11): casi todo 'original sound' (no usable: trae voces) y 'Oh yeah?' de Steve Lacy. Sin métricas de cuentas locales citables.",
+  "drive": "Sin archivos nuevos en el Drive (últimas modificaciones 29-10). Nuevas usadas: carpeta Papá 6, 10, 17 y 19. Reusadas por falta de material de empresas: Matrona, Miss Pabla, Matrona 2 (21 y 25-11) y Polera pique Mujer (22 y 24-11). Descartadas hoy: Papá 13 (personaje Flork y lata con marca), 14 y 21 (Spider-Man/Marvel), 7 (puños con colores de superhéroes).",
+  "publicaciones": [
+    {
+      "numero": 1,
+      "hora": "10:00",
+      "publico": "personas",
+      "formato": "reel prueba de prenda con humor + pregunta de número (etiqueta), con voz en off",
+      "tema": "Humor para mamás y papás: 'Nada me asusta, tengo 3 hijos' — polerón con tu número, tu frase o sus nombres (comenta cuántos hijos irían en el tuyo)",
+      "carpeta": "2026-12-01-1000-nada-me-asusta-hijos",
+      "spec": "specs/p01_1.json",
+      "voz_en_off": "Si tienes tres hijos, ¡este polerón es tuyo! Nada te asusta: ya lo viviste todo. Cambia el número, la frase o agrega sus nombres. ¿Cuántos irían en el tuyo? ¡Cotiza por WhatsApp con Sara Vibes!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1000-nada-me-asusta-hijos/portada.jpg"
+      },
+      "captions": {
+        "instagram": "Si tienes 3 hijos… este polerón es tuyo 😅💪\n\n\"Nada me asusta. Tengo 3 hijos.\" Porque después de las tareas, los cumpleaños y el fin de año escolar, ya lo viviste todo.\n\n✨ Cambia el número (1, 2, 4… o 5)\n✨ Cambia la frase o agrega sus nombres en la manga\n✨ En polerón o polera, en el color que quieras\n\n¿Cuántos hijos irían en el tuyo? Comenta el número 👇 y etiqueta a la mamá o al papá que lo necesita 🎁\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #poleronpersonalizado #regaloparamama #saravibes #santiagochile",
+        "facebook": "Si tienes 3 hijos… este polerón es tuyo 😅💪\n\n\"Nada me asusta. Tengo 3 hijos.\" Porque después de las tareas, los cumpleaños y el fin de año escolar, ya lo viviste todo.\n\n✨ Cambia el número (1, 2, 4… o 5)\n✨ Cambia la frase o agrega sus nombres en la manga\n✨ En polerón o polera, en el color que quieras\n\n¿Cuántos hijos irían en el tuyo? Comenta el número 👇 y etiqueta a la mamá o al papá que lo necesita 🎁\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #poleronpersonalizado #regaloparamama #saravibes #santiagochile",
+        "tiktok": "Si tienes 3 hijos… este polerón es tuyo 😅💪\n\"Nada me asusta. Tengo 3 hijos.\" Porque después de las tareas, los cumpleaños y el fin de año escolar, ya lo viviste todo.\n✨ Cambia el número (1, 2, 4… o 5)\n✨ Cambia la frase o agrega sus nombres en la manga\n✨ En polerón o polera, en el color que quieras\n¿Cuántos hijos irían en el tuyo? Comenta el número 👇 y etiqueta a la mamá o al papá que lo necesita 🎁\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n(Imagen referencial)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#regalosdenavidad #poleronpersonalizado #regaloparamama #saravibes #santiagochile"
+      },
+      "audio_ig": "Happy Days Giulio Cercato",
+      "audio_candidatos": [
+        "Happy Days Giulio Cercato",
+        "Hello Sunshine Trout Recording",
+        "Holiday Bells Scott Dugdale",
+        "November Past Day",
+        "Christmas Market Eoneun"
+      ],
+      "audio_respaldo": "happy",
+      "audio_motivo": "Pieza de humor: pista alegre y liviana bajo la voz; 'Happy Days' rindió bien el 29-11 (amiga sin filtro, FB 199) y no se usó a esta hora.",
+      "con_voz": true,
+      "tiktok_formato": "video",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "real (mockup del Drive de Sara, mejorado con IA: nitidez/luz/superresolución)",
+      "por_que": "Humor + destinatario clarísimo (la mamá o el papá de 3) y pregunta de un número fácil de comentar y etiquetar, el patrón de 'frases con humor' (FB 236) y '¿cuál regalarías?' (TikTok 839).",
+      "avisos": "Sin rostros ni nombres de clientes. Es un mockup (imagen referencial).",
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 448582395,
+          "uuid": "4971045455935326946",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=4971045455935326946"
+        },
+        {
+          "id": 448582410,
+          "uuid": "-406495211881609591",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-406495211881609591"
+        },
+        {
+          "id": 448582432,
+          "uuid": "7167877401090343648",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=7167877401090343648"
+        }
+      ],
+      "audio_ig_usado": "Happy Days – Giulio Cercato (1388161098514399)"
+    },
+    {
+      "numero": 2,
+      "hora": "15:00",
+      "publico": "personas",
+      "formato": "reel 'elige 1, 2 o 3' con modelo (prenda puesta) y voz en off",
+      "tema": "Parte 2 de Navidad para papá: ¿cuál le regalarías? 1) El mejor papá del mundo mundial 2) Su puño y el de cada hijo con nombres 3) 'No hay un padre como tú' en polerón canguro",
+      "carpeta": "2026-12-01-1500-cual-le-regalarias-papa",
+      "spec": "specs/p01_2.json",
+      "voz_en_off": "¿Cuál le regalarías a tu papá esta Navidad? ¿El mejor papá del mundo mundial, su puño con el de cada hijo, o no hay un padre como tú? ¡Comenta uno, dos o tres!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1500-cual-le-regalarias-papa/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Cuál le regalarías a tu papá esta Navidad? 🎄👇\n\n1️⃣ \"Eres el mejor papá del mundo mundial\" → para el que anda con los niños en los hombros\n2️⃣ Su puño y el de cada hijo, con el nombre de todos (y de los nietos) 👊\n3️⃣ \"En todo el mundo no hay un padre como tú\" → en polerón canguro, para las noches frescas\n\nComenta 1, 2 o 3 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile",
+        "facebook": "¿Cuál le regalarías a tu papá esta Navidad? 🎄👇\n\n1️⃣ \"Eres el mejor papá del mundo mundial\" → para el que anda con los niños en los hombros\n2️⃣ Su puño y el de cada hijo, con el nombre de todos (y de los nietos) 👊\n3️⃣ \"En todo el mundo no hay un padre como tú\" → en polerón canguro, para las noches frescas\n\nComenta 1, 2 o 3 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile",
+        "tiktok": "¿Cuál le regalarías a tu papá esta Navidad? 🎄👇\n1️⃣ \"Eres el mejor papá del mundo mundial\" → para el que anda con los niños en los hombros\n2️⃣ Su puño y el de cada hijo, con el nombre de todos (y de los nietos) 👊\n3️⃣ \"En todo el mundo no hay un padre como tú\" → en polerón canguro, para las noches frescas\nComenta 1, 2 o 3 y etiqueta a tus hermanos para organizarse 😉\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n(Imágenes referenciales)\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile"
+      },
+      "audio_ig": "Christmas Market Eoneun",
+      "audio_candidatos": [
+        "Christmas Market Eoneun",
+        "Holiday Bells Scott Dugdale",
+        "It's Beginning to Look a Lot like Christmas Michael Bublé",
+        "Last Christmas Wham!",
+        "Rose Petal Love (Instrumental) Shuba"
+      ],
+      "audio_respaldo": "christmas",
+      "audio_motivo": "Regalo navideño: villancico instrumental en tendencia (Christmas Market, SocialPilot 17–25/11) que acompaña sin tapar la voz.",
+      "con_voz": true,
+      "tiktok_formato": "fotos",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "real (mockups del Drive de Sara, 2 con modelo, mejorados con IA)",
+      "por_que": "Junta los dos ganadores de la semana: el formato '¿cuál regalarías? 1-2-3' (TikTok 839, el mejor) y el regalo para papá (TikTok 341, el mejor en formato fotos). Personas usando la prenda en 2 de 3 opciones.",
+      "avisos": "Modelos de mockup (rostro cortado, sin identificar). La opción 2 muestra la palabra 'Nombre' como plantilla. Confirma que los diseños 17 y 19 son tuyos o de uso libre.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 448583055,
+          "uuid": "-8248524819724483906",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8248524819724483906"
+        },
+        {
+          "id": 448583067,
+          "uuid": "917165481331738906",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=917165481331738906"
+        },
+        {
+          "id": 448583091,
+          "uuid": "-584231052045955831",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-584231052045955831"
+        }
+      ],
+      "audio_ig_usado": "Holiday Bells – Scott Dugdale (193842924859531) — Christmas Market (Eoneun) no está en la biblioteca"
+    },
+    {
+      "numero": 3,
+      "hora": "19:30",
+      "publico": "empresas",
+      "formato": "reel B2B 'mismo diseño, un nombre en cada uno' (persona usando el polerón + catálogo de colores) con voz en off",
+      "tema": "Jardines infantiles, consultas y pymes: el polerón del equipo con el nombre de cada una, la vocación del rubro y el color de tu marca (piqué o polerón con logo)",
+      "carpeta": "2026-12-01-1930-equipo-con-nombre",
+      "spec": "specs/p01_3.json",
+      "voz_en_off": "¿Tienes un jardín, una consulta o una pyme? Dale a tu equipo su polerón: mismo diseño, el nombre de cada una y el color de tu marca. ¡Cotiza por WhatsApp con Sara Vibes!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/24ad020ebe406b79cc8d5ebbf21fb51e01be3537/publicaciones/2026-12-01-1930-equipo-con-nombre/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Tu equipo cierra el año sin polerón? 👩‍⚕️👩‍🏫\n\nPara jardines infantiles, colegios, consultas, centros de salud y pymes:\n\n✅ Mismo diseño para todo el equipo, con el nombre de cada una\n✅ La vocación de tu rubro en el frente, la espalda y las mangas\n✅ Polera piqué o polerón en el color de tu marca, con tu logo en el pecho\n✅ Te mostramos la maqueta antes de producir\n\nUn regalo de fin de año que el equipo usa todo el 2027 (y que además hace marca 😉). Pide con tiempo.\n\n¿De qué rubro es tu equipo? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #poleronpersonalizado #santiagochile",
+        "facebook": "¿Tu equipo cierra el año sin polerón? 👩‍⚕️👩‍🏫\n\nPara jardines infantiles, colegios, consultas, centros de salud y pymes:\n\n✅ Mismo diseño para todo el equipo, con el nombre de cada una\n✅ La vocación de tu rubro en el frente, la espalda y las mangas\n✅ Polera piqué o polerón en el color de tu marca, con tu logo en el pecho\n✅ Te mostramos la maqueta antes de producir\n\nUn regalo de fin de año que el equipo usa todo el 2027 (y que además hace marca 😉). Pide con tiempo.\n\n¿De qué rubro es tu equipo? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #poleronpersonalizado #santiagochile",
+        "tiktok": "¿Tu equipo cierra el año sin polerón? 👩‍⚕️👩‍🏫\nPara jardines infantiles, colegios, consultas, centros de salud y pymes:\n✅ Mismo diseño para todo el equipo, con el nombre de cada una\n✅ La vocación de tu rubro en el frente, la espalda y las mangas\n✅ Polera piqué o polerón en el color de tu marca, con tu logo en el pecho\n✅ Te mostramos la maqueta antes de producir\nUn regalo de fin de año que el equipo usa todo el 2027 (y que además hace marca 😉). Pide con tiempo.\n¿De qué rubro es tu equipo? Cuéntanos en los comentarios 👇\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n#uniformesempresa #regaloscorporativos #pymechile #poleronpersonalizado #santiagochile"
+      },
+      "audio_ig": "Level Up Giulio Cercato",
+      "audio_candidatos": [
+        "Level Up Giulio Cercato",
+        "November Past Day",
+        "The Blue Danube Waltz Royal Symphony Orchestra",
+        "Happy Days Giulio Cercato",
+        "Hello Sunshine Trout Recording"
+      ],
+      "audio_respaldo": "upbeat",
+      "audio_motivo": "Pieza para empresas: instrumental optimista y 'profesional' que deja la voz al frente; 'Level Up' no se usa a las 19:30 desde el 28-11.",
+      "con_voz": true,
+      "tiktok_formato": "fotos",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "real (fotos y mockups del Drive de Sara, mejorados con IA)",
+      "por_que": "La mejor pieza de empresas fue el uniforme real del taller (TikTok 242, 1 compartido). Hoy le hablamos a un nicho nuevo (jardines, consultas, salud) con prenda puesta y el gancho 'tu equipo', a la hora en que más rindió Facebook (19:30).",
+      "avisos": "⚠️ La portada muestra a una persona de espalda (sin rostro) con el polerón 'Matrona' y aparece el nombre 'Miss Pabla': confirma que la clienta autorizó publicarlos. Fotos ya usadas el 21 y 25-11 (no hay material nuevo de empresas en el Drive).",
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 448583619,
+          "uuid": "-1353815257983989523",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1353815257983989523"
+        },
+        {
+          "id": 448583633,
+          "uuid": "-7746556400517558874",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7746556400517558874"
+        },
+        {
+          "id": 448583651,
+          "uuid": "3809716084027965597",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3809716084027965597"
+        }
+      ],
+      "audio_ig_usado": "Level Up – Giulio Cercato (849342490718599)"
+    }
+  ],
+  "correo_programada": "1a22eb56004eb983",
+  "cambios": [
+    "30-11 20:06: sin respuestas de Sara. Programadas #1 (10:00), #2 (15:00), #3 (19:30) en IG/FB/TikTok con URLs raw del commit 24ad020. Voz verificada (-18,5/-18,4/-18,4 dB). Contacto OK. Correo 'Publicación programada' enviado."
+  ]
 }
