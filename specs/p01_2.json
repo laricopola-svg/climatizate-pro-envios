@@ -1,0 +1,7 @@
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/papa_mundo_mundial.jpg","pos":[0.5,0.45],"chip":"Navidad · para papá","titulo":"¿Cuál le regalarías a tu papá?","resaltar":["tu papá"],"sub":"Comenta 1, 2 o 3"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_mundo_mundial.jpg","pos":[0.5,0.5],"chip":"Opción 1","titulo":"El mejor papá del mundo mundial","resaltar":["mundo mundial"],"sub":"Para el papá que anda con los niños en los hombros."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_puno_nombres.jpg","pos":[0.5,0.5],"chip":"Opción 2","titulo":"Su puño y el de cada hijo","resaltar":["cada hijo"],"sub":"Con el nombre de todos (y de los nietos)."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_padre_como_tu.jpg","pos":[0.5,0.45],"chip":"Opción 3","titulo":"No hay un padre como tú","resaltar":["como tú"],"sub":"En polerón canguro, para las noches frescas.","ajuste":"completa"},
+{"tipo":"cta","titulo":"¿1, 2 o 3?","resaltar":["1, 2 o 3"],"sub":"Comenta el número y etiqueta a tus hermanos para organizarse. Te mostramos la maqueta antes de estampar. Pide con tiempo."}
+]}
