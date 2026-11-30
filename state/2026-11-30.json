@@ -1,0 +1,145 @@
+{
+ "fecha": "2026-11-30",
+ "dia": "lunes (par: Cane Corso 11:00 y 20:30, Bully 15:00)",
+ "threadId": "1a22bd4e83a46cbe",
+ "messageId": "1a22bd4e83a46cbe",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-11-30 – responde OK para publicar"
+ },
+ "gmail": {
+  "threadId": "1a22bd4e83a46cbe",
+  "messageId": "1a22bd4e83a46cbe"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel foto real (ayer carrusel)",
+  "15:00": "carrusel foto real (ayer imagen única IA)",
+  "20:30": "carrusel IA cómic (ayer Reel)"
+ },
+ "tendencias_usadas": [
+  "Formato POV (vigente) -> babas Cane Corso 11:00",
+  "Inicio de verano / baños -> baño Bully 15:00 (humor 'exorcismo/tragedia griega')",
+  "Autoridad + formato cómic 'Queen responde' (Perrinovela 1x/semana por bajo alcance) -> pedigrí 20:30",
+  "Fuegos artificiales Año Nuevo NO usado: ya existe borrador del plan semanal R7 hoy 21:15"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "POV: tu Cane Corso te dejó un collar de babas - babeo normal (labios, comida, calor, agua, emoción) vs alerta (de golpe, arcadas, guata hinchada, mal olor, jadeo, decaído); truco toalla + secar pliegues labiales; Dato cambio repentino -> veterinario ese mismo día",
+   "raza": "Cane Corso",
+   "formato": "Reel 20,6 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo: fotos Drive ya descargadas (drive_12rx4xvQBoDw, src_1VxCDMOa6HZgNvG8r5NXKa3_RckI0nz0j, drive_1zi2CrpUxgJjApotCtHVaaPglBycUDSr5, src_1t4WTu54o-, drive_16LuRkADSx01)",
+   "isAiGenerated": false,
+   "audio": "IG: Home For The Holidays (Reels Sound - Before & After) – Bryan Todd, audioId 862607939632718, audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202611/7551690-file-21996080823058659.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 447420426,
+     "uuid": "-6597019657540448464",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 447420442,
+     "uuid": "-4120035880702622579",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Bañar a tu Bully sin que parezca exorcismo: 4 pasos (todo listo antes/shampoo de perro/cepillar, agua tibia de patas hacia arriba sin chorro en la cara, enjuagar el doble/pliegues, secar orejas y pliegues) + Dato más baños no es más limpio (3-6 semanas), picazón/caspa/mal olor -> veterinario; CTA SPA o TRAGEDIA",
+   "raza": "American Bully",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_066, bully_050, bully_061, bully_044",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-11-30-1500-bano-bully",
+   "metricool": [
+    {
+     "id": 447420557,
+     "uuid": "2856155239598538982",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "«¿Pedigrí? ¿Eso se come?» Queen le explica a Kopito (7 meses): pedigrí = árbol familiar oficial, 3+ generaciones, N° registro KCC (Cane Corso)/ABKC (Bully), criador; pedirlo y verificarlo con el club; Dato 'hijo de campeón' sin papeles no prueba nada; CTA comenta PEDIGRÍ",
+   "raza": "Cane Corso (Queen) + cameo Kopito",
+   "formato": "carrusel 4 láminas (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZwbedLFc (Queen), MAHZqbGXSAY (Kopito). generate-image quota_exceeded 30-nov",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/tcoR2pgeNi4fO1P (diseño DAHcYdVOxVY, copia de DAHcMRXixlI)",
+   "carpeta": "(láminas solo en Metricool; proxy bloquea export de Canva)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202611/7551690-file-9306807015667908431.jpeg",
+    "https://static.metricool.com/planner/202611/7551690-file-144341203617490602.jpeg",
+    "https://static.metricool.com/planner/202611/7551690-file-3094767559845328554.jpeg",
+    "https://static.metricool.com/planner/202611/7551690-file-7788081476074385987.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 447420596,
+     "uuid": "8076175099347748528",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "incidencias": [
+  {
+   "detalle": "add_repo no disponible como herramienta; clone/push funcionaron (repo ya en alcance)."
+  },
+  {
+   "detalle": "Drive TeamFS: sin imágenes/videos nuevos desde 20-nov (solo piezas Ragnar×Dakota ya usadas). Se pidió material al dueño en el correo."
+  },
+  {
+   "detalle": "Canva generate-image: quota_exceeded (30-nov). Pieza IA hecha reutilizando ilustraciones de Queen y Kopito."
+  },
+  {
+   "detalle": "Export de Canva y static.metricool.com bloqueados por el proxy (403): portada del carrusel IA verificada por texto del diseño (read-design), no por imagen."
+  },
+  {
+   "detalle": "Banco Cane Corso sin fotos elegibles (cc_* usadas 18-20 nov); se usaron fotos del Drive ya descargadas."
+  },
+  {
+   "detalle": "Borrador semanal R7 (Año Nuevo fuegos, uuid -5909463102195675160 / TikTok -7883871146437293768) sigue en draft hoy; avisado en el correo."
+  }
+ ],
+ "revisiones": []
+}
