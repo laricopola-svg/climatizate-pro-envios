@@ -904,6 +904,11 @@
    "fecha": "2026-11-14",
    "carpeta": "publicaciones/2026-11-14-1500-helado-casero-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-11-30",
+   "carpeta": "publicaciones/2026-11-30-1500-bano-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_047.jpg": [
@@ -1484,6 +1489,11 @@
    "fecha": "2026-10-31",
    "carpeta": "publicaciones/2026-10-31-1100-pliegues-bully",
    "portada": true
+  },
+  {
+   "fecha": "2026-11-30",
+   "carpeta": "publicaciones/2026-11-30-1500-bano-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_059.jpg": [
@@ -1507,6 +1517,11 @@
   {
    "fecha": "2026-11-15",
    "carpeta": "publicaciones/2026-11-15-1100-ojos-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-11-30",
+   "carpeta": "publicaciones/2026-11-30-1500-bano-bully",
    "portada": false
   }
  ],
@@ -1551,6 +1566,11 @@
    "fecha": "2026-10-31",
    "carpeta": "publicaciones/2026-10-31-2030-ghosteo-bully",
    "portada": true
+  },
+  {
+   "fecha": "2026-11-30",
+   "carpeta": "publicaciones/2026-11-30-1500-bano-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_063.jpg": [
@@ -1843,6 +1863,11 @@
    "carpeta": "publicaciones/2026-11-08-1100-sueno-cane-corso",
    "portada": false,
    "drive_id": "1t4WTu54o-V-iUZdNHjZnC9bwMnIFW3BM"
+  },
+  {
+   "fecha": "2026-11-30",
+   "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
+   "portada": false
   }
  ],
  "publicaciones/2026-11-08-1500-unas-sin-drama-bully/src_1gdIOqqM7c.jpg": [
@@ -2211,6 +2236,34 @@
   {
    "fecha": "2026-11-28",
    "carpeta": "publicaciones/2026-11-28-1100-picaduras-cane-corso",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-11-14-1100-diabetes-cane-corso/drive_12rx4xvQBoDw.jpg": [
+  {
+   "fecha": "2026-11-30",
+   "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
+   "portada": true
+  }
+ ],
+ "publicaciones/2026-11-02-1100-deshidratacion-cane-corso/src_1VxCDMOa6HZgNvG8r5NXKa3_RckI0nz0j.jpg": [
+  {
+   "fecha": "2026-11-30",
+   "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-11-07-1500-paseo-sin-tirones-cane-corso/drive_1zi2CrpUxgJjApotCtHVaaPglBycUDSr5.jpg": [
+  {
+   "fecha": "2026-11-30",
+   "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-11-14-1100-diabetes-cane-corso/drive_16LuRkADSx01.jpg": [
+  {
+   "fecha": "2026-11-30",
+   "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
    "portada": false
   }
  ]
