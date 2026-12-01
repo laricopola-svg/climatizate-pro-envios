@@ -153,6 +153,10 @@
   {
    "hora": "2026-12-01T10:05-03:00",
    "resultado": "sin respuesta de fcosotog7@gmail.com (hilo con 1 mensaje, solo el enviado 06:43); sin cambios"
+  },
+  {
+   "hora": "2026-12-01T11:05-03:00",
+   "resultado": "sin respuesta de fcosotog7@gmail.com (hilo con 1 mensaje, solo el enviado 06:43); sin cambios. Nota: la hora de la n.º 1 (11:00) ya pasó; si se aprueba, se reprogramará a ahora+10 min."
   }
  ]
 }
