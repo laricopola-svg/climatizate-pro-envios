@@ -1,0 +1,62 @@
+{
+"clips": [
+{
+"photo": "marca/fichas/kopito_poster.jpg",
+"fit": "contain",
+"text": "POV: tu Bully cumplió 8 meses",
+"sub": "y entró oficialmente a la ADOLESCENCIA (Kopito lo confirma)",
+"size": 84,
+"dur": 2.6
+},
+{
+"photo": "banco/american-bully/bully_030.jpg",
+"fx": 0.2,
+"fy": 0.5,
+"text": "Olvidó su nombre",
+"sub": "Lo llamas y te mira como si fueras un vendedor puerta a puerta",
+"size": 84,
+"dur": 2.6
+},
+{
+"photo": "banco/american-bully/bully_007.jpg",
+"fx": 0.95,
+"fy": 0.5,
+"text": "«¿VEN? ¿Qué es eso?»",
+"sub": "El 'ven' que hacía perfecto en octubre... desapareció",
+"size": 82,
+"dur": 2.6
+},
+{
+"photo": "banco/american-bully/bully_059.jpg",
+"fx": 0.5,
+"fy": 0.4,
+"text": "Te sostiene la mirada",
+"sub": "y hace exactamente lo que le dijiste que NO",
+"size": 82,
+"dur": 2.6
+},
+{
+"photo": "banco/american-bully/bully_065.jpg",
+"fx": 0.05,
+"fy": 0.5,
+"text": "Energía infinita a las 23:00",
+"sub": "Tú: muerto. Él: recién empezando el carrete",
+"size": 80,
+"dur": 2.6
+},
+{
+"photo": "banco/american-bully/bully_026.jpg",
+"fx": 0.8,
+"fy": 0.15,
+"text": "Dato TeamFS",
+"sub": "Entre los 6 y 18 meses muchos perros pasan por una 'adolescencia' y ponen a prueba lo aprendido. No se echó a perder: repasa con sesiones cortas, premios y paciencia. ¿Miedo o agresividad? Educador profesional.",
+"size": 86,
+"dur": 5.0
+}
+],
+"end": {
+"title": "Síguenos: Kopito promete portarse bien (no le creas)",
+"sub": "Cane Corso KCC · American Bully ABKC",
+"dur": 2.6
+}
+}

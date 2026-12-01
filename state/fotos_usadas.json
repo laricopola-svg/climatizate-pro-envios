@@ -370,6 +370,11 @@
    "fecha": "2026-11-11",
    "carpeta": "publicaciones/2026-11-11-2030-dia-del-soltero-manada",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
+   "portada": true
   }
  ],
  "marca/fichas/krypto_vs_bella.jpg": [
@@ -892,6 +897,11 @@
    "fecha": "2026-11-16",
    "carpeta": "publicaciones/2026-11-16-1500-solo-en-casa-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_061.jpg": [
@@ -1078,6 +1088,11 @@
    "fecha": "2026-11-15",
    "carpeta": "publicaciones/2026-11-15-1100-ojos-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_030.jpg": [
@@ -1089,6 +1104,11 @@
   {
    "fecha": "2026-11-15",
    "carpeta": "publicaciones/2026-11-15-1100-ojos-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
    "portada": false
   }
  ],
@@ -1506,6 +1526,11 @@
    "fecha": "2026-11-17",
    "carpeta": "publicaciones/2026-11-17-1100-hidratacion-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_044.jpg": [
@@ -1535,6 +1560,11 @@
    "fecha": "2026-11-16",
    "carpeta": "publicaciones/2026-11-16-1500-solo-en-casa-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-1100-plato-al-sol-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_062.jpg": [
@@ -1558,6 +1588,11 @@
   {
    "fecha": "2026-11-15",
    "carpeta": "publicaciones/2026-11-15-1100-ojos-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-1100-plato-al-sol-bully",
    "portada": false
   }
  ],
@@ -1595,6 +1630,11 @@
    "fecha": "2026-11-17",
    "carpeta": "publicaciones/2026-11-17-1100-hidratacion-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-1100-plato-al-sol-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_060.jpg": [
@@ -1626,6 +1666,11 @@
    "fecha": "2026-11-01",
    "carpeta": "publicaciones/2026-11-01-1100-oidos-bully",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-1100-plato-al-sol-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_049.jpg": [
@@ -1718,6 +1763,11 @@
   {
    "fecha": "2026-11-17",
    "carpeta": "publicaciones/2026-11-17-1100-hidratacion-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-01",
+   "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
    "portada": false
   }
  ],
