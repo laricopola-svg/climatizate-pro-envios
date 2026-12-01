@@ -1,0 +1,71 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/jockey_logo_negro.jpg",
+"pos": [
+0.5,
+0.45
+],
+"chip": "Restoranes · cafés · pymes",
+"titulo": "¿Tu equipo atiende sin tu logo?",
+"resaltar": [
+"tu logo"
+],
+"sub": "Jockeys con tu marca, a todo color"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/jockey_logo_negro.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Pedido real",
+"titulo": "Tu logo, nítido y a todo color",
+"resaltar": [
+"a todo color"
+],
+"sub": "Jockey tipo trucker con estampado DTF.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/mockups/polo_negro_logo.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Uniforme completo",
+"titulo": "Súmale el polerón con tu logo",
+"resaltar": [
+"tu logo"
+],
+"sub": "Logo en el pecho, en el color que elijas. (Imagen referencial)",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/mockups/polo_rojo_logo.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Tu color",
+"titulo": "En el color de tu marca",
+"resaltar": [
+"tu marca"
+],
+"sub": "Para garzones, baristas, cocina, ferias y eventos. (Imagen referencial)",
+"ajuste": "completa"
+},
+{
+"tipo": "cta",
+"titulo": "Parte el 2027 con tu equipo uniformado",
+"resaltar": [
+"tu equipo"
+],
+"sub": "¿De qué rubro es tu negocio? Coméntalo. Te mostramos la maqueta antes de producir. Pide con tiempo."
+}
+]
+}

@@ -1,0 +1,86 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/colibri.jpg",
+"pos": [
+0.5,
+0.25
+],
+"chip": "Amigo secreto · para tu amiga",
+"titulo": "¿Te tocó tu amiga? Elige 1, 2, 3 o 4",
+"resaltar": [
+"1, 2, 3 o 4"
+],
+"sub": "Regalos que no están en ninguna tienda"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/colibri.jpg",
+"pos": [
+0.5,
+0.4
+],
+"chip": "Opción 1",
+"titulo": "Colibrí en el pecho y las mangas",
+"resaltar": [
+"Colibrí"
+],
+"sub": "Para la más delicada del grupo.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/mariposa.jpg",
+"pos": [
+0.5,
+0.4
+],
+"chip": "Opción 2",
+"titulo": "Mariposas con su nombre",
+"resaltar": [
+"su nombre"
+],
+"sub": "Su nombre en el pecho, mariposas en las mangas.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/frase_pausa_dramatica.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Opción 3",
+"titulo": "Pausa dramática.",
+"resaltar": [
+"dramática"
+],
+"sub": "Para la reina del suspenso en el grupo.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/frase_sentido_comun.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Opción 4",
+"titulo": "Si tan solo el sentido común fuese común…",
+"resaltar": [
+"sentido común"
+],
+"sub": "Para la amiga que siempre tiene la razón.",
+"ajuste": "completa"
+},
+{
+"tipo": "cta",
+"titulo": "¿1, 2, 3 o 4?",
+"resaltar": [
+"1, 2, 3 o 4"
+],
+"sub": "Comenta el número y etiqueta a tu amiga. O mándanos su frase: te mostramos la maqueta antes de estampar. Pide con tiempo."
+}
+]
+}
