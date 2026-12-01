@@ -1,0 +1,55 @@
+{
+  "tema": "Parte el verano: ¿mito o verdad? 6 creencias sobre el aire que te hacen pasar calor (la 6 casi nadie la cree)",
+  "fecha": "2026-12-01",
+  "id": "2026-12-01",
+  "pilar": "Mitos (inicio del verano)",
+  "primer_comentario": "☀️ ¿Quieres pasar el verano fresco? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro y tu comuna.",
+  "slides": [
+    {"tipo": "portada", "kicker": "¿Mito o verdad? · Parte el verano",
+     "titulo": "6 creencias que <span class=c>te hacen pasar calor</span>",
+     "texto": "Hoy 1 de diciembre parte el verano. La 6 casi nadie la cree. Guárdalo."},
+    {"tipo": "lista", "kicker": "Mitos del 1 al 3", "titulo": "Lo que <span class=f>todos creen</span>",
+     "items": [
+      {"icono": "📅", "t": "1. «Mejor espero el calorón para instalar»: MITO", "d": "En pleno calor todos quieren lo mismo. Instálalo con calma y míralo antes en el simulador.", "calor": true},
+      {"icono": "🏠", "t": "2. «Con un equipo enfrío toda la casa»: DEPENDE", "d": "Rinde en el espacio para el que se eligió. Con puertas abiertas, enfrías el pasillo."},
+      {"icono": "🌧", "t": "3. «Si cae un chubasco, hay que taparlo»: MITO", "d": "La de afuera está hecha para estar afuera. Tapada no respira."}
+     ]},
+    {"tipo": "lista", "kicker": "Mitos del 4 al 6", "titulo": "Los que <span class=c>salen caros</span>",
+     "items": [
+      {"icono": "💨", "t": "4. «El aire siempre molesta»: MITO", "d": "Lo que molesta es que te sople directo. Ubicación y aletas bien dirigidas."},
+      {"icono": "❄", "t": "5. «Solo sirve en verano»: MITO", "d": "Los Inverter frío/calor climatizan todo el año."},
+      {"icono": "✓", "t": "6. «Todas las instalaciones quedan iguales»: MITO", "d": "Ubicación, recorrido y terminaciones cambian todo. Esta casi nadie la cree.", "calor": true}
+     ]},
+    {"tipo": "tabla", "kicker": "Tu verano en 4 casos", "titulo": "¿Qué hago <span class=c>si…?</span>",
+     "filas": [
+      ["Llego y está un horno", "Turbo un rato, después temperatura moderada"],
+      ["Cae un chubasco", "Nada: no la tapes, déjala respirar"],
+      ["Me molesta el aire", "Mueve las aletas: que no te sople directo"],
+      ["Aún no instalo", "Foto del muro + comuna por WhatsApp"]
+     ],
+     "nota": "Funciones según modelo y control."},
+    {"tipo": "versus", "kicker": "El mito del 1", "titulo": "¿Esperar el calorón o <span class=f>instalar con calma</span>?",
+     "a": {"t": "Esperar el calorón", "xs": ["Decides a la rápida", "Pasas los primeros días con calor", "Sin tiempo para ver opciones"]},
+     "b": {"t": "Con calma", "xs": ["Lo ves antes en el simulador", "Sabes qué incluye antes de perforar", "Listo cuando llegue el calor"]},
+     "nota": "Equipos Inverter frío/calor: climatizan todo el año."},
+    {"tipo": "foto", "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": "50% 0%", "ajuste": "completa",
+     "kicker": "Instalación real", "titulo": "Adentro y afuera, bien resuelto",
+     "texto": "Arriba, ordenado y con la de afuera con espacio para respirar.",
+     "etiqueta": "Instalación real · Santiago"},
+    {"tipo": "lista", "kicker": "Así lo instalamos", "titulo": "Un verano <span class=c>sin sorpresas</span>",
+     "items": [
+      {"icono": "◎", "t": "Míralo en el simulador", "d": "Sube una foto del muro en climatizatepro.cl y ves cómo queda."},
+      {"icono": "⌖", "t": "Ubicado donde reparte", "d": "Sin soplar directo a la cama ni al sillón."},
+      {"icono": "✓", "t": "Terminaciones limpias", "d": "Recorrido ordenado, espacio limpio y garantía de instalación de 6 meses."}
+     ]},
+    {"tipo": "cta", "kicker": "¿Cuántas creías?", "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+     "texto": "Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+     "boton": "Cotiza en climatizatepro.cl"}
+  ],
+  "captions": {
+    "instagram": "Aire acondicionado en verano: ¿mito o verdad? ☀️ 6 creencias que te hacen pasar calor: esperar el calorón para instalar, enfriar toda la casa con un equipo, taparlo cuando llueve, que el aire siempre molesta, que solo sirve en verano y… que todas las instalaciones quedan iguales (la 6 casi nadie la cree). ¿Cuántas creías? Comenta el número. Guárdalo y mándaselo a quien sigue aguantando el calor. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #verano #inverter #hogar",
+    "facebook": "Hoy 1 de diciembre parte el verano ☀️ y para este mes en Santiago se esperan días cercanos a los 30 °C con algunos chubascos. Antes de pasarlo mal, revisa estos 6 mitos: 1) «mejor espero el calorón para instalar» (mito: en pleno calor todos quieren lo mismo); 2) «con un equipo enfrío toda la casa» (depende: rinde en el espacio para el que se eligió); 3) «si cae un chubasco hay que taparlo» (mito: la de afuera necesita respirar); 4) «el aire siempre molesta» (mito: lo que molesta es que te sople directo); 5) «solo sirve en verano» (mito: los Inverter frío/calor climatizan todo el año); y 6) la que casi nadie cree: «todas las instalaciones quedan iguales». Nosotros instalamos equipos Inverter, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias, el espacio limpio y 6 meses de garantía de instalación, y puedes verlo antes en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+    "tiktok": "¿Mito o verdad? 6 creencias sobre el aire acondicionado que te hacen pasar calor este verano. Aire acondicionado Santiago, instalación con garantía, Midea Airvolution Inverter entre otros. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #verano #mitoOverdad #instalación",
+    "linkedin": "Hoy comienza el verano meteorológico. Para oficinas, consultas y locales que aún no climatizan, estos son los mitos que más retrasan una buena decisión:\n\n1. «Conviene esperar el peak de calor»: se decide a la rápida y se pierden los primeros días.\n2. «Un equipo climatiza todo el piso»: rinde en el espacio para el que se dimensiona.\n3. «La unidad exterior se protege tapándola»: necesita ventilación.\n4. «El aire siempre incomoda»: depende de la ubicación y la dirección del flujo.\n5. «Solo sirve en verano»: los equipos Inverter frío/calor climatizan todo el año.\n6. «Todas las instalaciones son iguales»: ubicación, recorrido y terminaciones definen el resultado.\n\nEn Climatízate Pro instalamos equipos Inverter frío/calor en Santiago, con simulador previo en climatizatepro.cl, terminaciones limpias y garantía de instalación de 6 meses.\n\nCotizaciones: WhatsApp +56 9 6190 7601 · climatizatepro.cl"
+  }
+}

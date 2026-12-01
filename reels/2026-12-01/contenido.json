@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-01",
+ "fecha": "2026-12-01",
+ "hora": "19:00",
+ "pilar": "Instalación real (serie «Así quedó en Santiago»: qué revisar al terminar)",
+ "tema": "Parte el verano: 3 cosas que revisar antes de que el técnico se vaya (la 3 casi nadie la pide)",
+ "audio_ig": "Christmas Market Eoneun",
+ "tiktok_title": "Instalación de aire acondicionado: 3 cosas que revisar antes de que se vaya el técnico",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación y recorrido según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Instalas este verano? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Parte el verano", "titulo": "Antes de que se vaya el técnico", "sub": "La 3 casi nadie la pide.",
+   "voz": "¿Te instalaron el aire? Ojo… revisa tres cosas.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "1", "titulo": "¿Arriba y derechito?", "sub": "Donde reparte el aire.",
+   "voz": "Uno: arriba y derechito, donde reparte el aire.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.6, 0.35], "ajuste": "auto",
+   "chip": "2", "titulo": "¿Nada colgando?", "sub": "Recorrido corto y ordenado.",
+   "voz": "Dos: nada colgando por el muro, todo ordenado.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "3 · La que casi nadie pide", "titulo": "¿Y la garantía?", "sub": "De la instalación, no solo del equipo.",
+   "voz": "Y tres, ojo… pregunta por la garantía de instalación.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg", "pos": [0.75, 0.4], "ajuste": "completa",
+   "chip": "Así quedó en Santiago", "titulo": "6 meses de garantía", "sub": "Y tu espacio, limpio.",
+   "voz": "Nosotros te damos seis meses, y dejamos todo limpio.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "Así quedó en Santiago", "titulo": "¿Cuántas cumple el tuyo?", "sub": "Escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuántas cumple el tuyo? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Instalación de aire acondicionado: 3 cosas que revisar antes de que se vaya el técnico ☀️ 1) Arriba y derechito, donde reparte el aire. 2) Nada colgando por el muro. 3) La garantía de instalación (la que casi nadie pide). ¿Cuántas cumple el tuyo? Comenta el número. Mándaselo a quien instala este verano. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #inverter #verano",
+  "facebook": "Hoy parte el verano ☀️ y si te instalan el aire estos días, antes de que se vaya el técnico revisa 3 cosas: 1) que quede arriba y derechito, donde reparte el aire; 2) que no quede nada colgando por el muro, con un recorrido corto y ordenado; y 3) la que casi nadie pide: ¿la instalación tiene garantía? Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con terminaciones limpias, el espacio limpio y 6 meses de garantía de instalación. Y antes de decidir, puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Instalación de aire acondicionado en Santiago: 3 cosas que revisar antes de que se vaya el técnico (la 3 casi nadie la pide). Instalación con garantía de 6 meses, Midea Airvolution entre otros. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #verano"
+ }
+}
