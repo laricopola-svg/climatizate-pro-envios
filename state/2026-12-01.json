@@ -136,5 +136,11 @@
   {
    "detalle": "Gmail: >10 adjuntos por referencia no permitido y rutas fuera del directorio de trabajo rechazadas; miniaturas enviadas inline desde /home/claude/climatizate-pro-envios/.mail_tmp (borrado después)."
   }
+ ],
+ "revisiones": [
+  {
+   "hora": "2026-12-01T07:06-03:00",
+   "resultado": "sin respuesta de fcosotog7@gmail.com (hilo con 1 mensaje, solo el enviado 06:43); sin cambios"
+  }
  ]
 }
