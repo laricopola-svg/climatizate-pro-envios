@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-02",
+ "fecha": "2026-12-02",
+ "hora": "19:00",
+ "pilar": "Tips Midea (serie «Tu Midea puede más #10»: living lleno en las fiestas)",
+ "tema": "Tu Midea puede más #10: ¿living lleno en las fiestas? 3 trucos para que nadie pase calor (el 3 casi nadie lo usa)",
+ "audio_ig": "Deck The Halls (Jazz) Global Genius",
+ "tiktok_title": "Midea Airvolution: 3 trucos para el living lleno en las fiestas",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Recibes en casa estas fiestas? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Tu Midea puede más #10", "titulo": "¿Living lleno en las fiestas?", "sub": "El 3 casi nadie lo usa.",
+   "voz": "¿Living lleno en las fiestas? Tu Midea tiene tres trucos.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "1", "titulo": "Turbo, antes de que lleguen", "sub": "Un rato, no toda la tarde.",
+   "voz": "Uno: Turbo un ratito, antes de que llegue la visita.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.6, 0.35], "ajuste": "auto",
+   "chip": "2", "titulo": "Ya fresco: ECO+", "sub": "Mantiene parejo y gasta menos.",
+   "voz": "Dos: ya fresco, pasa a ECO+ y gasta menos.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "3 · El que casi nadie usa", "titulo": "Follow Me", "sub": "Mide la temperatura donde está el control.",
+   "voz": "Y tres, ojo… Follow Me mide el calor donde están todos.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Así quedó en Santiago", "titulo": "Bien ubicado, reparte parejo", "sub": "Ordenado y con 6 meses de garantía.",
+   "voz": "Y bien ubicado, reparte parejo en todo el espacio.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "Tu Midea puede más #10", "titulo": "¿Cuál vas a usar?", "sub": "Escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál vas a usar? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution: 3 trucos para el living lleno en las fiestas 🎄 1) Turbo un ratito antes de que llegue la visita. 2) Ya fresco, ECO+ para gastar menos. 3) Follow Me, mide la temperatura donde está el control (el que casi nadie usa). ¿Cuál vas a usar? Comenta el número. Mándaselo a quien recibe la cena este año. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #inverter #navidad",
+  "facebook": "¿Te toca recibir en las fiestas? 🎄 Con el living lleno y diciembre cerca de los 30 °C, tu Midea Airvolution tiene 3 trucos: 1) Turbo un ratito antes de que llegue la visita; 2) cuando ya está fresco, ECO+ para mantener parejo y gastar menos; y 3) el que casi nadie usa: Follow Me, que mide la temperatura donde está el control y no solo arriba en el muro (funciones según modelo y control). Y lo que más ayuda: que el equipo esté bien ubicado para repartir a toda la mesa. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias y 6 meses de garantía de instalación. ¿En qué comuna estás? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution: 3 trucos del control para el living lleno en las fiestas (el 3 casi nadie lo usa). Aire acondicionado en Santiago con instalación ordenada y garantía. Funciones según modelo y control. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #instalación #navidad"
+ }
+}
