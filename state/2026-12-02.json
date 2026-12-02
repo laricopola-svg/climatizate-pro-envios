@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-02",
+ "dia": "miércoles (par: Cane Corso 11:00 y 20:30, Bully 15:00)",
+ "threadId": "1a236230334f5775",
+ "messageId": "1a236230334f5775",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-02 – responde OK para publicar"
+ },
+ "gmail": {
+  "threadId": "1a236230334f5775",
+  "messageId": "1a236230334f5775"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel foto real (ayer carrusel)",
+  "15:00": "carrusel foto real (ayer imagen única IA)",
+  "20:30": "carrusel IA cómic (ayer Reel)"
+ },
+ "tendencias_usadas": [
+  "Formato POV + audio de temporada 'All I Want For Christmas Is You' (Mariah Carey) -> ojos CC 11:00",
+  "Humor de situación cocodrilo/caballero -> premio suave Bully 15:00",
+  "Primera ola de calor del verano en Chile (medios con consejos de calor para mascotas) -> Guardianes Cap. 18 Operación Ventilador 20:30"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "POV: tu Cane Corso se rascó el ojo y terminó con antena parabólica - revisión de ojos 10 s (legaña normal; alertas ojo rojo/lagrimeo/entrecierra, bolita roja-ojo de cereza, entropión/ectropión -> veterinario, cero colirios) + Dato párpados heredables, preguntar ojos de padres y registro KCC; CTA LEGAÑAS o MODELO",
+   "raza": "Cane Corso",
+   "formato": "Reel 18,2 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo drive_IMG_9711 (portada, collar isabelino) + banco cc_009, cc_011, cc_005, cc_008",
+   "isAiGenerated": false,
+   "audio": "IG: All I Want For Christmas Is You – Mariah Carey, audioId 203193731254034 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-02-1100-ojos-cane-corso",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-13647709472856014727.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 450697876,
+     "uuid": "173793953586365435",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 450697896,
+     "uuid": "-415446900145829997",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Tu Bully toma el premio como cocodrilo: «suave» en 4 pasos (puño cerrado, abrir cuando afloja, sesiones cortas/palma plana, niños solo con adulto) + Dato mordida potente, gruñidos/tensión con comida -> educador profesional; CTA CABALLERO o COCODRILO",
+   "raza": "American Bully",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_063, bully_062, bully_049, bully_068",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-02-1500-premio-suave-bully",
+   "metricool": [
+    {
+     "id": 450697934,
+     "uuid": "5691466427722449161",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 18 'OPERACIÓN VENTILADOR': un ventilador para tres, Ragnar enfrente, Kopito por detrás, Queen impone Plan B sombra/agua/baldosa, Ragnar en la piscina + Dato golpe de calor en molosos (jadeo exagerado, babeo espeso, encías muy rojas, tambaleo -> sombra, agua fresca no helada, mojar patas y guata, veterinario YA); CTA team BALDOSA o VENTILADOR, síguenos cap. 19",
+   "raza": "Cane Corso + American Bully (manada: Queen, Ragnar, Kopito)",
+   "formato": "carrusel 4 láminas (Canva)",
+   "estilo": "IA cómic (nueva)",
+   "voz": false,
+   "fuente": "IA Canva generate-image NUEVAS MAHckX6hl5Y (manada frente al ventilador) y MAHckbPO8_E (manada a la sombra/piscina)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/i1a4_FCmpRX6J2F (diseño DAHckTHDChE, copia de DAHcYdVOxVY)",
+   "carpeta": "(láminas solo en Metricool; proxy bloquea descarga de Canva/Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-10904744849460117242.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-8940686031048475602.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-13818934116000354824.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-14101081996821571522.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 450697976,
+     "uuid": "-7302455254884727125",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "incidencias": [
+  {
+   "detalle": "add_repo no se cargó como herramienta; clone/push funcionaron (repo ya en alcance)."
+  },
+  {
+   "detalle": "Drive TeamFS: sin imágenes/videos nuevos de perros desde el 30-nov (solo carpeta 'Jockey', no se usa). Se pidió material al dueño en el correo."
+  },
+  {
+   "detalle": "Banco Cane Corso: todas las fotos cc_* usadas como portada o en los últimos 30 días; portada del Reel = drive_IMG_9711 (última vez 30-oct)."
+  },
+  {
+   "detalle": "Canva generate-image funcionó (2 imágenes nuevas). Descarga de export de Canva y static.metricool.com bloqueada por el proxy (000): miniaturas del cómic en el correo = vistas previas de edición de Canva."
+  },
+  {
+   "detalle": "Idea inicial 15:00 'helado casero' descartada (ya usada el 14-nov)."
+  },
+  {
+   "detalle": "Carpeta temporal /home/claude/climatizate-pro-envios/.mail_tmp (miniaturas del correo) no se pudo borrar: el chequeo de seguridad bloqueó rm sobre el directorio de trabajo. Es local y efímera."
+  }
+ ],
+ "revisiones": []
+}

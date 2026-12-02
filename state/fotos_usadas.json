@@ -36,6 +36,11 @@
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-1100-articulaciones-cachorro-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-02",
+   "carpeta": "publicaciones/2026-12-02-1100-ojos-cane-corso",
+   "portada": false
   }
  ],
  "banco/cane-corso/cc_011.jpg": [
@@ -57,6 +62,11 @@
   {
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-1100-articulaciones-cachorro-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-02",
+   "carpeta": "publicaciones/2026-12-02-1100-ojos-cane-corso",
    "portada": false
   }
  ],
@@ -97,6 +107,11 @@
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-1100-articulaciones-cachorro-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-02",
+   "carpeta": "publicaciones/2026-12-02-1100-ojos-cane-corso",
+   "portada": false
   }
  ],
  "banco/cane-corso/cc_007.jpg": [
@@ -135,6 +150,11 @@
   {
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-1100-articulaciones-cachorro-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-02",
+   "carpeta": "publicaciones/2026-12-02-1100-ojos-cane-corso",
    "portada": false
   }
  ],
@@ -1117,6 +1137,11 @@
    "fecha": "2026-10-30",
    "carpeta": "publicaciones/2026-10-30-1100-collar-isabelino-cane-corso",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-02",
+   "carpeta": "publicaciones/2026-12-02-1100-ojos-cane-corso",
+   "portada": true
   }
  ],
  "publicaciones/2026-10-30-1100-collar-isabelino-cane-corso/drive_IMG_9734.jpg": [
@@ -1577,6 +1602,11 @@
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-1500-orejas-limpias-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-02",
+   "carpeta": "publicaciones/2026-12-02-1500-premio-suave-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_055.jpg": [
@@ -1617,6 +1647,11 @@
   {
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-1500-orejas-limpias-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-02",
+   "carpeta": "publicaciones/2026-12-02-1500-premio-suave-bully",
    "portada": false
   }
  ],
@@ -1683,6 +1718,11 @@
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-1500-orejas-limpias-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-02",
+   "carpeta": "publicaciones/2026-12-02-1500-premio-suave-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_025.jpg": [
@@ -1706,6 +1746,11 @@
   {
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-1500-orejas-limpias-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-02",
+   "carpeta": "publicaciones/2026-12-02-1500-premio-suave-bully",
    "portada": false
   }
  ],
