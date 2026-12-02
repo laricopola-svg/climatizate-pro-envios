@@ -156,6 +156,10 @@
   {
    "hora": "2026-12-02T10:05-03:00",
    "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
+  },
+  {
+   "hora": "2026-12-02T11:06-03:00",
+   "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La hora de la pub. 1 (11:00) ya pasó sin aprobación: sigue en borrador; si se aprueba más tarde se programará a ahora+10 min."
   }
  ]
 }
