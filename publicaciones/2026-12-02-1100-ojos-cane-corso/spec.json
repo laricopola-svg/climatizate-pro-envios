@@ -1,0 +1,58 @@
+{
+ "clips": [
+  {
+   "photo": "publicaciones/2026-10-30-1100-collar-isabelino-cane-corso/drive_IMG_9711.jpg",
+   "fx": 0.5,
+   "fy": 0.15,
+   "text": "POV: tu Cane Corso se rascó el ojo y terminó con antena parabólica",
+   "sub": "Revisa sus ojos en 10 segundos y evita el drama",
+   "size": 78,
+   "dur": 3.0,
+   "text_y": 1250
+  },
+  {
+   "photo": "banco/cane-corso/cc_009.jpg",
+   "fx": 0.4,
+   "fy": 0.1,
+   "text": "Legaña oscura en la mañana = normal",
+   "sub": "Gasa con agua limpia, una por ojo, del lagrimal hacia afuera",
+   "size": 80,
+   "dur": 3.0,
+   "text_y": 1250
+  },
+  {
+   "photo": "banco/cane-corso/cc_011.jpg",
+   "fx": 0.05,
+   "fy": 0.1,
+   "text": "ALERTA: Ojo rojo, lagrimeo que no para o lo entrecierra",
+   "sub": "Si se rasca el ojo o le molesta la luz: veterinario, no esperes",
+   "size": 78,
+   "dur": 3.2,
+   "text_y": 1250
+  },
+  {
+   "photo": "banco/cane-corso/cc_005.jpg",
+   "fx": 0.35,
+   "fy": 0.4,
+   "text": "ALERTA: «Bolita roja» o párpado hacia adentro / muy caído",
+   "sub": "Ojo de cereza, entropión o ectropión: los evalúa el veterinario. Cero colirios por tu cuenta",
+   "size": 76,
+   "dur": 3.4,
+   "text_y": 1250
+  },
+  {
+   "photo": "banco/cane-corso/cc_008.jpg",
+   "fx": 0.75,
+   "fy": 0.4,
+   "text": "Dato TeamFS",
+   "sub": "Los problemas de párpados pueden heredarse. Antes de comprar, pregunta por los ojos de los padres y pide su registro KCC.",
+   "size": 86,
+   "dur": 4.8
+  }
+ ],
+ "end": {
+  "title": "Síguenos: más datos de molosos sin cuento",
+  "sub": "Cane Corso KCC · American Bully ABKC",
+  "dur": 2.6
+ }
+}
