@@ -4,14 +4,16 @@
   "usada": [
    "2026-11-17",
    "2026-11-18",
-   "2026-11-26"
+   "2026-11-26",
+   "2026-12-03"
   ]
  },
  "1buZDyvQTalnLLcUEN9VuxXq-cDXyKVgY": {
   "nombre": "Tía.jpeg",
   "usada": [
    "2026-11-18",
-   "2026-11-26"
+   "2026-11-26",
+   "2026-12-03"
   ]
  },
  "1rovWk0OqAXT4jjJoi3hWrCSk2fdFZN1X": {
@@ -67,7 +69,8 @@
   "nombre": "Paciencia.jpeg",
   "usada": [
    "2026-11-19",
-   "2026-11-26"
+   "2026-11-26",
+   "2026-12-03"
   ]
  },
  "1PBb25M5TDWVkGFYuYxQrJA3FLM_5YOpR": {
@@ -142,7 +145,8 @@
   "nombre": "Poleron amarillo.jpeg",
   "usada": [
    "2026-11-21",
-   "2026-11-25"
+   "2026-11-25",
+   "2026-12-03"
   ]
  },
  "1bbFL2G023bZD6pP8RTyRodaJayFXZxVf": {
@@ -254,7 +258,8 @@
   "nombre": "Zeus.jpeg",
   "usada": [
    "2026-11-22",
-   "2026-11-24"
+   "2026-11-24",
+   "2026-12-03"
   ]
  },
  "1l_bnJko4g1LnP7OkP98gh0tFF-M2c6sh": {
@@ -311,7 +316,8 @@
  "10mRAcJHZnjZvnXN6BxT4J2o-lFjPI72x": {
   "nombre": "Profe Leo.jpeg",
   "usada": [
-   "2026-11-27"
+   "2026-11-27",
+   "2026-12-03"
   ]
  },
  "14BVBdbafSFh6ogSpkKdU6gshvLUCWqUm": {
@@ -469,5 +475,6 @@
    "2026-12-02"
   ]
  },
- "_banco_2026-12-02": "banco/: colibri.jpg, mariposa.jpg (reuso), frase_pausa_dramatica.jpg, frase_sentido_comun.jpg (primera vez), mockups/polo_negro_logo.jpg, polo_rojo_logo.jpg"
+ "_banco_2026-12-02": "banco/: colibri.jpg, mariposa.jpg (reuso), frase_pausa_dramatica.jpg, frase_sentido_comun.jpg (primera vez), mockups/polo_negro_logo.jpg, polo_rojo_logo.jpg",
+ "_banco_2026-12-03": "banco/mockups/polo_gris_liso.jpg, polo_gris_logo.jpg, polo_azulrey_logo.jpg, polo_marino_logo.jpg (maquetas Cerro Alto)"
 }
