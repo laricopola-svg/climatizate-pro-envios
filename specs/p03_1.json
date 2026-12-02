@@ -1,0 +1,71 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/tia.jpg",
+"pos": [
+0.5,
+0.45
+],
+"chip": "POV · último día de clases",
+"titulo": "Se acaba el año y no tienes regalo para la tía",
+"resaltar": [
+"la tía"
+],
+"sub": "Tranqui, que esto sí lo va a usar"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/bolsa.png",
+"pos": [
+0.5,
+0.5
+],
+"chip": "1 · Para la tía del jardín",
+"titulo": "Una bolsa con una frase que la emocione",
+"resaltar": [
+"la emocione"
+],
+"sub": "Para llevar sus cosas todo el verano.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/profe_leo.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "2 · Para el profe",
+"titulo": "Su nombre en el polerón",
+"resaltar": [
+"Su nombre"
+],
+"sub": "Con lo que más le gusta en la espalda.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/paciencia.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "3 · Para la profe con humor",
+"titulo": "Bajo nivel de paciencia",
+"resaltar": [
+"paciencia"
+],
+"sub": "Porque cerrar el año no es fácil.",
+"ajuste": "completa"
+},
+{
+"tipo": "cta",
+"titulo": "¿Cuál le regalarías: 1, 2 o 3?",
+"resaltar": [
+"1, 2 o 3"
+],
+"sub": "Comenta y mándaselo al grupo del curso. Te mostramos la maqueta antes de estampar. Pide con tiempo."
+}
+]
+}

@@ -1,0 +1,56 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/zeus_crop.jpg",
+"pos": [
+0.0,
+0.5
+],
+"chip": "Para los que tienen hijo perruno",
+"titulo": "Si tu perro es tu hijo, mira esto",
+"resaltar": [
+"tu hijo"
+],
+"sub": "Su carita y su nombre en tu polerón"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/zeus.jpg",
+"pos": [
+0.5,
+0.4
+],
+"chip": "Pedido real",
+"titulo": "Zeus ya tiene el suyo",
+"resaltar": [
+"Zeus"
+],
+"sub": "Su foto, convertida en estampado a todo color.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/poleron_suyai.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Maqueta · opción espalda",
+"titulo": "Su nombre adelante y su retrato atrás",
+"resaltar": [
+"su retrato"
+],
+"sub": "Para la foto de Navidad con toda la familia (perro incluido).",
+"ajuste": "completa"
+},
+{
+"tipo": "cta",
+"titulo": "¿Cómo se llama tu perro o tu gato?",
+"resaltar": [
+"tu perro"
+],
+"sub": "Escríbelo en los comentarios. Nos mandas su foto y te mostramos la maqueta antes de estampar."
+}
+]
+}
