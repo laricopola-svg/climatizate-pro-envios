@@ -140,5 +140,10 @@
    "detalle": "Carpeta temporal /home/claude/climatizate-pro-envios/.mail_tmp (miniaturas del correo) no se pudo borrar: el chequeo de seguridad bloqueó rm sobre el directorio de trabajo. Es local y efímera."
   }
  ],
- "revisiones": []
+ "revisiones": [
+  {
+   "hora": "2026-12-02T07:05-03:00",
+   "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
+  }
+ ]
 }
