@@ -28,7 +28,8 @@
   "usada": [
    "2026-11-18",
    "2026-11-25",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-04"
   ]
  },
  "1PXFybKj0ToPI3ixsQyurtAuIOIB9bfsq": {
@@ -36,7 +37,8 @@
   "usada": [
    "2026-11-18",
    "2026-11-25",
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-04"
   ]
  },
  "1xN2zQ-jRR-MLS2f6-lkLFYVbYUr4BIVu": {
@@ -50,7 +52,8 @@
   "nombre": "conjunto.jpeg",
   "usada": [
    "2026-11-19",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-12-04"
   ]
  },
  "1__B40_dUenChSc-fWfeysdC5KESv1FA4": {
@@ -84,7 +87,8 @@
   "nombre": "Bendecida.jpeg",
   "usada": [
    "2026-11-19",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-12-04"
   ]
  },
  "1hy-GyKtR-UPWFCRZQNuIux8s0ve3Ulev": {
@@ -208,7 +212,8 @@
   "nombre": "Mariposa 2.jpeg",
   "usada": [
    "2026-11-22",
-   "2026-11-24"
+   "2026-11-24",
+   "2026-12-04"
   ]
  },
  "1G8ywGUxfB6UCZUVgJ0pf3QQG8O6x_DCz": {
@@ -354,7 +359,8 @@
  "1X4ghACNTjo4cnFX8pqcwwiwq6yNMW2Xc": {
   "nombre": "Papá/22.jpeg (Primero padre, primero abuelo)",
   "usada": [
-   "2026-11-28"
+   "2026-11-28",
+   "2026-12-04"
   ]
  },
  "1lB1mV_JPAR4rdOq2VFhpGMZG8QlpR6M3": {
@@ -472,9 +478,11 @@
  "1lHIzV9iWPL8fH6yMGqKA1d_Zi8X4psPl": {
   "nombre": "Negro me.jpeg (jockey 410 Ristorante)",
   "usada": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-04"
   ]
  },
  "_banco_2026-12-02": "banco/: colibri.jpg, mariposa.jpg (reuso), frase_pausa_dramatica.jpg, frase_sentido_comun.jpg (primera vez), mockups/polo_negro_logo.jpg, polo_rojo_logo.jpg",
- "_banco_2026-12-03": "banco/mockups/polo_gris_liso.jpg, polo_gris_logo.jpg, polo_azulrey_logo.jpg, polo_marino_logo.jpg (maquetas Cerro Alto)"
+ "_banco_2026-12-03": "banco/mockups/polo_gris_liso.jpg, polo_gris_logo.jpg, polo_azulrey_logo.jpg, polo_marino_logo.jpg (maquetas Cerro Alto)",
+ "_banco_2026-12-04": "banco/: bendecida.jpg, madre_palabras.jpg (primera vez), mariposa2.jpg, conjunto.jpg, padre_abuelo.jpg, papa_primero_abuelo_blanco.jpg y papa_huella_negro.jpg (primera vez), taller.jpg, taller2.jpg, jockey_logo_negro.jpg"
 }
