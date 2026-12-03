@@ -202,6 +202,11 @@
    "fecha": "2026-11-19",
    "carpeta": "publicaciones/2026-11-19-1100-pulgas-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-1100-kit-emergencia-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_038.jpg": [
@@ -218,6 +223,11 @@
   {
    "fecha": "2026-11-19",
    "carpeta": "publicaciones/2026-11-19-1100-pulgas-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-1100-kit-emergencia-bully",
    "portada": false
   }
  ],
@@ -297,6 +307,11 @@
    "fecha": "2026-11-11",
    "carpeta": "publicaciones/2026-11-11-2030-dia-del-soltero-manada",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
+   "portada": false
   }
  ],
  "marca/fichas/ragnar_poster.jpg": [
@@ -324,6 +339,11 @@
    "fecha": "2026-11-11",
    "carpeta": "publicaciones/2026-11-11-2030-dia-del-soltero-manada",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
+   "portada": true
   }
  ],
  "marca/fichas/dakota_poster.jpg": [
@@ -395,6 +415,11 @@
    "fecha": "2026-12-01",
    "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
+   "portada": false
   }
  ],
  "marca/fichas/krypto_vs_bella.jpg": [
@@ -847,6 +872,11 @@
    "carpeta": "publicaciones/2026-10-25-2030-estoy-bien-manada",
    "portada": true,
    "nota": "recorte src_ragnar.jpg"
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_032.jpg": [
@@ -1066,6 +1096,11 @@
   {
    "fecha": "2026-11-19",
    "carpeta": "publicaciones/2026-11-19-1100-pulgas-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
    "portada": false
   }
  ],
@@ -1682,6 +1717,11 @@
    "fecha": "2026-11-16",
    "carpeta": "publicaciones/2026-11-16-1500-solo-en-casa-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-1100-kit-emergencia-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_031.jpg": [
@@ -1693,6 +1733,11 @@
   {
    "fecha": "2026-11-16",
    "carpeta": "publicaciones/2026-11-16-1500-solo-en-casa-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
    "portada": false
   }
  ],
@@ -1797,6 +1842,11 @@
    "fecha": "2026-11-19",
    "carpeta": "publicaciones/2026-11-19-1100-pulgas-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-1100-kit-emergencia-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_065.jpg": [
@@ -1832,6 +1882,11 @@
   {
    "fecha": "2026-11-11",
    "carpeta": "publicaciones/2026-11-11-2030-dia-del-soltero-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-03",
+   "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
    "portada": false
   }
  ],

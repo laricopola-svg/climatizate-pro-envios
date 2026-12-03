@@ -1,0 +1,66 @@
+{
+"clips": [
+{
+"photo": "marca/fichas/ragnar_poster.jpg",
+"fit": "contain",
+"text": "¿MITO o REALIDAD?",
+"sub": "American Bully edition. Responde antes de que aparezca la respuesta",
+"size": 90,
+"dur": 2.4
+},
+{
+"photo": "marca/fichas/ragnar_xl_ficha.jpg",
+"fit": "contain",
+"text": "«Es un pitbull con otro nombre»",
+"sub": "MITO. Es una raza propia, con estándar y registro ABKC desde 2004",
+"size": 78,
+"dur": 3.0
+},
+{
+"photo": "banco/american-bully/bully_024.jpg",
+"text": "«Son agresivos por naturaleza»",
+"sub": "MITO. El estándar pide un perro seguro y amistoso. Crianza y socialización hacen el resto",
+"size": 78,
+"dur": 3.0,
+"fit": "contain"
+},
+{
+"photo": "banco/american-bully/bully_031.jpg",
+"fx": 0.5,
+"fy": 0.5,
+"text": "«Son perros de familia»",
+"sub": "REALIDAD. Súper apegados... y con niños, siempre un adulto mirando",
+"size": 80,
+"dur": 2.8
+},
+{
+"photo": "marca/fichas/ragnar_dakota.jpg",
+"fit": "contain",
+"text": "«Entre más músculo, mejor»",
+"sub": "MITO. Sobrepeso y suplementos sin control cargan las articulaciones",
+"size": 78,
+"dur": 3.0
+},
+{
+"photo": "marca/fichas/kopito_poster.jpg",
+"fit": "contain",
+"text": "«Se educan solos»",
+"sub": "MITO. Kopito (8 meses) lo confirma: necesitan rutina, paseos y educación",
+"size": 80,
+"dur": 2.8
+},
+{
+"photo": "marca/fichas/camada_abkc.jpg",
+"fit": "contain",
+"text": "Dato TeamFS",
+"sub": "Pide el registro ABKC de los padres y conoce a la mamá. Sin papeles, no sabes qué te llevas",
+"size": 86,
+"dur": 4.0
+}
+],
+"end": {
+"title": "¿Cuál te sorprendió? Síguenos para la parte 2",
+"sub": "Cane Corso KCC · American Bully ABKC",
+"dur": 2.6
+}
+}
