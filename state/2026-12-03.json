@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a238ecf17548b34",
   "enviado": "2026-12-02T19:43:06-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-03T08:03:00-03:00",
+  "ultima_revision": "2026-12-03T09:03:00-03:00",
   "aprendizaje": "Semana 25/11–02/12 (Metricool 7 días; piezas del 02/12 aún sin datos). TIKTOK mejores: '¿cuál regalarías?' 841, 'amigo secreto' 629, 'POV profesión' 550 (fotos), post manual de Sara 'guardar sus recuerdos' 434, 'POV papá' 345 (fotos). Peores: 'Nada me asusta' 110 (video), 'mamá desde' 81 (video), 'pareja' 82 (video), 'familia' 77 (video), 'jardines/pymes' 74 (fotos). INSTAGRAM: mejores post manual de Sara 156 vistas/132 alcance, 'cuidados' 40, 'amigo secreto' 38, 'mochilas' 37, 'licenciatura' 35; peores 'pareja' 13 (skip 82 %), 'pymes regalo' 17, 'papá ¿cuál?' 18 (skip 75 %); guardados y compartidos siguen en 0. FACEBOOK: 'familia' 244, 'Black Friday frases' 236, 'mamá desde' 230, 'POV papá' 216, 'pareja' 216, 'amiga sin filtro' 200; peores 'pymes regalo' 7, 'jardines/pymes' 0, 'Nada me asusta' 0. PATRÓN: (1) TikTok: carrusel de FOTOS vuelve a ganarle al video con voz (5.ª semana seguida); (2) lo real y emotivo (post de Sara, dibujo del sobrino) supera a los mockups; (3) empresas sigue siendo lo más bajo en las 3 redes, sobre todo en FB; (4) gancho con destinatario + pregunta de un número funciona. APLICADO al 03/12 (jueves, 2 personas + 1 empresas): 10:00 POV último día de clases (tía/profe) con persona en la portada y '1, 2 o 3'; 15:00 empresas cambia de checklist a ANTES/DESPUÉS (transformación); 19:30 mascotas con pedido real y pregunta fácil (nombre). TikTok: 10:00 y 19:30 en fotos, 15:00 en video.",
   "canva_ia": "sin cupo: el 02-12 ~19:45 generate-image produjo 1 imagen (educadora con bolsa tote, media MAHcnup__Xw) y los otros 3 intentos devolvieron quota_exceeded. La imagen solo llega como miniatura de 160x199 (no descargable en alta), así que no se usó. No se intentó create-video. Voz local Supertonic (tools/voz.py).",
   "investigacion": "Último día de clases: viernes 4-12 con JEC y viernes 18-12 sin JEC (BioBio/El Mostrador, nov 2026). Audios Reels semana 2–10 dic (SocialPilot, act. 02-12): Deck The Halls (Jazz) – Global Genius, white xmas – Sabrina Carpenter, Vogue – Madonna, Who You Share it with – Layup, Three Hand Jack – Brian Withycombe, Altégo mix, These Words, Easy, Yellow, You Make My Dreams, oh yeah?, Ring Ring Ring (los de sello no están en la biblioteca de empresa). Trends TikTok 1–10 dic: Brr Basket gifting, Christmas reveal, holiday-rush meme para pymes, 'wipe the lens' antes/después, Jingle Bell Rock Brazil. Custom pet merch en alza (Printify). Sin métricas citables de cuentas locales.",
@@ -233,7 +233,8 @@
     "2026-12-02 20:06: sin respuestas de Sara; marca SaraVibes verificada; 9 posts programados (3 horarios × IG/FB/TikTok); correo de confirmación enviado.",
     "21:05 (02-12): sin respuestas de Sara; las 3 siguen programadas.",
     "07:03 (03-12): sin respuestas de Sara; las 3 siguen programadas, nada que cambiar.",
-    "08:03 (03-12): sin respuestas de Sara; las 3 siguen programadas, nada que cambiar."
+    "08:03 (03-12): sin respuestas de Sara; las 3 siguen programadas, nada que cambiar.",
+    "09:03 (03-12): sin respuestas de Sara; las 3 siguen programadas, nada que cambiar."
   ],
   "correo_programada": "1a23901e789c9699"
 }
