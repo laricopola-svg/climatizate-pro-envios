@@ -1,0 +1,138 @@
+{
+ "fecha": "2026-12-03",
+ "dia": "jueves (impar: Bully 11:00 y 20:30, Cane Corso 15:00)",
+ "threadId": "1a23b49bb2db83c2",
+ "messageId": "1a23b49bb2db83c2",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-03 – responde OK para publicar"
+ },
+ "gmail": {
+  "threadId": "1a23b49bb2db83c2",
+  "messageId": "1a23b49bb2db83c2"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (ayer Reel)",
+  "15:00": "imagen única IA cartoon 3D (ayer carrusel)",
+  "20:30": "Reel foto real (ayer carrusel IA cómic)"
+ },
+ "tendencias_usadas": [
+  "Kit de emergencia para mascotas ante incendios/calor (The Clinic 25-nov, CNN Chile, Radio Agricultura) -> 11:00",
+  "Humor 'el perro y el refri' + serie Guardianes Cap. 19 -> 15:00",
+  "Formato reveal 'Mito o realidad, responde antes de que aparezca' + audio navideño Feliz Navidad -> 20:30"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Kit de emergencia para tu Bully (verano: calor, humo, incendios): agua/comida 3 días + plato plegable, placa/chip/foto carnet y registro ABKC, correa y arnés de repuesto, remedios y teléfono del veterinario, foto juntos + Dato con humo casa cerrada/sin paseos largos, tos/ahogo/encías rojas/decaimiento -> veterinario; CTA LISTA o CHAMULLO",
+   "raza": "American Bully",
+   "formato": "carrusel 8 láminas (4 fotos + 4 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_017, bully_056, bully_038, bully_060",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-03-1100-kit-emergencia-bully",
+   "metricool": [
+    {
+     "id": 452251131,
+     "uuid": "944246890529312693",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 19: 'Queen solo te mira así cuando abres el refri' - «mírame» en 4 pasos (premio a los ojos, sumar segundos 1-3-5, casa->patio->calle, usarlo antes de que vea perro/moto) + Dato reacciona fuerte -> educador profesional; CTA TI o REFRI, síguenos cap. 20",
+   "raza": "Cane Corso (Queen) + cameo Kopito",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cartoon 3D (nueva)",
+   "voz": false,
+   "fuente": "IA Canva generate-image NUEVA MAHcqQzOjPM (Queen calcada de banco/cane-corso/cc_006.jpg)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/C74msuWXwm5hsV- (diseño DAHcqQBo20o, copia de DAHceWzEw5M)",
+   "carpeta": "publicaciones/2026-12-03-1500-mirame-cane-corso (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-8111863694764376481.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 452251161,
+     "uuid": "7059672209321706445",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "¿MITO o REALIDAD? American Bully edition: pitbull con otro nombre (MITO, raza propia ABKC 2004), agresivos por naturaleza (MITO), perros de familia (REALIDAD, adulto mirando con niños), más músculo mejor (MITO), se educan solos (MITO, Kopito 8 meses) + Dato registro ABKC padres/conocer a la mamá; CTA cuántas acertaste, síguenos parte 2",
+   "raza": "American Bully (Ragnar, Dakota, Kopito + banco sin nombrar)",
+   "formato": "Reel 21,1 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo marca/fichas ragnar_poster, ragnar_xl_ficha, ragnar_dakota, kopito_poster, camada_abkc + banco bully_024, bully_031",
+   "isAiGenerated": false,
+   "audio": "IG: Feliz Navidad – José Feliciano, audioId 946105573755787 (original_sound @leveviolao, sin versión music en catálogo), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-4580056863593642144.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 452251655,
+     "uuid": "4136760433569382834",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 452251678,
+     "uuid": "-13323904164151146",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "incidencias": [
+  {
+   "detalle": "add_repo no se cargó como herramienta; clone/push funcionaron (repo ya en alcance)."
+  },
+  {
+   "detalle": "Drive TeamFS: sin imágenes/videos nuevos de perros desde el 30-nov (solo carpeta 'Jockey' y archivos TeamFS_banco_* del 30-nov). Se pidió material al dueño en el correo."
+  },
+  {
+   "detalle": "Ideas descartadas por repetición: foto navideña de la manada (Cap. 10, 18-nov) y 'suelta' Cane Corso (15-nov)."
+  },
+  {
+   "detalle": "Audio 'Feliz Navidad' sin versión 'music' en el catálogo de IG: se usó original_sound 946105573755787 (14,5 s)."
+  },
+  {
+   "detalle": "Carpeta temporal /home/claude/climatizate-pro-envios/.mail_tmp (miniaturas del correo) no se pudo borrar: el chequeo de seguridad bloqueó rm. Es local y efímera."
+  }
+ ],
+ "revisiones": []
+}
