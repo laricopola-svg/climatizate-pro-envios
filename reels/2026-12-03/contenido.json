@@ -1,0 +1,101 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-03",
+ "fecha": "2026-12-03",
+ "hora": "19:00",
+ "pilar": "Venta suave (instalación real: qué trae la «instalación incluida» + simulador)",
+ "tema": "¿«Instalación incluida»? Mira qué trae de verdad, cómo queda bien terminada y cómo cotizar en 1 minuto (lo último casi nadie lo usa)",
+ "audio_ig": "You Make My Dreams (Come True) Daryl Hall & John Oates",
+ "tiktok_title": "¿Instalación incluida? Qué trae de verdad tu aire acondicionado en Santiago",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Instalación básica: lo que trae la caja. Adicionales se cotizan según tu muro.",
+ "primer_comentario": "📲 ¿Lo quieres así de ordenado? Comenta COTIZAR o escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro y tu comuna.",
+ "escenas": [
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg",
+   "pos": [
+    0.35,
+    0.25
+   ],
+   "ajuste": "auto",
+   "chip": "Así quedó en Santiago",
+   "titulo": "¿«Instalación incluida»?",
+   "sub": "Lo último casi nadie lo usa.",
+   "voz": "¿Instalación incluida? Ojo… mira qué trae.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": [
+    0.5,
+    0.0
+   ],
+   "ajuste": "completa",
+   "chip": "1 · Lo que trae la caja",
+   "titulo": "≈ 2 m de tubería y cordones",
+   "sub": "Una unidad a cada lado del muro.",
+   "voz": "Uno: la básica trae dos metros de tubería y cordones.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": [
+    0.6,
+    0.35
+   ],
+   "ajuste": "auto",
+   "chip": "2 · Según tu muro",
+   "titulo": "¿Más lejos o a la vista?",
+   "sub": "Extensión o canaleta, se cotiza antes.",
+   "voz": "Dos: ¿más distancia o canaleta? Te lo decimos antes.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": [
+    0.55,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "Instalación real",
+   "titulo": "Ordenado y con garantía",
+   "sub": "6 meses de garantía de instalación.",
+   "voz": "Así lo dejamos: ordenado, limpio y con garantía.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg",
+   "pos": [
+    0.75,
+    0.4
+   ],
+   "ajuste": "completa",
+   "chip": "3 · El que casi nadie usa",
+   "titulo": "Míralo en tu muro",
+   "sub": "Simulador en climatizatepro.cl",
+   "voz": "Y tres, ojo… míralo en tu muro con el simulador.",
+   "zoom": "in"
+  },
+  {
+   "foto": null,
+   "pos": [
+    0.5,
+    0.5
+   ],
+   "ajuste": "auto",
+   "chip": "Cotiza en 1 minuto",
+   "titulo": "¿Lo quieres así?",
+   "sub": "Comenta COTIZAR · +56 9 6190 7601",
+   "voz": "¿Lo quieres así? Comenta COTIZAR y te escribimos.",
+   "zoom": "out"
+  }
+ ],
+ "captions": {
+  "instagram": "Instalación de aire acondicionado: ¿qué trae la «instalación incluida»? 🧰 La básica trae lo de la caja (aprox. 2 m de tubería y cordones); si tu muro pide más, te lo decimos antes de perforar. Ordenado, limpio y con 6 meses de garantía. Y lo último: míralo en tu muro con el simulador. ¿Lo quieres así? Comenta COTIZAR y te escribimos. Mándaselo a quien está por instalar. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #inverter #midea",
+  "facebook": "¿Te ofrecieron «instalación incluida» y no sabes qué trae? 🤔 Te lo contamos claro: la instalación básica incluye lo que trae la caja (aprox. 2 m de tubería de cobre y 2 m de cordones). Si tu muro pide más, te lo decimos antes de perforar. Adicionales oficiales: canaleta blanca 100×50 de 2 m $35.000; soporte muro o piso $35.000; punto eléctrico a más de 1,5 m $12.000 por metro adicional; bomba de condensado y extensión de tuberías se evalúan. Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. Y antes de decidir, sube una foto de tu muro al simulador de climatizatepro.cl y mira cómo queda. ¿En qué comuna estás? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "¿Instalación incluida? Qué trae de verdad la instalación de un aire acondicionado en Santiago y cómo queda bien terminada. Midea Airvolution Inverter entre otros, con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #inverter"
+ }
+}
