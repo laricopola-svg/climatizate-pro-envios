@@ -4,7 +4,7 @@
  "correo_aprobacion": "1a23e109cd20ab91",
  "enviado": "2026-12-03T19:40:09-03:00",
  "modo": "automatico",
- "ultima_revision": null,
+ "ultima_revision": "2026-12-03T20:06:00-03:00",
  "aprendizaje": "Semana 26/11–03/12 (Metricool 7 días; piezas del 03/12 aún sin datos). TIKTOK mejores: 'amigo secreto' 631, 'POV profesión' 551 (fotos), post manual de Sara 'guardar sus recuerdos' 435, '¿cuál le regalarías a tu papá?' 400 (fotos), 'POV papá' 345 (fotos), 'pymes regalo' 265 (fotos, pedido real del taller). Peores: 'familia a juego' 78 (video), 'jockeys del curso' 78 (video), 'mamá desde' 81 (video), 'pareja' 82 (video). La 'amiga secreta' del 02/12 lleva 101 (fotos). FACEBOOK: 'amiga secreta' 260, 'familia' 244, 'Black Friday frases' 237, 'mamá desde' 230, 'pareja' 222, 'POV papá' 216; 'jockey restorán' 150 (mejor resultado de empresas en FB hasta ahora); peores 'pymes regalo' 7, 'licenciatura' 37, 'profesión' 42. INSTAGRAM: Metricool solo devolvió 1 Reel con datos ('amigo secreto': 39 vistas, 25 alcance, 5 interacciones, skip 51,9 %); guardados y compartidos en 0. PATRÓN: (1) en TikTok los carruseles de FOTOS siguen ganando al video con voz (los 4 peores son video); (2) amigo secreto y papá son los temas ganadores; (3) en empresas rinde el pedido REAL (taller, jockey) y no la maqueta. APLICADO al 04/12 (viernes: 2 personas + 1 empresas): 10:00 amigo secreto con destinatario nuevo (mamá) y pregunta de una palabra; 15:00 fórmula 'POV papá' aplicada al tata; 19:30 empresas con pedidos reales + tema del momento (ferias navideñas). TikTok: 10:00 video, 15:00 y 19:30 fotos.",
  "canva_ia": "sin cupo: el 03-12 ~19:40 generate-image devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos reales del banco/Drive.",
  "investigacion": "Último día de clases: viernes 4-12 con JEC y 18-12 sin JEC (El Mostrador/BioBio, nov 2026). Ferias navideñas: catastro de más de 500 en la RM (Mediabanco) y ferias gratuitas en Ñuñoa y panoramas navideños de diciembre (Radio Agricultura, 13.cl). Amigo secreto: guías de Lider/Falabella y plataformas de sorteo online en tendencia. Audios: listas de Reels de diciembre (que.es 01-12, SocialPilot, Metricool); se usan pistas instrumentales de la biblioteca comercial que ya resolvieron en la cuenta de empresa. Sin métricas citables de cuentas locales.",
@@ -59,8 +59,28 @@
    "fuente": "Fotos reales del banco/Drive (Bendecida con modelo, Madre palabras, Mariposa 2 de espalda, Conjunto), mejoradas con IA (sin generar).",
    "por_que": "El amigo secreto es el tema que más rinde en TikTok (631 vistas) y en Facebook (260 'amiga secreta'). Cambiamos el destinatario a la mamá (familiar) y la pregunta a una palabra, que es más fácil de comentar que un número. Portada con persona.",
    "avisos": "'Madre palabras' y 'Mariposa 2' nunca usados o sin uso en 14 días; sin nombres ni rostros de clientes (modelo de catálogo en la portada).",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 453341196,
+     "uuid": "-3471924306233897540",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3471924306233897540"
+    },
+    {
+     "id": 453341425,
+     "uuid": "-3590615750986219147",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3590615750986219147"
+    },
+    {
+     "id": 453341444,
+     "uuid": "-6728974134332143093",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6728974134332143093"
+    }
+   ],
+   "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (music, 322565551554019, 18%/100%); por título solo aparecía como original_sound, se usó el id numérico de la versión music"
   },
   {
    "numero": 2,
@@ -109,8 +129,28 @@
    "fuente": "Fotos reales del banco (Primero padre/abuelo con modelo, polerón blanco y polerón negro de huellitas), mejoradas con IA.",
    "por_que": "'POV papá' (345) y '¿cuál le regalarías a tu papá?' (400) están en el top de TikTok. Repetimos la fórmula ganadora con un público nuevo (nietos regalando al tata) y una pregunta de número.",
    "avisos": "Las huellitas llevan nombres (Nicol, Samy, Aarón, Rosana, Miguel, Angie, Iván…): si son de una familia cliente, confirma que se pueden mostrar.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 453341830,
+     "uuid": "1729108234732523025",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1729108234732523025"
+    },
+    {
+     "id": 453341845,
+     "uuid": "-2298440959601391910",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2298440959601391910"
+    },
+    {
+     "id": 453341870,
+     "uuid": "-301837431697551503",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-301837431697551503"
+    }
+   ],
+   "audio_ig_usado": "Holiday Bells – Scott Dugdale (music, 193842924859531, 18%/100%); Christmas Market (Eoneun) no está en la biblioteca"
   },
   {
    "numero": 3,
@@ -159,8 +199,15 @@
    "fuente": "Fotos reales de pedidos (polera piqué Taller F.G.S. y jockey 410 Ristorante), mejoradas con IA.",
    "por_que": "Rotación de empresas (01/12 19:30 → 02/12 10:00 → 03/12 15:00 → hoy 19:30). Lo que mejor rindió para empresas fueron pedidos REALES en fotos (TikTok 'pymes regalo' 265, FB 'jockey restorán' 150). Se suma un tema del momento: hay más de 500 ferias navideñas en la Región Metropolitana y los emprendedores buscan verse como marca.",
    "avisos": "Muestra logos de clientes reales (Taller F.G.S. y 410 Ristorante), ya publicados el 30-11 y 02-12: confirma que tienes su autorización. Tazas/termos sin foto: van como 'también personalizamos'.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "rechazada",
+   "metricool": [],
+   "rechazo": "Sara respondió '3 No' el 03-12 19:58 (msg 1a23e21e14bc0f8b); no se programó."
   }
+ ],
+ "respuestas_procesadas": [
+  "1a23e21e14bc0f8b"
+ ],
+ "cambios": [
+  "2026-12-03 20:06: Sara respondió '3 No' → la 3 (feria navideña, empresas) queda rechazada. Marca SaraVibes verificada; audio de los videos OK (-18 dB); 6 posts programados (10:00 y 15:00 × IG/FB/TikTok)."
  ]
 }
