@@ -1,0 +1,101 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-04",
+ "fecha": "2026-12-04",
+ "hora": "19:00",
+ "pilar": "Errores (serie «Esto te sube la cuenta de luz»)",
+ "tema": "Esto te sube la cuenta de luz: hoy 29 °C y 3 errores de verano en tu depa (el 3 está en tu balcón)",
+ "audio_ig": "Vogue Madonna",
+ "tiktok_title": "3 errores que te suben la cuenta de luz con el aire acondicionado (el 3 está en tu balcón)",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación de la unidad exterior según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Quieres que tu aire trabaje sin forzarse? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro y tu comuna.",
+ "escenas": [
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg",
+   "pos": [
+    0.35,
+    0.25
+   ],
+   "ajuste": "auto",
+   "chip": "Esto te sube la cuenta de luz",
+   "titulo": "Hoy 29 °C: 3 errores",
+   "sub": "El 3 está en tu balcón.",
+   "voz": "¿Veintinueve grados? Ojo… tres errores que suben la cuenta.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg",
+   "pos": [
+    0.6,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "1 · Sol de tarde",
+   "titulo": "¿Cortinas abiertas?",
+   "sub": "El sol calienta la pieza más rápido de lo que enfría.",
+   "voz": "Uno: cortinas abiertas al sol… trabaja el doble.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": [
+    0.6,
+    0.35
+   ],
+   "ajuste": "auto",
+   "chip": "2 · Pieza vacía",
+   "titulo": "¿Prendido sin nadie?",
+   "sub": "Programa el Timer o apágalo.",
+   "voz": "Dos: prendido todo el día, con la pieza vacía.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": [
+    0.5,
+    0.0
+   ],
+   "ajuste": "completa",
+   "chip": "3 · En tu balcón",
+   "titulo": "¿La de afuera tapada?",
+   "sub": "Ropa tendida, plantas o cajas encima.",
+   "voz": "Y tres, ojo… ropa tendida tapando la de afuera.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": [
+    0.55,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "Instalación real",
+   "titulo": "Con espacio para respirar",
+   "sub": "6 meses de garantía de instalación.",
+   "voz": "La dejamos con espacio, ordenada y con garantía.",
+   "zoom": "in"
+  },
+  {
+   "foto": null,
+   "pos": [
+    0.5,
+    0.5
+   ],
+   "ajuste": "auto",
+   "chip": "¿Cuál haces tú?",
+   "titulo": "Comenta el número",
+   "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál haces tú? Comenta el número o escríbenos AIRE.",
+   "zoom": "out"
+  }
+ ],
+ "captions": {
+  "instagram": "Cuenta de luz y aire acondicionado: 3 errores de verano ☀️ Cortinas abiertas al sol de la tarde, prendido con la pieza vacía y… la ropa tendida tapando la unidad de afuera (el 3 está en tu balcón). ¿Cuál haces tú? Comenta el número. Mándaselo a quien tiende la ropa en el balcón. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #cuentadeluz #inverter #depa",
+  "facebook": "Hoy rondamos los 29 °C en Santiago ☀️ y estos 3 errores hacen que tu aire trabaje de más: 1) cortinas abiertas con el sol de la tarde; 2) dejarlo prendido todo el día con la pieza vacía (usa el Timer o apágalo); 3) el que casi nadie ve: ropa tendida, plantas o cajas tapando la unidad de afuera en el balcón. La de afuera necesita espacio para respirar. Por eso, cuando instalamos, la dejamos con espacio, con recorrido ordenado, terminaciones limpias y 6 meses de garantía de instalación. Equipos Inverter frío/calor, Midea Airvolution entre otros. ¿En qué comuna estás y cuál de los 3 te pasa? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "3 errores que te suben la cuenta de luz con el aire acondicionado en Santiago (el 3 está en tu balcón). Instalación de aire acondicionado Inverter, Midea Airvolution entre otros, con garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #cuentadeluz #MideaAirvolution #instalación"
+ }
+}

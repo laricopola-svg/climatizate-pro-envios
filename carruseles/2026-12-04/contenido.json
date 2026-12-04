@@ -1,0 +1,56 @@
+{
+  "tema": "¿Tu casa necesita aire este verano? Checklist de 7 señales (la 7 casi nadie la relaciona)",
+  "fecha": "2026-12-04",
+  "id": "2026-12-04",
+  "pilar": "Checklist (¿necesitas aire? 7 señales)",
+  "primer_comentario": "📲 ¿Marcaste 3 o más? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con los m² de la pieza, una foto del muro y tu comuna.",
+  "slides": [
+    {"tipo": "portada", "kicker": "Checklist · Verano 2026",
+     "titulo": "¿Tu casa <span class=c>necesita aire</span> este verano?",
+     "texto": "7 señales para saberlo en 1 minuto. La 7 casi nadie la relaciona. Guárdalo y cuenta cuántas marcas."},
+    {"tipo": "lista", "kicker": "Señales 1 al 4", "titulo": "Lo que <span class=c>ya estás sintiendo</span>",
+     "items": [
+      {"icono": "🌙", "t": "1. Duermes mal las noches de calor", "d": "Te despiertas acalorado o con la ventana abierta y el ruido de la calle."},
+      {"icono": "☀", "t": "2. Te entra el sol de la tarde", "d": "La pieza sigue caliente hasta tarde, aunque afuera ya refrescó."},
+      {"icono": "🏠", "t": "3. Último piso o techo alto", "d": "El calor se acumula y cuesta sacarlo.", "calor": true},
+      {"icono": "💻", "t": "4. Trabajas en casa", "d": "Con calor cuesta concentrarse en las horas peak."}
+     ]},
+    {"tipo": "lista", "kicker": "Señales 5 al 7", "titulo": "Las que <span class=f>casi nadie relaciona</span>",
+     "items": [
+      {"icono": "〰", "t": "5. El ventilador solo mueve aire tibio", "d": "Refresca un rato, pero la pieza sigue igual de caliente."},
+      {"icono": "🐾", "t": "6. Tus mascotas o tus papás sufren el calor", "d": "Buscan el piso frío o pasan la tarde incómodos."},
+      {"icono": "❄", "t": "7. En invierno pasas frío", "d": "El mismo Inverter frío/calor te calefacciona: un equipo, todo el año.", "calor": true}
+     ]},
+    {"tipo": "tabla", "kicker": "Si marcaste 3 o más", "titulo": "¿Qué capacidad <span class=f>para tu pieza</span>?",
+     "filas": [
+      ["Hasta 15 m²", "9.000 BTU"],
+      ["15 a 25 m²", "12.000 BTU"],
+      ["25 a 35 m²", "18.000 BTU"],
+      ["35 a 50 m²", "24.000 BTU"]
+     ],
+     "nota": "Referencial: la capacidad se confirma al evaluar tu espacio."},
+    {"tipo": "versus", "kicker": "La duda de siempre", "titulo": "¿Otro ventilador o <span class=f>aire bien instalado</span>?",
+     "a": {"t": "Otro ventilador", "xs": ["Mueve el aire que ya está caliente", "No baja la temperatura", "En invierno no sirve"]},
+     "b": {"t": "Aire Inverter bien instalado", "xs": ["Baja la temperatura de la pieza", "Mantiene parejo sin forzarse", "Frío/calor todo el año"]},
+     "nota": "Equipos Inverter frío/calor: climatizan todo el año."},
+    {"tipo": "foto", "foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg", "pos": "75% 40%", "ajuste": "completa",
+     "kicker": "Instalación real", "titulo": "Adentro fresco, afuera ordenado",
+     "texto": "La de afuera en la terraza, con espacio para respirar y el recorrido ordenado.",
+     "etiqueta": "Instalación real · Santiago"},
+    {"tipo": "lista", "kicker": "Así lo instalamos", "titulo": "Bien instalado, <span class=c>de verdad</span>",
+     "items": [
+      {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+      {"icono": "⌖", "t": "Ubicado donde reparte el aire", "d": "Sin soplarte directo a la cama ni al escritorio."},
+      {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, terminaciones limpias y tu espacio limpio."}
+     ]},
+    {"tipo": "cta", "kicker": "¿Cuántas marcaste?", "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+     "texto": "Mándanos los m² de la pieza, una foto del muro y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+     "boton": "Cotiza en climatizatepro.cl"}
+  ],
+  "captions": {
+    "instagram": "¿Necesitas aire acondicionado este verano? ☀️ Checklist de 7 señales: duermes mal con calor, te entra el sol de la tarde, último piso, home office, el ventilador solo mueve aire tibio, tus mascotas o papás sufren el calor y… en invierno pasas frío (la 7 casi nadie la relaciona). ¿Cuántas marcaste? Comenta el número. Guárdalo y mándaselo a quien duerme con el ventilador. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #verano #inverter #hogar",
+    "facebook": "¿Tu casa necesita aire este verano? 🤔 Haz este checklist: 1) duermes mal las noches de calor; 2) te entra el sol de la tarde; 3) vives en último piso o con techo alto; 4) trabajas en casa; 5) el ventilador solo mueve aire tibio; 6) tus mascotas o tus papás sufren el calor; 7) la que casi nadie relaciona: en invierno pasas frío (el mismo equipo Inverter frío/calor te calefacciona todo el año). Si marcaste 3 o más, vale la pena cotizar. Referencial: hasta 15 m² 9.000 BTU, 15–25 m² 12.000, 25–35 m² 18.000 y 35–50 m² 24.000 (se confirma al evaluar tu espacio). Instalamos Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias y 6 meses de garantía de instalación; y puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuántas marcaste? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+    "tiktok": "¿Necesitas aire acondicionado? Checklist de 7 señales para saberlo este verano en Santiago (la 7 casi nadie la relaciona). Aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con instalación y garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #verano #MideaAirvolution #instalación",
+    "linkedin": "¿Tu oficina, consulta o local necesita climatización este verano? Algunas señales: equipos que se quejan del calor en las horas peak, espacios con sol de tarde o en último piso, clientes que no se quedan, ventiladores que solo mueven aire tibio y salas que en invierno pasan frío. Un equipo split muro Inverter frío/calor resuelve ambas temporadas. En Climatízate Pro evaluamos la capacidad según tu espacio e instalamos con recorrido ordenado, terminaciones limpias y garantía de instalación de 6 meses, con opción de instalar fuera de horario. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+  }
+}
