@@ -1,216 +1,217 @@
 {
- "fecha": "2026-12-04",
- "gmail_threadId": "1a23e109cd20ab91",
- "correo_aprobacion": "1a23e109cd20ab91",
- "enviado": "2026-12-03T19:40:09-03:00",
- "modo": "automatico",
- "ultima_revision": "2026-12-04T07:03:00-03:00",
- "aprendizaje": "Semana 26/11–03/12 (Metricool 7 días; piezas del 03/12 aún sin datos). TIKTOK mejores: 'amigo secreto' 631, 'POV profesión' 551 (fotos), post manual de Sara 'guardar sus recuerdos' 435, '¿cuál le regalarías a tu papá?' 400 (fotos), 'POV papá' 345 (fotos), 'pymes regalo' 265 (fotos, pedido real del taller). Peores: 'familia a juego' 78 (video), 'jockeys del curso' 78 (video), 'mamá desde' 81 (video), 'pareja' 82 (video). La 'amiga secreta' del 02/12 lleva 101 (fotos). FACEBOOK: 'amiga secreta' 260, 'familia' 244, 'Black Friday frases' 237, 'mamá desde' 230, 'pareja' 222, 'POV papá' 216; 'jockey restorán' 150 (mejor resultado de empresas en FB hasta ahora); peores 'pymes regalo' 7, 'licenciatura' 37, 'profesión' 42. INSTAGRAM: Metricool solo devolvió 1 Reel con datos ('amigo secreto': 39 vistas, 25 alcance, 5 interacciones, skip 51,9 %); guardados y compartidos en 0. PATRÓN: (1) en TikTok los carruseles de FOTOS siguen ganando al video con voz (los 4 peores son video); (2) amigo secreto y papá son los temas ganadores; (3) en empresas rinde el pedido REAL (taller, jockey) y no la maqueta. APLICADO al 04/12 (viernes: 2 personas + 1 empresas): 10:00 amigo secreto con destinatario nuevo (mamá) y pregunta de una palabra; 15:00 fórmula 'POV papá' aplicada al tata; 19:30 empresas con pedidos reales + tema del momento (ferias navideñas). TikTok: 10:00 video, 15:00 y 19:30 fotos.",
- "canva_ia": "sin cupo: el 03-12 ~19:40 generate-image devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos reales del banco/Drive.",
- "investigacion": "Último día de clases: viernes 4-12 con JEC y 18-12 sin JEC (El Mostrador/BioBio, nov 2026). Ferias navideñas: catastro de más de 500 en la RM (Mediabanco) y ferias gratuitas en Ñuñoa y panoramas navideños de diciembre (Radio Agricultura, 13.cl). Amigo secreto: guías de Lider/Falabella y plataformas de sorteo online en tendencia. Audios: listas de Reels de diciembre (que.es 01-12, SocialPilot, Metricool); se usan pistas instrumentales de la biblioteca comercial que ya resolvieron en la cuenta de empresa. Sin métricas citables de cuentas locales.",
- "drive": "Sin fotos nuevas en el Drive desde el 01-12. Reuso de banco: Bendecida, Madre palabras (primera vez), Mariposa 2 (primera vez en 14 días), Conjunto, Primero padre/abuelo (blanco y negro de huellitas, primera vez) y pedidos reales Taller/Jockey 410.",
- "publicaciones": [
-  {
-   "numero": 1,
-   "hora": "10:00",
-   "publico": "personas",
-   "formato": "reel POV con historia + prueba de prenda con modelo (palabras que la describen), con voz en off",
-   "tema": "Amigo secreto familiar: ¿te tocó tu mamá? — 'Madre: sabia, cariñosa, valiente…', mariposas en la espalda y conjunto para regalonear (comenta la palabra que la describe)",
-   "carpeta": "2026-12-04-1000-amigo-secreto-mama",
-   "spec": "specs/p04_1.json",
-   "voz_en_off": "¿Te tocó tu mamá en el amigo secreto? ¡Regálale algo que diga todo lo que es! Sabia, cariñosa, valiente… ¿Qué palabra la describe a ella? Coméntala, y cotiza por WhatsApp con Sara Vibes.",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Te tocó tu mamá en el amigo secreto familiar? 🎁💗\n\nRegálale algo que diga todo lo que es 👇\n\n✨ Idea 1: \"Sabia, cariñosa, valiente, fuerte, bella\" → las palabras que la describen, en su polera\n🦋 Idea 2: mariposas en la espalda, y su nombre si quieres\n🖤 Idea 3: un conjunto de polerón y buzo con su frase, para regalonear en la casa\n\n¿Qué palabra describe a tu mamá? Coméntala 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #regaloparamama #saravibes #santiagochile",
-    "facebook": "¿Te tocó tu mamá en el amigo secreto familiar? 🎁💗\n\nRegálale algo que diga todo lo que es 👇\n\n✨ Idea 1: \"Sabia, cariñosa, valiente, fuerte, bella\" → las palabras que la describen, en su polera\n🦋 Idea 2: mariposas en la espalda, y su nombre si quieres\n🖤 Idea 3: un conjunto de polerón y buzo con su frase, para regalonear en la casa\n\n¿Qué palabra describe a tu mamá? Coméntala 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #regaloparamama #saravibes #santiagochile",
-    "tiktok": "¿Te tocó tu mamá en el amigo secreto familiar? 🎁💗\n\nRegálale algo que diga todo lo que es 👇\n\n✨ Idea 1: \"Sabia, cariñosa, valiente, fuerte, bella\" → las palabras que la describen, en su polera\n🦋 Idea 2: mariposas en la espalda, y su nombre si quieres\n🖤 Idea 3: un conjunto de polerón y buzo con su frase, para regalonear en la casa\n\n¿Qué palabra describe a tu mamá? Coméntala 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #regaloparamama #saravibes #santiagochile"
-   },
-   "audio_ig": "Deck The Halls (Jazz) Global Genius",
-   "audio_candidatos": [
-    "Deck The Halls (Jazz) Global Genius",
-    "Christmas Market Eoneun",
-    "Rose Petal Love (Instrumental) Shuba",
-    "Who You Share it with Layup",
-    "Hello Sunshine Trout Recording"
-   ],
-   "audio_respaldo": "christmas",
-   "audio_motivo": "Jazz navideño instrumental de la biblioteca comercial (en tendencia en la lista de SocialPilot de diciembre); cálido y suave bajo la voz para un regalo emotivo a mamá.",
-   "con_voz": true,
-   "tiktok_formato": "video",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Fotos reales del banco/Drive (Bendecida con modelo, Madre palabras, Mariposa 2 de espalda, Conjunto), mejoradas con IA (sin generar).",
-   "por_que": "El amigo secreto es el tema que más rinde en TikTok (631 vistas) y en Facebook (260 'amiga secreta'). Cambiamos el destinatario a la mamá (familiar) y la pregunta a una palabra, que es más fácil de comentar que un número. Portada con persona.",
-   "avisos": "'Madre palabras' y 'Mariposa 2' nunca usados o sin uso en 14 días; sin nombres ni rostros de clientes (modelo de catálogo en la portada).",
-   "estado": "programada",
-   "metricool": [
+  "fecha": "2026-12-04",
+  "gmail_threadId": "1a23e109cd20ab91",
+  "correo_aprobacion": "1a23e109cd20ab91",
+  "enviado": "2026-12-03T19:40:09-03:00",
+  "modo": "automatico",
+  "ultima_revision": "2026-12-04T08:04:00-03:00",
+  "aprendizaje": "Semana 26/11–03/12 (Metricool 7 días; piezas del 03/12 aún sin datos). TIKTOK mejores: 'amigo secreto' 631, 'POV profesión' 551 (fotos), post manual de Sara 'guardar sus recuerdos' 435, '¿cuál le regalarías a tu papá?' 400 (fotos), 'POV papá' 345 (fotos), 'pymes regalo' 265 (fotos, pedido real del taller). Peores: 'familia a juego' 78 (video), 'jockeys del curso' 78 (video), 'mamá desde' 81 (video), 'pareja' 82 (video). La 'amiga secreta' del 02/12 lleva 101 (fotos). FACEBOOK: 'amiga secreta' 260, 'familia' 244, 'Black Friday frases' 237, 'mamá desde' 230, 'pareja' 222, 'POV papá' 216; 'jockey restorán' 150 (mejor resultado de empresas en FB hasta ahora); peores 'pymes regalo' 7, 'licenciatura' 37, 'profesión' 42. INSTAGRAM: Metricool solo devolvió 1 Reel con datos ('amigo secreto': 39 vistas, 25 alcance, 5 interacciones, skip 51,9 %); guardados y compartidos en 0. PATRÓN: (1) en TikTok los carruseles de FOTOS siguen ganando al video con voz (los 4 peores son video); (2) amigo secreto y papá son los temas ganadores; (3) en empresas rinde el pedido REAL (taller, jockey) y no la maqueta. APLICADO al 04/12 (viernes: 2 personas + 1 empresas): 10:00 amigo secreto con destinatario nuevo (mamá) y pregunta de una palabra; 15:00 fórmula 'POV papá' aplicada al tata; 19:30 empresas con pedidos reales + tema del momento (ferias navideñas). TikTok: 10:00 video, 15:00 y 19:30 fotos.",
+  "canva_ia": "sin cupo: el 03-12 ~19:40 generate-image devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos reales del banco/Drive.",
+  "investigacion": "Último día de clases: viernes 4-12 con JEC y 18-12 sin JEC (El Mostrador/BioBio, nov 2026). Ferias navideñas: catastro de más de 500 en la RM (Mediabanco) y ferias gratuitas en Ñuñoa y panoramas navideños de diciembre (Radio Agricultura, 13.cl). Amigo secreto: guías de Lider/Falabella y plataformas de sorteo online en tendencia. Audios: listas de Reels de diciembre (que.es 01-12, SocialPilot, Metricool); se usan pistas instrumentales de la biblioteca comercial que ya resolvieron en la cuenta de empresa. Sin métricas citables de cuentas locales.",
+  "drive": "Sin fotos nuevas en el Drive desde el 01-12. Reuso de banco: Bendecida, Madre palabras (primera vez), Mariposa 2 (primera vez en 14 días), Conjunto, Primero padre/abuelo (blanco y negro de huellitas, primera vez) y pedidos reales Taller/Jockey 410.",
+  "publicaciones": [
     {
-     "id": 453341196,
-     "uuid": "-3471924306233897540",
-     "red": "instagram",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3471924306233897540"
+      "numero": 1,
+      "hora": "10:00",
+      "publico": "personas",
+      "formato": "reel POV con historia + prueba de prenda con modelo (palabras que la describen), con voz en off",
+      "tema": "Amigo secreto familiar: ¿te tocó tu mamá? — 'Madre: sabia, cariñosa, valiente…', mariposas en la espalda y conjunto para regalonear (comenta la palabra que la describe)",
+      "carpeta": "2026-12-04-1000-amigo-secreto-mama",
+      "spec": "specs/p04_1.json",
+      "voz_en_off": "¿Te tocó tu mamá en el amigo secreto? ¡Regálale algo que diga todo lo que es! Sabia, cariñosa, valiente… ¿Qué palabra la describe a ella? Coméntala, y cotiza por WhatsApp con Sara Vibes.",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1000-amigo-secreto-mama/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Te tocó tu mamá en el amigo secreto familiar? 🎁💗\n\nRegálale algo que diga todo lo que es 👇\n\n✨ Idea 1: \"Sabia, cariñosa, valiente, fuerte, bella\" → las palabras que la describen, en su polera\n🦋 Idea 2: mariposas en la espalda, y su nombre si quieres\n🖤 Idea 3: un conjunto de polerón y buzo con su frase, para regalonear en la casa\n\n¿Qué palabra describe a tu mamá? Coméntala 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #regaloparamama #saravibes #santiagochile",
+        "facebook": "¿Te tocó tu mamá en el amigo secreto familiar? 🎁💗\n\nRegálale algo que diga todo lo que es 👇\n\n✨ Idea 1: \"Sabia, cariñosa, valiente, fuerte, bella\" → las palabras que la describen, en su polera\n🦋 Idea 2: mariposas en la espalda, y su nombre si quieres\n🖤 Idea 3: un conjunto de polerón y buzo con su frase, para regalonear en la casa\n\n¿Qué palabra describe a tu mamá? Coméntala 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #regaloparamama #saravibes #santiagochile",
+        "tiktok": "¿Te tocó tu mamá en el amigo secreto familiar? 🎁💗\n\nRegálale algo que diga todo lo que es 👇\n\n✨ Idea 1: \"Sabia, cariñosa, valiente, fuerte, bella\" → las palabras que la describen, en su polera\n🦋 Idea 2: mariposas en la espalda, y su nombre si quieres\n🖤 Idea 3: un conjunto de polerón y buzo con su frase, para regalonear en la casa\n\n¿Qué palabra describe a tu mamá? Coméntala 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #regaloparamama #saravibes #santiagochile"
+      },
+      "audio_ig": "Deck The Halls (Jazz) Global Genius",
+      "audio_candidatos": [
+        "Deck The Halls (Jazz) Global Genius",
+        "Christmas Market Eoneun",
+        "Rose Petal Love (Instrumental) Shuba",
+        "Who You Share it with Layup",
+        "Hello Sunshine Trout Recording"
+      ],
+      "audio_respaldo": "christmas",
+      "audio_motivo": "Jazz navideño instrumental de la biblioteca comercial (en tendencia en la lista de SocialPilot de diciembre); cálido y suave bajo la voz para un regalo emotivo a mamá.",
+      "con_voz": true,
+      "tiktok_formato": "video",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Fotos reales del banco/Drive (Bendecida con modelo, Madre palabras, Mariposa 2 de espalda, Conjunto), mejoradas con IA (sin generar).",
+      "por_que": "El amigo secreto es el tema que más rinde en TikTok (631 vistas) y en Facebook (260 'amiga secreta'). Cambiamos el destinatario a la mamá (familiar) y la pregunta a una palabra, que es más fácil de comentar que un número. Portada con persona.",
+      "avisos": "'Madre palabras' y 'Mariposa 2' nunca usados o sin uso en 14 días; sin nombres ni rostros de clientes (modelo de catálogo en la portada).",
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 453341196,
+          "uuid": "-3471924306233897540",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3471924306233897540"
+        },
+        {
+          "id": 453341425,
+          "uuid": "-3590615750986219147",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3590615750986219147"
+        },
+        {
+          "id": 453341444,
+          "uuid": "-6728974134332143093",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6728974134332143093"
+        }
+      ],
+      "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (music, 322565551554019, 18%/100%); por título solo aparecía como original_sound, se usó el id numérico de la versión music"
     },
     {
-     "id": 453341425,
-     "uuid": "-3590615750986219147",
-     "red": "facebook",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3590615750986219147"
+      "numero": 2,
+      "hora": "15:00",
+      "publico": "personas",
+      "formato": "reel POV con historia + reveal de detalle (huellitas con nombres), con voz en off",
+      "tema": "POV Navidad: el tata dice que no quiere nada… hasta que ve las huellitas de sus nietos ('Primero papá, ahora abuelo') — comenta cuántos nietos tiene",
+      "carpeta": "2026-12-04-1500-pov-tata-nietos",
+      "spec": "specs/p04_2.json",
+      "voz_en_off": "El tata dice que este año no quiere nada… ¡hasta que ve las huellitas de sus nietos, con el nombre de cada uno! ¿Cuántos nietos tiene el tuyo? Comenta el número y cotiza por WhatsApp.",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/portada.jpg"
+      },
+      "captions": {
+        "instagram": "POV: el tata dice que este año no quiere nada para Navidad… 🎄\n\n…hasta que ve las huellitas de sus nietos con el nombre de cada uno 🥹👣\n\n👣 \"Primero papá, ahora abuelo\": sus hijos arriba, sus nietos abajo\n👣 Una huellita y un nombre por cada nieto\n🧥 En polera o en polerón, para las noches frescas del verano\n\n¿Cuántos nietos tiene tu tata? Comenta el número 👇 y etiqueta a tus primos para regalárselo entre todos.\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparaabuelo #polerapersonalizada #saravibes #santiagochile",
+        "facebook": "POV: el tata dice que este año no quiere nada para Navidad… 🎄\n\n…hasta que ve las huellitas de sus nietos con el nombre de cada uno 🥹👣\n\n👣 \"Primero papá, ahora abuelo\": sus hijos arriba, sus nietos abajo\n👣 Una huellita y un nombre por cada nieto\n🧥 En polera o en polerón, para las noches frescas del verano\n\n¿Cuántos nietos tiene tu tata? Comenta el número 👇 y etiqueta a tus primos para regalárselo entre todos.\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparaabuelo #polerapersonalizada #saravibes #santiagochile",
+        "tiktok": "POV: el tata dice que este año no quiere nada para Navidad… 🎄\n\n…hasta que ve las huellitas de sus nietos con el nombre de cada uno 🥹👣\n\n👣 \"Primero papá, ahora abuelo\": sus hijos arriba, sus nietos abajo\n👣 Una huellita y un nombre por cada nieto\n🧥 En polera o en polerón, para las noches frescas del verano\n\n¿Cuántos nietos tiene tu tata? Comenta el número 👇 y etiqueta a tus primos para regalárselo entre todos.\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparaabuelo #polerapersonalizada #saravibes #santiagochile"
+      },
+      "audio_ig": "Christmas Market Eoneun",
+      "audio_candidatos": [
+        "Christmas Market Eoneun",
+        "Holiday Bells Scott Dugdale",
+        "Deck The Halls (Jazz) Global Genius",
+        "Happy Days Giulio Cercato",
+        "Hello Sunshine Trout Recording"
+      ],
+      "audio_respaldo": "christmas",
+      "audio_motivo": "Instrumental navideño tierno (ya resolvió en la biblioteca de empresa); acompañó al 'POV papá', segundo mejor de TikTok.",
+      "con_voz": true,
+      "tiktok_formato": "fotos",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Fotos reales del banco (Primero padre/abuelo con modelo, polerón blanco y polerón negro de huellitas), mejoradas con IA.",
+      "por_que": "'POV papá' (345) y '¿cuál le regalarías a tu papá?' (400) están en el top de TikTok. Repetimos la fórmula ganadora con un público nuevo (nietos regalando al tata) y una pregunta de número.",
+      "avisos": "Las huellitas llevan nombres (Nicol, Samy, Aarón, Rosana, Miguel, Angie, Iván…): si son de una familia cliente, confirma que se pueden mostrar.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 453341830,
+          "uuid": "1729108234732523025",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1729108234732523025"
+        },
+        {
+          "id": 453341845,
+          "uuid": "-2298440959601391910",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2298440959601391910"
+        },
+        {
+          "id": 453341870,
+          "uuid": "-301837431697551503",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-301837431697551503"
+        }
+      ],
+      "audio_ig_usado": "Holiday Bells – Scott Dugdale (music, 193842924859531, 18%/100%); Christmas Market (Eoneun) no está en la biblioteca"
     },
     {
-     "id": 453341444,
-     "uuid": "-6728974134332143093",
-     "red": "tiktok",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6728974134332143093"
+      "numero": 3,
+      "hora": "19:30",
+      "publico": "empresas",
+      "formato": "reel checklist con pedidos reales (puesto de feria) + pregunta, con voz en off",
+      "tema": "Emprendedores en ferias navideñas: que tu puesto se vea como marca — poleras piqué y jockeys con logo (pedidos reales), delantales, bolsas y merch UV DTF",
+      "carpeta": "2026-12-04-1930-feria-navidena-marca",
+      "spec": "specs/p04_3.json",
+      "voz_en_off": "¿Vas a vender en una feria navideña? ¡Que tu puesto se vea como marca! Poleras, jockeys y delantales con tu logo. ¿Qué vendes tú? Cuéntanos, y cotiza por WhatsApp con Sara Vibes.",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Vas a vender en una feria navideña? 🎄🛍️\n\nQue tu puesto se vea como marca (y que te recuerden después) 👇\n\n✅ Poleras piqué con tu logo para todo el equipo del stand, como este pedido de un taller\n✅ Jockeys con tu marca: te ubican desde lejos, como este de un restorán\n✅ Delantales y bolsas de tela con tu logo para tus clientes\n✅ Y tu logo también en tazas, termos y botellas con estampado UV DTF\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Qué vendes tú? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#emprendimientochileno #ferianavideña #uniformesempresa #estampadodtf #santiagochile",
+        "facebook": "¿Vas a vender en una feria navideña? 🎄🛍️\n\nQue tu puesto se vea como marca (y que te recuerden después) 👇\n\n✅ Poleras piqué con tu logo para todo el equipo del stand, como este pedido de un taller\n✅ Jockeys con tu marca: te ubican desde lejos, como este de un restorán\n✅ Delantales y bolsas de tela con tu logo para tus clientes\n✅ Y tu logo también en tazas, termos y botellas con estampado UV DTF\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Qué vendes tú? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#emprendimientochileno #ferianavideña #uniformesempresa #estampadodtf #santiagochile",
+        "tiktok": "¿Vas a vender en una feria navideña? 🎄🛍️\n\nQue tu puesto se vea como marca (y que te recuerden después) 👇\n\n✅ Poleras piqué con tu logo para todo el equipo del stand, como este pedido de un taller\n✅ Jockeys con tu marca: te ubican desde lejos, como este de un restorán\n✅ Delantales y bolsas de tela con tu logo para tus clientes\n✅ Y tu logo también en tazas, termos y botellas con estampado UV DTF\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Qué vendes tú? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#emprendimientochileno #ferianavideña #uniformesempresa #estampadodtf #santiagochile"
+      },
+      "audio_ig": "Happy Days Giulio Cercato",
+      "audio_candidatos": [
+        "Happy Days Giulio Cercato",
+        "Three Hand Jack Brian Withycombe",
+        "Holiday Bells Scott Dugdale",
+        "Level Up Giulio Cercato",
+        "Who You Share it with Layup"
+      ],
+      "audio_respaldo": "upbeat",
+      "audio_motivo": "Instrumental alegre de la biblioteca comercial para un mensaje de emprendedores; energía de feria bajo la voz.",
+      "con_voz": true,
+      "tiktok_formato": "fotos",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Fotos reales de pedidos (polera piqué Taller F.G.S. y jockey 410 Ristorante), mejoradas con IA.",
+      "por_que": "Rotación de empresas (01/12 19:30 → 02/12 10:00 → 03/12 15:00 → hoy 19:30). Lo que mejor rindió para empresas fueron pedidos REALES en fotos (TikTok 'pymes regalo' 265, FB 'jockey restorán' 150). Se suma un tema del momento: hay más de 500 ferias navideñas en la Región Metropolitana y los emprendedores buscan verse como marca.",
+      "avisos": "Muestra logos de clientes reales (Taller F.G.S. y 410 Ristorante), ya publicados el 30-11 y 02-12: confirma que tienes su autorización. Tazas/termos sin foto: van como 'también personalizamos'.",
+      "estado": "rechazada",
+      "metricool": [],
+      "rechazo": "Sara respondió '3 No' el 03-12 19:58 (msg 1a23e21e14bc0f8b); no se programó."
     }
-   ],
-   "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (music, 322565551554019, 18%/100%); por título solo aparecía como original_sound, se usó el id numérico de la versión music"
-  },
-  {
-   "numero": 2,
-   "hora": "15:00",
-   "publico": "personas",
-   "formato": "reel POV con historia + reveal de detalle (huellitas con nombres), con voz en off",
-   "tema": "POV Navidad: el tata dice que no quiere nada… hasta que ve las huellitas de sus nietos ('Primero papá, ahora abuelo') — comenta cuántos nietos tiene",
-   "carpeta": "2026-12-04-1500-pov-tata-nietos",
-   "spec": "specs/p04_2.json",
-   "voz_en_off": "El tata dice que este año no quiere nada… ¡hasta que ve las huellitas de sus nietos, con el nombre de cada uno! ¿Cuántos nietos tiene el tuyo? Comenta el número y cotiza por WhatsApp.",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/4x5_04.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/9x16_04.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1500-pov-tata-nietos/portada.jpg"
-   },
-   "captions": {
-    "instagram": "POV: el tata dice que este año no quiere nada para Navidad… 🎄\n\n…hasta que ve las huellitas de sus nietos con el nombre de cada uno 🥹👣\n\n👣 \"Primero papá, ahora abuelo\": sus hijos arriba, sus nietos abajo\n👣 Una huellita y un nombre por cada nieto\n🧥 En polera o en polerón, para las noches frescas del verano\n\n¿Cuántos nietos tiene tu tata? Comenta el número 👇 y etiqueta a tus primos para regalárselo entre todos.\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparaabuelo #polerapersonalizada #saravibes #santiagochile",
-    "facebook": "POV: el tata dice que este año no quiere nada para Navidad… 🎄\n\n…hasta que ve las huellitas de sus nietos con el nombre de cada uno 🥹👣\n\n👣 \"Primero papá, ahora abuelo\": sus hijos arriba, sus nietos abajo\n👣 Una huellita y un nombre por cada nieto\n🧥 En polera o en polerón, para las noches frescas del verano\n\n¿Cuántos nietos tiene tu tata? Comenta el número 👇 y etiqueta a tus primos para regalárselo entre todos.\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparaabuelo #polerapersonalizada #saravibes #santiagochile",
-    "tiktok": "POV: el tata dice que este año no quiere nada para Navidad… 🎄\n\n…hasta que ve las huellitas de sus nietos con el nombre de cada uno 🥹👣\n\n👣 \"Primero papá, ahora abuelo\": sus hijos arriba, sus nietos abajo\n👣 Una huellita y un nombre por cada nieto\n🧥 En polera o en polerón, para las noches frescas del verano\n\n¿Cuántos nietos tiene tu tata? Comenta el número 👇 y etiqueta a tus primos para regalárselo entre todos.\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparaabuelo #polerapersonalizada #saravibes #santiagochile"
-   },
-   "audio_ig": "Christmas Market Eoneun",
-   "audio_candidatos": [
-    "Christmas Market Eoneun",
-    "Holiday Bells Scott Dugdale",
-    "Deck The Halls (Jazz) Global Genius",
-    "Happy Days Giulio Cercato",
-    "Hello Sunshine Trout Recording"
-   ],
-   "audio_respaldo": "christmas",
-   "audio_motivo": "Instrumental navideño tierno (ya resolvió en la biblioteca de empresa); acompañó al 'POV papá', segundo mejor de TikTok.",
-   "con_voz": true,
-   "tiktok_formato": "fotos",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Fotos reales del banco (Primero padre/abuelo con modelo, polerón blanco y polerón negro de huellitas), mejoradas con IA.",
-   "por_que": "'POV papá' (345) y '¿cuál le regalarías a tu papá?' (400) están en el top de TikTok. Repetimos la fórmula ganadora con un público nuevo (nietos regalando al tata) y una pregunta de número.",
-   "avisos": "Las huellitas llevan nombres (Nicol, Samy, Aarón, Rosana, Miguel, Angie, Iván…): si son de una familia cliente, confirma que se pueden mostrar.",
-   "estado": "programada",
-   "metricool": [
-    {
-     "id": 453341830,
-     "uuid": "1729108234732523025",
-     "red": "instagram",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1729108234732523025"
-    },
-    {
-     "id": 453341845,
-     "uuid": "-2298440959601391910",
-     "red": "facebook",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2298440959601391910"
-    },
-    {
-     "id": 453341870,
-     "uuid": "-301837431697551503",
-     "red": "tiktok",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-301837431697551503"
-    }
-   ],
-   "audio_ig_usado": "Holiday Bells – Scott Dugdale (music, 193842924859531, 18%/100%); Christmas Market (Eoneun) no está en la biblioteca"
-  },
-  {
-   "numero": 3,
-   "hora": "19:30",
-   "publico": "empresas",
-   "formato": "reel checklist con pedidos reales (puesto de feria) + pregunta, con voz en off",
-   "tema": "Emprendedores en ferias navideñas: que tu puesto se vea como marca — poleras piqué y jockeys con logo (pedidos reales), delantales, bolsas y merch UV DTF",
-   "carpeta": "2026-12-04-1930-feria-navidena-marca",
-   "spec": "specs/p04_3.json",
-   "voz_en_off": "¿Vas a vender en una feria navideña? ¡Que tu puesto se vea como marca! Poleras, jockeys y delantales con tu logo. ¿Qué vendes tú? Cuéntanos, y cotiza por WhatsApp con Sara Vibes.",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/4x5_04.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/9x16_04.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/92d2c5f4ecec52646b9ef534ca91336a4ece4f22/publicaciones/2026-12-04-1930-feria-navidena-marca/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Vas a vender en una feria navideña? 🎄🛍️\n\nQue tu puesto se vea como marca (y que te recuerden después) 👇\n\n✅ Poleras piqué con tu logo para todo el equipo del stand, como este pedido de un taller\n✅ Jockeys con tu marca: te ubican desde lejos, como este de un restorán\n✅ Delantales y bolsas de tela con tu logo para tus clientes\n✅ Y tu logo también en tazas, termos y botellas con estampado UV DTF\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Qué vendes tú? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#emprendimientochileno #ferianavideña #uniformesempresa #estampadodtf #santiagochile",
-    "facebook": "¿Vas a vender en una feria navideña? 🎄🛍️\n\nQue tu puesto se vea como marca (y que te recuerden después) 👇\n\n✅ Poleras piqué con tu logo para todo el equipo del stand, como este pedido de un taller\n✅ Jockeys con tu marca: te ubican desde lejos, como este de un restorán\n✅ Delantales y bolsas de tela con tu logo para tus clientes\n✅ Y tu logo también en tazas, termos y botellas con estampado UV DTF\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Qué vendes tú? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#emprendimientochileno #ferianavideña #uniformesempresa #estampadodtf #santiagochile",
-    "tiktok": "¿Vas a vender en una feria navideña? 🎄🛍️\n\nQue tu puesto se vea como marca (y que te recuerden después) 👇\n\n✅ Poleras piqué con tu logo para todo el equipo del stand, como este pedido de un taller\n✅ Jockeys con tu marca: te ubican desde lejos, como este de un restorán\n✅ Delantales y bolsas de tela con tu logo para tus clientes\n✅ Y tu logo también en tazas, termos y botellas con estampado UV DTF\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Qué vendes tú? Cuéntanos en los comentarios 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#emprendimientochileno #ferianavideña #uniformesempresa #estampadodtf #santiagochile"
-   },
-   "audio_ig": "Happy Days Giulio Cercato",
-   "audio_candidatos": [
-    "Happy Days Giulio Cercato",
-    "Three Hand Jack Brian Withycombe",
-    "Holiday Bells Scott Dugdale",
-    "Level Up Giulio Cercato",
-    "Who You Share it with Layup"
-   ],
-   "audio_respaldo": "upbeat",
-   "audio_motivo": "Instrumental alegre de la biblioteca comercial para un mensaje de emprendedores; energía de feria bajo la voz.",
-   "con_voz": true,
-   "tiktok_formato": "fotos",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Fotos reales de pedidos (polera piqué Taller F.G.S. y jockey 410 Ristorante), mejoradas con IA.",
-   "por_que": "Rotación de empresas (01/12 19:30 → 02/12 10:00 → 03/12 15:00 → hoy 19:30). Lo que mejor rindió para empresas fueron pedidos REALES en fotos (TikTok 'pymes regalo' 265, FB 'jockey restorán' 150). Se suma un tema del momento: hay más de 500 ferias navideñas en la Región Metropolitana y los emprendedores buscan verse como marca.",
-   "avisos": "Muestra logos de clientes reales (Taller F.G.S. y 410 Ristorante), ya publicados el 30-11 y 02-12: confirma que tienes su autorización. Tazas/termos sin foto: van como 'también personalizamos'.",
-   "estado": "rechazada",
-   "metricool": [],
-   "rechazo": "Sara respondió '3 No' el 03-12 19:58 (msg 1a23e21e14bc0f8b); no se programó."
-  }
- ],
- "respuestas_procesadas": [
-  "1a23e21e14bc0f8b"
- ],
- "cambios": [
-  "2026-12-03 20:06: Sara respondió '3 No' → la 3 (feria navideña, empresas) queda rechazada. Marca SaraVibes verificada; audio de los videos OK (-18 dB); 6 posts programados (10:00 y 15:00 × IG/FB/TikTok).",
-  "21:02 (03-12): sin respuestas nuevas de Sara (última procesada: \"3 No\"); las 2 de mañana (10:00 y 15:00) siguen programadas en IG/FB/TikTok en Metricool, nada que cambiar.",
-  "07:03 (04-12): sin respuestas nuevas de Sara; 10:00 y 15:00 siguen programadas en IG/FB/TikTok, la 3 rechazada. Nada que cambiar."
- ],
- "correo_programada": "1a23e27f2e0cc198"
+  ],
+  "respuestas_procesadas": [
+    "1a23e21e14bc0f8b"
+  ],
+  "cambios": [
+    "2026-12-03 20:06: Sara respondió '3 No' → la 3 (feria navideña, empresas) queda rechazada. Marca SaraVibes verificada; audio de los videos OK (-18 dB); 6 posts programados (10:00 y 15:00 × IG/FB/TikTok).",
+    "21:02 (03-12): sin respuestas nuevas de Sara (última procesada: \"3 No\"); las 2 de mañana (10:00 y 15:00) siguen programadas en IG/FB/TikTok en Metricool, nada que cambiar.",
+    "07:03 (04-12): sin respuestas nuevas de Sara; 10:00 y 15:00 siguen programadas en IG/FB/TikTok, la 3 rechazada. Nada que cambiar.",
+    "08:04 (04-12): sin respuestas nuevas de Sara; 10:00 y 15:00 siguen programadas en IG/FB/TikTok, la 3 rechazada. Nada que cambiar."
+  ],
+  "correo_programada": "1a23e27f2e0cc198"
 }
