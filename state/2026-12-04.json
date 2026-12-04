@@ -1,0 +1,144 @@
+{
+ "fecha": "2026-12-04",
+ "dia": "viernes (par: Cane Corso 11:00 y 20:30, Bully 15:00)",
+ "threadId": "1a24070377231160",
+ "messageId": "1a24070377231160",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-04 – responde OK para publicar"
+ },
+ "gmail": {
+  "threadId": "1a24070377231160",
+  "messageId": "1a24070377231160"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel foto real (ayer carrusel)",
+  "15:00": "carrusel foto real (ayer imagen única IA)",
+  "20:30": "carrusel IA cómic (ayer Reel)"
+ },
+ "tendencias_usadas": [
+  "Trend TikTok/IG dic-2026 'Wait, let me wipe the lens' (borroso -> nítido) + audio en pico 'Deck The Halls (Jazz)' Global Genius (que.es 01-dic) -> 11:00",
+  "Calor en Chile / cuidados mascotas (CNN Chile, Radio Agricultura nov-2026) + humor 'me aburro, rompo' -> 15:00",
+  "Temporada de amigo secreto/regalos de diciembre + serie Guardianes Cap. 20 -> 20:30"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "POV 'espera, limpio el lente': cachorro Cane Corso sin vacunas a la plaza - parvovirus en verano (muy contagioso, meses en el suelo; en brazos/casa con perros sanos vacunados hasta completar vacunas, calendario lo define el veterinario; vómitos/diarrea con sangre/decaído/no come -> veterinario urgente) + Dato criador serio entrega con primeras vacunas, carnet y registro KCC; CTA cuarentena en brazos",
+   "raza": "Cane Corso",
+   "formato": "Reel 19,9 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco cc_004 (+versión desenfocada lente_borroso.jpg), cc_003, cc_007, cc_006",
+   "isAiGenerated": false,
+   "audio": "IG: Deck The Halls (Jazz) – Global Genius, audioId 322565551554019 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-04-1100-parvovirus-cane-corso",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-1086017701189201883.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 453828850,
+     "uuid": "4877846830690028098",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 453829431,
+     "uuid": "-2424165828385288587",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "texto": "Espera… déjame limpiar el lente 🧽 …¿ese es tu cachorro Cane Corso SIN todas sus vacunas camino a la plaza? 😬\n\nEn verano salimos más, y el parvovirus no se va de vacaciones:\n🦠 Es muy contagioso y puede aguantar meses en el suelo (plazas, veredas y parques con muchos perros).\n🤲 Hasta completar sus vacunas, el mundo se conoce en brazos o en casa, con perros sanos y vacunados. El calendario lo define tu veterinario.\n🚨 Vómitos, diarrea (sobre todo con sangre), decaimiento o que no quiera comer: veterinario URGENTE, ese mismo día.\n\nDato TeamFS: un criador serio entrega al cachorro con sus primeras vacunas, carnet al día y registro KCC. Pídelos siempre.\n\n¿Tu cachorro cumplió la «cuarentena en brazos» o se te escapó antes? 👇\nGuárdalo · Compártelo con quien tiene cachorro nuevo · Síguenos para más datos de molosos sin cuento.\n\n📲 Consultas y cachorros por WhatsApp: https://wa.me/56961907601 (+56 9 6190 7601)\n\n#CaneCorso #CaneCorsoChile #MastinItaliano #Parvovirus #CachorroCaneCorso #TeamFSKennelClub",
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "30 °C sin paseo y tu Bully en modo 'me aburro, rompo': juego ¡BUSCA! en 4 pasos (premio a la vista a 1 m, escondido bajo vaso/silla, 5-8 premios en pieza fresca, toalla enrollada/alfombra olfativa con supervisión) + Dato 10 min de olfato cansan, premios de su ración, ansiedad/destrozos -> educador profesional; CTA DETECTIVE o ME RINDO",
+   "raza": "American Bully",
+   "formato": "carrusel 8 láminas (4 fotos + 4 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_011, bully_008, bully_019, bully_042",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-04-1500-juego-olfato-bully",
+   "metricool": [
+    {
+     "id": 453829462,
+     "uuid": "-4835145786727053773",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "texto": "30 °C, sin paseo y tu Bully en modo «me aburro, rompo» 🥵🛋️\n\nCon calor, los paseos van temprano o tarde. ¿Y al mediodía? Juego «¡BUSCA!» en 4 pasos:\n1️⃣ Fácil: sentado, premio a la vista a 1 metro y «¡busca!». Fiesta cuando lo encuentra.\n2️⃣ Escondido: detrás de una silla o bajo un vaso plástico; primero mirando, luego sin mirar.\n3️⃣ Toda la pieza: 5 a 8 premios repartidos en un lugar fresco y él sale con «¡busca!».\n4️⃣ Nivel pro: toalla enrollada o alfombra olfativa, siempre con supervisión.\n\nDato TeamFS: 10 minutos de olfato cansan de verdad y no lo exponen al calor. Usa premios de su ración del día. Si hay ansiedad o destrozos todos los días, consulta a un educador profesional.\n\n¿Tu Bully sería DETECTIVE o se rendiría a los 3 segundos? Comenta DETECTIVE o ME RINDO 👇\nGuárdalo · Compártelo con quien tiene un Bully aburrido · Síguenos para más datos de molosos.\n\n📲 Consultas y cachorros por WhatsApp: https://wa.me/56961907601 (+56 9 6190 7601)\n\n#AmericanBully #BullyChile #ABKC #JuegosParaPerros #EnriquecimientoAmbiental #TeamFSKennelClub",
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 20 'AMIGO SECRETO': Ragnar trae regalo con calabaza de Halloween reciclada, Kopito se comió la cinta, Queen '¡ALTO AHÍ!' + Dato regalo seguro (más grande que su boca, firme, sin pilas/cintas/piezas chicas, cero huesos cocidos; tragó algo -> veterinario); CTA TEAM ZAPATILLA o PELOTA, síguenos cap. 21",
+   "raza": "Cane Corso + American Bully (manada: Queen, Ragnar, Kopito)",
+   "formato": "carrusel 4 láminas (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZqeEaBw0 (Bully con regalo + cachorro navideño), MAHZqbGXSAY (Kopito navideña). generate-image quota_exceeded 04-dic",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/AFwd9-FHEo_O4ca (diseño DAHcwYsxf2g, copia de DAHckTHDChE)",
+   "carpeta": "(láminas solo en Metricool/Canva)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-856801920616790413.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-15937011902102804465.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-3714903945392615215.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-12581985454677522470.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 453829481,
+     "uuid": "-5303472168177024909",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "texto": "Guardianes TeamFS · Cap. 20: «AMIGO SECRETO» 🎁🤫\n\nLlegó el amigo secreto de la manada… Ragnar trajo su regalo con mucho cariño (y una calabaza de Halloween reciclada 🎃), Kopito ya se comió la cinta y Queen tuvo que intervenir: «¡ALTO AHÍ!» 🛑\n\nDato TeamFS – regalo seguro para tu moloso:\n✅ Más grande que su boca (que no se lo pueda tragar)\n✅ Firme, a la altura de su mordida\n❌ Sin pilas, cintas ni piezas chicas\n❌ Cero huesos cocidos\n¿Tragó algo? Consulta a tu veterinario al tiro.\n\n¿Tu perro es TEAM ZAPATILLA o TEAM PELOTA? Comenta 👇\nSíguenos para el capítulo 21 · Guarda · Comparte con tu amigo secreto.\n\n🎨 Ilustraciones creadas con IA, inspiradas en nuestra manada.\n📲 Consultas y cachorros por WhatsApp: https://wa.me/56961907601 (+56 9 6190 7601)\n\n#CaneCorso #AmericanBully #CaneCorsoChile #BullyChile #NavidadConPerros #TeamFSKennelClub",
+   "estado": "borrador"
+  }
+ ],
+ "incidencias": [
+  {
+   "detalle": "add_repo no se cargó como herramienta; clone/push funcionaron (repo ya en alcance)."
+  },
+  {
+   "detalle": "Canva generate-image: quota_exceeded (sin créditos). Vercel AI Gateway image sin equipos disponibles (list_teams vacío). Se reutilizaron ilustraciones IA existentes."
+  },
+  {
+   "detalle": "Drive TeamFS: sin imágenes/videos nuevos de perros (carpeta 'Jockey' 30-nov no se usa; TeamFS_banco_cc_echado_p1 = misma foto que banco cc_004). Se pidió material en el correo."
+  },
+  {
+   "detalle": "IG audio: 'You Make My Dreams' sin versión music en catálogo (solo original_sound); se usó Deck The Halls (Jazz) music."
+  },
+  {
+   "detalle": "Temas descartados por repetición reciente: articulaciones en crecimiento (18-nov), viaje en auto (01-nov/16-nov)."
+  }
+ ],
+ "revisiones": []
+}
