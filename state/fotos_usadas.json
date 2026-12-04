@@ -80,7 +80,8 @@
   "nombre": "casado.jpeg",
   "usada": [
    "2026-11-19",
-   "2026-11-26"
+   "2026-11-26",
+   "2026-12-05"
   ]
  },
  "1lS8V-dBQdSKT8FiAzekVCpGPkDj0juJI": {
@@ -135,14 +136,16 @@
   "usada": [
    "2026-11-21",
    "2026-11-25",
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-05"
   ]
  },
  "1aZdrujWDbgLS-DN569Z-Diq_YE_fu9RD": {
   "nombre": "Miss Paula.jpeg",
   "usada": [
    "2026-11-21",
-   "2026-11-25"
+   "2026-11-25",
+   "2026-12-05"
   ]
  },
  "1mrpmLL8xcUcUoBpjhmHTbvdQUPSMD1XT": {
@@ -322,7 +325,8 @@
   "nombre": "Profe Leo.jpeg",
   "usada": [
    "2026-11-27",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-05"
   ]
  },
  "14BVBdbafSFh6ogSpkKdU6gshvLUCWqUm": {
@@ -416,13 +420,15 @@
  "1TXtIcSTWdwcgRmFrycjtF8JrEV6UxS-K": {
   "nombre": "Día del amor/3.jpeg (Bendecido/Bendecida)",
   "usada": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-05"
   ]
  },
  "1PAL8eine4EYyr-xFvIE8VW2s7ZCzeNKt": {
   "nombre": "Día del amor/8.jpeg (Teee… veo Amooo, recortada)",
   "usada": [
-   "2026-11-30"
+   "2026-11-30",
+   "2026-12-05"
   ]
  },
  "_descartadas_30-11": "Día del padre 1-5 (Homero, Corona, personaje Flork), Día del amor 7 y 9 (estilo Disney), catálogos de proveedor con precios (Polerón canguro adulto 1, Short Dryfit adulto, Polera cuello V), Día de la madre 2/4/7 (tema mamá usado el 28-11).",
@@ -484,5 +490,6 @@
  },
  "_banco_2026-12-02": "banco/: colibri.jpg, mariposa.jpg (reuso), frase_pausa_dramatica.jpg, frase_sentido_comun.jpg (primera vez), mockups/polo_negro_logo.jpg, polo_rojo_logo.jpg",
  "_banco_2026-12-03": "banco/mockups/polo_gris_liso.jpg, polo_gris_logo.jpg, polo_azulrey_logo.jpg, polo_marino_logo.jpg (maquetas Cerro Alto)",
- "_banco_2026-12-04": "banco/: bendecida.jpg, madre_palabras.jpg (primera vez), mariposa2.jpg, conjunto.jpg, padre_abuelo.jpg, papa_primero_abuelo_blanco.jpg y papa_huella_negro.jpg (primera vez), taller.jpg, taller2.jpg, jockey_logo_negro.jpg"
+ "_banco_2026-12-04": "banco/: bendecida.jpg, madre_palabras.jpg (primera vez), mariposa2.jpg, conjunto.jpg, padre_abuelo.jpg, papa_primero_abuelo_blanco.jpg y papa_huella_negro.jpg (primera vez), taller.jpg, taller2.jpg, jockey_logo_negro.jpg",
+ "_banco_2026-12-05": "Además: maquetas banco/mockups/polo_{rojo,marino,azulrey,negro}_logo (logo inventado Cerro Alto) y banco/nav_mr_mrs.jpg (Navidad, sin id registrado)."
 }
