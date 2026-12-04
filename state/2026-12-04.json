@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a23e109cd20ab91",
   "enviado": "2026-12-03T19:40:09-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-04T09:03:00-03:00",
+  "ultima_revision": "2026-12-04T10:03:00-03:00",
   "aprendizaje": "Semana 26/11–03/12 (Metricool 7 días; piezas del 03/12 aún sin datos). TIKTOK mejores: 'amigo secreto' 631, 'POV profesión' 551 (fotos), post manual de Sara 'guardar sus recuerdos' 435, '¿cuál le regalarías a tu papá?' 400 (fotos), 'POV papá' 345 (fotos), 'pymes regalo' 265 (fotos, pedido real del taller). Peores: 'familia a juego' 78 (video), 'jockeys del curso' 78 (video), 'mamá desde' 81 (video), 'pareja' 82 (video). La 'amiga secreta' del 02/12 lleva 101 (fotos). FACEBOOK: 'amiga secreta' 260, 'familia' 244, 'Black Friday frases' 237, 'mamá desde' 230, 'pareja' 222, 'POV papá' 216; 'jockey restorán' 150 (mejor resultado de empresas en FB hasta ahora); peores 'pymes regalo' 7, 'licenciatura' 37, 'profesión' 42. INSTAGRAM: Metricool solo devolvió 1 Reel con datos ('amigo secreto': 39 vistas, 25 alcance, 5 interacciones, skip 51,9 %); guardados y compartidos en 0. PATRÓN: (1) en TikTok los carruseles de FOTOS siguen ganando al video con voz (los 4 peores son video); (2) amigo secreto y papá son los temas ganadores; (3) en empresas rinde el pedido REAL (taller, jockey) y no la maqueta. APLICADO al 04/12 (viernes: 2 personas + 1 empresas): 10:00 amigo secreto con destinatario nuevo (mamá) y pregunta de una palabra; 15:00 fórmula 'POV papá' aplicada al tata; 19:30 empresas con pedidos reales + tema del momento (ferias navideñas). TikTok: 10:00 video, 15:00 y 19:30 fotos.",
   "canva_ia": "sin cupo: el 03-12 ~19:40 generate-image devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos reales del banco/Drive.",
   "investigacion": "Último día de clases: viernes 4-12 con JEC y 18-12 sin JEC (El Mostrador/BioBio, nov 2026). Ferias navideñas: catastro de más de 500 en la RM (Mediabanco) y ferias gratuitas en Ñuñoa y panoramas navideños de diciembre (Radio Agricultura, 13.cl). Amigo secreto: guías de Lider/Falabella y plataformas de sorteo online en tendencia. Audios: listas de Reels de diciembre (que.es 01-12, SocialPilot, Metricool); se usan pistas instrumentales de la biblioteca comercial que ya resolvieron en la cuenta de empresa. Sin métricas citables de cuentas locales.",
@@ -212,7 +212,8 @@
     "21:02 (03-12): sin respuestas nuevas de Sara (última procesada: \"3 No\"); las 2 de mañana (10:00 y 15:00) siguen programadas en IG/FB/TikTok en Metricool, nada que cambiar.",
     "07:03 (04-12): sin respuestas nuevas de Sara; 10:00 y 15:00 siguen programadas en IG/FB/TikTok, la 3 rechazada. Nada que cambiar.",
     "08:04 (04-12): sin respuestas nuevas de Sara; 10:00 y 15:00 siguen programadas en IG/FB/TikTok, la 3 rechazada. Nada que cambiar.",
-    "09:03 (04-12): sin respuestas nuevas de Sara; 10:00 y 15:00 siguen programadas en IG/FB/TikTok, la 3 rechazada. Nada que cambiar."
+    "09:03 (04-12): sin respuestas nuevas de Sara; 10:00 y 15:00 siguen programadas en IG/FB/TikTok, la 3 rechazada. Nada que cambiar.",
+    "10:03 (04-12): sin respuestas nuevas de Sara; 10:00 (en publicación) y 15:00 siguen programadas en IG/FB/TikTok, la 3 rechazada. Nada que cambiar."
   ],
   "correo_programada": "1a23e27f2e0cc198"
 }
