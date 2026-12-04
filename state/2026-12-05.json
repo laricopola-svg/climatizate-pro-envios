@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a2433816e4f87eb",
   "enviado": "2026-12-04T19:41:24-03:00",
   "modo": "automatico",
-  "ultima_revision": null,
+  "ultima_revision": "2026-12-04T20:05:00-03:00",
   "aprendizaje": "Semana 27/11–04/12 (Metricool 7 días; piezas del 04/12 aún sin datos). TIKTOK mejores: 'POV profesión' 552 (fotos), 'POV papá' 488 (fotos), post manual 'guardar sus recuerdos' 436, '¿cuál le regalarías a tu papá?' 404 (fotos), 'Nada me asusta, tengo 3 hijos' 355 (video, humor + número). Peores: 'mascota Zeus' 67 (fotos, aún reciente), 'familia a juego' 78 (video), 'mamá desde' 81 (video), 'pareja' 82 (video), 'jockeys del curso' 88 (video), 'pymes antes/después' 96 (video). FACEBOOK: 'amiga secreta' 268, 'familia' 244, 'BF frases' 237, 'mamá desde' 230, 'pareja' 225, 'POV papá' 217; peores: 'equipo con nombre' 2, 'pymes regalo' 7, 'licenciatura' 37, 'profesión' 42, 'pymes antes/después' 48. INSTAGRAM: Metricool solo devolvió 1 Reel con datos (Viejito Pascuero: 24 vistas, 18 alcance, 5 interacciones, skip 68,4 %); guardados y compartidos en 0. PATRÓN: (1) TikTok: fotos > video (5 de los 6 peores son video; la excepción es el humor con número); (2) los POV de 'regalo para alguien' con pregunta de número/nombre son los ganadores; (3) empresas rinden poco en FB y Sara canceló la de feria con logos de clientes. APLICADO al 05/12 (sábado: 2 personas + 1 empresas): 10:00 empresas en formato 'elige 1-4' con logo de ejemplo; 15:00 'parte 2' del N.º 1 (profesión), en video para testear; 19:30 fórmula 'no quiere nada… hasta que ve' con parejas, en fotos.",
   "canva_ia": "sin cupo: el 04-12 ~19:40 generate-image devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos reales del banco.",
   "investigacion": "Navidad más austera y gasto planificado (Meganoticias 24-11, Emol 24-11): conviene 'pide con tiempo' y regalos útiles. Vacaciones de verano y fechas escolares de fin de año (Meganoticias 26-11). Regalos corporativos de fin de año: empresas adelantan presupuestos y buscan regalos útiles con marca (iProfesional, America Retail). Audios: listas de Reels de diciembre (que.es 01-12, SocialPilot, Metricool); se usan pistas instrumentales de la biblioteca comercial que ya resolvieron. Sin métricas citables de cuentas locales.",
@@ -61,8 +61,28 @@
       "fuente": "Maquetas (mockups) con logo inventado 'Cerro Alto', mejoradas con IA (sin generar).",
       "por_que": "El 'elige 1, 2 o 3' es el formato con más comentarios (TikTok '¿cuál le regalarías a tu papá?' 404; FB 'amiga secreta' 268). Lo llevamos a empresas con una pregunta fácil (un número) y sin logos de clientes, porque la de feria con logos reales se canceló el 03-12. TikTok en fotos: 'pymes regalo' en fotos (266) fue el mejor de empresas.",
       "avisos": "Sin rostros ni marcas de clientes (logo de ejemplo inventado). Tazas/termos sin foto: van como 'también'.",
-      "estado": "pendiente_programar",
-      "metricool": []
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 454843134,
+          "uuid": "4661587477556838984",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=4661587477556838984"
+        },
+        {
+          "id": 454843464,
+          "uuid": "-240163761157158688",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-240163761157158688"
+        },
+        {
+          "id": 454843474,
+          "uuid": "1692285468815999556",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1692285468815999556"
+        }
+      ],
+      "audio_ig_usado": "Level Up – Giulio Cercato (music, 849342490718599, 18%/100%)"
     },
     {
       "numero": 2,
@@ -113,8 +133,28 @@
       "fuente": "Fotos reales del banco (Profe Leo con modelo, Matrona de espalda con modelo, Miss Paula), mejoradas con IA.",
       "por_que": "'POV profesión' fue el N.º 1 de TikTok (552). Una 'parte 2' aprovecha a quienes ya lo vieron y suma profesiones nuevas. Va en VIDEO con voz en TikTok para comparar el tema ganador en ese formato.",
       "avisos": "Profe Leo y Miss Paula llevan nombres (si son pedidos de clientes, confirma que se pueden mostrar; ya salieron el 03-12 y 25-11). Fotos repetidas dentro de 14 días porque no hay fotos nuevas en el Drive.",
-      "estado": "pendiente_programar",
-      "metricool": []
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 454844119,
+          "uuid": "243511601986751092",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=243511601986751092"
+        },
+        {
+          "id": 454844132,
+          "uuid": "-3413344417576957791",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3413344417576957791"
+        },
+        {
+          "id": 454844152,
+          "uuid": "4184576835260532688",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=4184576835260532688"
+        }
+      ],
+      "audio_ig_usado": "Hello Sunshine – Trout Recording (music, 502753367042819, 18%/100%)"
     },
     {
       "numero": 3,
@@ -167,8 +207,33 @@
       "fuente": "Fotos reales del banco (pareja Te veo amo con modelos, Bendecidos, Casado, Mr. & Mrs.), mejoradas con IA.",
       "por_que": "Juntamos la fórmula ganadora 'POV: dice que no quiere nada… hasta que ve' (papá 488, tata) con un público nuevo (parejas, que en Facebook rindieron 225). En TikTok va en fotos, que siguen ganando al video.",
       "avisos": "Modelos de catálogo; se usó el recorte sin el jockey con marca. Fotos usadas el 30-11 (pareja) y 11-20/30 (Mr. & Mrs.).",
-      "estado": "pendiente_programar",
-      "metricool": []
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 454844176,
+          "uuid": "-2833945430357818598",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2833945430357818598"
+        },
+        {
+          "id": 454844194,
+          "uuid": "5877049671851919388",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5877049671851919388"
+        },
+        {
+          "id": 454844211,
+          "uuid": "2052776241634429918",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2052776241634429918"
+        }
+      ],
+      "audio_ig_usado": "Belles – cloud cover (music, 1749076469617346, 18%/100%)"
     }
+  ],
+  "correo_programada": "1a2434d82fc442cc",
+  "respuestas_procesadas": [],
+  "cambios": [
+    "20:05 (04-12): sin respuestas de Sara en el hilo del 05-12. Marca SaraVibes verificada (FB/IG/TikTok correctos). Contacto OK en los 9 captions; voz OK en los 3 reels (mean ≈ -19 dB). Programadas las 3 publicaciones (9 posts) a las 10:00, 15:00 y 19:30 con autoPublish; correo \"[Sara Vibes] Publicación programada\" enviado en el hilo."
   ]
 }
