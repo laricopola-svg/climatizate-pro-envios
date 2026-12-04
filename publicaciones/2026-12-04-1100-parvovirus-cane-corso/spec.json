@@ -1,0 +1,17 @@
+{
+ "clips": [
+  {"photo": "publicaciones/2026-12-04-1100-parvovirus-cane-corso/lente_borroso.jpg", "fx": 0.5, "fy": 0.3,
+   "text": "Espera… déjame limpiar el lente", "sub": "", "size": 84, "dur": 1.8, "text_y": 700},
+  {"photo": "banco/cane-corso/cc_004.jpg", "fx": 0.5, "fy": 0.3,
+   "text": "POV: tu cachorro Cane Corso SIN todas sus vacunas… directo a la plaza", "sub": "Ojo: en verano el parvovirus no se va de vacaciones", "size": 76, "dur": 3.2, "text_y": 1220},
+  {"photo": "banco/cane-corso/cc_003.jpg", "fx": 0.5, "fy": 0.2,
+   "text": "Parvovirus: muy contagioso y aguanta meses en el suelo", "sub": "Plazas, veredas y parques con muchos perros = zona de riesgo", "size": 78, "dur": 3.2, "text_y": 1220},
+  {"photo": "banco/cane-corso/cc_007.jpg", "fx": 0.5, "fy": 0.2,
+   "text": "Hasta completar sus vacunas: el mundo, en brazos", "sub": "Socializa en casa con perros sanos y vacunados. El calendario lo define tu veterinario", "size": 78, "dur": 3.4, "text_y": 1220},
+  {"photo": "banco/cane-corso/cc_006.jpg", "fx": 0.3, "fy": 0.2,
+   "text": "ALERTA: vómitos, diarrea con sangre, decaído o no come", "sub": "Veterinario URGENTE, ese mismo día. No esperes a mañana", "size": 78, "dur": 3.2, "text_y": 1220},
+  {"photo": "banco/cane-corso/cc_004.jpg", "fx": 0.5, "fy": 0.75,
+   "text": "Dato TeamFS", "sub": "Un criador serio entrega al cachorro con sus primeras vacunas, carnet al día y registro KCC. Pídelos siempre.", "size": 86, "dur": 4.6, "text_y": 300}
+ ],
+ "end": {"title": "Síguenos: más datos de molosos sin cuento", "sub": "Cane Corso KCC · American Bully ABKC", "dur": 2.6}
+}

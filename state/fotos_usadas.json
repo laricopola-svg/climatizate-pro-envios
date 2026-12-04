@@ -19,6 +19,11 @@
    "fecha": "2026-11-20",
    "carpeta": "publicaciones/2026-11-20-1100-piscina-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1100-parvovirus-cane-corso",
+   "portada": false
   }
  ],
  "banco/cane-corso/cc_005.jpg": [
@@ -90,6 +95,16 @@
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-1100-articulaciones-cachorro-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1100-parvovirus-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1100-parvovirus-cane-corso",
+   "portada": false
   }
  ],
  "banco/cane-corso/cc_008.jpg": [
@@ -128,6 +143,11 @@
   {
    "fecha": "2026-11-20",
    "carpeta": "publicaciones/2026-11-20-1100-piscina-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1100-parvovirus-cane-corso",
    "portada": false
   }
  ],
@@ -168,6 +188,11 @@
    "fecha": "2026-11-20",
    "carpeta": "publicaciones/2026-11-20-1500-ven-cuando-llamo-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1500-juego-olfato-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_042.jpg": [
@@ -184,6 +209,11 @@
   {
    "fecha": "2026-11-20",
    "carpeta": "publicaciones/2026-11-20-1500-ven-cuando-llamo-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1500-juego-olfato-bully",
    "portada": false
   }
  ],
@@ -284,6 +314,11 @@
   {
    "fecha": "2026-11-20",
    "carpeta": "publicaciones/2026-11-20-1100-piscina-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1100-parvovirus-cane-corso",
    "portada": false
   }
  ],
@@ -488,6 +523,11 @@
    "fecha": "2026-11-20",
    "carpeta": "publicaciones/2026-11-20-1500-ven-cuando-llamo-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1500-juego-olfato-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_035.jpg": [
@@ -521,6 +561,11 @@
   {
    "fecha": "2026-11-20",
    "carpeta": "publicaciones/2026-11-20-1500-ven-cuando-llamo-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1500-juego-olfato-bully",
    "portada": false
   }
  ],
@@ -2415,6 +2460,13 @@
    "fecha": "2026-11-30",
    "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
    "portada": false
+  }
+ ],
+ "publicaciones/2026-12-04-1100-parvovirus-cane-corso/lente_borroso.jpg": [
+  {
+   "fecha": "2026-12-04",
+   "carpeta": "publicaciones/2026-12-04-1100-parvovirus-cane-corso",
+   "portada": true
   }
  ]
 }
