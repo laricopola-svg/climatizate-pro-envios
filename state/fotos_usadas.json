@@ -20,7 +20,8 @@
   "nombre": "Mariposa.jpeg",
   "usada": [
    "2026-11-18",
-   "2026-11-26"
+   "2026-11-26",
+   "2026-12-06"
   ]
  },
  "1rk7k_Fp1NCZa0-kKrru5SEI-x2orrTd5": {
@@ -216,7 +217,8 @@
   "usada": [
    "2026-11-22",
    "2026-11-24",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-06"
   ]
  },
  "1G8ywGUxfB6UCZUVgJ0pf3QQG8O6x_DCz": {
@@ -491,5 +493,6 @@
  "_banco_2026-12-02": "banco/: colibri.jpg, mariposa.jpg (reuso), frase_pausa_dramatica.jpg, frase_sentido_comun.jpg (primera vez), mockups/polo_negro_logo.jpg, polo_rojo_logo.jpg",
  "_banco_2026-12-03": "banco/mockups/polo_gris_liso.jpg, polo_gris_logo.jpg, polo_azulrey_logo.jpg, polo_marino_logo.jpg (maquetas Cerro Alto)",
  "_banco_2026-12-04": "banco/: bendecida.jpg, madre_palabras.jpg (primera vez), mariposa2.jpg, conjunto.jpg, padre_abuelo.jpg, papa_primero_abuelo_blanco.jpg y papa_huella_negro.jpg (primera vez), taller.jpg, taller2.jpg, jockey_logo_negro.jpg",
- "_banco_2026-12-05": "Además: maquetas banco/mockups/polo_{rojo,marino,azulrey,negro}_logo (logo inventado Cerro Alto) y banco/nav_mr_mrs.jpg (Navidad, sin id registrado)."
+ "_banco_2026-12-05": "Además: maquetas banco/mockups/polo_{rojo,marino,azulrey,negro}_logo (logo inventado Cerro Alto) y banco/nav_mr_mrs.jpg (Navidad, sin id registrado).",
+ "_banco_2026-12-06": "banco/: mariposa.jpg (Drive Mariposa.jpeg), mariposa2.jpg (Drive Mariposa 2.jpeg), mariposas_azul.jpg, dibujo_top.jpg, dibujo_bottom.jpg, dibujo_tia_diana.jpg, frase_hambre.jpg, frase_cafe.jpg, frase_conmigo_misma.jpg, frase_drama.jpg"
 }
