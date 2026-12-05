@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-05",
+ "fecha": "2026-12-05",
+ "hora": "19:00",
+ "pilar": "Instalación real (serie «Así quedó en Santiago»)",
+ "tema": "Así quedó en Santiago: hoy chubascos… ¿dónde va la unidad de afuera? 3 lugares reales (el 3 es para negocios)",
+ "audio_ig": "Deck The Halls (Jazz) Global Genius",
+ "tiktok_title": "¿Dónde va la unidad exterior del aire? 3 instalaciones reales en Santiago",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación de la unidad exterior según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Balcón, terraza o en altura? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro por fuera y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Así quedó en Santiago", "titulo": "¿Dónde va la de afuera?", "sub": "El 3 es para negocios.",
+   "voz": "¿Chubascos hoy? Mira dónde quedó la unidad de afuera.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "1 · Balcón", "titulo": "En el balcón, con espacio", "sub": "Al otro lado del mismo muro.",
+   "voz": "Uno: en el balcón del depa, con espacio para respirar.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg", "pos": [0.75, 0.4], "ajuste": "completa",
+   "chip": "2 · Terraza", "titulo": "En la terraza, firme", "sub": "Nivelada y con el agua resuelta.",
+   "voz": "Dos: en la terraza, firme y bien nivelada.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_13.jpg", "pos": [0.62, 0.2], "ajuste": "auto",
+   "chip": "3 · En altura", "titulo": "En el local, fuera del paso", "sub": "Arriba, lejos de la vereda.",
+   "voz": "Y tres, ojo… en el local, arriba y fuera del paso.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "Instalación real", "titulo": "Llueva o no, bien terminada", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Ordenado, el espacio limpio… y seis meses de garantía.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál es la tuya?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál es la tuya? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Unidad exterior del aire acondicionado: ¿dónde va? 🌧 3 instalaciones reales en Santiago: en el balcón del depa, en la terraza de la casa y… en altura, sobre un local (la 3 es para negocios). ¿Cuál se parece a la tuya? Comenta el número. Mándaselo a quien está viendo dónde poner su aire. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #inverter #depa",
+  "facebook": "Hoy sábado vuelven los chubascos a Santiago 🌧 y una pregunta que nos hacen harto: ¿dónde va la unidad de afuera? Te mostramos 3 instalaciones reales: 1) en el balcón del depa, al otro lado del mismo muro y con espacio para respirar; 2) en la terraza de una casa, firme, nivelada y con el agua resuelta; 3) en un local, en altura y fuera del paso de los clientes. La de afuera está hecha para estar afuera: no hay que taparla cuando llueve, solo que quede bien puesta. Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias, el espacio limpio y 6 meses de garantía de instalación, y puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál se parece a tu casa o negocio? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "¿Dónde va la unidad exterior del aire acondicionado? 3 instalaciones reales en Santiago: balcón, terraza y local en altura. Instalación de aire acondicionado Inverter, Midea Airvolution entre otros, con garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #unidadexterior"
+ }
+}
