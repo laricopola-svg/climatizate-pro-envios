@@ -1,0 +1,7 @@
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/mariposa.jpg","pos":[0.5,0.35],"chip":"Para la que ama las mariposas","titulo":"Si ella ama las mariposas, mira esto","resaltar":["mariposas"],"sub":"Su nombre adelante, alas en la espalda"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mariposa.jpg","pos":[0.5,0.4],"chip":"Adelante","titulo":"Su nombre entre mariposas","resaltar":["Su nombre"],"sub":"Tú eliges el nombre, la letra y los colores."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mariposa2.jpg","pos":[0.5,0.5],"chip":"La espalda","titulo":"Media mariposa, medio jardín","resaltar":["mariposa"],"sub":"El diseño que hace que todos le pregunten dónde lo compró."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mariposas_azul.jpg","pos":[0.5,0.6],"chip":"Las mangas","titulo":"Mariposas que suben por las mangas","resaltar":["mangas"],"sub":"El detalle que nadie más tiene.","ajuste":"completa"},
+{"tipo":"cta","titulo":"¿Adelante, espalda o mangas? Comenta","resaltar":["Comenta"],"sub":"Para regalar esta Navidad. Te mostramos la maqueta antes de estampar. Pide con tiempo."}
+]}
