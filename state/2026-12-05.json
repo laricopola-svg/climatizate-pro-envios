@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a2433816e4f87eb",
   "enviado": "2026-12-04T19:41:24-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-05T16:03:00-03:00",
+  "ultima_revision": "2026-12-05T18:03:00-03:00",
   "aprendizaje": "Semana 27/11–04/12 (Metricool 7 días; piezas del 04/12 aún sin datos). TIKTOK mejores: 'POV profesión' 552 (fotos), 'POV papá' 488 (fotos), post manual 'guardar sus recuerdos' 436, '¿cuál le regalarías a tu papá?' 404 (fotos), 'Nada me asusta, tengo 3 hijos' 355 (video, humor + número). Peores: 'mascota Zeus' 67 (fotos, aún reciente), 'familia a juego' 78 (video), 'mamá desde' 81 (video), 'pareja' 82 (video), 'jockeys del curso' 88 (video), 'pymes antes/después' 96 (video). FACEBOOK: 'amiga secreta' 268, 'familia' 244, 'BF frases' 237, 'mamá desde' 230, 'pareja' 225, 'POV papá' 217; peores: 'equipo con nombre' 2, 'pymes regalo' 7, 'licenciatura' 37, 'profesión' 42, 'pymes antes/después' 48. INSTAGRAM: Metricool solo devolvió 1 Reel con datos (Viejito Pascuero: 24 vistas, 18 alcance, 5 interacciones, skip 68,4 %); guardados y compartidos en 0. PATRÓN: (1) TikTok: fotos > video (5 de los 6 peores son video; la excepción es el humor con número); (2) los POV de 'regalo para alguien' con pregunta de número/nombre son los ganadores; (3) empresas rinden poco en FB y Sara canceló la de feria con logos de clientes. APLICADO al 05/12 (sábado: 2 personas + 1 empresas): 10:00 empresas en formato 'elige 1-4' con logo de ejemplo; 15:00 'parte 2' del N.º 1 (profesión), en video para testear; 19:30 fórmula 'no quiere nada… hasta que ve' con parejas, en fotos.",
   "canva_ia": "sin cupo: el 04-12 ~19:40 generate-image devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos reales del banco.",
   "investigacion": "Navidad más austera y gasto planificado (Meganoticias 24-11, Emol 24-11): conviene 'pide con tiempo' y regalos útiles. Vacaciones de verano y fechas escolares de fin de año (Meganoticias 26-11). Regalos corporativos de fin de año: empresas adelantan presupuestos y buscan regalos útiles con marca (iProfesional, America Retail). Audios: listas de Reels de diciembre (que.es 01-12, SocialPilot, Metricool); se usan pistas instrumentales de la biblioteca comercial que ya resolvieron. Sin métricas citables de cuentas locales.",
@@ -242,6 +242,7 @@
     "11:03 (05-12): sin respuestas de Sara en el hilo del 05-12; las 3 publicaciones siguen programadas (15:00 y 19:30 pendientes con autoPublish). Nada que cambiar.",
     "12:03 (05-12): sin respuestas de Sara en el hilo del 05-12; las 3 publicaciones siguen programadas (15:00 y 19:30 pendientes con autoPublish). Nada que cambiar.",
     "15:03 (05-12): sin respuestas de Sara en el hilo del 05-12; las 3 publicaciones siguen programadas (15:00 sale ahora; 19:30 pendiente con autoPublish). Nada que cambiar.",
-    "16:03 (05-12): sin respuestas de Sara en el hilo del 05-12; las 3 publicaciones siguen programadas (19:30 pendiente con autoPublish). Nada que cambiar."
+    "16:03 (05-12): sin respuestas de Sara en el hilo del 05-12; las 3 publicaciones siguen programadas (19:30 pendiente con autoPublish). Nada que cambiar.",
+    "18:03 (05-12): sin respuestas de Sara en el hilo del 05-12; las 3 publicaciones siguen programadas (19:30 pendiente con autoPublish). Nada que cambiar."
   ]
 }
