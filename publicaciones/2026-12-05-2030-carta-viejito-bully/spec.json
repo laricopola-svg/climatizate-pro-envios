@@ -1,0 +1,12 @@
+{
+"clips": [
+{"photo": "marca/fichas/ragnar_poster.jpg", "fit": "contain", "text": "La manada le escribió al Viejito Pascuero", "sub": "Spoiler: nadie pidió «portarse bien»", "size": 84, "dur": 2.6},
+{"photo": "marca/fichas/ragnar_xl_ficha.jpg", "fit": "contain", "text": "RAGNAR pidió…", "sub": "Una bolsa de comida que se rellene sola. «60 kilos de disciplina» no se mantienen con aire", "size": 84, "dur": 3.0},
+{"photo": "marca/fichas/bella_poster.jpg", "fit": "contain", "text": "BELLA pidió…", "sub": "Un ring light. La modelo de la casa no posa con cualquier luz", "size": 84, "dur": 2.8},
+{"photo": "marca/fichas/krypto_vs_bella.jpg", "fit": "contain", "text": "KRYPTO pidió…", "sub": "Un trofeo. Para él. De él. Por existir", "size": 84, "dur": 2.6},
+{"photo": "marca/fichas/dakota_poster.jpg", "fit": "contain", "text": "DAKOTA pidió…", "sub": "Una cama MÁS grande… por motivos que pronto sabrán", "size": 84, "dur": 2.8},
+{"photo": "marca/fichas/kopito_poster.jpg", "fit": "contain", "text": "KOPITO (8 meses) pidió…", "sub": "Zapatillas nuevas. Las tuyas. Talla 42 si puede ser", "size": 80, "dur": 2.8},
+{"photo": "marca/fichas/camada_abkc.jpg", "fit": "contain", "text": "Dato TeamFS", "sub": "Un cachorro NO es regalo sorpresa. Lo decide toda la familia, llega con 8+ semanas, vacunas y registro ABKC", "size": 86, "dur": 4.2}
+],
+"end": {"title": "¿Qué pediría tu perro? Síguenos para más de la manada", "sub": "Cane Corso KCC · American Bully ABKC", "dur": 2.6}
+}

@@ -379,6 +379,11 @@
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-2030-carta-viejito-bully",
+   "portada": true
   }
  ],
  "marca/fichas/dakota_poster.jpg": [
@@ -401,6 +406,11 @@
    "fecha": "2026-11-11",
    "carpeta": "publicaciones/2026-11-11-2030-dia-del-soltero-manada",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-2030-carta-viejito-bully",
+   "portada": false
   }
  ],
  "marca/fichas/bella_poster.jpg": [
@@ -422,6 +432,11 @@
   {
    "fecha": "2026-11-11",
    "carpeta": "publicaciones/2026-11-11-2030-dia-del-soltero-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-2030-carta-viejito-bully",
    "portada": false
   }
  ],
@@ -455,6 +470,11 @@
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-2030-carta-viejito-bully",
+   "portada": false
   }
  ],
  "marca/fichas/krypto_vs_bella.jpg": [
@@ -476,6 +496,11 @@
   {
    "fecha": "2026-11-11",
    "carpeta": "publicaciones/2026-11-11-2030-dia-del-soltero-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-2030-carta-viejito-bully",
    "portada": false
   }
  ],
@@ -505,6 +530,11 @@
   {
    "fecha": "2026-11-21",
    "carpeta": "publicaciones/2026-11-21-1100-celo-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-1100-piscina-bully",
    "portada": false
   }
  ],
@@ -705,6 +735,11 @@
   {
    "fecha": "2026-11-21",
    "carpeta": "publicaciones/2026-11-21-1100-celo-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-1100-piscina-bully",
    "portada": false
   }
  ],
@@ -921,6 +956,11 @@
   {
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-2030-carta-viejito-bully",
    "portada": false
   }
  ],
@@ -1175,6 +1215,11 @@
   {
    "fecha": "2026-11-21",
    "carpeta": "publicaciones/2026-11-21-1100-celo-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-1100-piscina-bully",
    "portada": false
   }
  ],
@@ -1825,6 +1870,11 @@
    "fecha": "2026-11-21",
    "carpeta": "publicaciones/2026-11-21-1100-celo-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-1100-piscina-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_068.jpg": [
@@ -1932,6 +1982,11 @@
   {
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-05",
+   "carpeta": "publicaciones/2026-12-05-2030-carta-viejito-bully",
    "portada": false
   }
  ],

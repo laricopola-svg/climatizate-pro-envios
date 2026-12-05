@@ -1,0 +1,73 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "Educativo · American Bully",
+"title": "Tu Bully no es Michael Phelps: piscina sin sustos",
+"title_size": 68,
+"subtitle": "Pecho ancho y patas cortas: el agua no es tan fácil para un moloso. 4 claves para este verano.",
+"cta": "Desliza →",
+"big": "4"
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_002.jpg",
+"fx": 0.5,
+"fy": 0.4,
+"label": "El mito",
+"headline": "«Todos los perros nadan solos»",
+"body": "No todos. Muchos Bully se hunden de atrás por su estructura pesada y se cansan en segundos. Que entre feliz no significa que sepa salir."
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_025.jpg",
+"fx": 0.45,
+"fy": 0.45,
+"label": "Clave 1",
+"headline": "Chaleco salvavidas para perro",
+"body": "Con asa en el lomo para sacarlo rápido. Primeras veces: agua baja, tú adentro con él y premios. Nada de tirarlo «para que aprenda»."
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_028.jpg",
+"fx": 0.5,
+"fy": 0.35,
+"label": "Clave 2",
+"headline": "Enséñale por dónde se sale",
+"body": "La mayoría de los sustos pasan porque no encuentra la salida. Practica siempre desde la misma escalera o rampa, hasta que vaya directo."
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_036.jpg",
+"fx": 0.5,
+"fy": 0.5,
+"label": "Clave 3",
+"headline": "Nunca solo, ni un minuto",
+"body": "Piscina sin reja o sin cubierta + perro sin supervisión = riesgo. Si no estás mirando, el acceso se cierra."
+},
+{
+"type": "point",
+"label": "Clave 4",
+"big": "4",
+"headline": "Después del chapuzón",
+"body": "Enjuaga el cloro o la sal con agua dulce y seca bien orejas y pliegues: humedad + calor = hongos y otitis. Sesiones cortas, descanso a la sombra y agua fresca para tomar."
+},
+{
+"type": "point",
+"label": "Dato TeamFS",
+"big": "!",
+"headline": "Ojo con lo que pasa después",
+"body": "Tos, ahogo, encías pálidas o azuladas, mucho cansancio o vómitos después de nadar (aunque parezca recuperado): veterinario ese mismo día."
+},
+{
+"type": "cta",
+"headline": "¿Tu Bully es SIRENA o PIEDRA en el agua?",
+"highlight": "Comenta: SIRENA o PIEDRA",
+"bullets": [
+"Guárdalo antes de abrir la piscina",
+"Compártelo con quien tiene Bully y piscina",
+"Síguenos para más datos de molosos"
+]
+}
+]
+}
