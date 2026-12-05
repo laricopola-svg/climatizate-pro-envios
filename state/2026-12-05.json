@@ -1,0 +1,128 @@
+{
+ "fecha": "2026-12-05",
+ "dia": "sábado (impar: Bully 11:00 y 20:30, Cane Corso 15:00)",
+ "threadId": "1a24594a1025c337",
+ "messageId": "1a24594a1025c337",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-05 – responde OK para publicar"
+ },
+ "gmail": {
+  "threadId": "1a24594a1025c337",
+  "messageId": "1a24594a1025c337"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (ayer Reel)",
+  "15:00": "imagen única IA (ayer carrusel)",
+  "20:30": "Reel foto real (ayer carrusel IA cómic)"
+ },
+ "tendencias_usadas": [
+  "Calor/verano en Chile y cuidados de mascotas (CNN Chile, Radio Agricultura nov-2026) -> piscina 11:00",
+  "Vacaciones de verano / viajes de fin de año + serie Guardianes Cap. 21 -> 15:00",
+  "Cartas al Viejito Pascuero + audio en tendencia IG 'You Make My Dreams' Hall & Oates (que.es 01-dic) -> 20:30"
+ ],
+ "drive": "Drive TeamFS revisado: sin imágenes/videos nuevos de perros (archivos del 1-dic: Negro me/Azules/Rojos/Verdes/WhatsApp 30-nov, carpeta 'Jockey', no se usan). Pedido de material en el correo.",
+ "errores": [
+  "Canva generate-image quota_exceeded 05-dic: pieza IA con imagen reutilizada MAHZqYnFSDQ (Queen auto)",
+  "Export Canva no descargable desde el shell (allowlist): imagen final solo en Metricool"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Tu Bully no es Michael Phelps: piscina sin sustos (mito todos nadan; chaleco con asa, enseñar la salida, nunca solo, enjuagar cloro/secar orejas y pliegues) + Dato tos/ahogo/encías pálidas-azuladas/vómitos tras nadar -> veterinario ese día; CTA SIRENA o PIEDRA",
+   "raza": "American Bully",
+   "formato": "carrusel 8 láminas (4 fotos + 4 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_002, bully_025, bully_028, bully_036",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-05-1100-piscina-bully",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-7885833587244360102.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 455218089,
+     "uuid": "8412569047179217274",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 21: 'Queen ya tiene puesto el arnés. ¿Y tú las llaves?' - viajar en auto en 4 pasos (subir con auto detenido + rampa, atrás sujeto con arnés al cinturón o jaula, viajes cortos 5-15-30 min, paradas cada 2 h/cabeza adentro) + Dato jamás solo en el auto, mareo/vómitos -> veterinario; CTA COPILOTO o TERREMOTO, síguenos cap. 22",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cartoon (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZqYnFSDQ (Queen auto)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/09kJz0D4359sntN (diseño DAHc2VzKQcs, copia de DAHcqQBo20o)",
+   "carpeta": "(imagen final solo en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-12522314101249874688.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 455218101,
+     "uuid": "-3719499499469913243",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "La manada le escribió al Viejito Pascuero: Ragnar bolsa de comida infinita, Bella ring light, Krypto trofeo, Dakota cama más grande (guiño camada), Kopito (8 meses) tus zapatillas + Dato un cachorro NO es regalo sorpresa (familia decide, 8+ semanas, vacunas, registro ABKC); CTA qué pediría tu perro, síguenos",
+   "raza": "American Bully (manada)",
+   "formato": "Reel 20,9 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas)",
+   "voz": false,
+   "fuente": "repo marca/fichas (ragnar_poster, ragnar_xl_ficha, bella_poster, krypto_vs_bella, dakota_poster, kopito_poster, camada_abkc)",
+   "isAiGenerated": false,
+   "audio": "IG: You Make My Dreams – Daryl Hall & John Oates, audioId 334929762175285 (original_sound @consciousclubband, sin versión music en catálogo), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-05-2030-carta-viejito-bully",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-10394239744642455684.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 455218509,
+     "uuid": "-4650309296811585969",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 455218517,
+     "uuid": "1957404020228507747",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ]
+}
