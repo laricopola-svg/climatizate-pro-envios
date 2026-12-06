@@ -4,7 +4,7 @@
  "correo_aprobacion": "1a24d8707697e416",
  "enviado": "2026-12-06T19:43:50-03:00",
  "modo": "automatico",
- "ultima_revision": null,
+ "ultima_revision": "2026-12-06T20:05:00-03:00",
  "aprendizaje": "Semana 29/11–06/12 (Metricool 7 días; piezas del 06/12 aún sin datos). TIKTOK mejores (vistas): 'POV profesión' 553 (fotos), 'post manual de Sara: guardar sus recuerdos' 440, '¿cuál le regalarías a tu papá?' 406 (fotos), 'POV tata huellitas' 381 (fotos), 'Nada me asusta, tengo 3 hijos' 358 (video), 'regalo para la tía' 335 (fotos), 'pymes regalo al equipo' 270 (fotos, pedido real del taller). Peores: 'profesión parte 2' 79 (video), 'familia a juego' 80 (video), 'pareja' 84 (video), 'jockeys del curso' 90 (video), 'uniforme elige color' 114 (fotos), 'pareja POV' 151. FACEBOOK (vistas Reel) mejores: 'amiga secreta' 269, 'familia' 244, 'pareja POV' 234, 'tata huellitas' 230, 'pareja' 226, 'profesión parte 2' 208, 'uniforme elige color' (EMPRESAS) 199 — primera pieza B2B que rinde en FB; peores: '3 hijos' 0, 'equipo con nombre' 2, 'pymes regalo' 10, 'mamá amigo secreto' 30, 'licenciatura' 37. INSTAGRAM: Metricool solo devolvió datos del Reel de licenciatura (36 vistas, 31 alcance, 4 interacciones, 0 guardados/compartidos, skip 84 %); el resto sin filas IG en este período. PATRÓN: (1) TikTok: fotos > video de nuevo (5 de los 6 peores son video); (2) ganan los POV de regalo para alguien concreto de la familia (papá, tata, tía, profesión) con nombres reales en la prenda; (3) empresas: en TikTok rinde el pedido real (taller 270) y en FB el 'elige el color' (199). APLICADO al 07/12: 10:00 POV 'la abuela no quiere nada… hasta que ve sus nietos' (gemela del tata, 381 TK/230 FB) en fotos; 15:00 empresas con pedido real + elección de color + kit, en video (A/B); 19:30 POV con humor familiar (botas con nombre) en fotos.",
  "canva_ia": "sin cupo: el 06-12 ~19:40 generate-image devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con imágenes del Drive/banco.",
  "investigacion": "Navidad más austera: 43 % de los chilenos prevé gastar menos en regalos (Meganoticias/Chócale/The Clinic 24-11) → regalos con significado y 'pide con tiempo'; ventas con tarjeta en comercio presencial crecerían ~8 % en diciembre (Radio Agricultura 03-12). Empresas adelantan la compra de regalos corporativos (Líder Empresarial). Tendencias de diciembre en Reels/TikTok (que.es 01-12, Metricool 02-12, SocialPilot, Virlo): audios navideños y regalos con reacción; las pistas con sello no están en la biblioteca comercial de la cuenta de empresa, se usan instrumentales ya resueltas. Sin métricas citables de cuentas locales de estampado.",
@@ -12,7 +12,8 @@
  "personas_en_piezas": "1 de 3 con persona visible (modelo con polera MOM). No hay fotos nuevas con personas ni cupo de IA; se vuelve a pedir a Sara en el correo fotos/videos con personas (manos estampando, clientes usando la prenda).",
  "respuestas_procesadas": [],
  "cambios": [
-  "2026-12-06 19:43: propuesta creada (3 piezas, voz local, Canva sin cupo) y correo informativo enviado a Sara."
+  "2026-12-06 19:43: propuesta creada (3 piezas, voz local, Canva sin cupo) y correo informativo enviado a Sara.",
+  "2026-12-06 20:05: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); voz (~-18.5 dB) y contacto OK; programadas las 3 publicaciones del 07-12 en IG (Reel con música), FB (Reel) y TikTok (fotos/video). Correo de confirmación enviado en el hilo."
  ],
  "publicaciones": [
   {
@@ -60,8 +61,28 @@
    },
    "con_voz": true,
    "instagram_como_reel": true,
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 456955855,
+     "uuid": "-388467869931517687",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-388467869931517687"
+    },
+    {
+     "id": 456956116,
+     "uuid": "6172553869585434027",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6172553869585434027"
+    },
+    {
+     "id": 456956128,
+     "uuid": "-2429673295980573334",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2429673295980573334"
+    }
+   ],
+   "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (322565551554019)"
   },
   {
    "numero": 2,
@@ -110,8 +131,28 @@
    },
    "con_voz": true,
    "instagram_como_reel": true,
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 456956490,
+     "uuid": "-6179204522257071771",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6179204522257071771"
+    },
+    {
+     "id": 456956500,
+     "uuid": "368712302421426961",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=368712302421426961"
+    },
+    {
+     "id": 456956518,
+     "uuid": "-7246451423588102681",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7246451423588102681"
+    }
+   ],
+   "audio_ig_usado": "Holiday Bells – Scott Dugdale (193842924859531)"
   },
   {
    "numero": 3,
@@ -160,8 +201,29 @@
    },
    "con_voz": true,
    "instagram_como_reel": true,
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 456956853,
+     "uuid": "-1108201436520169110",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1108201436520169110"
+    },
+    {
+     "id": 456956860,
+     "uuid": "-1976488506348320655",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1976488506348320655"
+    },
+    {
+     "id": 456956873,
+     "uuid": "-1778446321237275036",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1778446321237275036"
+    }
+   ],
+   "audio_ig_usado": "Level Up – Giulio Cercato (849342490718599)"
   }
- ]
+ ],
+ "correo_programada": "1a24d9a2c6f4e5f7"
 }
