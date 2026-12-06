@@ -1,0 +1,135 @@
+{
+ "fecha": "2026-12-06",
+ "dia": "domingo (par: Cane Corso 11:00 y 20:30, Bully 15:00)",
+ "threadId": "1a24abcc42f2b8d2",
+ "messageId": "1a24abcc42f2b8d2",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-06 – responde OK para publicar"
+ },
+ "gmail": {
+  "threadId": "1a24abcc42f2b8d2",
+  "messageId": "1a24abcc42f2b8d2"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel foto real (ayer carrusel)",
+  "15:00": "carrusel foto real (ayer imagen única IA)",
+  "20:30": "carrusel IA cómic (ayer Reel)"
+ },
+ "tendencias_usadas": [
+  "Formato IG 'Give Me a Sign' (que.es 01-dic, 89 mil videos) + audio 'Easy' Commodores (que.es 01-dic, contenido tranquilo; domingo) -> 11:00",
+  "Año Nuevo en 25 días: fuegos artificiales y perros perdidos -> 15:00",
+  "Serie Guardianes Cap. 22 + temporada de compras de cachorros en diciembre -> 20:30"
+ ],
+ "drive": "Drive TeamFS revisado 06-dic: sin imágenes/videos nuevos de perros (último material 1-dic, ya revisado y descartado). Pedido de material en el correo.",
+ "errores": [
+  "Canva generate-image quota_exceeded 06-dic: pieza IA con ilustraciones reutilizadas MAHcqQzOjPM y MAHZSTprTIk",
+  "Vercel AI Gateway no usado (sin equipos disponibles según runs anteriores)",
+  "Export Canva no descargable desde el shell (allowlist): láminas del cap. 22 solo en Metricool/Canva",
+  "IG audio 'Easy' Commodores sin versión music en catálogo: se usó original_sound 1162005342017610"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "'Le pedí al universo una señal…' La caca habla: normal (firme, café), blanda tras cambio de alimento (transición 7-10 días), alerta (sangre, negra, gusanos, diarrea +24 h, vómitos, decaído -> veterinario ese día) + Dato pedir registro desparasitaciones/vacunas/KCC; CTA revisas la señal",
+   "raza": "Cane Corso",
+   "formato": "Reel 20,3 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco cc_001, cc_002, cc_010 + tarjeta de diseño hook_universo.jpg",
+   "isAiGenerated": false,
+   "audio": "IG: Easy – Commodores, audioId 1162005342017610 (original_sound @lepetitcomptedes70s), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-12241404255737232910.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 456214949,
+     "uuid": "5187878083226455335",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 456214962,
+     "uuid": "8153426837644920004",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Año Nuevo en 25 días: entrena a tu Bully para los fuegos en 4 pasos (audio bajito + premio, subir de a poco, refugio, noche del 31: paseo de día/adentro/rejas/placa, acompañar con calma) + Dato tiembla/jadea/escapa -> veterinario semanas antes, nunca remedios por tu cuenta, placa y chip; CTA VALIENTE o BAJO LA CAMA",
+   "raza": "American Bully",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_043, bully_021, bully_005, bully_016",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-06-1500-fuegos-anio-nuevo-bully",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-3482801300763211301.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 456214977,
+     "uuid": "2348594513472342702",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 22 'LA ENTREVISTA': Queen entrevista a quien quiere un Cane Corso, Pregunta 1 '¿Te alcanza para 60 kg?' (Queen frente al refri) + Dato 4 preguntas antes de comprar (tiempo diario, socialización, vive con la familia, criador con registro KCC y padres); CTA APROBADO o REPROBADO, síguenos cap. 23",
+   "raza": "Cane Corso (Queen)",
+   "formato": "carrusel 4 láminas (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHcqQzOjPM (Queen refri), MAHZSTprTIk (dos Cane Corso en casa). generate-image quota_exceeded 06-dic",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/9o9WjhwmKR8L8fx (diseño DAHc8X9-dxk, copia de DAHcwYsxf2g)",
+   "carpeta": "(láminas solo en Metricool/Canva)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-289254791150690601.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-7034661454714819933.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-2946075844293088613.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-13407202069519633990.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 456214994,
+     "uuid": "-8652414069100559959",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "ultima_revision": "2026-12-06T06:45-03:00",
+ "revisiones": []
+}
