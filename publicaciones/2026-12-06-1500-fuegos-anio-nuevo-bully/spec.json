@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Instructivo · American Bully",
+   "title": "Año Nuevo llega en 25 días. ¿Tu Bully ya entrenó?",
+   "title_size": 68,
+   "subtitle": "Si con el primer fuego artificial se mete debajo de la cama, empieza HOY. 4 pasos.",
+   "cta": "Desliza →",
+   "big": "25"
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_043.jpg",
+   "fx": 0.45,
+   "fy": 0.4,
+   "label": "Paso 1",
+   "headline": "Fuegos bajito + algo rico",
+   "body": "Pon audios de fuegos artificiales a volumen MUY bajo mientras come o juega. Si levanta la cabeza o se tensa, baja más el volumen."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_021.jpg",
+   "fx": 0.5,
+   "fy": 0.35,
+   "label": "Paso 2",
+   "headline": "Sube de a poquito",
+   "body": "Sesiones cortas de 5 minutos, varios días. Sube el volumen solo cuando esté relajado y termina siempre en algo bueno: premio o juego."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_005.jpg",
+   "fx": 0.85,
+   "fy": 0.25,
+   "label": "Paso 3",
+   "headline": "Arma su refugio",
+   "body": "Un rincón adentro, con su cama, una manta y ropa con tu olor. Cortinas cerradas y música o TV de fondo para tapar el ruido."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_016.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "label": "Paso 4",
+   "headline": "La noche del 31",
+   "body": "Paseo largo de día, adentro antes de las 23:00, puertas y rejas cerradas y placa con tu teléfono. Acompáñalo tranquilo: consolarlo con calma no lo malcría."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "Si tiembla, jadea o intenta escapar",
+   "body": "Consulta a tu veterinario con tiempo, semanas antes del 31: hay apoyos que solo él puede indicar. Nunca le des remedios por tu cuenta. Muchos perros se pierden en Año Nuevo: revisa hoy su placa y chip."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Tu Bully es VALIENTE o BAJO LA CAMA con los fuegos?",
+   "highlight": "Comenta: VALIENTE o BAJO LA CAMA",
+   "bullets": [
+    "Guárdalo y parte hoy",
+    "Compártelo con quien tiene perro miedoso",
+    "Síguenos para más tips de molosos"
+   ]
+  }
+ ]
+}

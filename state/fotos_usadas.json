@@ -276,6 +276,11 @@
    "fecha": "2026-11-22",
    "carpeta": "publicaciones/2026-11-22-1500-paseo-sin-tirones-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1500-fuegos-anio-nuevo-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_057.jpg": [
@@ -519,6 +524,16 @@
    "fecha": "2026-11-22",
    "carpeta": "publicaciones/2026-11-22-1100-comida-navidena-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_002.jpg": [
@@ -626,6 +641,11 @@
    "fecha": "2026-11-22",
    "carpeta": "publicaciones/2026-11-22-1500-paseo-sin-tirones-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1500-fuegos-anio-nuevo-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_020.jpg": [
@@ -689,6 +709,11 @@
   {
    "fecha": "2026-11-22",
    "carpeta": "publicaciones/2026-11-22-1500-paseo-sin-tirones-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1500-fuegos-anio-nuevo-bully",
    "portada": false
   }
  ],
@@ -758,6 +783,16 @@
    "fecha": "2026-11-22",
    "carpeta": "publicaciones/2026-11-22-1100-comida-navidena-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
+   "portada": false
   }
  ],
  "banco/cane-corso/cc_001.jpg": [
@@ -774,6 +809,11 @@
   {
    "fecha": "2026-11-22",
    "carpeta": "publicaciones/2026-11-22-1100-comida-navidena-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
    "portada": false
   }
  ],
@@ -943,6 +983,11 @@
   {
    "fecha": "2026-11-22",
    "carpeta": "publicaciones/2026-11-22-1500-paseo-sin-tirones-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1500-fuegos-anio-nuevo-bully",
    "portada": false
   }
  ],
@@ -2521,6 +2566,13 @@
   {
    "fecha": "2026-12-04",
    "carpeta": "publicaciones/2026-12-04-1100-parvovirus-cane-corso",
+   "portada": true
+  }
+ ],
+ "publicaciones/2026-12-06-1100-caca-habla-cane-corso/hook_universo.jpg": [
+  {
+   "fecha": "2026-12-06",
+   "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
    "portada": true
   }
  ]

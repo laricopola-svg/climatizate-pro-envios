@@ -1,0 +1,71 @@
+{
+ "clips": [
+  {
+   "photo": "publicaciones/2026-12-06-1100-caca-habla-cane-corso/hook_universo.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "text": "Le pedí al universo una señal de que mi Cane Corso está sano…",
+   "sub": "",
+   "size": 84,
+   "dur": 2.4,
+   "text_y": 700
+  },
+  {
+   "photo": "banco/cane-corso/cc_002.jpg",
+   "fx": 0.78,
+   "fy": 0.4,
+   "text": "…y la señal llegó al patio.",
+   "sub": "(Sí, esa señal. Tranquilo, es ciencia)",
+   "size": 84,
+   "dur": 2.6,
+   "text_y": 1250
+  },
+  {
+   "photo": "banco/cane-corso/cc_001.jpg",
+   "fx": 0.92,
+   "fy": 0.5,
+   "text": "La caca habla. Mírala al recogerla",
+   "sub": "Firme, que se tome bien con la bolsa y color café parejo = buena señal",
+   "size": 80,
+   "dur": 3.3,
+   "text_y": 1220
+  },
+  {
+   "photo": "banco/cane-corso/cc_010.jpg",
+   "fx": 0.92,
+   "fy": 0.5,
+   "text": "¿Blanda un día tras cambiar el alimento?",
+   "sub": "Puede pasar. Cambia la comida de a poco: 7 a 10 días mezclando",
+   "size": 78,
+   "dur": 3.3,
+   "text_y": 1220
+  },
+  {
+   "photo": "banco/cane-corso/cc_002.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "text": "ALERTA: con sangre, negra como alquitrán o con gusanos",
+   "sub": "O diarrea +24 h, vómitos o decaído: veterinario ese mismo día",
+   "size": 66,
+   "dur": 3.6,
+   "text_y": 1330,
+   "fit": "contain"
+  },
+  {
+   "photo": "banco/cane-corso/cc_010.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "text": "Dato TeamFS",
+   "sub": "Lleva una foto o muestra al veterinario. Y al comprar un cachorro, pide su registro de desparasitaciones y vacunas (más el registro KCC).",
+   "size": 80,
+   "dur": 4.6,
+   "text_y": 1000,
+   "fit": "contain"
+  }
+ ],
+ "end": {
+  "title": "Síguenos: más datos de molosos sin cuento",
+  "sub": "Cane Corso KCC · American Bully ABKC",
+  "dur": 2.6
+ }
+}
