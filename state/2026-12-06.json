@@ -130,7 +130,7 @@
    "estado": "borrador"
   }
  ],
- "ultima_revision": "2026-12-06T18:05-03:00",
+ "ultima_revision": "2026-12-06T19:05-03:00",
  "revisiones": [
   {
    "hora": "2026-12-06T07:05-03:00",
@@ -178,6 +178,10 @@
   },
   {
    "hora": "2026-12-06T18:05-03:00",
+   "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La n.1 (11:00) y la n.2 (15:00) ya pasaron su hora; si se aprueban se programarán a ahora + 10 min."
+  },
+  {
+   "hora": "2026-12-06T19:05-03:00",
    "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La n.1 (11:00) y la n.2 (15:00) ya pasaron su hora; si se aprueban se programarán a ahora + 10 min."
   }
  ]
