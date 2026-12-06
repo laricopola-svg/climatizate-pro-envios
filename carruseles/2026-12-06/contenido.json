@@ -1,0 +1,55 @@
+{
+  "tema": "¿Living o dormitorio? 6 preguntas para decidir dónde va tu primer aire (la 6 casi nadie la piensa)",
+  "fecha": "2026-12-06",
+  "id": "2026-12-06",
+  "pilar": "Educativo (dónde instalar el primer equipo: living o dormitorio)",
+  "primer_comentario": "📲 ¿Living o dormitorio? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con los m² de cada espacio, una foto del muro y tu comuna.",
+  "slides": [
+    {"tipo": "portada", "kicker": "Tu primer aire · Verano 2026",
+     "titulo": "¿Living o <span class=c>dormitorio</span>?",
+     "texto": "6 preguntas para decidir dónde va tu primer aire. La 6 casi nadie la piensa. Guárdalo antes de cotizar."},
+    {"tipo": "lista", "kicker": "Preguntas 1 a 3", "titulo": "Mira <span class=c>cómo vives</span>",
+     "items": [
+      {"icono": "⏱", "t": "1. ¿Dónde pasas más horas con calor?", "d": "Si duermes mal, parte por el dormitorio. Si pasas la tarde en el living, por ahí."},
+      {"icono": "☀", "t": "2. ¿Qué espacio recibe el sol de la tarde?", "d": "Ese es el que más se calienta y el que más lo agradece.", "calor": true},
+      {"icono": "💻", "t": "3. ¿Trabajas en casa?", "d": "Si tu escritorio está en el living, ahí rinde más."}
+     ]},
+    {"tipo": "lista", "kicker": "Preguntas 4 a 6", "titulo": "Mira <span class=f>tu espacio</span>",
+     "items": [
+      {"icono": "📐", "t": "4. ¿Cuántos m² tiene?", "d": "Living integrado con comedor o cocina: se mide todo junto."},
+      {"icono": "🏢", "t": "5. ¿Dónde va la unidad de afuera?", "d": "Balcón, terraza o logia cerca: menos recorrido y más ordenado."},
+      {"icono": "🚪", "t": "6. ¿La pieza tiene puerta?", "d": "Un equipo en el living no enfría un dormitorio con la puerta cerrada.", "calor": true}
+     ]},
+    {"tipo": "tabla", "kicker": "Según tu caso", "titulo": "¿Cuál <span class=f>te conviene</span>?",
+     "filas": [
+      ["Duermes mal con calor", "Dormitorio"],
+      ["Home office en el living", "Living"],
+      ["Living integrado grande", "Living, según m²"],
+      ["Te pesan los dos", "Uno en cada espacio"]
+     ],
+     "nota": "Capacidad y ubicación se confirman al evaluar tu espacio."},
+    {"tipo": "versus", "kicker": "La duda de siempre", "titulo": "¿Uno grande en el living o <span class=f>uno por espacio</span>?",
+     "a": {"t": "Uno grande para toda la casa", "xs": ["No llega a las piezas con puerta", "Sopla fuerte en el living", "Lo prendes aunque estés en otra pieza"]},
+     "b": {"t": "Uno a la medida de cada espacio", "xs": ["Cada uno según sus m²", "Prendes solo donde estás", "Frío/calor todo el año"]},
+     "nota": "Equipos Inverter frío/calor: climatizan todo el año."},
+    {"tipo": "foto", "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": "92% 30%", "ajuste": "auto",
+     "kicker": "Instalación real", "titulo": "En el living, arriba y despejado",
+     "texto": "Donde reparte el aire hacia el espacio que más usas, con el recorrido ordenado.",
+     "etiqueta": "Instalación real · Santiago"},
+    {"tipo": "lista", "kicker": "Así lo instalamos", "titulo": "Bien instalado, <span class=c>de verdad</span>",
+     "items": [
+      {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y compara living o dormitorio."},
+      {"icono": "⌖", "t": "Ubicado donde reparte el aire", "d": "Sin soplarte directo a la cama, al sillón ni al escritorio."},
+      {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, terminaciones limpias y tu espacio limpio."}
+     ]},
+    {"tipo": "cta", "kicker": "¿Living o dormitorio?", "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+     "texto": "Mándanos los m² de cada espacio, una foto del muro y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+     "boton": "Cotiza en climatizatepro.cl"}
+  ],
+  "captions": {
+    "instagram": "¿Dónde instalar el aire acondicionado: living o dormitorio? 🤔 6 preguntas para decidir tu primer equipo: dónde pasas más horas con calor, qué espacio recibe el sol de la tarde, si trabajas en casa, cuántos m² tiene, dónde va la unidad de afuera y… si la pieza tiene puerta (la 6 casi nadie la piensa). ¿Living o dormitorio? Comenta cuál. Guárdalo y mándaselo a quien está por comprar. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #verano #inverter #hogar",
+    "facebook": "¿Tu primer aire va en el living o en el dormitorio? 🤔 Hazte estas 6 preguntas: 1) ¿dónde pasas más horas con calor?; 2) ¿qué espacio recibe el sol de la tarde?; 3) ¿trabajas en casa?; 4) ¿cuántos m² tiene (si el living está integrado, se mide todo junto)?; 5) ¿dónde puede ir la unidad de afuera?; y 6) la que casi nadie piensa: ¿la pieza tiene puerta? Un equipo en el living no enfría un dormitorio con la puerta cerrada. Si duermes mal con calor, parte por el dormitorio; si haces home office en el living, por ahí; y si te pesan los dos, lo ideal es uno a la medida de cada espacio. Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias y 6 meses de garantía de instalación, y puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+    "tiktok": "¿Dónde instalar el aire acondicionado, living o dormitorio? 6 preguntas para decidir tu primer equipo en Santiago (la 6 casi nadie la piensa). Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #verano",
+    "linkedin": "¿Climatizar la recepción o las oficinas? La misma lógica que en una casa: parte por el espacio donde el equipo pasa más horas con calor, mira cuál recibe el sol de la tarde, mide los m² reales (los espacios abiertos se miden completos) y recuerda que un equipo en un área común no enfría una oficina con la puerta cerrada. Muchas veces conviene un equipo a la medida de cada espacio. En Climatízate Pro evaluamos capacidad y ubicación, e instalamos equipos split muro Inverter frío/calor con recorrido ordenado, terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-06",
+ "fecha": "2026-12-06",
+ "hora": "19:00",
+ "pilar": "Tips Midea (serie «Tu Midea puede más #11»: siesta del domingo)",
+ "tema": "Tu Midea puede más #11: ¿siesta del domingo con 28 °C? 3 botones para dormirla fresco (el 3 ni lo escuchas)",
+ "audio_ig": "Deck The Halls (Jazz) Global Genius",
+ "tiktok_title": "Midea Airvolution: 3 botones para la siesta del domingo con calor",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Quieres tu pieza fresca para la siesta? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Tu Midea puede más #11", "titulo": "¿Siesta con 28 °C?", "sub": "El 3 ni lo escuchas.",
+   "voz": "¿Siesta del domingo con veintiocho grados? Tu Midea, así.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "1", "titulo": "Sleep", "sub": "Ajusta la temperatura de a poco.",
+   "voz": "Uno: Sleep, y la temperatura se va ajustando solita.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "2", "titulo": "Timer", "sub": "Se apaga a la hora que elijas.",
+   "voz": "Dos: el Timer, que se apague cuando despiertes.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.6, 0.35], "ajuste": "auto",
+   "chip": "3 · El que casi nadie usa", "titulo": "Silence", "sub": "Según modelo y control.",
+   "voz": "Y tres, ojo… Silence, y ni lo escuchas.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Así quedó en Santiago", "titulo": "Bien ubicado, sin soplarte", "sub": "Ordenado y con 6 meses de garantía.",
+   "voz": "Y bien ubicado… no te sopla directo a la cara.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "Tu Midea puede más #11", "titulo": "¿Cuál vas a probar?", "sub": "Escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál vas a probar? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution para la siesta del domingo 😴 1) Sleep: ajusta la temperatura de a poco. 2) Timer: que se apague cuando despiertes. 3) Silence: ni lo escuchas (el que casi nadie usa). ¿Cuál vas a probar? Comenta el número. Mándaselo a quien no perdona la siesta. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #inverter #verano",
+  "facebook": "¿Eres de siesta los domingos? 😴 Con Santiago rondando los 28 °C, tu Midea Airvolution tiene 3 botones para dormirla fresco: 1) Sleep, que va ajustando la temperatura de a poco para que no pases frío; 2) Timer, para que se apague solito cuando despiertes y no quede prendido toda la tarde; y 3) el que casi nadie usa: Silence, para que ni lo escuches (funciones según modelo y control). Y lo que más ayuda: que el equipo quede bien ubicado, sin soplarte directo a la cara. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias y 6 meses de garantía de instalación. ¿En qué comuna estás? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution: 3 botones del control para la siesta con calor (el 3 ni lo escuchas). Aire acondicionado en Santiago con instalación ordenada y garantía. Funciones según modelo y control. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #instalación #verano"
+ }
+}
