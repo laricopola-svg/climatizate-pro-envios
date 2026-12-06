@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a2485dc888a84be",
   "enviado": "2026-12-05T19:40:54-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-05T20:05:00-03:00",
+  "ultima_revision": "2026-12-05T21:03:00-03:00",
   "aprendizaje": "Semana 28/11–05/12 (Metricool 7 días; piezas del 05/12 aún sin datos). TIKTOK mejores: 'POV profesión' 553 (fotos), 'POV papá no quiere nada' 491 (fotos), post manual de Sara 'guardar sus recuerdos' 440, '¿cuál le regalarías a tu papá?' 406 (fotos), 'Nada me asusta, tengo 3 hijos' 358 (video), 'regalo para la tía' 325 (fotos), 'tata huellitas' 321 (fotos). Peores: 'familia a juego' 80 (video), 'mamá desde' 82 (video), 'pareja' 84 (video), 'jockeys del curso' 90 (video), 'pymes antes/después' 120 (video), 'amiga secreta' 136. FACEBOOK mejores: 'amiga secreta' 269, 'familia' 244, 'mamá desde' 232, 'tata' 228, 'pareja' 226, 'papá POV' 218; peores: 'equipo con nombre' 2, '3 hijos' 0, 'pymes regalo' 10, 'mamá amigo secreto' 30, 'licenciatura' 37. INSTAGRAM: el post manual de Sara 'guardar sus recuerdos' 160 vistas/135 alcance/8 interacciones (5-10 veces el resto); luego licenciatura 36, POV papá 35, mamá desde 28; peores: tata 13 (reciente), pareja 18, pymes 18; guardados y compartidos en 0 en todos; skip rate 45–89 %. PATRÓN: (1) TikTok: fotos > video otra vez (los 5 peores son video, salvo el humor con número); (2) ganan los POV/regalos con alguien concreto (papá, tata, tía, profesión) y lo real/emotivo hecho por Sara; (3) empresas rinden poco en FB/IG. APLICADO al 06/12 (domingo, 3 personas): 10:00 mariposas con modelo (Reel más visto de IG) en fotos; 15:00 dibujo del sobrino → polerón (conecta con 'guardar sus recuerdos') en fotos; 19:30 humor 'alguien así en la familia' con etiquetas, en video (único formato de video que rindió).",
   "canva_ia": "sin cupo: el 05-12 ~19:35 generate-image devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos reales del banco.",
   "investigacion": "Navidad más austera y gasto planificado (Meganoticias 24-11): conviene 'pide con tiempo' y regalos con significado. Fin del año escolar y vacaciones según región (El Mostrador 17-11, BioBio 16-11). Tendencias TikTok/Reels de diciembre (SocialPilot, Virlo, Metricool, SocialBee): reveals y regalos con reacción; las pistas en tendencia con sello no están en la biblioteca comercial de la cuenta, se usan instrumentales ya resueltas. Sin métricas citables de cuentas locales de estampado.",
@@ -12,7 +12,8 @@
   "personas_en_piezas": "1 de 3 con persona visible (mariposas con modelo); no hay fotos nuevas con personas ni cupo de IA. Se pidió a Sara en el correo subir fotos/videos con personas.",
   "respuestas_procesadas": [],
   "cambios": [
-    "05-12 20:05: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); voz y contacto OK; programadas las 3 publicaciones del 06-12 en IG (Reel), FB (Reel) y TikTok (9 posts)."
+    "05-12 20:05: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); voz y contacto OK; programadas las 3 publicaciones del 06-12 en IG (Reel), FB (Reel) y TikTok (9 posts).",
+    "05-12 21:03: sin respuestas de Sara en el hilo del 06-12; los 9 posts siguen PENDING en Metricool con autoPublish. Nada que cambiar."
   ],
   "publicaciones": [
     {
