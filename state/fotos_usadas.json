@@ -590,6 +590,11 @@
    "fecha": "2026-11-23",
    "carpeta": "publicaciones/2026-11-23-1100-sol-piel-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-07",
+   "carpeta": "publicaciones/2026-12-07-1100-hidratacion-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_019.jpg": [
@@ -744,6 +749,11 @@
    "fecha": "2026-11-23",
    "carpeta": "publicaciones/2026-11-23-1100-sol-piel-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-07",
+   "carpeta": "publicaciones/2026-12-07-1100-hidratacion-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_028.jpg": [
@@ -877,6 +887,11 @@
   {
    "fecha": "2026-11-23",
    "carpeta": "publicaciones/2026-11-23-1100-sol-piel-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-07",
+   "carpeta": "publicaciones/2026-12-07-1100-hidratacion-bully",
    "portada": false
   }
  ],
@@ -2011,6 +2026,11 @@
    "fecha": "2026-11-03",
    "carpeta": "publicaciones/2026-11-03-1100-errores-comida-bully",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-07",
+   "carpeta": "publicaciones/2026-12-07-1100-hidratacion-bully",
+   "portada": false
   }
  ],
  "marca/fichas/camada_abkc.jpg": [

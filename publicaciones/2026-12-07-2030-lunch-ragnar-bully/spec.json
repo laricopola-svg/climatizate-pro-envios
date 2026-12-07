@@ -1,0 +1,12 @@
+{
+"clips": [
+{"photo": "marca/fichas/ragnar_poster.jpg", "fit": "contain", "text": "LUNCH EN TEAMFS", "sub": "Entré al primer local que vi: mi plato. Reseña honesta de Ragnar", "size": 84, "dur": 2.6},
+{"photo": "marca/fichas/ragnar_xl_ficha.jpg", "fit": "contain", "text": "Tiempo de espera: 0 min", "sub": "Me senté antes de que sonara la bolsa. Servicio: 10/10", "size": 80, "dur": 2.8},
+{"photo": "marca/fichas/ragnar_dakota.jpg", "fit": "contain", "text": "Plato principal: 5 estrellas", "sub": "Lo terminé en 4 segundos. Dakota dice que fueron 3", "size": 80, "dur": 2.8},
+{"photo": "marca/fichas/kopito_poster.jpg", "fit": "contain", "text": "Postre: zapatilla", "sub": "Recomendación de Kopito (8 meses). El chef NO la recomienda", "size": 84, "dur": 2.8},
+{"photo": "marca/fichas/bella_poster.jpg", "fit": "contain", "text": "Ambiente", "sub": "Bella vino solo a sacarle fotos al plato", "size": 88, "dur": 2.4},
+{"photo": "marca/fichas/krypto_vs_bella.jpg", "fit": "contain", "text": "Lo malo: las porciones", "sub": "Krypto pidió repetir. El humano dijo «no». Una estrella menos para el humano", "size": 80, "dur": 2.8},
+{"photo": "marca/fichas/camada_abkc.jpg", "fit": "contain", "text": "Dato TeamFS", "sub": "¿Come como aspiradora? Plato lento o 2 comidas al día. Guata hinchada + arcadas sin vomitar → veterinario YA", "size": 86, "dur": 4.4}
+],
+"end": {"title": "¿Cuántas estrellas le da tu perro a su plato? Síguenos", "sub": "Cane Corso KCC · American Bully ABKC", "dur": 2.6}
+}

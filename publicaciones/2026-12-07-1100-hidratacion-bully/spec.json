@@ -1,0 +1,11 @@
+{
+ "slides": [
+  {"type": "cover", "kicker": "Educativo · American Bully", "title": "¿Tu Bully toma poca agua o solo te mira feo cuando la cambias?", "title_size": 64, "subtitle": "Test de deshidratación en 10 segundos (para hacerlo HOY, con 30 °C).", "cta": "Desliza →", "big": "10s"},
+  {"type": "point", "photo": "banco/american-bully/bully_048.jpg", "fx": 0.4, "fy": 0.5, "label": "Test 1 · Encías", "headline": "Tócalas con el dedo", "body": "Deben estar húmedas y rosadas. Si se sienten pegajosas o secas, ojo: puede estar tomando menos agua de la que necesita."},
+  {"type": "point", "photo": "banco/american-bully/bully_035.jpg", "fx": 0.5, "fy": 0.3, "label": "Test 2 · La piel", "headline": "Pellizca suave entre los hombros", "body": "Levanta un poquito la piel y suelta: debe volver a su lugar al tiro. Si se queda «parada» o vuelve lento, es una señal de alerta."},
+  {"type": "point", "photo": "banco/american-bully/bully_027.jpg", "fx": 0.5, "fy": 0.4, "label": "Test 3 · Ojos y energía", "headline": "Mírale la cara", "body": "Ojos hundidos, nariz muy seca, cansancio raro o jadeo que no se le pasa a la sombra: no es flojera de verano."},
+  {"type": "point", "photo": "banco/american-bully/bully_053.jpg", "fx": 0.45, "fy": 0.5, "label": "Prevención", "headline": "Agua fresca en 2+ lugares", "body": "Bebederos a la sombra, cambiados 2 veces al día, y agua en cada paseo. Más bebederos = más sorbos (sí, aunque te los dé vuelta)."},
+  {"type": "point", "label": "Dato TeamFS", "big": "!", "headline": "Encías secas + decaído + vómitos o diarrea", "body": "Eso no se arregla en casa: consulta a tu veterinario ese mismo día. Nunca le des sueros ni remedios por tu cuenta."},
+  {"type": "cta", "headline": "¿Tu Bully es CAMELLO o PATO con el agua?", "highlight": "Comenta: CAMELLO o PATO", "bullets": ["Guárdalo para el próximo día de calor", "Compártelo con quien tiene un moloso", "Síguenos para más tips de molosos"]}
+ ]
+}
