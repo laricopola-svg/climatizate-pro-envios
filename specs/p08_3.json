@@ -1,0 +1,7 @@
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/pausa_dramatica_verano.jpg","pos":[0.5,0.5],"chip":"Amigo secreto de la pega","titulo":"Para el que ya está en modo vacaciones","resaltar":["modo vacaciones"],"sub":"Elige 1, 2 o 3"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/gato_playacetamol.jpg","pos":[0.5,0.5],"chip":"1","titulo":"\"Necesito un PLAYAcetamol\"","resaltar":["PLAYAcetamol"],"sub":"Para el que ya cuenta los días para la playa.","ajuste":"completa"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/pollito_buena_onda.jpg","pos":[0.5,0.5],"chip":"2","titulo":"\"Me cansé de ser buena onda\"","resaltar":["buena onda"],"sub":"Para el que cierra el año sin paciencia.","ajuste":"completa"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/pausa_dramatica_verano.jpg","pos":[0.5,0.5],"chip":"3","titulo":"\"Pausa dramática.\"","resaltar":["dramática"],"sub":"Para la reina del suspenso en la reunión.","ajuste":"completa"},
+{"tipo":"cta","titulo":"¿Cuál le regalarías? Comenta 1, 2 o 3","resaltar":["1, 2 o 3"],"sub":"Y etiqueta a tu compañero de pega. ¿Tienes su frase? La diseñamos. Pide con tiempo para Navidad."}
+]}

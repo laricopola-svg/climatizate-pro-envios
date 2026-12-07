@@ -1,0 +1,56 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/jockey_logo_negro.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "Negocios de verano",
+"titulo": "¿Tu negocio se llena en verano?",
+"resaltar": [
+"en verano"
+],
+"sub": "Heladerías, cafés con terraza, food trucks, ferias y colonias de verano"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/cat_pique_mujer.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "1 · Polera piqué",
+"titulo": "Tu equipo con tu logo en el pecho",
+"resaltar": [
+"tu logo"
+],
+"sub": "En el color de tu marca. Imagen referencial.",
+"ajuste": "completa"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/cat_dryfit_nino.jpg",
+"pos": [
+0.5,
+0.5
+],
+"chip": "2 · Dryfit + merch",
+"titulo": "Dryfit fresca + jockey, delantal y botellas con tu logo",
+"resaltar": [
+"con tu logo"
+],
+"sub": "Textil con DTF y botellas, vasos y termos con UV DTF. Imagen referencial.",
+"ajuste": "completa"
+},
+{
+"tipo": "cta",
+"titulo": "¿De qué es tu negocio de verano? Cuéntanos",
+"resaltar": [
+"Cuéntanos"
+],
+"sub": "Te mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada uniformados."
+}
+]
+}
