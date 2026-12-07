@@ -1,0 +1,55 @@
+{
+  "tema": "¿Que la cuenta de la luz de diciembre no se dispare? 6 hábitos con tu Midea Airvolution (el 6 casi nadie lo revisa)",
+  "fecha": "2026-12-07",
+  "id": "2026-12-07",
+  "pilar": "Midea (ahorro: la cuenta de la luz de diciembre)",
+  "primer_comentario": "📲 ¿Quieres que tu aire gaste menos este verano? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro y tu comuna.",
+  "slides": [
+    {"tipo": "portada", "kicker": "Tu Midea puede más · Ahorro",
+     "titulo": "Que la <span class=c>cuenta de diciembre</span> no se dispare",
+     "texto": "6 hábitos con tu Midea Airvolution. El 6 casi nadie lo revisa. Guárdalo para el verano."},
+    {"tipo": "lista", "kicker": "Hábitos 1 a 3", "titulo": "Cuando lo <span class=f>prendes</span>",
+     "items": [
+      {"icono": "⚡", "t": "1. Turbo un ratito, no todo el día", "d": "Llegas a una pieza caliente: Turbo para partir y después a temperatura moderada.", "calor": true},
+      {"icono": "🌿", "t": "2. ECO+ cuando ya está fresco", "d": "Mantiene el ambiente gastando menos."},
+      {"icono": "🚪", "t": "3. Puertas y cortinas cerradas", "d": "El frío se queda donde estás y el sol de la tarde no entra."}
+     ]},
+    {"tipo": "lista", "kicker": "Hábitos 4 a 6", "titulo": "Lo que <span class=c>casi nadie hace</span>",
+     "items": [
+      {"icono": "⏱", "t": "4. Timer para que se apague solito", "d": "En la noche o cuando sales, que no quede prendido de más."},
+      {"icono": "🧼", "t": "5. Filtros limpios e I-Clean", "d": "Filtros con el equipo apagado y según su manual. Un equipo limpio no trabaja forzado."},
+      {"icono": "📶", "t": "6. Mira el consumo en la app WiFi", "d": "Si subió harto, sabes qué hábito cambiar. El que casi nadie revisa.", "calor": true}
+     ]},
+    {"tipo": "tabla", "kicker": "Tu día de verano", "titulo": "¿Qué botón <span class=f>a qué hora</span>?",
+     "filas": [
+      ["Llegas y está un horno", "Turbo un rato"],
+      ["Ya está fresco", "ECO+"],
+      ["Te vas a acostar", "Sleep + Timer"],
+      ["Sales todo el día", "Apágalo o prográmalo"]
+     ],
+     "nota": "Funciones según modelo y control."},
+    {"tipo": "versus", "kicker": "La duda de siempre", "titulo": "¿Al mínimo todo el día o <span class=f>con ECO+ y Timer</span>?",
+     "a": {"t": "Al mínimo, todo el día", "xs": ["No enfría más rápido", "Trabaja forzado", "La cuenta lo nota"]},
+     "b": {"t": "Moderado, ECO+ y Timer", "xs": ["Fresco y parejo", "Prendido solo cuando estás", "Ves el consumo en la app"]},
+     "nota": "Equipos Inverter frío/calor: climatizan todo el año."},
+    {"tipo": "foto", "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": "55% 20%", "ajuste": "auto",
+     "kicker": "Instalación real", "titulo": "Bien instalado, gasta menos",
+     "texto": "Arriba, despejado y donde reparte el aire: no tiene que trabajar forzado.",
+     "etiqueta": "Instalación real · Santiago"},
+    {"tipo": "lista", "kicker": "Así lo instalamos", "titulo": "Bien instalado, <span class=c>de verdad</span>",
+     "items": [
+      {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl."},
+      {"icono": "⌖", "t": "Capacidad y ubicación justas", "d": "Según tus m² y donde reparte el aire, sin soplarte directo."},
+      {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, terminaciones limpias y tu espacio limpio."}
+     ]},
+    {"tipo": "cta", "kicker": "¿Cuál no hacías?", "titulo": "Escríbenos <span class=f>AIRE</span> y te guiamos",
+     "texto": "Mándanos una foto del muro y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+     "boton": "Cotiza en climatizatepro.cl"}
+  ],
+  "captions": {
+    "instagram": "Cómo ahorrar luz con el aire acondicionado este verano 💡 6 hábitos con tu Midea Airvolution: Turbo un ratito (no todo el día), ECO+ cuando ya está fresco, puertas y cortinas cerradas, Timer, filtros limpios + I-Clean y… mirar el consumo en la app WiFi (el 6 casi nadie lo revisa). ¿Cuál no hacías? Comenta el número. Guárdalo y mándaselo a quien paga la cuenta. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #ahorro #verano",
+    "facebook": "¿Te asusta la cuenta de la luz de diciembre? 💡 Con tu Midea Airvolution hay 6 hábitos que ayudan harto: 1) Turbo solo un ratito al llegar y después temperatura moderada; 2) ECO+ cuando ya está fresco; 3) puertas y cortinas cerradas para que el frío se quede donde estás; 4) Timer para que se apague solito en la noche o cuando sales; 5) filtros limpios (con el equipo apagado y según su manual) e I-Clean; y 6) el que casi nadie hace: mirar el consumo en la app WiFi para saber qué cambiar. Funciones según modelo y control. Y ojo: un equipo bien instalado, con la capacidad justa y bien ubicado, no trabaja forzado. Instalamos equipos Inverter frío/calor con recorrido ordenado, terminaciones limpias y 6 meses de garantía de instalación. ¿En qué comuna estás? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+    "tiktok": "Cómo ahorrar luz con el aire acondicionado: 6 hábitos con tu Midea Airvolution (el 6 casi nadie lo revisa). Aire acondicionado en Santiago con instalación ordenada y garantía. Funciones según modelo y control. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #ahorro #instalación",
+    "linkedin": "En oficinas, consultas y locales, el consumo del aire acondicionado en verano depende más de los hábitos que del equipo: partir con Turbo y bajar a una temperatura moderada, usar modos de ahorro como ECO+, mantener puertas cerradas, programar el apagado fuera de horario con Timer o la app, mantener filtros limpios y revisar el consumo en la app WiFi (funciones según modelo y control). A eso se suma una instalación con la capacidad y ubicación correctas, para que el equipo no trabaje forzado. En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+  }
+}

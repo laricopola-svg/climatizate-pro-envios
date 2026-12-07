@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-07",
+ "fecha": "2026-12-07",
+ "hora": "19:00",
+ "pilar": "Errores y mitos (serie «¿Mito o verdad?»: instalar en departamento)",
+ "tema": "¿Mito o verdad? ¿Vives en depa? 3 mitos antes de instalar tu aire (el 3 te evita un lío con el vecino)",
+ "audio_ig": "Who You Share It With Layup",
+ "tiktok_title": "Aire acondicionado en depa: 3 mitos antes de instalar en Santiago",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Reglas según tu edificio. Ubicación final según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Vives en depa? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro, una del balcón y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "¿Mito o verdad?", "titulo": "¿Vives en depa? 3 mitos", "sub": "El 3 te evita un lío con el vecino.",
+   "voz": "¿Vives en depa? Ojo… tres mitos antes de instalar aire.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "1 · Mito", "titulo": "«En depa no se puede»", "sub": "Se puede: pregunta las reglas de tu edificio.",
+   "voz": "Uno: en depa no se puede… mito, sí se puede.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "2 · Mito", "titulo": "«Va en cualquier rincón»", "sub": "La de afuera necesita espacio para respirar.",
+   "voz": "Dos: la de afuera va en cualquier rincón… mito.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg", "pos": [0.75, 0.4], "ajuste": "completa",
+   "chip": "3 · El que casi nadie cree", "titulo": "«El agua da lo mismo»", "sub": "Se resuelve para no mojar a nadie.",
+   "voz": "Y tres, ojo… el agua no le puede caer al vecino.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.6, 0.35], "ajuste": "auto",
+   "chip": "Así quedó en Santiago", "titulo": "Ordenado y con garantía", "sub": "6 meses de garantía de instalación.",
+   "voz": "Así lo dejamos: ordenado, limpio y con garantía.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Mito o verdad?", "titulo": "¿Cuál creías tú?", "sub": "Escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál creías tú? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado en depa: ¿mito o verdad? 🏢 1) «En depa no se puede»: mito, se puede (pregunta las reglas de tu edificio). 2) «La de afuera va en cualquier rincón»: mito, necesita espacio para respirar. 3) «El agua da lo mismo»: mito, se resuelve para no mojar al vecino. ¿Cuál creías tú? Comenta el número. Mándaselo a quien vive en depa y pasa calor. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #departamento #inverter #verano",
+  "facebook": "¿Vives en departamento y crees que no puedes tener aire? 🏢 Tres mitos que escuchamos harto: 1) «En depa no se puede»: sí se puede, solo pregunta en la administración las reglas para la unidad de afuera. 2) «La de afuera va en cualquier rincón del balcón»: necesita espacio para respirar y una base firme. 3) El que casi nadie cree: «el agua que bota da lo mismo». Se resuelve para que no le caiga al vecino de abajo. Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. Antes de decidir, míralo en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna vives? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado en departamento: 3 mitos antes de instalar en Santiago (el 3 te evita un lío con el vecino). Instalación de aire acondicionado Inverter, Midea Airvolution entre otros, ordenada y con garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #departamento #MideaAirvolution"
+ }
+}
