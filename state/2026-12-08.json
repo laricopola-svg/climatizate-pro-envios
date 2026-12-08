@@ -177,6 +177,10 @@
   {
    "hora": "2026-12-08T19:05-03:00",
    "resultado": "sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado); sin cambios. Nota: las horas de las piezas 1 (11:00) y 2 (15:00) ya pasaron; si se aprueban, se reprogramarán a ahora+10 min"
+  },
+  {
+   "hora": "2026-12-08T20:05-03:00",
+   "resultado": "sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado); sin cambios. Nota: las horas de las piezas 1 (11:00) y 2 (15:00) ya pasaron y la 3 (20:30) está a 25 min; si se aprueban, las vencidas o a <5 min se reprogramarán a ahora+10 min"
   }
  ]
 }
