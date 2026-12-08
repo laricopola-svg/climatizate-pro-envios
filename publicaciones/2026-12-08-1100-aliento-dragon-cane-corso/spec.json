@@ -1,0 +1,71 @@
+{
+ "clips": [
+  {
+   "photo": "publicaciones/2026-12-08-1100-aliento-dragon-cane-corso/hook_dragon.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "text": "",
+   "sub": "",
+   "dur": 2.0
+  },
+  {
+   "photo": "publicaciones/2026-11-16-1100-auto-horno-cane-corso/src_1air127z2Y3OrlL5QXQKNEfi2EXqQIggi.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "text": "POV: tu Cane Corso te da el beso de los buenos días",
+   "sub": "…y huele a DRAGÓN",
+   "size": 80,
+   "dur": 2.6,
+   "text_y": 1330,
+   "fit": "contain"
+  },
+  {
+   "photo": "publicaciones/2026-11-16-1100-auto-horno-cane-corso/src_1Z6AwSfJzr8L5_4IodQKUhPPUNmzWei1i.jpg",
+   "fx": 1.0,
+   "fy": 0.5,
+   "text": "Ese aliento NO es «normal de perro»",
+   "sub": "Muchas veces es sarro: la capa café pegada al diente",
+   "size": 80,
+   "dur": 3.2,
+   "text_y": 1250
+  },
+  {
+   "photo": "publicaciones/2026-11-16-1100-auto-horno-cane-corso/src_1xYZ7wqBPIF-AO3jIuazFJz6LxLQ0g39X.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "text": "Revisa 1 vez por semana",
+   "sub": "Encías rosadas · dientes sin capa café · ninguno roto o suelto",
+   "size": 80,
+   "dur": 3.4,
+   "text_y": 1250,
+   "fit": "contain"
+  },
+  {
+   "photo": "banco/american-bully/bully_037.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "text": "Ojo con lo que muerde",
+   "sub": "Cero huesos cocidos y piedras: fracturan dientes. Mordedores firmes de su tamaño",
+   "size": 80,
+   "dur": 3.4,
+   "text_y": 1330,
+   "fit": "contain"
+  },
+  {
+   "photo": "publicaciones/2026-11-16-1100-auto-horno-cane-corso/src_1G0ZIUmY_lA0NO4iR6zTw3VeOEOvMV3np.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "text": "Dato TeamFS",
+   "sub": "Encías rojas o que sangran, mastica de un lado o deja de comer: veterinario. La limpieza dental la indica él, no un tutorial.",
+   "size": 80,
+   "dur": 4.8,
+   "text_y": 1260,
+   "fit": "contain"
+  }
+ ],
+ "end": {
+  "title": "Síguenos: más datos de molosos sin cuento",
+  "sub": "Cane Corso KCC · American Bully ABKC",
+  "dur": 2.6
+ }
+}

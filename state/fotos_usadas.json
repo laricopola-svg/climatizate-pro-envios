@@ -634,6 +634,11 @@
    "fecha": "2026-11-24",
    "carpeta": "publicaciones/2026-11-24-1500-foto-regalo-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1500-suelta-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_005.jpg": [
@@ -731,6 +736,11 @@
   {
    "fecha": "2026-11-24",
    "carpeta": "publicaciones/2026-11-24-1500-foto-regalo-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1500-suelta-bully",
    "portada": false
   }
  ],
@@ -853,6 +863,11 @@
   {
    "fecha": "2026-11-24",
    "carpeta": "publicaciones/2026-11-24-1500-foto-regalo-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1500-suelta-bully",
    "portada": false
   }
  ],
@@ -1154,6 +1169,11 @@
   {
    "fecha": "2026-11-24",
    "carpeta": "publicaciones/2026-11-24-1100-patas-lamidas-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1100-aliento-dragon-cane-corso",
    "portada": false
   }
  ],
@@ -1964,6 +1984,11 @@
    "fecha": "2026-11-24",
    "carpeta": "publicaciones/2026-11-24-1500-foto-regalo-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1500-suelta-bully",
+   "portada": false
   }
  ],
  "publicaciones/2026-11-02-1500-olfato-bully/src_1hF3zmxQZDH_xs47jp2uSI61De37hq8v_.jpg": [
@@ -2258,6 +2283,11 @@
    "fecha": "2026-11-18",
    "carpeta": "publicaciones/2026-11-18-2030-perrinovela-cap10-la-foto",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-2030-arbolito-guardianes",
+   "portada": true
   }
  ],
  "publicaciones/2026-11-10-1100-espigas-cane-corso/src_10pEBn_cYX.jpg": [
@@ -2435,12 +2465,22 @@
    "fecha": "2026-11-16",
    "carpeta": "publicaciones/2026-11-16-1100-auto-horno-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1100-aliento-dragon-cane-corso",
+   "portada": false
   }
  ],
  "publicaciones/2026-11-16-1100-auto-horno-cane-corso/src_1Z6AwSfJzr8L5_4IodQKUhPPUNmzWei1i.jpg": [
   {
    "fecha": "2026-11-16",
    "carpeta": "publicaciones/2026-11-16-1100-auto-horno-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1100-aliento-dragon-cane-corso",
    "portada": false
   }
  ],
@@ -2449,12 +2489,22 @@
    "fecha": "2026-11-16",
    "carpeta": "publicaciones/2026-11-16-1100-auto-horno-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1100-aliento-dragon-cane-corso",
+   "portada": false
   }
  ],
  "publicaciones/2026-11-16-1100-auto-horno-cane-corso/src_1xYZ7wqBPIF-AO3jIuazFJz6LxLQ0g39X.jpg": [
   {
    "fecha": "2026-11-16",
    "carpeta": "publicaciones/2026-11-16-1100-auto-horno-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1100-aliento-dragon-cane-corso",
    "portada": false
   }
  ],
@@ -2594,6 +2644,20 @@
    "fecha": "2026-12-06",
    "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
    "portada": true
+  }
+ ],
+ "publicaciones/2026-12-08-1100-aliento-dragon-cane-corso/hook_dragon.jpg": [
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-1100-aliento-dragon-cane-corso",
+   "portada": true
+  }
+ ],
+ "canva:MAHcqQzOjPM": [
+  {
+   "fecha": "2026-12-08",
+   "carpeta": "publicaciones/2026-12-08-2030-arbolito-guardianes",
+   "portada": false
   }
  ]
 }

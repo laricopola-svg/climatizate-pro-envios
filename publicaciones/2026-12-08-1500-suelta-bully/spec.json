@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Instructivo · American Bully",
+   "title": "Tu Bully se robó una bola del árbol y quiere persecución",
+   "title_size": 58,
+   "subtitle": "«SUELTA» en 4 pasos, sin correr detrás de él.",
+   "cta": "Desliza →",
+   "big": "4"
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_034.jpg",
+   "fx": 0.25,
+   "fy": 0.5,
+   "label": "Paso 1 · El cambio",
+   "headline": "Cambia, no quites",
+   "body": "Con un juguete que le guste poco, ofrécele un premio más rico frente a la nariz. Cuando abra la boca y suelte, di «suelta» y premia. Devuélvele el juguete: soltar no significa perderlo."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_029.jpg",
+   "fx": 0.5,
+   "fy": 0.35,
+   "label": "Paso 2 · La palabra",
+   "headline": "Primero la palabra, después el premio",
+   "body": "Cuando ya suelta al ver el premio, di «suelta» ANTES de mostrarlo. Sesiones de 3 a 5 minutos, 10 repeticiones, y terminas jugando."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_041.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "label": "Paso 3 · Subir la dificultad",
+   "headline": "De juguete aburrido a cosa «prohibida»",
+   "body": "Practica con su juguete favorito, después con una zapatilla vieja. Así, el día que tome algo peligroso, la palabra ya funciona."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_022.jpg",
+   "fx": 0.5,
+   "fy": 0.45,
+   "label": "Paso 4 · Nada de persecución",
+   "headline": "No corras detrás de él",
+   "body": "Para él, perseguirlo es el mejor juego. Agáchate, llama con voz alegre y ofrece el cambio. Si gruñe o se pone tenso cuidando algo, no se lo quites a la fuerza."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "Adornos, cintas y pilas, fuera de su alcance",
+   "body": "En diciembre la mejor «suelta» es que no lo alcance. Si tragó algo (adorno, pila, cinta), no esperes ni lo hagas vomitar: consulta a tu veterinario al tiro. Si cuida objetos con gruñidos, busca un educador profesional."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Tu Bully es CABALLERO o LADRÓN DE NAVIDAD?",
+   "highlight": "Comenta: CABALLERO o LADRÓN",
+   "bullets": [
+    "Guárdalo para practicar hoy",
+    "Compártelo con quien ya armó el árbol",
+    "Síguenos para más tips de molosos"
+   ]
+  }
+ ]
+}
