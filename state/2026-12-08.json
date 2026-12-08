@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a252ad4a3f5feb7",
   "enviado": "2026-12-07T19:43:51-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-08T15:03:00-03:00",
+  "ultima_revision": "2026-12-08T16:03:00-03:00",
   "aprendizaje": "Semana 30/11–07/12 (Metricool 7 días; piezas del 07/12 aún sin datos). TIKTOK mejores (vistas): post manual de Sara 'guardar sus recuerdos' 440, 'POV dibujo del sobrino' 426 (06/12, fotos), 'pymes regalo al equipo' 407 (EMPRESAS, fotos, pedido real del taller), '¿cuál le regalarías a tu papá?' 406 (fotos), 'POV pareja no quiere nada' 405 (fotos), 'mariposas con nombre' 385 (fotos, modelo), 'POV tata huellitas' 382 (fotos). Peores: 'familia a juego' 80 (video), 'pareja a juego' 84 (video), 'jockeys del curso' 90 (video), 'profesión parte 2' 103 (video), 'uniforme elige color' 125 (fotos). INSTAGRAM (Reels): mejor 'mariposas' 70 vistas / 51 alcance / 10 interacciones / 1 compartido (skip 52 %), luego 'sobrino' 33/22 y 'pareja POV' 30/22 (skip 82 %); peores 'tata' 16, 'jockeys' 21, 'tía' 21; guardados = 0 en todo. Post manual de Sara 160/135. FACEBOOK (vistas Reel): 'amiga secreta' 269, 'familia' 244, 'pareja' 228–236, 'tata' 230, 'profesión 2' 209, 'uniforme elige color' (EMPRESAS) 201, 'mariposas' y 'sobrino' 190; peores: '3 hijos' 0, 'equipo con nombre' 3, 'pymes regalo' 10, 'mamá amigo secreto' 30. PATRÓN: (1) TikTok: fotos > video otra vez (los 4 peores son video); (2) ganan los regalos para alguien concreto con nombres y prenda puesta en una persona (mariposas fue lo mejor en IG con 1 compartido); (3) B2B rinde con pedido real en fotos (TT) y con 'elige' en FB; (4) en IG nadie guarda: hay que dar más razones para guardar/compartir. APLICADO al 08/12 (feriado): 10:00 EMPRESAS con pedido real + ángulo nuevo 'negocios de verano' en fotos; 15:00 POV feriado con los hermanos → regalo para la mamá con nombres y modelo, con el trend 'limpio el lente' (único video del día, para seguir midiendo); 19:30 amigo secreto de la pega 'modo vacaciones' 1-2-3 en fotos. Desviación: solo 1 de 3 piezas con personas (no hay fotos nuevas con modelo en el Drive y Canva sigue sin cupo).",
   "canva_ia": "sin cupo: el 07-12 ~19:50 generate-image (kit corporativo UV DTF) devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos del Drive/banco.",
   "publicaciones": [
@@ -232,7 +232,8 @@
     "11:03 revisión: sin respuestas nuevas de Sara; las 3 siguen programadas (10:00 ya en hora de publicación).",
     "12:03 revisión: sin respuestas nuevas de Sara; las 3 siguen programadas.",
     "13:03 revisión: sin respuestas nuevas de Sara; las 3 siguen programadas.",
-    "15:03 revisión: sin respuestas nuevas de Sara; las 3 siguen programadas (15:00 ya en hora de publicación)."
+    "15:03 revisión: sin respuestas nuevas de Sara; las 3 siguen programadas (15:00 ya en hora de publicación).",
+    "16:03 revisión: sin respuestas nuevas de Sara; las 3 siguen programadas (19:30 pendiente)."
   ],
   "correo_programada": "1a252c16f8dabf0a"
 }
