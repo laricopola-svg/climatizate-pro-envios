@@ -1,0 +1,129 @@
+{
+ "fecha": "2026-12-08",
+ "dia": "martes (par; 8-dic, día tradicional de armar el árbol en Chile)",
+ "threadId": "1a2550a2a65ae692",
+ "messageId": "1a2550a2a65ae692",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-08 – responde OK para publicar"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel foto real (ayer carrusel)",
+  "15:00": "carrusel foto real (ayer imagen única IA)",
+  "20:30": "carrusel IA cómic (ayer Reel)"
+ },
+ "tendencias_usadas": [
+  "8 de diciembre = tradición de armar el árbol de Navidad en Chile -> 15:00 y 20:30",
+  "Metricool top IG Reels semana 2-dic: 'Last Christmas' Wham! (funny holiday mishaps) -> 11:00 (versión Instrumental, audioId 2216589442049555)",
+  "Formato POV (11:00)"
+ ],
+ "drive": "Drive TeamFS revisado 08-dic: sin imágenes/videos nuevos de perros (archivos del 30-nov/1-dic: carpeta Jockey y copias TeamFS_banco_*, ya descartados). Pedido de material en el correo.",
+ "errores": [
+  "Canva generate-image falló 08-dic (respuesta sin jobId, 2 intentos): pieza IA con ilustraciones reutilizadas MAHZqbGXSAY y MAHcqQzOjPM",
+  "Banco Cane Corso agotado (cc_* usadas 2-6 dic): reel con fotos src_ de 16-nov, bully_037 (Cane Corso mal archivado) y tarjeta de diseño hook_dragon.jpg (regla portada 30 días)",
+  "IG audio: 'Last Christmas Wham!' y 'Christmas Vibes AndrisMusic' sin match único; se usó 'Last Christmas (Instrumental)' Wham! 2216589442049555",
+  "Export Canva del cap. 24 solo en Metricool/Canva; miniaturas en publicaciones/2026-12-08-2030-arbolito-guardianes/",
+  "add_repo no disponible como herramienta; clone/push funcionaron",
+  "Carpeta temporal .mail_tmp del correo no se pudo borrar (bloqueo de seguridad, era el directorio de trabajo); contiene solo 3 tiras de miniaturas"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "POV: tu Cane Corso te da el beso de los buenos días y huele a DRAGÓN - salud dental (sarro, revisión semanal, cero huesos cocidos/piedras, mordedores de su tamaño) + Dato encías rojas/sangran, mastica de un lado, deja de comer -> veterinario; CTA MENTA o DRAGÓN",
+   "raza": "Cane Corso",
+   "formato": "Reel 19,9 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo: hook_dragon.jpg (diseño) + src_1air127, src_1Z6Aw, src_1xYZ7, src_1G0ZI (publicaciones/2026-11-16-1100-auto-horno-cane-corso), banco/american-bully/bully_037 (Cane Corso)",
+   "isAiGenerated": false,
+   "audio": "IG: Last Christmas (Instrumental) – Wham!, audioId 2216589442049555 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-08-1100-aliento-dragon-cane-corso",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-13770601084508469413.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 459057422,
+     "uuid": "5966802512854271095",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 459057441,
+     "uuid": "-8205073775932520616",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Tu Bully se robó una bola del árbol: «SUELTA» en 4 pasos (cambia no quites, palabra antes del premio, subir dificultad, no perseguir) + Dato adornos/cintas/pilas fuera de alcance, tragó algo -> veterinario, cuida objetos -> educador profesional; CTA CABALLERO o LADRÓN",
+   "raza": "American Bully",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_034, bully_029, bully_041, bully_022",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-08-1500-suelta-bully",
+   "metricool": [
+    {
+     "id": 459057868,
+     "uuid": "2062519727283586742",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 24 'EL ARBOLITO': Kopito (8 meses) inspecciona el árbol, Queen dicta Regla 1 'bajo el árbol NO va comida' + Dato árbol seguro 5 claves; CTA GUARDIÁN o DESTRUCTOR, síguenos cap. 25",
+   "raza": "Cane Corso + American Bully (Queen, Kopito)",
+   "formato": "carrusel 4 láminas (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZqbGXSAY (Kopito navideña), MAHcqQzOjPM (Queen refri)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/SrT1_GJvC9_7FpV (diseño DAHdIWmnPK8, copia de DAHc8X9-dxk)",
+   "carpeta": "publicaciones/2026-12-08-2030-arbolito-guardianes (miniaturas; láminas finales en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-2738472477456054751.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-11409300354502401909.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-7337682402662243080.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-2411205090223010135.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 459057882,
+     "uuid": "3978356886938667097",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
