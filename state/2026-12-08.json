@@ -1,229 +1,230 @@
 {
- "fecha": "2026-12-08",
- "gmail_threadId": "1a252ad4a3f5feb7",
- "correo_aprobacion": "1a252ad4a3f5feb7",
- "enviado": "2026-12-07T19:43:51-03:00",
- "modo": "automatico",
- "ultima_revision": "2026-12-07T20:05:00-03:00",
- "aprendizaje": "Semana 30/11–07/12 (Metricool 7 días; piezas del 07/12 aún sin datos). TIKTOK mejores (vistas): post manual de Sara 'guardar sus recuerdos' 440, 'POV dibujo del sobrino' 426 (06/12, fotos), 'pymes regalo al equipo' 407 (EMPRESAS, fotos, pedido real del taller), '¿cuál le regalarías a tu papá?' 406 (fotos), 'POV pareja no quiere nada' 405 (fotos), 'mariposas con nombre' 385 (fotos, modelo), 'POV tata huellitas' 382 (fotos). Peores: 'familia a juego' 80 (video), 'pareja a juego' 84 (video), 'jockeys del curso' 90 (video), 'profesión parte 2' 103 (video), 'uniforme elige color' 125 (fotos). INSTAGRAM (Reels): mejor 'mariposas' 70 vistas / 51 alcance / 10 interacciones / 1 compartido (skip 52 %), luego 'sobrino' 33/22 y 'pareja POV' 30/22 (skip 82 %); peores 'tata' 16, 'jockeys' 21, 'tía' 21; guardados = 0 en todo. Post manual de Sara 160/135. FACEBOOK (vistas Reel): 'amiga secreta' 269, 'familia' 244, 'pareja' 228–236, 'tata' 230, 'profesión 2' 209, 'uniforme elige color' (EMPRESAS) 201, 'mariposas' y 'sobrino' 190; peores: '3 hijos' 0, 'equipo con nombre' 3, 'pymes regalo' 10, 'mamá amigo secreto' 30. PATRÓN: (1) TikTok: fotos > video otra vez (los 4 peores son video); (2) ganan los regalos para alguien concreto con nombres y prenda puesta en una persona (mariposas fue lo mejor en IG con 1 compartido); (3) B2B rinde con pedido real en fotos (TT) y con 'elige' en FB; (4) en IG nadie guarda: hay que dar más razones para guardar/compartir. APLICADO al 08/12 (feriado): 10:00 EMPRESAS con pedido real + ángulo nuevo 'negocios de verano' en fotos; 15:00 POV feriado con los hermanos → regalo para la mamá con nombres y modelo, con el trend 'limpio el lente' (único video del día, para seguir midiendo); 19:30 amigo secreto de la pega 'modo vacaciones' 1-2-3 en fotos. Desviación: solo 1 de 3 piezas con personas (no hay fotos nuevas con modelo en el Drive y Canva sigue sin cupo).",
- "canva_ia": "sin cupo: el 07-12 ~19:50 generate-image (kit corporativo UV DTF) devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos del Drive/banco.",
- "publicaciones": [
-  {
-   "numero": 1,
-   "hora": "10:00",
-   "publico": "empresas",
-   "formato": "reel checklist B2B (pedido real de jockey + catálogo de colores) con voz en off",
-   "tema": "Negocios de verano (heladerías, cafés con terraza, food trucks, ferias, colonias): equipo con polera piqué o dryfit con logo + jockey, delantal y botellas/vasos/termos con UV DTF",
-   "carpeta": "2026-12-08-1000-negocios-de-verano",
-   "spec": "specs/p08_1.json",
-   "voz_en_off": "¿Tu negocio se llena en verano? Heladería, café con terraza o food truck: tu equipo con polera piqué o dryfit con tu logo, más jockey y botellas a juego. ¡Cotiza por WhatsApp!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/4x5_04.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/9x16_04.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Tu negocio se llena en verano? ☀️🍦\n\nHeladerías, cafés con terraza, food trucks, ferias y colonias de verano: que tu equipo se vea como marca toda la temporada 👇\n\n1️⃣ Polera piqué con tu logo en el pecho, en el color de tu marca\n2️⃣ Dryfit fresca para el calor y los turnos largos\n➕ Jockey, delantal y también botellas, vasos y termos con tu logo (estampado UV DTF)\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada uniformados.\n\n¿De qué es tu negocio de verano? Cuéntanos en los comentarios 👇 y mándaselo a quien encarga los uniformes.\n\n(Jockey: pedido real. Catálogo de colores: imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #emprendimientochileno #estampadodtf #santiagochile",
-    "facebook": "¿Tu negocio se llena en verano? ☀️🍦\n\nHeladerías, cafés con terraza, food trucks, ferias y colonias de verano: que tu equipo se vea como marca toda la temporada 👇\n\n1️⃣ Polera piqué con tu logo en el pecho, en el color de tu marca\n2️⃣ Dryfit fresca para el calor y los turnos largos\n➕ Jockey, delantal y también botellas, vasos y termos con tu logo (estampado UV DTF)\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada uniformados.\n\n¿De qué es tu negocio de verano? Cuéntanos en los comentarios 👇 y mándaselo a quien encarga los uniformes.\n\n(Jockey: pedido real. Catálogo de colores: imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #emprendimientochileno #estampadodtf #santiagochile",
-    "tiktok": "¿Tu negocio se llena en verano? ☀️🍦\n\nHeladerías, cafés con terraza, food trucks, ferias y colonias de verano: que tu equipo se vea como marca toda la temporada 👇\n\n1️⃣ Polera piqué con tu logo en el pecho, en el color de tu marca\n2️⃣ Dryfit fresca para el calor y los turnos largos\n➕ Jockey, delantal y también botellas, vasos y termos con tu logo (estampado UV DTF)\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada uniformados.\n\n¿De qué es tu negocio de verano? Cuéntanos en los comentarios 👇 y mándaselo a quien encarga los uniformes.\n\n(Jockey: pedido real. Catálogo de colores: imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #emprendimientochileno #estampadodtf #santiagochile"
-   },
-   "audio_ig": "Hello Sunshine Trout Recording",
-   "audio_candidatos": [
-    "Hello Sunshine Trout Recording",
-    "Happy Days Giulio Cercato",
-    "Christmas Vibes AndrisMusic",
-    "Belles cloud cover",
-    "Level Up Giulio Cercato"
-   ],
-   "audio_respaldo": "upbeat / summer (instrumental)",
-   "audio_motivo": "Instrumental alegre y veraniego, calza con el arranque de temporada de verano; queda bajo la voz. Ya resuelto antes como 'music' en la biblioteca comercial.",
-   "con_voz": true,
-   "tiktok_formato": "fotos",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Foto real del Drive (jockey con logo de un restorán, pedido real) + catálogos de colores del Drive (piqué mujer, dryfit), mejorados con IA local. Sin personas.",
-   "estado": "programada",
-   "metricool": [
+  "fecha": "2026-12-08",
+  "gmail_threadId": "1a252ad4a3f5feb7",
+  "correo_aprobacion": "1a252ad4a3f5feb7",
+  "enviado": "2026-12-07T19:43:51-03:00",
+  "modo": "automatico",
+  "ultima_revision": "2026-12-07T21:03:00-03:00",
+  "aprendizaje": "Semana 30/11–07/12 (Metricool 7 días; piezas del 07/12 aún sin datos). TIKTOK mejores (vistas): post manual de Sara 'guardar sus recuerdos' 440, 'POV dibujo del sobrino' 426 (06/12, fotos), 'pymes regalo al equipo' 407 (EMPRESAS, fotos, pedido real del taller), '¿cuál le regalarías a tu papá?' 406 (fotos), 'POV pareja no quiere nada' 405 (fotos), 'mariposas con nombre' 385 (fotos, modelo), 'POV tata huellitas' 382 (fotos). Peores: 'familia a juego' 80 (video), 'pareja a juego' 84 (video), 'jockeys del curso' 90 (video), 'profesión parte 2' 103 (video), 'uniforme elige color' 125 (fotos). INSTAGRAM (Reels): mejor 'mariposas' 70 vistas / 51 alcance / 10 interacciones / 1 compartido (skip 52 %), luego 'sobrino' 33/22 y 'pareja POV' 30/22 (skip 82 %); peores 'tata' 16, 'jockeys' 21, 'tía' 21; guardados = 0 en todo. Post manual de Sara 160/135. FACEBOOK (vistas Reel): 'amiga secreta' 269, 'familia' 244, 'pareja' 228–236, 'tata' 230, 'profesión 2' 209, 'uniforme elige color' (EMPRESAS) 201, 'mariposas' y 'sobrino' 190; peores: '3 hijos' 0, 'equipo con nombre' 3, 'pymes regalo' 10, 'mamá amigo secreto' 30. PATRÓN: (1) TikTok: fotos > video otra vez (los 4 peores son video); (2) ganan los regalos para alguien concreto con nombres y prenda puesta en una persona (mariposas fue lo mejor en IG con 1 compartido); (3) B2B rinde con pedido real en fotos (TT) y con 'elige' en FB; (4) en IG nadie guarda: hay que dar más razones para guardar/compartir. APLICADO al 08/12 (feriado): 10:00 EMPRESAS con pedido real + ángulo nuevo 'negocios de verano' en fotos; 15:00 POV feriado con los hermanos → regalo para la mamá con nombres y modelo, con el trend 'limpio el lente' (único video del día, para seguir midiendo); 19:30 amigo secreto de la pega 'modo vacaciones' 1-2-3 en fotos. Desviación: solo 1 de 3 piezas con personas (no hay fotos nuevas con modelo en el Drive y Canva sigue sin cupo).",
+  "canva_ia": "sin cupo: el 07-12 ~19:50 generate-image (kit corporativo UV DTF) devolvió quota_exceeded al primer intento; no se reintentó ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos del Drive/banco.",
+  "publicaciones": [
     {
-     "red": "instagram",
-     "id": 458573140,
-     "uuid": "-7465154746730065965",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7465154746730065965"
+      "numero": 1,
+      "hora": "10:00",
+      "publico": "empresas",
+      "formato": "reel checklist B2B (pedido real de jockey + catálogo de colores) con voz en off",
+      "tema": "Negocios de verano (heladerías, cafés con terraza, food trucks, ferias, colonias): equipo con polera piqué o dryfit con logo + jockey, delantal y botellas/vasos/termos con UV DTF",
+      "carpeta": "2026-12-08-1000-negocios-de-verano",
+      "spec": "specs/p08_1.json",
+      "voz_en_off": "¿Tu negocio se llena en verano? Heladería, café con terraza o food truck: tu equipo con polera piqué o dryfit con tu logo, más jockey y botellas a juego. ¡Cotiza por WhatsApp!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1000-negocios-de-verano/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Tu negocio se llena en verano? ☀️🍦\n\nHeladerías, cafés con terraza, food trucks, ferias y colonias de verano: que tu equipo se vea como marca toda la temporada 👇\n\n1️⃣ Polera piqué con tu logo en el pecho, en el color de tu marca\n2️⃣ Dryfit fresca para el calor y los turnos largos\n➕ Jockey, delantal y también botellas, vasos y termos con tu logo (estampado UV DTF)\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada uniformados.\n\n¿De qué es tu negocio de verano? Cuéntanos en los comentarios 👇 y mándaselo a quien encarga los uniformes.\n\n(Jockey: pedido real. Catálogo de colores: imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #emprendimientochileno #estampadodtf #santiagochile",
+        "facebook": "¿Tu negocio se llena en verano? ☀️🍦\n\nHeladerías, cafés con terraza, food trucks, ferias y colonias de verano: que tu equipo se vea como marca toda la temporada 👇\n\n1️⃣ Polera piqué con tu logo en el pecho, en el color de tu marca\n2️⃣ Dryfit fresca para el calor y los turnos largos\n➕ Jockey, delantal y también botellas, vasos y termos con tu logo (estampado UV DTF)\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada uniformados.\n\n¿De qué es tu negocio de verano? Cuéntanos en los comentarios 👇 y mándaselo a quien encarga los uniformes.\n\n(Jockey: pedido real. Catálogo de colores: imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #emprendimientochileno #estampadodtf #santiagochile",
+        "tiktok": "¿Tu negocio se llena en verano? ☀️🍦\n\nHeladerías, cafés con terraza, food trucks, ferias y colonias de verano: que tu equipo se vea como marca toda la temporada 👇\n\n1️⃣ Polera piqué con tu logo en el pecho, en el color de tu marca\n2️⃣ Dryfit fresca para el calor y los turnos largos\n➕ Jockey, delantal y también botellas, vasos y termos con tu logo (estampado UV DTF)\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada uniformados.\n\n¿De qué es tu negocio de verano? Cuéntanos en los comentarios 👇 y mándaselo a quien encarga los uniformes.\n\n(Jockey: pedido real. Catálogo de colores: imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #emprendimientochileno #estampadodtf #santiagochile"
+      },
+      "audio_ig": "Hello Sunshine Trout Recording",
+      "audio_candidatos": [
+        "Hello Sunshine Trout Recording",
+        "Happy Days Giulio Cercato",
+        "Christmas Vibes AndrisMusic",
+        "Belles cloud cover",
+        "Level Up Giulio Cercato"
+      ],
+      "audio_respaldo": "upbeat / summer (instrumental)",
+      "audio_motivo": "Instrumental alegre y veraniego, calza con el arranque de temporada de verano; queda bajo la voz. Ya resuelto antes como 'music' en la biblioteca comercial.",
+      "con_voz": true,
+      "tiktok_formato": "fotos",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Foto real del Drive (jockey con logo de un restorán, pedido real) + catálogos de colores del Drive (piqué mujer, dryfit), mejorados con IA local. Sin personas.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "red": "instagram",
+          "id": 458573140,
+          "uuid": "-7465154746730065965",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7465154746730065965"
+        },
+        {
+          "red": "facebook",
+          "id": 458573598,
+          "uuid": "2578602110293328468",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2578602110293328468"
+        },
+        {
+          "red": "tiktok",
+          "id": 458573619,
+          "uuid": "-1307400894936168943",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1307400894936168943"
+        }
+      ],
+      "por_que": "Nuevo ángulo B2B de temporada (negocios que abren fuerte en verano) en vez de 'regalo de fin de año', que ya se repitió. En TikTok el B2B que mejor rindió fue con pedido real y en fotos (pymes taller 407 vistas); en FB rindió el formato de elegir color (201).",
+      "aviso": "El jockey muestra el logo real de un cliente (410 Ristorante), ya publicado el 02-12 y 04-12: confirma que sigue autorizado.",
+      "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819)"
     },
     {
-     "red": "facebook",
-     "id": 458573598,
-     "uuid": "2578602110293328468",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2578602110293328468"
+      "numero": 2,
+      "hora": "15:00",
+      "publico": "personas",
+      "formato": "reel POV 'espera, limpio el lente' (portada borrosa → nítida) + elige 1 o 2, con modelos y voz en off",
+      "tema": "POV feriado con los hermanos: el regalo de Navidad para la mamá entre todos — 1) su mano y la de cada hijo con nombres 2) MAMÁ con corazón y nombres — comenta 1 o 2 y cuántos hermanos son",
+      "carpeta": "2026-12-08-1500-pov-hermanos-regalo-mama",
+      "spec": "specs/p08_2.json",
+      "voz_en_off": "¿Es feriado, están todos los hermanos juntos y la mamá aún no tiene regalo? ¡Mira! Su mano y la de cada hijo, con sus nombres. O mamá, con un corazón. ¿Uno o dos?",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/portada.jpg"
+      },
+      "captions": {
+        "instagram": "POV: es feriado, están todos los hermanos juntos… y la mamá todavía no tiene regalo de Navidad 🎄👀\n\nPónganse de acuerdo hoy 👇\n\n1️⃣ Su mano y la de cada hijo, con el nombre de cada uno y corazones de colores 💗\n2️⃣ \"MAMÁ\" con un corazón, el nombre de cada hijo y el año en que se convirtió en mamá 🤍\n\n¿1 o 2? ¿Y cuántos hermanos son? Comenta 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #polerapersonalizada #saravibes #santiagochile",
+        "facebook": "POV: es feriado, están todos los hermanos juntos… y la mamá todavía no tiene regalo de Navidad 🎄👀\n\nPónganse de acuerdo hoy 👇\n\n1️⃣ Su mano y la de cada hijo, con el nombre de cada uno y corazones de colores 💗\n2️⃣ \"MAMÁ\" con un corazón, el nombre de cada hijo y el año en que se convirtió en mamá 🤍\n\n¿1 o 2? ¿Y cuántos hermanos son? Comenta 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #polerapersonalizada #saravibes #santiagochile",
+        "tiktok": "POV: es feriado, están todos los hermanos juntos… y la mamá todavía no tiene regalo de Navidad 🎄👀\n\nPónganse de acuerdo hoy 👇\n\n1️⃣ Su mano y la de cada hijo, con el nombre de cada uno y corazones de colores 💗\n2️⃣ \"MAMÁ\" con un corazón, el nombre de cada hijo y el año en que se convirtió en mamá 🤍\n\n¿1 o 2? ¿Y cuántos hermanos son? Comenta 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #polerapersonalizada #saravibes #santiagochile"
+      },
+      "audio_ig": "Christmas Vibes AndrisMusic",
+      "audio_candidatos": [
+        "Christmas Vibes AndrisMusic",
+        "Rose Petal Love (Instrumental) Shuba",
+        "Christmas Market Eoneun",
+        "Belles cloud cover",
+        "Who You Share it with Layup"
+      ],
+      "audio_respaldo": "christmas / emotivo suave (instrumental)",
+      "audio_motivo": "'Christmas Vibes' está en el top 10 de Reels de Metricool esta semana (fondo para preparativos y regalos navideños); si no está en la biblioteca comercial, Rose Petal Love o Christmas Market (ya resueltos).",
+      "con_voz": true,
+      "tiktok_formato": "video",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Maquetas del Drive (carpeta Día de la madre 5.jpeg y 6.jpeg, con modelo, nunca publicadas), mejoradas con IA local; portada = la misma foto desenfocada para el efecto 'limpio el lente'.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "red": "instagram",
+          "id": 458574377,
+          "uuid": "-5172145135875766353",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5172145135875766353"
+        },
+        {
+          "red": "facebook",
+          "id": 458574396,
+          "uuid": "457226310221646649",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=457226310221646649"
+        },
+        {
+          "red": "tiktok",
+          "id": 458574412,
+          "uuid": "-6065617811720092840",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6065617811720092840"
+        }
+      ],
+      "por_que": "Repite el patrón ganador (regalo para alguien concreto de la familia, con nombres en la prenda, persona usándola: papá 406, tata 382 en TikTok) y aprovecha que mañana es feriado y la familia está junta. Suma el formato en tendencia 'wait, let me wipe the lens' (toma borrosa → nítida).",
+      "aviso": "Fotos con modelo (sin rostro) y nombres de ejemplo (Valery, Josué, Jan / Anna, Johnathan, Erica): son maquetas del Drive; confirma que se pueden usar.",
+      "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444); Christmas Vibes AndrisMusic no está en la biblioteca"
     },
     {
-     "red": "tiktok",
-     "id": 458573619,
-     "uuid": "-1307400894936168943",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1307400894936168943"
+      "numero": 3,
+      "hora": "19:30",
+      "publico": "personas",
+      "formato": "reel 'elige 1, 2 o 3' con frases con humor + etiqueta, con voz en off",
+      "tema": "Amigo secreto de la pega: para el que ya está en modo vacaciones — PLAYAcetamol, 'Me cansé de ser buena onda' y 'Pausa dramática.'",
+      "carpeta": "2026-12-08-1930-modo-vacaciones-pega",
+      "spec": "specs/p08_3.json",
+      "voz_en_off": "¿Te tocó en el amigo secreto el compañero que ya está en modo vacaciones? Uno: necesito un playacetamol. Dos: me cansé de ser buena onda. Tres: pausa dramática. ¿Cuál le regalas?",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Te tocó en el amigo secreto el compañero que ya está en modo vacaciones? 🏖️😅\n\nElige 1, 2 o 3 👇\n\n1️⃣ \"Me siento mal, necesito un PLAYAcetamol\" → para el que ya cuenta los días para la playa\n2️⃣ \"Me cansé de ser buena onda\" → para el que cierra el año sin paciencia\n3️⃣ \"Pausa dramática.\" → para la reina del suspenso en las reuniones\n\n¿Cuál le regalarías? Comenta el número 👇 y etiqueta a tu compañero de pega.\n\n¿Tienes su frase? La diseñamos en polera o polerón y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #polerapersonalizada #saravibes #santiagochile",
+        "facebook": "¿Te tocó en el amigo secreto el compañero que ya está en modo vacaciones? 🏖️😅\n\nElige 1, 2 o 3 👇\n\n1️⃣ \"Me siento mal, necesito un PLAYAcetamol\" → para el que ya cuenta los días para la playa\n2️⃣ \"Me cansé de ser buena onda\" → para el que cierra el año sin paciencia\n3️⃣ \"Pausa dramática.\" → para la reina del suspenso en las reuniones\n\n¿Cuál le regalarías? Comenta el número 👇 y etiqueta a tu compañero de pega.\n\n¿Tienes su frase? La diseñamos en polera o polerón y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #polerapersonalizada #saravibes #santiagochile",
+        "tiktok": "¿Te tocó en el amigo secreto el compañero que ya está en modo vacaciones? 🏖️😅\n\nElige 1, 2 o 3 👇\n\n1️⃣ \"Me siento mal, necesito un PLAYAcetamol\" → para el que ya cuenta los días para la playa\n2️⃣ \"Me cansé de ser buena onda\" → para el que cierra el año sin paciencia\n3️⃣ \"Pausa dramática.\" → para la reina del suspenso en las reuniones\n\n¿Cuál le regalarías? Comenta el número 👇 y etiqueta a tu compañero de pega.\n\n¿Tienes su frase? La diseñamos en polera o polerón y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #polerapersonalizada #saravibes #santiagochile"
+      },
+      "audio_ig": "Happy Days Giulio Cercato",
+      "audio_candidatos": [
+        "Happy Days Giulio Cercato",
+        "Three Hand Jack Brian Withycombe",
+        "Level Up Giulio Cercato",
+        "Christmas Vibes AndrisMusic",
+        "Hello Sunshine Trout Recording"
+      ],
+      "audio_respaldo": "happy / comedy (instrumental)",
+      "audio_motivo": "Instrumental alegre y juguetón para el humor de oficina; ya resuelto como 'music'. Se rota para no repetir la pista de las 10:00.",
+      "con_voz": true,
+      "tiktok_formato": "fotos",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Maquetas del Drive (gato PLAYAcetamol y pollito 'buena onda', usadas el 25-11; 'Pausa dramática' en foto nueva de mesa con sombrero), mejoradas con IA local. Sin personas.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "red": "instagram",
+          "id": 458575161,
+          "uuid": "5916993296665429944",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5916993296665429944"
+        },
+        {
+          "red": "facebook",
+          "id": 458575183,
+          "uuid": "7053386445768376983",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=7053386445768376983"
+        },
+        {
+          "red": "tiktok",
+          "id": 458575228,
+          "uuid": "-7384377674513234385",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7384377674513234385"
+        }
+      ],
+      "por_que": "'Amigo secreto' es el tema que más rindió en TikTok (631 vistas a fines de noviembre) y las preguntas 1-2-3 generan comentarios; el giro 'modo vacaciones' engancha con el feriado y el verano. TikTok en fotos (formato ganador).",
+      "aviso": "Sin rostros ni marcas. Gato y pollito son diseños originales (no personajes con licencia).",
+      "audio_ig_usado": "Happy Days – Giulio Cercato (1388161098514399)"
     }
-   ],
-   "por_que": "Nuevo ángulo B2B de temporada (negocios que abren fuerte en verano) en vez de 'regalo de fin de año', que ya se repitió. En TikTok el B2B que mejor rindió fue con pedido real y en fotos (pymes taller 407 vistas); en FB rindió el formato de elegir color (201).",
-   "aviso": "El jockey muestra el logo real de un cliente (410 Ristorante), ya publicado el 02-12 y 04-12: confirma que sigue autorizado.",
-   "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819)"
-  },
-  {
-   "numero": 2,
-   "hora": "15:00",
-   "publico": "personas",
-   "formato": "reel POV 'espera, limpio el lente' (portada borrosa → nítida) + elige 1 o 2, con modelos y voz en off",
-   "tema": "POV feriado con los hermanos: el regalo de Navidad para la mamá entre todos — 1) su mano y la de cada hijo con nombres 2) MAMÁ con corazón y nombres — comenta 1 o 2 y cuántos hermanos son",
-   "carpeta": "2026-12-08-1500-pov-hermanos-regalo-mama",
-   "spec": "specs/p08_2.json",
-   "voz_en_off": "¿Es feriado, están todos los hermanos juntos y la mamá aún no tiene regalo? ¡Mira! Su mano y la de cada hijo, con sus nombres. O mamá, con un corazón. ¿Uno o dos?",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/4x5_04.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/9x16_04.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1500-pov-hermanos-regalo-mama/portada.jpg"
-   },
-   "captions": {
-    "instagram": "POV: es feriado, están todos los hermanos juntos… y la mamá todavía no tiene regalo de Navidad 🎄👀\n\nPónganse de acuerdo hoy 👇\n\n1️⃣ Su mano y la de cada hijo, con el nombre de cada uno y corazones de colores 💗\n2️⃣ \"MAMÁ\" con un corazón, el nombre de cada hijo y el año en que se convirtió en mamá 🤍\n\n¿1 o 2? ¿Y cuántos hermanos son? Comenta 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #polerapersonalizada #saravibes #santiagochile",
-    "facebook": "POV: es feriado, están todos los hermanos juntos… y la mamá todavía no tiene regalo de Navidad 🎄👀\n\nPónganse de acuerdo hoy 👇\n\n1️⃣ Su mano y la de cada hijo, con el nombre de cada uno y corazones de colores 💗\n2️⃣ \"MAMÁ\" con un corazón, el nombre de cada hijo y el año en que se convirtió en mamá 🤍\n\n¿1 o 2? ¿Y cuántos hermanos son? Comenta 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #polerapersonalizada #saravibes #santiagochile",
-    "tiktok": "POV: es feriado, están todos los hermanos juntos… y la mamá todavía no tiene regalo de Navidad 🎄👀\n\nPónganse de acuerdo hoy 👇\n\n1️⃣ Su mano y la de cada hijo, con el nombre de cada uno y corazones de colores 💗\n2️⃣ \"MAMÁ\" con un corazón, el nombre de cada hijo y el año en que se convirtió en mamá 🤍\n\n¿1 o 2? ¿Y cuántos hermanos son? Comenta 👇 y etiqueta a tus hermanos para organizarse 😉\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #polerapersonalizada #saravibes #santiagochile"
-   },
-   "audio_ig": "Christmas Vibes AndrisMusic",
-   "audio_candidatos": [
-    "Christmas Vibes AndrisMusic",
-    "Rose Petal Love (Instrumental) Shuba",
-    "Christmas Market Eoneun",
-    "Belles cloud cover",
-    "Who You Share it with Layup"
-   ],
-   "audio_respaldo": "christmas / emotivo suave (instrumental)",
-   "audio_motivo": "'Christmas Vibes' está en el top 10 de Reels de Metricool esta semana (fondo para preparativos y regalos navideños); si no está en la biblioteca comercial, Rose Petal Love o Christmas Market (ya resueltos).",
-   "con_voz": true,
-   "tiktok_formato": "video",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Maquetas del Drive (carpeta Día de la madre 5.jpeg y 6.jpeg, con modelo, nunca publicadas), mejoradas con IA local; portada = la misma foto desenfocada para el efecto 'limpio el lente'.",
-   "estado": "programada",
-   "metricool": [
-    {
-     "red": "instagram",
-     "id": 458574377,
-     "uuid": "-5172145135875766353",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5172145135875766353"
-    },
-    {
-     "red": "facebook",
-     "id": 458574396,
-     "uuid": "457226310221646649",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=457226310221646649"
-    },
-    {
-     "red": "tiktok",
-     "id": 458574412,
-     "uuid": "-6065617811720092840",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6065617811720092840"
-    }
-   ],
-   "por_que": "Repite el patrón ganador (regalo para alguien concreto de la familia, con nombres en la prenda, persona usándola: papá 406, tata 382 en TikTok) y aprovecha que mañana es feriado y la familia está junta. Suma el formato en tendencia 'wait, let me wipe the lens' (toma borrosa → nítida).",
-   "aviso": "Fotos con modelo (sin rostro) y nombres de ejemplo (Valery, Josué, Jan / Anna, Johnathan, Erica): son maquetas del Drive; confirma que se pueden usar.",
-   "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444); Christmas Vibes AndrisMusic no está en la biblioteca"
-  },
-  {
-   "numero": 3,
-   "hora": "19:30",
-   "publico": "personas",
-   "formato": "reel 'elige 1, 2 o 3' con frases con humor + etiqueta, con voz en off",
-   "tema": "Amigo secreto de la pega: para el que ya está en modo vacaciones — PLAYAcetamol, 'Me cansé de ser buena onda' y 'Pausa dramática.'",
-   "carpeta": "2026-12-08-1930-modo-vacaciones-pega",
-   "spec": "specs/p08_3.json",
-   "voz_en_off": "¿Te tocó en el amigo secreto el compañero que ya está en modo vacaciones? Uno: necesito un playacetamol. Dos: me cansé de ser buena onda. Tres: pausa dramática. ¿Cuál le regalas?",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/8e10ab1d232afd6f94a614a96758f00ae57d811d/publicaciones/2026-12-08-1930-modo-vacaciones-pega/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Te tocó en el amigo secreto el compañero que ya está en modo vacaciones? 🏖️😅\n\nElige 1, 2 o 3 👇\n\n1️⃣ \"Me siento mal, necesito un PLAYAcetamol\" → para el que ya cuenta los días para la playa\n2️⃣ \"Me cansé de ser buena onda\" → para el que cierra el año sin paciencia\n3️⃣ \"Pausa dramática.\" → para la reina del suspenso en las reuniones\n\n¿Cuál le regalarías? Comenta el número 👇 y etiqueta a tu compañero de pega.\n\n¿Tienes su frase? La diseñamos en polera o polerón y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #polerapersonalizada #saravibes #santiagochile",
-    "facebook": "¿Te tocó en el amigo secreto el compañero que ya está en modo vacaciones? 🏖️😅\n\nElige 1, 2 o 3 👇\n\n1️⃣ \"Me siento mal, necesito un PLAYAcetamol\" → para el que ya cuenta los días para la playa\n2️⃣ \"Me cansé de ser buena onda\" → para el que cierra el año sin paciencia\n3️⃣ \"Pausa dramática.\" → para la reina del suspenso en las reuniones\n\n¿Cuál le regalarías? Comenta el número 👇 y etiqueta a tu compañero de pega.\n\n¿Tienes su frase? La diseñamos en polera o polerón y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #polerapersonalizada #saravibes #santiagochile",
-    "tiktok": "¿Te tocó en el amigo secreto el compañero que ya está en modo vacaciones? 🏖️😅\n\nElige 1, 2 o 3 👇\n\n1️⃣ \"Me siento mal, necesito un PLAYAcetamol\" → para el que ya cuenta los días para la playa\n2️⃣ \"Me cansé de ser buena onda\" → para el que cierra el año sin paciencia\n3️⃣ \"Pausa dramática.\" → para la reina del suspenso en las reuniones\n\n¿Cuál le regalarías? Comenta el número 👇 y etiqueta a tu compañero de pega.\n\n¿Tienes su frase? La diseñamos en polera o polerón y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #polerapersonalizada #saravibes #santiagochile"
-   },
-   "audio_ig": "Happy Days Giulio Cercato",
-   "audio_candidatos": [
-    "Happy Days Giulio Cercato",
-    "Three Hand Jack Brian Withycombe",
-    "Level Up Giulio Cercato",
-    "Christmas Vibes AndrisMusic",
-    "Hello Sunshine Trout Recording"
-   ],
-   "audio_respaldo": "happy / comedy (instrumental)",
-   "audio_motivo": "Instrumental alegre y juguetón para el humor de oficina; ya resuelto como 'music'. Se rota para no repetir la pista de las 10:00.",
-   "con_voz": true,
-   "tiktok_formato": "fotos",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Maquetas del Drive (gato PLAYAcetamol y pollito 'buena onda', usadas el 25-11; 'Pausa dramática' en foto nueva de mesa con sombrero), mejoradas con IA local. Sin personas.",
-   "estado": "programada",
-   "metricool": [
-    {
-     "red": "instagram",
-     "id": 458575161,
-     "uuid": "5916993296665429944",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5916993296665429944"
-    },
-    {
-     "red": "facebook",
-     "id": 458575183,
-     "uuid": "7053386445768376983",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=7053386445768376983"
-    },
-    {
-     "red": "tiktok",
-     "id": 458575228,
-     "uuid": "-7384377674513234385",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7384377674513234385"
-    }
-   ],
-   "por_que": "'Amigo secreto' es el tema que más rindió en TikTok (631 vistas a fines de noviembre) y las preguntas 1-2-3 generan comentarios; el giro 'modo vacaciones' engancha con el feriado y el verano. TikTok en fotos (formato ganador).",
-   "aviso": "Sin rostros ni marcas. Gato y pollito son diseños originales (no personajes con licencia).",
-   "audio_ig_usado": "Happy Days – Giulio Cercato (1388161098514399)"
-  }
- ],
- "respuestas_procesadas": [],
- "cambios": [
-  "2026-12-07 20:05: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK y voz OK (-18.5/-18.7/-18.8 dB); programadas las 3 publicaciones del 08-12 en IG (Reel con música), FB (Reel) y TikTok (fotos/video/fotos). Correo de confirmación enviado en el hilo."
- ],
- "correo_programada": "1a252c16f8dabf0a"
+  ],
+  "respuestas_procesadas": [],
+  "cambios": [
+    "2026-12-07 20:05: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK y voz OK (-18.5/-18.7/-18.8 dB); programadas las 3 publicaciones del 08-12 en IG (Reel con música), FB (Reel) y TikTok (fotos/video/fotos). Correo de confirmación enviado en el hilo.",
+    "2026-12-07 21:03: sin respuestas de Sara en el hilo; las 9 publicaciones del 08-12 siguen programadas (PENDING) en IG, FB y TikTok. Nada que cambiar."
+  ],
+  "correo_programada": "1a252c16f8dabf0a"
 }
