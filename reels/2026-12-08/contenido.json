@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-08",
+ "fecha": "2026-12-08",
+ "hora": "19:00",
+ "pilar": "Instalación real (serie «Así quedó en Santiago»)",
+ "tema": "Así quedó en Santiago: 3 preguntas que te debería hacer quien instala tu aire (la 3 casi nadie la espera)",
+ "audio_ig": "You Make My Dreams (Come True) Daryl Hall & John Oates",
+ "tiktok_title": "3 preguntas que te debe hacer quien instala tu aire acondicionado en Santiago",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación y recorrido según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Te las hicieron? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Así quedó en Santiago", "titulo": "3 preguntas antes de instalar", "sub": "La 3 casi nadie la espera.",
+   "voz": "¿Te van a instalar aire? Ojo… te deberían preguntar tres cosas.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "1 · Tus horas", "titulo": "¿Dónde pasas más horas?", "sub": "Ahí va el equipo.",
+   "voz": "Uno: ¿dónde pasas más horas con calor?", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "2 · El agua", "titulo": "¿Por dónde sale el agua?", "sub": "Que no moje a nadie.",
+   "voz": "Dos: ¿por dónde va a salir el agua de afuera?", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.6, 0.35], "ajuste": "auto",
+   "chip": "3 · Tu muro", "titulo": "¿Cómo quieres que se vea?", "sub": "Recorrido corto y ordenado.",
+   "voz": "Y tres, ojo… ¿cómo quieres que se vea tu muro?", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "Instalación real", "titulo": "Ordenado y con garantía", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Por eso lo dejamos ordenado, limpio y con garantía.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuántas te hicieron?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuántas te preguntaron? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Instalación de aire acondicionado: 3 preguntas que te debería hacer quien lo instala 🛠 ¿Dónde pasas más horas? ¿Por dónde sale el agua? Y la que casi nadie espera: ¿cómo quieres que se vea tu muro? ¿Cuántas te preguntaron? Comenta el número. Mándaselo a quien va a instalar antes de Navidad. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #inverter #depa",
+  "facebook": "¿Vas a instalar aire antes de las fiestas? 🎄 Antes de perforar, quien instala te debería hacer 3 preguntas: 1) ¿dónde pasas más horas con calor? (ahí va el equipo, sin soplarte directo); 2) ¿por dónde va a salir el agua de la unidad de afuera? (que no moje la terraza ni al vecino); 3) la que casi nadie espera: ¿cómo quieres que se vea tu muro? (recorrido corto, ordenado y con canaleta si se ve). Así trabajamos en Climatízate Pro: equipos Inverter frío/calor, Midea Airvolution entre otros, con terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación; y puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás? ¿Cuántas te preguntaron a ti? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "3 preguntas que te debe hacer quien instala tu aire acondicionado en Santiago (la 3 casi nadie la espera). Instalación de aire acondicionado Inverter, Midea Airvolution entre otros, con garantía de 6 meses. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #hogar"
+ }
+}

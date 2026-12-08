@@ -1,0 +1,56 @@
+{
+  "tema": "¿Recibes en Navidad? Checklist de 7 cosas para que tu aire esté listo antes del 24 (la 7 casi nadie la revisa)",
+  "fecha": "2026-12-08",
+  "id": "2026-12-08",
+  "pilar": "Checklist (aire listo para las fiestas)",
+  "primer_comentario": "📲 ¿Cuántas tienes listas? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto del muro y tu comuna.",
+  "slides": [
+    {"tipo": "portada", "kicker": "Checklist · Fiestas 2026",
+     "titulo": "¿Recibes en Navidad? <span class=c>Tu aire, listo</span> antes del 24",
+     "texto": "7 cosas para revisar esta semana, no el mismo día. La 7 casi nadie la revisa. Guárdalo y cuenta cuántas tienes."},
+    {"tipo": "lista", "kicker": "Esta semana · 1 al 4", "titulo": "Lo que se revisa <span class=c>con calma</span>",
+     "items": [
+      {"icono": "🧼", "t": "1. Filtros limpios", "d": "Con el equipo apagado y según su manual. Con polvo, trabaja forzado."},
+      {"icono": "📶", "t": "2. Control con pilas y app conectada", "d": "Que no te pille buscando pilas con la visita en la puerta (app WiFi según modelo)."},
+      {"icono": "🎄", "t": "3. Salida de aire despejada", "d": "Nada de guirnaldas ni adornos colgando del equipo o tapando las aletas."},
+      {"icono": "❄", "t": "4. Pruébalo un rato", "d": "Frío y calor: el mismo Inverter climatiza todo el año.", "calor": true}
+     ]},
+    {"tipo": "lista", "kicker": "Antes de la cena · 5 al 7", "titulo": "Lo que <span class=f>casi nadie revisa</span>",
+     "items": [
+      {"icono": "🌿", "t": "5. La de afuera, despejada", "d": "Sin cajas, sillas ni la parrilla al lado: necesita respirar."},
+      {"icono": "⚡", "t": "6. Turbo antes de que lleguen", "d": "Un rato antes, y luego temperatura moderada con ECO+."},
+      {"icono": "🛠", "t": "7. ¿Gotea adentro o suena raro?", "d": "Pide revisión técnica ahora, no el 24 a las 9 de la noche.", "calor": true}
+     ]},
+    {"tipo": "tabla", "kicker": "Para el día de la cena", "titulo": "¿Qué hago <span class=f>si…</span>?",
+     "filas": [
+      ["Llega la visita", "Turbo un rato, luego moderado"],
+      ["Sol de tarde en el living", "Cortinas cerradas desde temprano"],
+      ["Gotea o suena distinto", "Revisión técnica antes del 24"],
+      ["Aún no tienes aire", "Foto del muro + comuna por WhatsApp"]
+     ],
+     "nota": "Funciones según modelo y control."},
+    {"tipo": "versus", "kicker": "La pregunta de diciembre", "titulo": "¿Revisarlo el 24 o <span class=f>esta semana</span>?",
+     "a": {"t": "El mismo 24", "xs": ["Sorpresas con la casa llena", "Técnicos con la agenda copada", "Calor en plena cena"]},
+     "b": {"t": "Esta semana", "xs": ["Tiempo para corregir lo que falte", "Living fresco desde que llegan", "Cero estrés en la cena"]},
+     "nota": "Equipos Inverter frío/calor: climatizan todo el año."},
+    {"tipo": "foto", "foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg", "pos": "75% 40%", "ajuste": "completa",
+     "kicker": "Instalación real", "titulo": "Adentro listo, afuera despejado",
+     "texto": "La de afuera en la terraza, con espacio para respirar y el recorrido ordenado.",
+     "etiqueta": "Instalación real · Santiago"},
+    {"tipo": "lista", "kicker": "¿Aún no tienes aire?", "titulo": "Así lo <span class=c>instalamos</span>",
+     "items": [
+      {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+      {"icono": "⌖", "t": "Ubicado donde reparte el aire", "d": "Sin soplarle directo a la mesa ni al sillón."},
+      {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, terminaciones limpias y tu espacio limpio."}
+     ]},
+    {"tipo": "cta", "kicker": "¿Cuántas tienes listas?", "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+     "texto": "Mándanos una foto del muro, los m² del espacio y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+     "boton": "Cotiza en climatizatepro.cl"}
+  ],
+  "captions": {
+    "instagram": "Aire acondicionado listo para Navidad 🎄 Checklist de 7 cosas para revisar esta semana: filtros, control y app, salida despejada, prueba en frío y calor, la de afuera libre, Turbo antes de que lleguen y… ¿gotea o suena raro? (la 7 casi nadie la revisa). ¿Cuántas tienes listas? Comenta el número. Guárdalo y mándaselo a quien recibe la cena. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #navidad #inverter #hogar",
+    "facebook": "¿Te toca recibir en Navidad? 🎄 Que el aire no te falle con la casa llena. Revisa esto ESTA semana: 1) filtros limpios, con el equipo apagado y según su manual; 2) control con pilas y app WiFi conectada (según modelo); 3) nada de guirnaldas ni adornos tapando la salida de aire; 4) pruébalo un rato en frío y en calor; 5) la unidad de afuera despejada, sin cajas ni la parrilla al lado; 6) el día de la cena, Turbo un rato antes de que lleguen y luego temperatura moderada; 7) la que casi nadie revisa: si gotea adentro o suena raro, pide revisión técnica ahora y no el 24. ¿Aún no tienes aire? Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias y 6 meses de garantía de instalación; puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuántas tienes listas? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+    "tiktok": "Checklist para tener tu aire acondicionado listo antes de Navidad en Santiago: 7 cosas (la 7 casi nadie la revisa). Aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con instalación y garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #navidad #MideaAirvolution #instalación",
+    "linkedin": "Cierre de año en la oficina: ¿la climatización está lista para la celebración, las reuniones de fin de año y las semanas de calor? Un checklist simple: filtros limpios, controles operativos, salidas de aire despejadas (sin decoración encima), unidades exteriores sin obstrucciones y una revisión técnica si algún equipo gotea o suena distinto, antes de que las agendas se copen. Si aún no tienen equipos, en Climatízate Pro evaluamos la capacidad según el espacio e instalamos split muro Inverter frío/calor con recorrido ordenado, terminaciones limpias y 6 meses de garantía de instalación. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+  }
+}
