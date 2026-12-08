@@ -4,7 +4,7 @@
  "correo_aprobacion": "1a257d44645d4713",
  "enviado": "2026-12-08T19:44:28-03:00",
  "modo": "automatico",
- "ultima_revision": null,
+ "ultima_revision": "2026-12-08T20:06:00-03:00",
  "aprendizaje": "Semana 01–08/12 (Metricool 7 días; piezas del 08/12 aún sin datos). TIKTOK mejores (vistas): 'POV abuela nombres de nietos' 437 (fotos), 'POV dibujo del sobrino' 427 (fotos), 'familia con humor: etiqueta a quien…' 411 (video), '¿cuál le regalarías a tu papá?' 407, 'POV pareja no quiere nada' 405, 'mariposas' 388, 'POV tata huellitas' 383. Peores: 'botas navideñas' 88 (07/12, aún madurando), 'jockeys del curso' 91, 'profesión parte 2' 107, 'uniforme elige color' 126, 'pymes regalo en 3 pasos' 137 (EMPRESAS, video). INSTAGRAM (Reels): mejor 'mariposas' 86 vistas / 69 alcance / 12 interacciones / 1 compartido (skip 50 %, el más bajo: modelo con la prenda puesta), luego 'sobrino' 41/29 y 'pareja POV' 32/24; peores 'pymes 3 pasos' 15 (skip 73 %), 'tata' 17, 'botas' 19. Guardados = 0 en todo otra vez. FACEBOOK (vistas Reel): 'amiga secreta' 269, 'pareja POV' 236, 'tata' 230, 'profesión 2' 209, 'uniforme elige color' (EMPRESAS) 201; peores '3 hijos' 0, 'equipo con nombre' 3, 'abuela' 12, 'mamá amigo secreto' 30, 'pymes antes/después' 48. PATRÓN: (1) ganan los regalos emotivos o con humor para una persona concreta de la familia (abuela, sobrino, papá, pareja) ~400 vistas en TikTok; (2) el video con voz también puede rendir en TikTok si el tema es fuerte (familia con humor 411), el problema era el tema; (3) B2B rinde poco en TikTok/IG con 'pasos' y mejor en FB con 'elige'; (4) IG: el skip baja con modelos y sigue en 0 guardados. APLICADO al 09/12: 10:00 'parte 2' del ganador pareja con modelos; 15:00 POV emotivo familiar nuevo (primera Navidad como mamá, reveal de la manga); 19:30 EMPRESAS con guía '3 errores' para provocar guardados y envíos. Canva sin imágenes IA (error), por eso todo con fotos del Drive/banco.",
  "canva_ia": "sin cupo / error: el 08-12 ~19:40 generate-image falló 2 veces sin entregar jobId ('Structured content does not match... jobId'), probablemente cupo agotado; no se reintentó más ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos del Drive/banco.",
  "investigacion": "Clases RM: con JEC terminaron el viernes 04-12, sin JEC terminan el viernes 18-12 (El Mostrador, 17-11). Reels (Virlo 08-12): Christmas Vibes, Last Christmas (Instrumental), All I Want for Christmas Is You, Boom Clap. Metricool top 10 (02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Last Christmas, Christmas Vibes. TikTok diciembre (Que.es/SocialPilot 01-12): Brr basket (canasta de regalo armada y entregada), 'espera, limpio el lente', Jingle Bell Rock Brazil.",
@@ -55,8 +55,28 @@
    "ia": false,
    "fuente": "Drive 'Día del amor' 10.jpeg (pareja con poleras de latido, foto tipo stock/IA de origen desconocido) y 6.jpeg (Manda ella / Paga él), nunca publicadas; mejoradas con IA local.",
    "aviso": "La foto de la pareja (Día del amor 10.jpeg) muestra rostros: parece imagen de stock o IA. Confirma que se puede usar; si no, responde NO 1.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 460066711,
+     "uuid": "-7251603352107921526",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7251603352107921526"
+    },
+    {
+     "red": "facebook",
+     "id": 460067001,
+     "uuid": "2484056314806093015",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2484056314806093015"
+    },
+    {
+     "red": "tiktok",
+     "id": 460067027,
+     "uuid": "384741977410784217",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=384741977410784217"
+    }
+   ],
+   "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
   },
   {
    "numero": 2,
@@ -104,8 +124,28 @@
    "ia": false,
    "fuente": "Drive 'Día de la madre' 7.jpeg (polerón mama EST. 2024 con nombres en la manga, mano de modelo), nunca publicada; mejorada con IA local y recortes de detalle.",
    "aviso": "La foto trae nombres de ejemplo (Kyle, Amalia, Brittany) y 'EST. 2024': es una imagen referencial del Drive, no de una clienta. Va marcada como referencial.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 460068516,
+     "uuid": "3581129925574937505",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3581129925574937505"
+    },
+    {
+     "red": "facebook",
+     "id": 460068536,
+     "uuid": "-7928489567306888920",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7928489567306888920"
+    },
+    {
+     "red": "tiktok",
+     "id": 460068560,
+     "uuid": "-1729985930322819194",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1729985930322819194"
+    }
+   ],
+   "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (322565551554019)"
   },
   {
    "numero": 3,
@@ -155,8 +195,31 @@
    "ia": false,
    "fuente": "Maquetas del banco (polerón marino y gris con logo inventado 'Cerro Alto') y catálogos de colores (poleras algodón y polo manga larga). Sin rostros.",
    "aviso": "Sin rostros ni marcas de clientes (logo inventado).",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 460068601,
+     "uuid": "5014963767732094746",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5014963767732094746"
+    },
+    {
+     "red": "facebook",
+     "id": 460068612,
+     "uuid": "-3730914978245424173",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3730914978245424173"
+    },
+    {
+     "red": "tiktok",
+     "id": 460068627,
+     "uuid": "322929205505248929",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=322929205505248929"
+    }
+   ],
+   "audio_ig_usado": "Three Hand Jack – Brian Withycombe (721036051671610)"
   }
+ ],
+ "cambios": [
+  "2026-12-08 20:06: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.9/-18.6/-18.6 dB); programadas las 3 publicaciones del 09-12 en IG (Reel con música), FB (Reel) y TikTok (video/fotos/video). Audio IG: #1 'Romantic' no está en la biblioteca → Rose Petal Love; #2 'Last Christmas (Instrumental)' y 'Who You Share it with' sin versión 'music' → Deck The Halls (Jazz); #3 Three Hand Jack."
  ]
 }
