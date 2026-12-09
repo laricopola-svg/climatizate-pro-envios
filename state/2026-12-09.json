@@ -3,8 +3,15 @@
  "dia": "miércoles (impar: Bully 11:00 y 20:30, Cane Corso 15:00)",
  "threadId": "1a25a2da9c6ca368",
  "messageId": "1a25a2da9c6ca368",
- "correo": {"para": "fcosotog7@gmail.com", "asunto": "[TeamFS] Propuesta 2026-12-09 – responde OK para publicar"},
- "rotacion_formatos": {"11:00": "carrusel foto real (ayer Reel)", "15:00": "imagen única IA (ayer carrusel)", "20:30": "Reel foto real (ayer carrusel IA)"},
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-09 – responde OK para publicar"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (ayer Reel)",
+  "15:00": "imagen única IA (ayer carrusel)",
+  "20:30": "Reel foto real (ayer carrusel IA)"
+ },
  "tendencias_usadas": [
   "Calor de diciembre en Chile (CNN Chile, Chilevisión, Radio Agricultura: mascotas y altas temperaturas) -> 11:00 quemaduras de sol",
   "TikTok 'locked in' antes de entrenar con 'Huss Huss Huss' – Zay (que.es 01-dic) -> 20:30",
@@ -18,8 +25,106 @@
   "add_repo no disponible como herramienta; clone/push funcionaron"
  ],
  "publicaciones": [
-  {"n": 1, "hora": "11:00", "tema": "¿Tu Bully volvió de la plaza color camarón? Quemaduras de sol (quién se quema: blancos/merle claro/nariz rosada/cachorros; dónde mirar: nariz, orejas, guata, entrepierna; sombra real y paseos temprano/atardecer; protector solo para perros e indicado por veterinario, no el humano) + Dato costras/heridas que no sanan/manchas que cambian -> veterinario, nada de cremas caseras; CTA SOMBRA o LAGARTIJA", "raza": "American Bully", "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)", "estilo": "foto real", "voz": false, "fuente": "repo banco bully_012 (recortada sin logo: src_bully_012.jpg), bully_009, bully_020, bully_054", "isAiGenerated": false, "audio": "TikTok autoAddMusic", "carpeta": "publicaciones/2026-12-09-1100-sol-piel-bully", "metricool": [{"id": 460547915, "uuid": "-3431449412315297560", "redes": ["facebook", "instagram", "tiktok"], "draft": true}], "estado": "borrador"},
-  {"n": 2, "hora": "15:00", "tema": "Guardianes TeamFS Cap. 25 'LA ESCALERA': Queen al cachorro, la escalera NO es tobogán - 4 pasos (pocas escaleras hasta que crezca: reja o cargarlo bien; peldaños antideslizantes y rampa auto/sillón; de a 1-2 peldaños con correa y premio; bajar despacio, humano adelante y por el lado) + Dato crece rápido, articulaciones no, ¿cojea? -> veterinario; salud cadera/codos de padres y registro KCC; CTA ESCALADOR o AVALANCHA, síguenos cap. 26", "raza": "Cane Corso (Queen + cachorro)", "formato": "imagen única (Canva)", "estilo": "IA cartoon 3D (reutilizada)", "voz": false, "fuente": "IA Canva reutilizada MAHZSTprTIk (Cane Corso adulto + cachorro, usada 29-nov y 6-dic). generate-image falló 09-dic", "isAiGenerated": true, "audio": "TikTok autoAddMusic", "canva": "https://www.canva.com/d/Dg7lSm1YMwDUPiE (diseño DAHdOTmZOCI, copia de DAHcSWKu-3o)", "carpeta": "publicaciones/2026-12-09-1500-escalera-guardianes (miniatura; imagen final en Metricool)", "media_metricool": ["https://static.metricool.com/planner/202612/7551690-file-10795103088326623456.jpeg"], "metricool": [{"id": 460548092, "uuid": "-2898729629812899123", "redes": ["facebook", "instagram", "tiktok"], "isAiGenerated": true, "draft": true}], "estado": "borrador"},
-  {"n": 3, "hora": "20:30", "tema": "MODO LOCKED IN: la manada 5 min antes de entrenar (Ragnar 60 kilos de disciplina/bolsa de comida, Krypto pose de campeón 20 min, Bella enfocada en su lado bueno, Dakota modo zen, Kopito 8 meses locked in en tu zapatilla) + Dato entrenar con calor 5-10 min temprano/atardecer con agua, cachorros sin saltos ni pesas, ¿cojea o se ahoga? -> veterinario; CTA ¿entrena o solo posa?, síguenos", "raza": "American Bully (manada: Ragnar, Krypto, Bella, Dakota, Kopito)", "formato": "Reel 20,8 s (IG+FB) + TikTok aparte (autoPublish false)", "estilo": "foto real (fichas)", "voz": false, "fuente": "repo marca/fichas (ragnar_poster, ragnar_xl_ficha, krypto_vs_bella, bella_poster, dakota_poster, kopito_poster, camada_abkc)", "isAiGenerated": false, "audio": "IG: Can I ride - Sidepiece 95 South, audioId 28676119445341699 (original_sound), audio 100/video 0; FB sin música; TikTok elige sonido en la app (sugerido Huss Huss Huss – Zay)", "carpeta": "publicaciones/2026-12-09-2030-locked-in-manada", "media_metricool": ["https://static.metricool.com/planner/202612/7551690-file-3149698265915901853.mp4"], "metricool": [{"id": 460548935, "uuid": "-2166687187709181092", "redes": ["instagram", "facebook"], "draft": true}, {"id": 460549055, "uuid": "-4077347727826927327", "redes": ["tiktok"], "autoPublish": false, "draft": true}], "estado": "borrador"}
- ]
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "¿Tu Bully volvió de la plaza color camarón? Quemaduras de sol (quién se quema: blancos/merle claro/nariz rosada/cachorros; dónde mirar: nariz, orejas, guata, entrepierna; sombra real y paseos temprano/atardecer; protector solo para perros e indicado por veterinario, no el humano) + Dato costras/heridas que no sanan/manchas que cambian -> veterinario, nada de cremas caseras; CTA SOMBRA o LAGARTIJA",
+   "raza": "American Bully",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_012 (recortada sin logo: src_bully_012.jpg), bully_009, bully_020, bully_054",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-09-1100-sol-piel-bully",
+   "metricool": [
+    {
+     "id": 460547915,
+     "uuid": "-3431449412315297560",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 25 'LA ESCALERA': Queen al cachorro, la escalera NO es tobogán - 4 pasos (pocas escaleras hasta que crezca: reja o cargarlo bien; peldaños antideslizantes y rampa auto/sillón; de a 1-2 peldaños con correa y premio; bajar despacio, humano adelante y por el lado) + Dato crece rápido, articulaciones no, ¿cojea? -> veterinario; salud cadera/codos de padres y registro KCC; CTA ESCALADOR o AVALANCHA, síguenos cap. 26",
+   "raza": "Cane Corso (Queen + cachorro)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cartoon 3D (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZSTprTIk (Cane Corso adulto + cachorro, usada 29-nov y 6-dic). generate-image falló 09-dic",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/Dg7lSm1YMwDUPiE (diseño DAHdOTmZOCI, copia de DAHcSWKu-3o)",
+   "carpeta": "publicaciones/2026-12-09-1500-escalera-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-10795103088326623456.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 460548092,
+     "uuid": "-2898729629812899123",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "MODO LOCKED IN: la manada 5 min antes de entrenar (Ragnar 60 kilos de disciplina/bolsa de comida, Krypto pose de campeón 20 min, Bella enfocada en su lado bueno, Dakota modo zen, Kopito 8 meses locked in en tu zapatilla) + Dato entrenar con calor 5-10 min temprano/atardecer con agua, cachorros sin saltos ni pesas, ¿cojea o se ahoga? -> veterinario; CTA ¿entrena o solo posa?, síguenos",
+   "raza": "American Bully (manada: Ragnar, Krypto, Bella, Dakota, Kopito)",
+   "formato": "Reel 20,8 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas)",
+   "voz": false,
+   "fuente": "repo marca/fichas (ragnar_poster, ragnar_xl_ficha, krypto_vs_bella, bella_poster, dakota_poster, kopito_poster, camada_abkc)",
+   "isAiGenerated": false,
+   "audio": "IG: Can I ride - Sidepiece 95 South, audioId 28676119445341699 (original_sound), audio 100/video 0; FB sin música; TikTok elige sonido en la app (sugerido Huss Huss Huss – Zay)",
+   "carpeta": "publicaciones/2026-12-09-2030-locked-in-manada",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-3149698265915901853.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 460548935,
+     "uuid": "-2166687187709181092",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 460549055,
+     "uuid": "-4077347727826927327",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": [
+  {
+   "hora": "2026-12-09T07:05-03:00",
+   "resultado": "sin respuesta de fcosotog7@gmail.com en el hilo; sin cambios"
+  }
+ ],
+ "ultima_revision": "2026-12-09T07:05-03:00"
 }
