@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Educativo · American Bully",
+   "title": "¿Tu Bully volvió de la plaza color camarón?",
+   "title_size": 66,
+   "subtitle": "Sí, los perros también se queman con el sol. Ojo con el pelo blanco y la nariz rosada.",
+   "cta": "Desliza →",
+   "big": "UV"
+  },
+  {
+   "type": "point",
+   "photo": "publicaciones/2026-12-09-1100-sol-piel-bully/src_bully_012.jpg",
+   "fx": 0.4,
+   "fy": 0.5,
+   "label": "Quién se quema más",
+   "headline": "Pelo blanco, piel rosada",
+   "body": "Bullys blancos o merle claros, nariz y orejas rosadas, guata con poco pelo… y los cachorros. Son los primeros en la fila del sol."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_009.jpg",
+   "fx": 0.5,
+   "fy": 0.35,
+   "label": "Dónde mirar",
+   "headline": "Nariz, orejas y guata",
+   "body": "Piel roja, caliente al tacto o que se pela a los días: se quemó. Revisa también la entrepierna si se tira panza arriba al sol."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_020.jpg",
+   "fx": 0.45,
+   "fy": 0.45,
+   "label": "Prevención 1 · Sombra real",
+   "headline": "La siesta, bajo techo",
+   "body": "Paseos temprano o al atardecer. En el patio, sombra que dure todo el día: la del árbol a las 11 no es la misma a las 16."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_054.jpg",
+   "fx": 0.5,
+   "fy": 0.35,
+   "label": "Prevención 2 · Protector",
+   "headline": "Solo uno para perros",
+   "body": "Si tu veterinario lo indica, protector solar para perros en nariz y orejas. El de humanos NO: algunos traen ingredientes (como óxido de zinc) que no debe lamer."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "Costras, heridas que no sanan o manchas que cambian",
+   "body": "En zonas sin pelo eso no es «normal del verano»: consulta a tu veterinario. Y nada de cremas caseras por tu cuenta."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Tu Bully es team SOMBRA o team LAGARTIJA?",
+   "highlight": "Comenta: SOMBRA o LAGARTIJA",
+   "bullets": [
+    "Guárdalo para el próximo día de sol",
+    "Compártelo con quien tiene un Bully blanco",
+    "Síguenos para más tips de molosos"
+   ]
+  }
+ ]
+}

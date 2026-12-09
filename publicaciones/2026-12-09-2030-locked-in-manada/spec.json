@@ -1,0 +1,12 @@
+{
+"clips": [
+{"photo": "marca/fichas/ragnar_poster.jpg", "fit": "contain", "text": "MODO LOCKED IN", "sub": "La manada TeamFS 5 minutos antes de entrenar", "size": 90, "dur": 2.4},
+{"photo": "marca/fichas/ragnar_xl_ficha.jpg", "fit": "contain", "text": "Ragnar: 60 kilos de disciplina", "sub": "Calentó 10 minutos. Miró la bolsa de comida 9", "size": 80, "dur": 2.8},
+{"photo": "marca/fichas/krypto_vs_bella.jpg", "fit": "contain", "text": "Krypto: pose de campeón", "sub": "Lleva 20 minutos así. Todavía no empieza a entrenar", "size": 80, "dur": 2.8},
+{"photo": "marca/fichas/bella_poster.jpg", "fit": "contain", "text": "Bella: 100% enfocada", "sub": "…en que la cámara le saque su lado bueno", "size": 84, "dur": 2.6},
+{"photo": "marca/fichas/dakota_poster.jpg", "fit": "contain", "text": "Dakota: modo zen", "sub": "Hoy le toca caminata suave y siesta. Prioridades", "size": 84, "dur": 2.6},
+{"photo": "marca/fichas/kopito_poster.jpg", "fit": "contain", "text": "Kopito (8 meses): LOCKED IN", "sub": "…en tu zapatilla. Entrenamiento de mandíbula", "size": 80, "dur": 2.8},
+{"photo": "marca/fichas/camada_abkc.jpg", "fit": "contain", "text": "Dato TeamFS", "sub": "Con calor: sesiones de 5–10 min, temprano o al atardecer, con agua. Cachorros: nada de saltos ni pesas. ¿Cojea o se ahoga? Veterinario", "size": 86, "dur": 4.6}
+],
+"end": {"title": "¿Tu perro entrena o solo posa? Síguenos", "sub": "Cane Corso KCC · American Bully ABKC", "dur": 2.6}
+}
