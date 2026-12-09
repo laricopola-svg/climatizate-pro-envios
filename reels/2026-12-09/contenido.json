@@ -1,0 +1,101 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-09",
+ "fecha": "2026-12-09",
+ "hora": "19:00",
+ "pilar": "Tips Midea (serie «Tu Midea puede más»)",
+ "tema": "Tu Midea puede más #12: hoy calor, desde mañana 4 días de lluvia… 3 trucos para los dos climas (el 3 casi nadie lo usa)",
+ "audio_ig": "Deck The Halls (Jazz) Global Genius",
+ "tiktok_title": "Midea Airvolution: hoy calor, mañana lluvia. 3 trucos del aire para los dos climas",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Cuál no sabías? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg",
+   "pos": [
+    0.35,
+    0.25
+   ],
+   "ajuste": "auto",
+   "chip": "Tu Midea puede más #12",
+   "titulo": "Hoy calor, mañana lluvia",
+   "sub": "El 3 casi nadie lo usa.",
+   "voz": "¿Hoy calor y mañana lluvia? Tu Midea, para los dos.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": [
+    0.55,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "1 · Hoy, con calor",
+   "titulo": "Turbo y luego ECO+",
+   "sub": "Un ratito y a ahorrar.",
+   "voz": "Uno: hoy, Turbo un ratito… y después ECO+.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg",
+   "pos": [
+    0.6,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "2 · Desde el jueves",
+   "titulo": "Modo calor, mismo equipo",
+   "sub": "Inverter frío/calor todo el año.",
+   "voz": "Dos: si refresca, modo calor. Mismo equipo.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": [
+    0.7,
+    0.35
+   ],
+   "ajuste": "auto",
+   "chip": "3 · App WiFi",
+   "titulo": "Préndelo antes de llegar",
+   "sub": "Llegas mojado, la casa tibia.",
+   "voz": "Y tres, ojo… llegas mojado: préndelo desde la app.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": [
+    0.5,
+    0.0
+   ],
+   "ajuste": "completa",
+   "chip": "Instalación real",
+   "titulo": "Con sol y con lluvia",
+   "sub": "Garantía de instalación 6 meses.",
+   "voz": "Bien instalado… te sirve con sol y con lluvia.",
+   "zoom": "in"
+  },
+  {
+   "foto": null,
+   "pos": [
+    0.5,
+    0.5
+   ],
+   "ajuste": "auto",
+   "chip": "¿Cuál no sabías?",
+   "titulo": "Comenta el número",
+   "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál no sabías? Comenta el número o escríbenos AIRE.",
+   "zoom": "out"
+  }
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution con calor y con lluvia ☀️🌧 Hoy calor y desde el jueves hasta 4 días de lluvia en Santiago. 1) Hoy: Turbo un ratito y después ECO+. 2) Cuando refresque: modo calor, el mismo equipo. 3) El que casi nadie usa: préndelo desde la app WiFi antes de llegar. ¿Cuál no sabías? Comenta el número. Mándaselo a quien tiene Midea en la casa. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #inverter #lluvia",
+  "facebook": "Hoy calor y, según el pronóstico, desde el jueves hasta 4 días con lluvia en Santiago 🌧 Tu Midea Airvolution sirve para los dos climas: 1) hoy, Turbo un ratito al llegar y después ECO+ para gastar menos; 2) cuando refresque, pásalo a modo calor: es el mismo equipo Inverter frío/calor, que climatiza todo el año; 3) el que casi nadie usa: si vas a llegar mojado, préndelo desde la app WiFi en el camino y llegas a la casa tibia (funciones según modelo y control). Y la unidad de afuera está hecha para estar afuera: con lluvia no hay que taparla, solo tiene que quedar bien instalada. Nosotros instalamos equipos Inverter, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. ¿En qué comuna estás y cuál no sabías? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution: hoy calor, mañana lluvia. 3 trucos del aire acondicionado para los dos climas (el 3 casi nadie lo usa). Aire acondicionado Inverter en Santiago con instalación ordenada y garantía. Funciones según modelo y control. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #instalación #lluvia"
+ }
+}
