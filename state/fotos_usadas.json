@@ -161,7 +161,8 @@
   "nombre": "Miss Pauli.jpeg",
   "usada": [
    "2026-11-21",
-   "2026-11-25"
+   "2026-11-25",
+   "2026-12-10"
   ]
  },
  "1xk2_FtBy93BxFffnvEWDEcI6KVKiBW4C": {
@@ -188,7 +189,8 @@
  "1ko6CwJdTpUvGHlxhgL-Dt1gBXcncGacQ": {
   "nombre": "Profesora.jpeg",
   "usada": [
-   "2026-11-21"
+   "2026-11-21",
+   "2026-12-10"
   ]
  },
  "1xzyaP-t3CSF-EK5Dqfr_irH_Mnrf59GE": {
@@ -395,13 +397,15 @@
  "1pWZqFvN36Ozf9asCX8f4k9Syd-EE5NHO": {
   "nombre": "frases/6.jpeg (No soy yo. Eres tú)",
   "usada": [
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-10"
   ]
  },
  "1OWXMv1FkgBX-tCCWmUMtEE7ZyjYxqTmx": {
   "nombre": "frases/8.jpeg (Achorada pero adorable)",
   "usada": [
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-10"
   ]
  },
  "1JltBMC1vcCkR3KTPRB64HXcFD31a3ozA": {
@@ -419,7 +423,8 @@
  "1cpGQiVBQXl5x0CU8e4Hcx-BkYrI1Lves": {
   "nombre": "frases/12.jpeg (Chakras)",
   "usada": [
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-10"
   ]
  },
  "_descartadas_29-11": "AC/DC 5 y 8 (marca registrada, rostros de la banda), MOM 1.jpeg (stock con rostro de menor), pareja LOVE 11.jpeg (foto de stock), 'No soy flojo' 1.jpeg (Homero, licencia).",
@@ -564,5 +569,7 @@
   ]
  },
  "_banco_2026-12-09": "banco/: pareja_latido.jpg, pareja_manda_paga.jpg, mama_est.jpg, mama_est_manga.jpg (primera vez); mockups/polo_marino_logo.jpg, polo_gris_liso.jpg, cat_algodon.jpg, cat_manga_larga.jpg (reuso)",
- "_descartadas_09-12": "Día del amor 5.jpeg (Pepe Le Pew, licencia); frases 7.jpeg (Sentido común, frase ya usada el 02-12). Canva generate-image sin jobId (error/sin cupo)."
+ "_descartadas_09-12": "Día del amor 5.jpeg (Pepe Le Pew, licencia); frases 7.jpeg (Sentido común, frase ya usada el 02-12). Canva generate-image sin jobId (error/sin cupo).",
+ "_banco_2026-12-10": "banco/: prof_dif_frente/prof_dif_espalda (de Drive Profesora.jpeg), miss_pauli.jpg (Miss Pauli.jpeg), mockups polo_gris_logo/polo_rojo_logo (logo inventado), cat_poleron_polo.jpg (catálogo polerón polo), frase_achorada/frase_chakras/frase_no_soy_yo (Drive frases, reuso 11 días).",
+ "_descartadas_09-12b": "Enamorados 3.jpeg (Stitch/Angel, licencia)."
 }
