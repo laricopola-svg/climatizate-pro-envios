@@ -1,226 +1,227 @@
 {
- "fecha": "2026-12-09",
- "gmail_threadId": "1a257d44645d4713",
- "correo_aprobacion": "1a257d44645d4713",
- "enviado": "2026-12-08T19:44:28-03:00",
- "modo": "automatico",
- "ultima_revision": "2026-12-08T20:06:00-03:00",
- "aprendizaje": "Semana 01–08/12 (Metricool 7 días; piezas del 08/12 aún sin datos). TIKTOK mejores (vistas): 'POV abuela nombres de nietos' 437 (fotos), 'POV dibujo del sobrino' 427 (fotos), 'familia con humor: etiqueta a quien…' 411 (video), '¿cuál le regalarías a tu papá?' 407, 'POV pareja no quiere nada' 405, 'mariposas' 388, 'POV tata huellitas' 383. Peores: 'botas navideñas' 88 (07/12, aún madurando), 'jockeys del curso' 91, 'profesión parte 2' 107, 'uniforme elige color' 126, 'pymes regalo en 3 pasos' 137 (EMPRESAS, video). INSTAGRAM (Reels): mejor 'mariposas' 86 vistas / 69 alcance / 12 interacciones / 1 compartido (skip 50 %, el más bajo: modelo con la prenda puesta), luego 'sobrino' 41/29 y 'pareja POV' 32/24; peores 'pymes 3 pasos' 15 (skip 73 %), 'tata' 17, 'botas' 19. Guardados = 0 en todo otra vez. FACEBOOK (vistas Reel): 'amiga secreta' 269, 'pareja POV' 236, 'tata' 230, 'profesión 2' 209, 'uniforme elige color' (EMPRESAS) 201; peores '3 hijos' 0, 'equipo con nombre' 3, 'abuela' 12, 'mamá amigo secreto' 30, 'pymes antes/después' 48. PATRÓN: (1) ganan los regalos emotivos o con humor para una persona concreta de la familia (abuela, sobrino, papá, pareja) ~400 vistas en TikTok; (2) el video con voz también puede rendir en TikTok si el tema es fuerte (familia con humor 411), el problema era el tema; (3) B2B rinde poco en TikTok/IG con 'pasos' y mejor en FB con 'elige'; (4) IG: el skip baja con modelos y sigue en 0 guardados. APLICADO al 09/12: 10:00 'parte 2' del ganador pareja con modelos; 15:00 POV emotivo familiar nuevo (primera Navidad como mamá, reveal de la manga); 19:30 EMPRESAS con guía '3 errores' para provocar guardados y envíos. Canva sin imágenes IA (error), por eso todo con fotos del Drive/banco.",
- "canva_ia": "sin cupo / error: el 08-12 ~19:40 generate-image falló 2 veces sin entregar jobId ('Structured content does not match... jobId'), probablemente cupo agotado; no se reintentó más ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos del Drive/banco.",
- "investigacion": "Clases RM: con JEC terminaron el viernes 04-12, sin JEC terminan el viernes 18-12 (El Mostrador, 17-11). Reels (Virlo 08-12): Christmas Vibes, Last Christmas (Instrumental), All I Want for Christmas Is You, Boom Clap. Metricool top 10 (02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Last Christmas, Christmas Vibes. TikTok diciembre (Que.es/SocialPilot 01-12): Brr basket (canasta de regalo armada y entregada), 'espera, limpio el lente', Jingle Bell Rock Brazil.",
- "publicaciones": [
-  {
-   "numero": 1,
-   "hora": "10:00",
-   "publico": "personas",
-   "formato": "reel 'parte 2' de un post ganador + 'elige 1 o 2' (pareja con modelos), con voz en off",
-   "tema": "Parte 2 de Navidad en pareja: ¿primera Navidad juntos? 1) el mismo latido con corazón (poleras a juego) 2) 'Manda ella / Paga él' — comenta 1 o 2 y etiqueta a tu amor",
-   "carpeta": "2026-12-09-1000-pareja-parte2-latido",
-   "spec": "specs/p09_1.json",
-   "voz_en_off": "¿Es su primera Navidad juntos y no saben qué regalarse? ¡Parte dos! Uno: el mismo latido, con un corazón. Dos: manda ella, paga él. ¿Cuál son ustedes? ¡Comenta y etiqueta a tu amor!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/4x5_04.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/9x16_04.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Su primera Navidad juntos y no saben qué regalarse? 🎄💑 Parte 2 👇\n\n1️⃣ El mismo latido: un corazón para los dos, en poleras a juego (pueden sumar sus iniciales o su fecha especial) ❤️\n2️⃣ \"Manda ella / Paga él\": para la pareja con humor que sabe muy bien quién manda 😅\n\n¿Cuál son ustedes? Comenta 1 o 2 y etiqueta a tu amor 👇\n\nTú eliges la frase, los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regalosparapareja #polerapersonalizada #saravibes #santiagochile",
-    "facebook": "¿Su primera Navidad juntos y no saben qué regalarse? 🎄💑 Parte 2 👇\n\n1️⃣ El mismo latido: un corazón para los dos, en poleras a juego (pueden sumar sus iniciales o su fecha especial) ❤️\n2️⃣ \"Manda ella / Paga él\": para la pareja con humor que sabe muy bien quién manda 😅\n\n¿Cuál son ustedes? Comenta 1 o 2 y etiqueta a tu amor 👇\n\nTú eliges la frase, los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regalosparapareja #polerapersonalizada #saravibes #santiagochile",
-    "tiktok": "¿Su primera Navidad juntos y no saben qué regalarse? 🎄💑 Parte 2 👇\n\n1️⃣ El mismo latido: un corazón para los dos, en poleras a juego (pueden sumar sus iniciales o su fecha especial) ❤️\n2️⃣ \"Manda ella / Paga él\": para la pareja con humor que sabe muy bien quién manda 😅\n\n¿Cuál son ustedes? Comenta 1 o 2 y etiqueta a tu amor 👇\n\nTú eliges la frase, los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regalosparapareja #polerapersonalizada #saravibes #santiagochile"
-   },
-   "audio_ig": "Romantic (Reels Sound - Photo Dump) Sugartapes",
-   "audio_candidatos": [
-    "Romantic (Reels Sound - Photo Dump) Sugartapes",
-    "Rose Petal Love (Instrumental) Shuba",
-    "Last Christmas (Instrumental) Wham!",
-    "Belles cloud cover",
-    "Christmas Market Eoneun"
-   ],
-   "audio_respaldo": "romántico / dreamy instrumental",
-   "audio_motivo": "Pareja + Navidad: pista romántica suave bajo la voz. 'Last Christmas (Instrumental)' está en el top de Reels de esta semana (Virlo, 08-12) pero probablemente no está en la biblioteca comercial; Romantic y Rose Petal Love ya se resolvieron antes.",
-   "con_voz": true,
-   "tiktok_formato": "video",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Drive 'Día del amor' 10.jpeg (pareja con poleras de latido, foto tipo stock/IA de origen desconocido) y 6.jpeg (Manda ella / Paga él), nunca publicadas; mejoradas con IA local.",
-   "aviso": "La foto de la pareja (Día del amor 10.jpeg) muestra rostros: parece imagen de stock o IA. Confirma que se puede usar; si no, responde NO 1.",
-   "estado": "programada",
-   "metricool": [
+  "fecha": "2026-12-09",
+  "gmail_threadId": "1a257d44645d4713",
+  "correo_aprobacion": "1a257d44645d4713",
+  "enviado": "2026-12-08T19:44:28-03:00",
+  "modo": "automatico",
+  "ultima_revision": "2026-12-08T21:03:00-03:00",
+  "aprendizaje": "Semana 01–08/12 (Metricool 7 días; piezas del 08/12 aún sin datos). TIKTOK mejores (vistas): 'POV abuela nombres de nietos' 437 (fotos), 'POV dibujo del sobrino' 427 (fotos), 'familia con humor: etiqueta a quien…' 411 (video), '¿cuál le regalarías a tu papá?' 407, 'POV pareja no quiere nada' 405, 'mariposas' 388, 'POV tata huellitas' 383. Peores: 'botas navideñas' 88 (07/12, aún madurando), 'jockeys del curso' 91, 'profesión parte 2' 107, 'uniforme elige color' 126, 'pymes regalo en 3 pasos' 137 (EMPRESAS, video). INSTAGRAM (Reels): mejor 'mariposas' 86 vistas / 69 alcance / 12 interacciones / 1 compartido (skip 50 %, el más bajo: modelo con la prenda puesta), luego 'sobrino' 41/29 y 'pareja POV' 32/24; peores 'pymes 3 pasos' 15 (skip 73 %), 'tata' 17, 'botas' 19. Guardados = 0 en todo otra vez. FACEBOOK (vistas Reel): 'amiga secreta' 269, 'pareja POV' 236, 'tata' 230, 'profesión 2' 209, 'uniforme elige color' (EMPRESAS) 201; peores '3 hijos' 0, 'equipo con nombre' 3, 'abuela' 12, 'mamá amigo secreto' 30, 'pymes antes/después' 48. PATRÓN: (1) ganan los regalos emotivos o con humor para una persona concreta de la familia (abuela, sobrino, papá, pareja) ~400 vistas en TikTok; (2) el video con voz también puede rendir en TikTok si el tema es fuerte (familia con humor 411), el problema era el tema; (3) B2B rinde poco en TikTok/IG con 'pasos' y mejor en FB con 'elige'; (4) IG: el skip baja con modelos y sigue en 0 guardados. APLICADO al 09/12: 10:00 'parte 2' del ganador pareja con modelos; 15:00 POV emotivo familiar nuevo (primera Navidad como mamá, reveal de la manga); 19:30 EMPRESAS con guía '3 errores' para provocar guardados y envíos. Canva sin imágenes IA (error), por eso todo con fotos del Drive/banco.",
+  "canva_ia": "sin cupo / error: el 08-12 ~19:40 generate-image falló 2 veces sin entregar jobId ('Structured content does not match... jobId'), probablemente cupo agotado; no se reintentó más ni se intentó create-video. Voz local Supertonic (tools/voz.py). Piezas con fotos del Drive/banco.",
+  "investigacion": "Clases RM: con JEC terminaron el viernes 04-12, sin JEC terminan el viernes 18-12 (El Mostrador, 17-11). Reels (Virlo 08-12): Christmas Vibes, Last Christmas (Instrumental), All I Want for Christmas Is You, Boom Clap. Metricool top 10 (02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Last Christmas, Christmas Vibes. TikTok diciembre (Que.es/SocialPilot 01-12): Brr basket (canasta de regalo armada y entregada), 'espera, limpio el lente', Jingle Bell Rock Brazil.",
+  "publicaciones": [
     {
-     "red": "instagram",
-     "id": 460066711,
-     "uuid": "-7251603352107921526",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7251603352107921526"
+      "numero": 1,
+      "hora": "10:00",
+      "publico": "personas",
+      "formato": "reel 'parte 2' de un post ganador + 'elige 1 o 2' (pareja con modelos), con voz en off",
+      "tema": "Parte 2 de Navidad en pareja: ¿primera Navidad juntos? 1) el mismo latido con corazón (poleras a juego) 2) 'Manda ella / Paga él' — comenta 1 o 2 y etiqueta a tu amor",
+      "carpeta": "2026-12-09-1000-pareja-parte2-latido",
+      "spec": "specs/p09_1.json",
+      "voz_en_off": "¿Es su primera Navidad juntos y no saben qué regalarse? ¡Parte dos! Uno: el mismo latido, con un corazón. Dos: manda ella, paga él. ¿Cuál son ustedes? ¡Comenta y etiqueta a tu amor!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1000-pareja-parte2-latido/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Su primera Navidad juntos y no saben qué regalarse? 🎄💑 Parte 2 👇\n\n1️⃣ El mismo latido: un corazón para los dos, en poleras a juego (pueden sumar sus iniciales o su fecha especial) ❤️\n2️⃣ \"Manda ella / Paga él\": para la pareja con humor que sabe muy bien quién manda 😅\n\n¿Cuál son ustedes? Comenta 1 o 2 y etiqueta a tu amor 👇\n\nTú eliges la frase, los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regalosparapareja #polerapersonalizada #saravibes #santiagochile",
+        "facebook": "¿Su primera Navidad juntos y no saben qué regalarse? 🎄💑 Parte 2 👇\n\n1️⃣ El mismo latido: un corazón para los dos, en poleras a juego (pueden sumar sus iniciales o su fecha especial) ❤️\n2️⃣ \"Manda ella / Paga él\": para la pareja con humor que sabe muy bien quién manda 😅\n\n¿Cuál son ustedes? Comenta 1 o 2 y etiqueta a tu amor 👇\n\nTú eliges la frase, los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regalosparapareja #polerapersonalizada #saravibes #santiagochile",
+        "tiktok": "¿Su primera Navidad juntos y no saben qué regalarse? 🎄💑 Parte 2 👇\n\n1️⃣ El mismo latido: un corazón para los dos, en poleras a juego (pueden sumar sus iniciales o su fecha especial) ❤️\n2️⃣ \"Manda ella / Paga él\": para la pareja con humor que sabe muy bien quién manda 😅\n\n¿Cuál son ustedes? Comenta 1 o 2 y etiqueta a tu amor 👇\n\nTú eliges la frase, los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regalosparapareja #polerapersonalizada #saravibes #santiagochile"
+      },
+      "audio_ig": "Romantic (Reels Sound - Photo Dump) Sugartapes",
+      "audio_candidatos": [
+        "Romantic (Reels Sound - Photo Dump) Sugartapes",
+        "Rose Petal Love (Instrumental) Shuba",
+        "Last Christmas (Instrumental) Wham!",
+        "Belles cloud cover",
+        "Christmas Market Eoneun"
+      ],
+      "audio_respaldo": "romántico / dreamy instrumental",
+      "audio_motivo": "Pareja + Navidad: pista romántica suave bajo la voz. 'Last Christmas (Instrumental)' está en el top de Reels de esta semana (Virlo, 08-12) pero probablemente no está en la biblioteca comercial; Romantic y Rose Petal Love ya se resolvieron antes.",
+      "con_voz": true,
+      "tiktok_formato": "video",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Drive 'Día del amor' 10.jpeg (pareja con poleras de latido, foto tipo stock/IA de origen desconocido) y 6.jpeg (Manda ella / Paga él), nunca publicadas; mejoradas con IA local.",
+      "aviso": "La foto de la pareja (Día del amor 10.jpeg) muestra rostros: parece imagen de stock o IA. Confirma que se puede usar; si no, responde NO 1.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "red": "instagram",
+          "id": 460066711,
+          "uuid": "-7251603352107921526",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7251603352107921526"
+        },
+        {
+          "red": "facebook",
+          "id": 460067001,
+          "uuid": "2484056314806093015",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2484056314806093015"
+        },
+        {
+          "red": "tiktok",
+          "id": 460067027,
+          "uuid": "384741977410784217",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=384741977410784217"
+        }
+      ],
+      "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
     },
     {
-     "red": "facebook",
-     "id": 460067001,
-     "uuid": "2484056314806093015",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2484056314806093015"
+      "numero": 2,
+      "hora": "15:00",
+      "publico": "personas",
+      "formato": "reel POV con historia + reveal de detalle (pecho → manga), con voz en off",
+      "tema": "Su primera Navidad como mamá: polerón 'mama' con el año en que todo cambió y el nombre de su bebé en la manga — comenta qué año pondrías",
+      "carpeta": "2026-12-09-1500-primera-navidad-mama",
+      "spec": "specs/p09_2.json",
+      "voz_en_off": "Si tu hermana o tu amiga se convirtió en mamá este año, ¡mira esto! Mamá, y el año en que todo cambió. Y en la manga, el nombre de su bebé. ¿Qué año pondrías? ¡Comenta!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/portada.jpg"
+      },
+      "captions": {
+        "instagram": "Si tu hermana, tu amiga o tu pareja se convirtió en mamá este año… esta es su primera Navidad como mamá 🥹🎄\n\nRegálale algo que guarde ese momento 👇\n\n🤍 Adelante: \"mama\" con un corazón y el año en que todo cambió\n❤️ En la manga: el nombre de su bebé (o de todos sus hijos)\n🧥 En polerón o polera, en el color que elijas\n\n¿Qué año pondrías en el suyo? Comenta 👇 y etiqueta a la nueva mamá (o a quien se lo va a regalar).\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile",
+        "facebook": "Si tu hermana, tu amiga o tu pareja se convirtió en mamá este año… esta es su primera Navidad como mamá 🥹🎄\n\nRegálale algo que guarde ese momento 👇\n\n🤍 Adelante: \"mama\" con un corazón y el año en que todo cambió\n❤️ En la manga: el nombre de su bebé (o de todos sus hijos)\n🧥 En polerón o polera, en el color que elijas\n\n¿Qué año pondrías en el suyo? Comenta 👇 y etiqueta a la nueva mamá (o a quien se lo va a regalar).\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile",
+        "tiktok": "Si tu hermana, tu amiga o tu pareja se convirtió en mamá este año… esta es su primera Navidad como mamá 🥹🎄\n\nRegálale algo que guarde ese momento 👇\n\n🤍 Adelante: \"mama\" con un corazón y el año en que todo cambió\n❤️ En la manga: el nombre de su bebé (o de todos sus hijos)\n🧥 En polerón o polera, en el color que elijas\n\n¿Qué año pondrías en el suyo? Comenta 👇 y etiqueta a la nueva mamá (o a quien se lo va a regalar).\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile"
+      },
+      "audio_ig": "Last Christmas (Instrumental) Wham!",
+      "audio_candidatos": [
+        "Last Christmas (Instrumental) Wham!",
+        "Who You Share it with Layup",
+        "Deck The Halls (Jazz) Global Genius",
+        "Christmas Market Eoneun",
+        "Rose Petal Love (Instrumental) Shuba"
+      ],
+      "audio_respaldo": "christmas / emotivo suave (instrumental)",
+      "audio_motivo": "Momento emotivo navideño: 'Last Christmas (Instrumental)' está en tendencia esta semana (Virlo 08-12, también 'Last Christmas' en el top 10 de Metricool 02-12); si no está en la biblioteca, Who You Share it with o Deck The Halls (Jazz), ya resueltas.",
+      "con_voz": true,
+      "tiktok_formato": "fotos",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Drive 'Día de la madre' 7.jpeg (polerón mama EST. 2024 con nombres en la manga, mano de modelo), nunca publicada; mejorada con IA local y recortes de detalle.",
+      "aviso": "La foto trae nombres de ejemplo (Kyle, Amalia, Brittany) y 'EST. 2024': es una imagen referencial del Drive, no de una clienta. Va marcada como referencial.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "red": "instagram",
+          "id": 460068516,
+          "uuid": "3581129925574937505",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3581129925574937505"
+        },
+        {
+          "red": "facebook",
+          "id": 460068536,
+          "uuid": "-7928489567306888920",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7928489567306888920"
+        },
+        {
+          "red": "tiktok",
+          "id": 460068560,
+          "uuid": "-1729985930322819194",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1729985930322819194"
+        }
+      ],
+      "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (322565551554019)"
     },
     {
-     "red": "tiktok",
-     "id": 460067027,
-     "uuid": "384741977410784217",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=384741977410784217"
+      "numero": 3,
+      "hora": "19:30",
+      "publico": "empresas",
+      "formato": "reel guía para guardar '3 errores' (B2B), con voz en off",
+      "tema": "Pymes: 3 errores al encargar los polerones del equipo (dejarlo para última hora, logo pixelado, no pedir tallas) + merch UV DTF para el regalo de fin de año",
+      "carpeta": "2026-12-09-1930-pymes-3-errores-polerones",
+      "spec": "specs/p09_3.json",
+      "voz_en_off": "¿Tienes una pyme y vas a encargar los polerones del equipo? Ojo con estos tres errores. Uno: dejarlo para última hora. Dos: mandar el logo pixelado. Tres: no pedir las tallas. ¡Guárdalo!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Tienes una pyme y vas a encargar los polerones del equipo? 👀 Guarda esto antes de cotizar 👇\n\n❌ Error 1: dejarlo para la última semana → pide con tiempo y revisa la maqueta y los colores con calma\n❌ Error 2: mandar el logo pixelado → mándanos tu logo en la mejor calidad que tengas (PNG o vector) y te mostramos la maqueta antes de producir\n❌ Error 3: no pedir las tallas de todos → arma una lista con el nombre y la talla de cada uno antes de cotizar\n\n✅ Polerones, poleras piqué, jockeys y delantales con tu logo a todo color (estampado DTF)\n✅ Y tu logo también en tazas, termos y cuadernos (UV DTF) para el regalo de fin de año del equipo 🎁\n\n¿Cuál te ha pasado? Comenta 1, 2 o 3 👇 y mándaselo a quien encarga los uniformes.\n\n(Imágenes referenciales, logo de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #estampadodtf #santiagochile",
+        "facebook": "¿Tienes una pyme y vas a encargar los polerones del equipo? 👀 Guarda esto antes de cotizar 👇\n\n❌ Error 1: dejarlo para la última semana → pide con tiempo y revisa la maqueta y los colores con calma\n❌ Error 2: mandar el logo pixelado → mándanos tu logo en la mejor calidad que tengas (PNG o vector) y te mostramos la maqueta antes de producir\n❌ Error 3: no pedir las tallas de todos → arma una lista con el nombre y la talla de cada uno antes de cotizar\n\n✅ Polerones, poleras piqué, jockeys y delantales con tu logo a todo color (estampado DTF)\n✅ Y tu logo también en tazas, termos y cuadernos (UV DTF) para el regalo de fin de año del equipo 🎁\n\n¿Cuál te ha pasado? Comenta 1, 2 o 3 👇 y mándaselo a quien encarga los uniformes.\n\n(Imágenes referenciales, logo de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #estampadodtf #santiagochile",
+        "tiktok": "¿Tienes una pyme y vas a encargar los polerones del equipo? 👀 Guarda esto antes de cotizar 👇\n\n❌ Error 1: dejarlo para la última semana → pide con tiempo y revisa la maqueta y los colores con calma\n❌ Error 2: mandar el logo pixelado → mándanos tu logo en la mejor calidad que tengas (PNG o vector) y te mostramos la maqueta antes de producir\n❌ Error 3: no pedir las tallas de todos → arma una lista con el nombre y la talla de cada uno antes de cotizar\n\n✅ Polerones, poleras piqué, jockeys y delantales con tu logo a todo color (estampado DTF)\n✅ Y tu logo también en tazas, termos y cuadernos (UV DTF) para el regalo de fin de año del equipo 🎁\n\n¿Cuál te ha pasado? Comenta 1, 2 o 3 👇 y mándaselo a quien encarga los uniformes.\n\n(Imágenes referenciales, logo de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #estampadodtf #santiagochile"
+      },
+      "audio_ig": "Three Hand Jack Brian Withycombe",
+      "audio_candidatos": [
+        "Three Hand Jack Brian Withycombe",
+        "Level Up Giulio Cercato",
+        "Holiday Bells Scott Dugdale",
+        "Hello Sunshine Trout Recording",
+        "Happy Days Giulio Cercato"
+      ],
+      "audio_respaldo": "upbeat / corporate instrumental",
+      "audio_motivo": "Guía ágil para pymes: pista instrumental animada de la biblioteca comercial que ya resolvió antes; no repite la de ayer (Happy Days).",
+      "con_voz": true,
+      "tiktok_formato": "video",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Maquetas del banco (polerón marino y gris con logo inventado 'Cerro Alto') y catálogos de colores (poleras algodón y polo manga larga). Sin rostros.",
+      "aviso": "Sin rostros ni marcas de clientes (logo inventado).",
+      "estado": "programada",
+      "metricool": [
+        {
+          "red": "instagram",
+          "id": 460068601,
+          "uuid": "5014963767732094746",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5014963767732094746"
+        },
+        {
+          "red": "facebook",
+          "id": 460068612,
+          "uuid": "-3730914978245424173",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3730914978245424173"
+        },
+        {
+          "red": "tiktok",
+          "id": 460068627,
+          "uuid": "322929205505248929",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=322929205505248929"
+        }
+      ],
+      "audio_ig_usado": "Three Hand Jack – Brian Withycombe (721036051671610)"
     }
-   ],
-   "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
-  },
-  {
-   "numero": 2,
-   "hora": "15:00",
-   "publico": "personas",
-   "formato": "reel POV con historia + reveal de detalle (pecho → manga), con voz en off",
-   "tema": "Su primera Navidad como mamá: polerón 'mama' con el año en que todo cambió y el nombre de su bebé en la manga — comenta qué año pondrías",
-   "carpeta": "2026-12-09-1500-primera-navidad-mama",
-   "spec": "specs/p09_2.json",
-   "voz_en_off": "Si tu hermana o tu amiga se convirtió en mamá este año, ¡mira esto! Mamá, y el año en que todo cambió. Y en la manga, el nombre de su bebé. ¿Qué año pondrías? ¡Comenta!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/4x5_04.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/9x16_04.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1500-primera-navidad-mama/portada.jpg"
-   },
-   "captions": {
-    "instagram": "Si tu hermana, tu amiga o tu pareja se convirtió en mamá este año… esta es su primera Navidad como mamá 🥹🎄\n\nRegálale algo que guarde ese momento 👇\n\n🤍 Adelante: \"mama\" con un corazón y el año en que todo cambió\n❤️ En la manga: el nombre de su bebé (o de todos sus hijos)\n🧥 En polerón o polera, en el color que elijas\n\n¿Qué año pondrías en el suyo? Comenta 👇 y etiqueta a la nueva mamá (o a quien se lo va a regalar).\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile",
-    "facebook": "Si tu hermana, tu amiga o tu pareja se convirtió en mamá este año… esta es su primera Navidad como mamá 🥹🎄\n\nRegálale algo que guarde ese momento 👇\n\n🤍 Adelante: \"mama\" con un corazón y el año en que todo cambió\n❤️ En la manga: el nombre de su bebé (o de todos sus hijos)\n🧥 En polerón o polera, en el color que elijas\n\n¿Qué año pondrías en el suyo? Comenta 👇 y etiqueta a la nueva mamá (o a quien se lo va a regalar).\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile",
-    "tiktok": "Si tu hermana, tu amiga o tu pareja se convirtió en mamá este año… esta es su primera Navidad como mamá 🥹🎄\n\nRegálale algo que guarde ese momento 👇\n\n🤍 Adelante: \"mama\" con un corazón y el año en que todo cambió\n❤️ En la manga: el nombre de su bebé (o de todos sus hijos)\n🧥 En polerón o polera, en el color que elijas\n\n¿Qué año pondrías en el suyo? Comenta 👇 y etiqueta a la nueva mamá (o a quien se lo va a regalar).\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile"
-   },
-   "audio_ig": "Last Christmas (Instrumental) Wham!",
-   "audio_candidatos": [
-    "Last Christmas (Instrumental) Wham!",
-    "Who You Share it with Layup",
-    "Deck The Halls (Jazz) Global Genius",
-    "Christmas Market Eoneun",
-    "Rose Petal Love (Instrumental) Shuba"
-   ],
-   "audio_respaldo": "christmas / emotivo suave (instrumental)",
-   "audio_motivo": "Momento emotivo navideño: 'Last Christmas (Instrumental)' está en tendencia esta semana (Virlo 08-12, también 'Last Christmas' en el top 10 de Metricool 02-12); si no está en la biblioteca, Who You Share it with o Deck The Halls (Jazz), ya resueltas.",
-   "con_voz": true,
-   "tiktok_formato": "fotos",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Drive 'Día de la madre' 7.jpeg (polerón mama EST. 2024 con nombres en la manga, mano de modelo), nunca publicada; mejorada con IA local y recortes de detalle.",
-   "aviso": "La foto trae nombres de ejemplo (Kyle, Amalia, Brittany) y 'EST. 2024': es una imagen referencial del Drive, no de una clienta. Va marcada como referencial.",
-   "estado": "programada",
-   "metricool": [
-    {
-     "red": "instagram",
-     "id": 460068516,
-     "uuid": "3581129925574937505",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3581129925574937505"
-    },
-    {
-     "red": "facebook",
-     "id": 460068536,
-     "uuid": "-7928489567306888920",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7928489567306888920"
-    },
-    {
-     "red": "tiktok",
-     "id": 460068560,
-     "uuid": "-1729985930322819194",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1729985930322819194"
-    }
-   ],
-   "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (322565551554019)"
-  },
-  {
-   "numero": 3,
-   "hora": "19:30",
-   "publico": "empresas",
-   "formato": "reel guía para guardar '3 errores' (B2B), con voz en off",
-   "tema": "Pymes: 3 errores al encargar los polerones del equipo (dejarlo para última hora, logo pixelado, no pedir tallas) + merch UV DTF para el regalo de fin de año",
-   "carpeta": "2026-12-09-1930-pymes-3-errores-polerones",
-   "spec": "specs/p09_3.json",
-   "voz_en_off": "¿Tienes una pyme y vas a encargar los polerones del equipo? Ojo con estos tres errores. Uno: dejarlo para última hora. Dos: mandar el logo pixelado. Tres: no pedir las tallas. ¡Guárdalo!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e17926eef3a39806d1c0f7ce92201a347eeb39c9/publicaciones/2026-12-09-1930-pymes-3-errores-polerones/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Tienes una pyme y vas a encargar los polerones del equipo? 👀 Guarda esto antes de cotizar 👇\n\n❌ Error 1: dejarlo para la última semana → pide con tiempo y revisa la maqueta y los colores con calma\n❌ Error 2: mandar el logo pixelado → mándanos tu logo en la mejor calidad que tengas (PNG o vector) y te mostramos la maqueta antes de producir\n❌ Error 3: no pedir las tallas de todos → arma una lista con el nombre y la talla de cada uno antes de cotizar\n\n✅ Polerones, poleras piqué, jockeys y delantales con tu logo a todo color (estampado DTF)\n✅ Y tu logo también en tazas, termos y cuadernos (UV DTF) para el regalo de fin de año del equipo 🎁\n\n¿Cuál te ha pasado? Comenta 1, 2 o 3 👇 y mándaselo a quien encarga los uniformes.\n\n(Imágenes referenciales, logo de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #estampadodtf #santiagochile",
-    "facebook": "¿Tienes una pyme y vas a encargar los polerones del equipo? 👀 Guarda esto antes de cotizar 👇\n\n❌ Error 1: dejarlo para la última semana → pide con tiempo y revisa la maqueta y los colores con calma\n❌ Error 2: mandar el logo pixelado → mándanos tu logo en la mejor calidad que tengas (PNG o vector) y te mostramos la maqueta antes de producir\n❌ Error 3: no pedir las tallas de todos → arma una lista con el nombre y la talla de cada uno antes de cotizar\n\n✅ Polerones, poleras piqué, jockeys y delantales con tu logo a todo color (estampado DTF)\n✅ Y tu logo también en tazas, termos y cuadernos (UV DTF) para el regalo de fin de año del equipo 🎁\n\n¿Cuál te ha pasado? Comenta 1, 2 o 3 👇 y mándaselo a quien encarga los uniformes.\n\n(Imágenes referenciales, logo de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #estampadodtf #santiagochile",
-    "tiktok": "¿Tienes una pyme y vas a encargar los polerones del equipo? 👀 Guarda esto antes de cotizar 👇\n\n❌ Error 1: dejarlo para la última semana → pide con tiempo y revisa la maqueta y los colores con calma\n❌ Error 2: mandar el logo pixelado → mándanos tu logo en la mejor calidad que tengas (PNG o vector) y te mostramos la maqueta antes de producir\n❌ Error 3: no pedir las tallas de todos → arma una lista con el nombre y la talla de cada uno antes de cotizar\n\n✅ Polerones, poleras piqué, jockeys y delantales con tu logo a todo color (estampado DTF)\n✅ Y tu logo también en tazas, termos y cuadernos (UV DTF) para el regalo de fin de año del equipo 🎁\n\n¿Cuál te ha pasado? Comenta 1, 2 o 3 👇 y mándaselo a quien encarga los uniformes.\n\n(Imágenes referenciales, logo de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #regaloscorporativos #pymechile #estampadodtf #santiagochile"
-   },
-   "audio_ig": "Three Hand Jack Brian Withycombe",
-   "audio_candidatos": [
-    "Three Hand Jack Brian Withycombe",
-    "Level Up Giulio Cercato",
-    "Holiday Bells Scott Dugdale",
-    "Hello Sunshine Trout Recording",
-    "Happy Days Giulio Cercato"
-   ],
-   "audio_respaldo": "upbeat / corporate instrumental",
-   "audio_motivo": "Guía ágil para pymes: pista instrumental animada de la biblioteca comercial que ya resolvió antes; no repite la de ayer (Happy Days).",
-   "con_voz": true,
-   "tiktok_formato": "video",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Maquetas del banco (polerón marino y gris con logo inventado 'Cerro Alto') y catálogos de colores (poleras algodón y polo manga larga). Sin rostros.",
-   "aviso": "Sin rostros ni marcas de clientes (logo inventado).",
-   "estado": "programada",
-   "metricool": [
-    {
-     "red": "instagram",
-     "id": 460068601,
-     "uuid": "5014963767732094746",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5014963767732094746"
-    },
-    {
-     "red": "facebook",
-     "id": 460068612,
-     "uuid": "-3730914978245424173",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3730914978245424173"
-    },
-    {
-     "red": "tiktok",
-     "id": 460068627,
-     "uuid": "322929205505248929",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=322929205505248929"
-    }
-   ],
-   "audio_ig_usado": "Three Hand Jack – Brian Withycombe (721036051671610)"
-  }
- ],
- "cambios": [
-  "2026-12-08 20:06: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.9/-18.6/-18.6 dB); programadas las 3 publicaciones del 09-12 en IG (Reel con música), FB (Reel) y TikTok (video/fotos/video). Audio IG: #1 'Romantic' no está en la biblioteca → Rose Petal Love; #2 'Last Christmas (Instrumental)' y 'Who You Share it with' sin versión 'music' → Deck The Halls (Jazz); #3 Three Hand Jack. Correo de confirmación enviado en el hilo."
- ],
- "correo_programada": "1a257e828a53a842"
+  ],
+  "cambios": [
+    "2026-12-08 20:06: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.9/-18.6/-18.6 dB); programadas las 3 publicaciones del 09-12 en IG (Reel con música), FB (Reel) y TikTok (video/fotos/video). Audio IG: #1 'Romantic' no está en la biblioteca → Rose Petal Love; #2 'Last Christmas (Instrumental)' y 'Who You Share it with' sin versión 'music' → Deck The Halls (Jazz); #3 Three Hand Jack. Correo de confirmación enviado en el hilo.",
+    "2026-12-08 21:03: sin respuestas de Sara en el hilo; las 3 publicaciones del 09-12 siguen programadas. Nada que cambiar."
+  ],
+  "correo_programada": "1a257e828a53a842"
 }
