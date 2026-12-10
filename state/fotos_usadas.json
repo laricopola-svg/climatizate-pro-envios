@@ -715,6 +715,11 @@
    "fecha": "2026-11-24",
    "carpeta": "publicaciones/2026-11-24-1100-patas-lamidas-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "carpeta": "publicaciones/2026-12-10-1500-sobrinos-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_012.jpg": [
@@ -966,6 +971,11 @@
    "fecha": "2026-11-25",
    "carpeta": "publicaciones/2026-11-25-1100-hot-spots-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "carpeta": "publicaciones/2026-12-10-1500-sobrinos-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_013.jpg": [
@@ -982,6 +992,11 @@
   {
    "fecha": "2026-11-26",
    "carpeta": "publicaciones/2026-11-26-1500-saludo-perros-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "carpeta": "publicaciones/2026-12-10-1500-sobrinos-bully",
    "portada": false
   }
  ],
@@ -1016,6 +1031,11 @@
   {
    "fecha": "2026-11-26",
    "carpeta": "publicaciones/2026-11-26-1100-garrapatas-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "carpeta": "publicaciones/2026-12-10-1500-sobrinos-bully",
    "portada": false
   }
  ],
@@ -2251,6 +2271,11 @@
    "fecha": "2026-11-28",
    "carpeta": "publicaciones/2026-11-28-1100-picaduras-cane-corso",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-10",
+   "carpeta": "publicaciones/2026-12-10-1100-zancudos-cane-corso",
+   "portada": true
   }
  ],
  "publicaciones/2026-11-08-1100-sueno-cane-corso/src_1t4WTu54o-.jpg": [
@@ -2263,6 +2288,11 @@
   {
    "fecha": "2026-11-30",
    "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "carpeta": "publicaciones/2026-12-10-1100-zancudos-cane-corso",
    "portada": false
   }
  ],
@@ -2361,6 +2391,11 @@
    "fecha": "2026-11-10",
    "carpeta": "publicaciones/2026-11-10-1100-espigas-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "carpeta": "publicaciones/2026-12-10-1100-zancudos-cane-corso",
+   "portada": false
   }
  ],
  "publicaciones/2026-11-10-1100-espigas-cane-corso/src_1Tt9u-4u7k.jpg": [
@@ -2377,6 +2412,11 @@
   {
    "fecha": "2026-11-28",
    "carpeta": "publicaciones/2026-11-28-1100-picaduras-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "carpeta": "publicaciones/2026-12-10-1100-zancudos-cane-corso",
    "portada": false
   }
  ],
@@ -2513,6 +2553,11 @@
   {
    "fecha": "2026-11-16",
    "carpeta": "publicaciones/2026-11-16-1100-auto-horno-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "carpeta": "publicaciones/2026-12-10-1100-zancudos-cane-corso",
    "portada": false
   }
  ],

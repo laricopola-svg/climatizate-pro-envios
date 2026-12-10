@@ -1,0 +1,15 @@
+{
+ "clips": [
+  {"photo": "publicaciones/2026-11-08-1100-sueno-cane-corso/src_1YvbamAzco.jpg", "fx": 0.5, "fy": 0.3,
+   "text": "POV: 3 AM y tu Cane Corso escucha AL ZANCUDO", "sub": "Hola, diciembre", "size": 86, "dur": 2.4, "text_y": 1250},
+  {"photo": "publicaciones/2026-11-08-1100-sueno-cane-corso/src_1t4WTu54o-.jpg", "fx": 0.5, "fy": 0.5,
+   "text": "No es drama: también lo pican", "sub": "Puntas de las orejas, nariz y guata (pelo corto = menos protección)", "size": 80, "dur": 3.4, "text_y": 1250},
+  {"photo": "publicaciones/2026-11-10-1100-espigas-cane-corso/src_10pEBn_cYX.jpg", "fx": 0.5, "fy": 0.5,
+   "text": "Cero agua quieta en casa", "sub": "Bebedero con agua nueva cada día. Vacía baldes y platos de maceteros", "size": 80, "dur": 3.4, "text_y": 1250, "fit": "contain"},
+  {"photo": "publicaciones/2026-11-16-1100-auto-horno-cane-corso/src_1v1Mx25CnG9br7LVBEOrtYoQP4SFVNvWq.jpg", "fx": 0.5, "fy": 0.5,
+   "text": "Al atardecer, adentro", "sub": "Es la hora punta del zancudo. Malla en ventanas. Y NUNCA repelente de humanos", "size": 80, "dur": 3.6, "text_y": 1250, "fit": "contain"},
+  {"photo": "publicaciones/2026-11-10-1100-espigas-cane-corso/src_1Tt9u-4u7k.jpg", "fx": 0.5, "fy": 0.5,
+   "text": "Dato TeamFS", "sub": "Costras en las orejas, ronchas o se rasca sin parar: veterinario. El repelente o antiparasitario lo indica él.", "size": 80, "dur": 4.6, "text_y": 1260, "fit": "contain"}
+ ],
+ "end": {"title": "Síguenos: molosos sin cuento", "sub": "Cane Corso KCC · American Bully ABKC", "dur": 2.5}
+}

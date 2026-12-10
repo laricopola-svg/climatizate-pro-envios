@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Instructivo · American Bully",
+   "title": "Llegaron los sobrinos y tu Bully ya los nombró su fans club",
+   "title_size": 68,
+   "subtitle": "Niños + Bully en las fiestas: 4 reglas para que todos lo pasen bien.",
+   "cta": "Desliza →",
+   "big": "4"
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_018.jpg",
+   "fx": 0.55,
+   "fy": 0.45,
+   "label": "Regla 1 · Presentación",
+   "headline": "Que él se acerque primero",
+   "body": "Niños sentados o quietos y el perro con correa suelta. Que huela y salude de lado. Nada de correr gritando hacia él: un Bully feliz también bota niños."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_010.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "label": "Regla 2 · Cómo se toca",
+   "headline": "Pecho y lomo sí, cuello no",
+   "body": "Enséñales a acariciar suave en el pecho y el lomo. Abrazarlo del cuello, subirse encima o tirarle orejas y cola: no, aunque sea el perro más bueno del mundo."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_001.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "label": "Regla 3 · Comida y siesta",
+   "headline": "Comiendo o durmiendo, no se molesta",
+   "body": "Plato y premios lejos de los niños. Y ojo con las sobras que le pasan a escondidas: grasa, huesos cocidos y chocolate le hacen mal."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_013.jpg",
+   "fx": 0.0,
+   "fy": 0.4,
+   "label": "Regla 4 · Su refugio",
+   "headline": "Un rincón donde nadie lo moleste",
+   "body": "Si se va a su cama, déjalo: se está cansando. Bostezar, lamerse el hocico o mostrar el blanco del ojo es su forma de decir «ya fue mucho»."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "Siempre con un adulto mirando",
+   "body": "Ni el perro más dulce ni el niño más tranquilo se quedan solos juntos. Si gruñe, se pone tenso o tiene miedo con niños, consulta a un educador profesional antes de las fiestas."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Tu Bully es NIÑERA o se ESCONDE bajo la cama?",
+   "highlight": "Comenta: NIÑERA o ESCONDIDO",
+   "bullets": [
+    "Guárdalo para las fiestas",
+    "Compártelo con la tía que trae a los sobrinos",
+    "Síguenos para más tips de molosos"
+   ]
+  }
+ ]
+}
