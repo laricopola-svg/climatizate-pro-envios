@@ -4,7 +4,7 @@
  "correo_aprobacion": "1a25cf95182a5058",
  "enviado": "2026-12-09T19:43:02-03:00",
  "modo": "automatico",
- "ultima_revision": "2026-12-09T21:04:00-03:00",
+ "ultima_revision": "2026-12-10T08:04:00-03:00",
  "aprendizaje": "Semana 02–09/12 (Metricool 7 días; piezas del 09/12 aún sin datos; Instagram Reels casi sin datos por publicación en este rango: solo 'jockeys del curso' 21 vistas/14 alcance/skip 64 %). TIKTOK mejores: 'POV tía/profe fin de año' 813 (03/12, fotos, el mejor desde 'egresados'), 'POV abuela' 447 (fotos), 'POV sobrino dibujo' 429 (fotos), 'familia con humor' 411 (video), 'POV pareja' 407. Peores: 'jockeys del curso' 91, 'profesión parte 2' 107, 'uniforme elige color' 127 (empresas), 'amigo secreto pega' 131 (08/12, madurando). Empresas en TikTok estables en 160–185 (verano 183, antes/después 182, 3 pasos 164). FACEBOOK mejores: 'amiga amigo secreto' 269, 'pareja POV' 236, 'tata' 230; peores 'jardines/equipo con nombre' 3, 'abuela' 12, 'mamá amigo secreto' 30, 'pymes antes/después' 48. PATRÓN: (1) gana el POV dirigido a una persona concreta y a un momento con fecha (fin de año escolar, Navidad) y con pregunta fácil de responder; (2) en TikTok el carrusel de fotos sigue rindiendo igual o mejor que el video con voz; (3) B2B rinde parejo pero bajo. APLICADO al 10/12: 10:00 'parte 2' del ganador tía/profe (quedan pocos días: colegios sin JEC terminan el 18-12) con modelo y pregunta 'comenta su nombre'; 15:00 EMPRESAS con historia POV (cena de fin de año) en vez de lista de pasos; 19:30 POV persona concreta (hermana) + humor + 'elige'. TikTok fotos/video/fotos.",
  "canva_ia": "sin cupo: el 09-12 ~19:40 generate-image volvió a fallar sin jobId (no se reintentó) y create-video (h3max) respondió quota_exceeded: 'monthly AI limit', se reinicia el 01-01-2027 (UTC). Voz local Supertonic (tools/voz.py); piezas con fotos del Drive/banco.",
  "investigacion": "Clases 2026 (El Mostrador 17-11): con JEC terminaron el 04-12; sin JEC terminan el viernes 18-12; licenciaturas de 4° medio según cada colegio. Reels (Qué! 01-12): Deck The Halls (Jazz) Global Genius ~971k (peak), Who You Share It With (gratitud), You Make My Dreams, Three Hand Jack (videos caseros), Easy (procesos). Metricool top 10 (02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Last Christmas, Christmas Vibes. TikTok diciembre (SocialPilot): Brr basket, 'espera, limpio el lente', Christmas reveal, Holiday-rush meme de pequeños negocios, Jingle Bell Rock Brazil.",
@@ -223,6 +223,7 @@
  "correo_programada": "1a25d0d667ae681f",
  "respuestas_procesadas": [],
  "cambios": [
-  "2026-12-09 20:05: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.5/-18.9/-18.8 dB); programadas las 3 publicaciones del 10-12 en IG (Reel con música: Belles, Holiday Bells, Deck The Halls Jazz), FB (Reel) y TikTok (fotos/video/fotos). Correo de confirmación enviado en el hilo."
+  "2026-12-09 20:05: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.5/-18.9/-18.8 dB); programadas las 3 publicaciones del 10-12 en IG (Reel con música: Belles, Holiday Bells, Deck The Halls Jazz), FB (Reel) y TikTok (fotos/video/fotos). Correo de confirmación enviado en el hilo.",
+  "2026-12-10 08:04: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios."
  ]
 }
