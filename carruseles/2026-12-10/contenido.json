@@ -1,0 +1,61 @@
+{
+ "tema": "¿Qué es cada cosa en una instalación de aire? 6 partes explicadas fácil antes de cotizar (la 6 casi nadie sabe para qué sirve)",
+ "fecha": "2026-12-10",
+ "id": "2026-12-10",
+ "hora": "12:00",
+ "pilar": "Educativo (partes de una instalación)",
+ "primer_comentario": "📲 ¿Cuál no conocías? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro por dentro y por fuera, y tu comuna.",
+ "slides": [
+  {"tipo": "portada", "kicker": "Antes de cotizar · Guía fácil",
+   "titulo": "6 partes de una <span class=c>instalación de aire</span>",
+   "texto": "Qué es cada cosa y para qué sirve. La 6 casi nadie sabe para qué está."},
+  {"tipo": "lista", "kicker": "Partes 1 a 3", "titulo": "Lo que va <span class=f>por dentro</span>",
+   "items": [
+    {"icono": "❄", "t": "1. Unidad interior", "d": "La que ves en el muro. Arriba y despejada, donde reparte el aire.", "calor": true},
+    {"icono": "〰", "t": "2. Tubería de cobre", "d": "Une la unidad de adentro con la de afuera, a través del muro."},
+    {"icono": "⚡", "t": "3. Cordones eléctricos", "d": "Conectan ambas unidades. La básica trae aprox. 2 m, igual que la tubería."}
+   ]},
+  {"tipo": "lista", "kicker": "Partes 4 a 6", "titulo": "Lo que va <span class=c>por fuera</span>",
+   "items": [
+    {"icono": "▣", "t": "4. Unidad exterior", "d": "En balcón, terraza o muro. Firme, nivelada y con espacio para respirar."},
+    {"icono": "▭", "t": "5. Canaleta", "d": "Cubre tubos y cordones cuando el recorrido queda a la vista."},
+    {"icono": "💧", "t": "6. Desagüe", "d": "Saca el agua que el equipo le quita al aire. Bien resuelto, no moja a nadie.", "calor": true}
+   ]},
+  {"tipo": "ilustracion", "kicker": "Lo que ya viene incluido", "dibujo": "basica",
+   "titulo": "Instalación básica",
+   "puntos": ["Se instala lo que trae la caja: aprox. 2 m de tubería de cobre y 2 m de cordones.", "Por eso, normalmente va una unidad a cada lado del mismo muro."],
+   "precio": "Incluida", "precio_det": "en equipo + instalación"},
+  {"tipo": "ilustracion", "kicker": "Parte 4, en altura", "dibujo": "soporte",
+   "titulo": "Soporte muro o piso",
+   "puntos": ["Deja la unidad exterior firme en un muro o sobre el piso.", "Se suma cuando tu espacio lo pide."],
+   "precio": "$35.000", "precio_det": "soporte muro o piso"},
+  {"tipo": "tabla", "kicker": "Si tu muro pide algo más", "titulo": "¿Qué <span class=c>se suma</span>?",
+   "filas": [
+    ["Canaleta blanca 100×50 (2 m)", "$35.000"],
+    ["Soporte muro o piso", "$35.000"],
+    ["Punto eléctrico a más de 1,5 m", "$12.000 por metro adicional"],
+    ["Bomba de condensado o más tubería", "Se evalúa"]
+   ],
+   "nota": "Te lo decimos antes de perforar."},
+  {"tipo": "foto", "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": "50% 0%", "ajuste": "completa",
+   "kicker": "Instalación real", "titulo": "Cada parte, en su lugar",
+   "texto": "Adentro y afuera del mismo muro, con el recorrido corto y ordenado.",
+   "etiqueta": "Instalación real · Santiago"},
+  {"tipo": "lista", "kicker": "Así lo instalamos", "titulo": "Claro <span class=f>desde el inicio</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo en el simulador", "d": "Sube una foto del muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Qué incluye, antes de perforar", "d": "Sabes qué trae la básica y qué se suma según tu muro."},
+    {"icono": "✓", "t": "Terminaciones limpias", "d": "Recorrido ordenado, espacio limpio y garantía de instalación de 6 meses."}
+   ]},
+  {"tipo": "cta", "kicker": "¿Cuál no conocías?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Manda una foto de tu muro por dentro y por fuera, y tu comuna. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"}
+ ],
+ "captions": {
+  "instagram": "Instalación de aire acondicionado: qué es cada cosa 🛠 1) Unidad interior. 2) Tubería de cobre. 3) Cordones. 4) Unidad exterior. 5) Canaleta. 6) Desagüe (la que casi nadie sabe para qué sirve: saca el agua que el equipo le quita al aire). ¿Cuál no conocías? Comenta el número. Guárdalo para cuando cotices y mándaselo a quien está por instalar. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #inverter #hogar",
+  "facebook": "¿Te cotizaron un aire y no entendiste la mitad? 🛠 Aquí va, fácil: 1) la unidad interior, la del muro; 2) la tubería de cobre, que une ambas unidades a través del muro; 3) los cordones eléctricos que las conectan; 4) la unidad exterior, firme, nivelada y con espacio para respirar; 5) la canaleta, que cubre tubos y cordones cuando quedan a la vista; y 6) la que casi nadie sabe para qué sirve: el desagüe, que saca el agua que el equipo le quita al aire (bien resuelto, no moja la terraza ni al vecino). Nuestra instalación básica incluye lo que trae la caja: aprox. 2 m de tubería de cobre y 2 m de cordones. Si tu muro pide algo más, te lo decimos antes de perforar: canaleta blanca 100×50 de 2 m $35.000, soporte muro o piso $35.000, punto eléctrico a más de 1,5 m $12.000 por metro adicional; bomba de condensado o extensión de tuberías se evalúan. Equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, tu espacio limpio y 6 meses de garantía de instalación. ¿En qué comuna estás y cuál no conocías? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Instalación de aire acondicionado explicada fácil: unidad interior, tubería de cobre, cordones, unidad exterior, canaleta y desagüe (la 6 casi nadie sabe para qué sirve). Aire acondicionado Inverter en Santiago, Midea Airvolution entre otros, con garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #hogar",
+  "linkedin": "Al cotizar climatización para una oficina, consulta o local, conviene entender qué incluye cada propuesta: unidad interior, tubería de cobre y cordones entre unidades, unidad exterior (con soporte si se requiere), canaleta para los recorridos a la vista y el desagüe del agua de condensación, que debe quedar resuelto para no afectar a clientes, vecinos ni fachadas. Comparar presupuestos con esta lista evita sorpresas el día de la instalación. En Climatízate Pro detallamos qué incluye la instalación básica y qué adicionales aplican antes de perforar, e instalamos equipos split muro Inverter frío/calor con recorrido ordenado, terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
