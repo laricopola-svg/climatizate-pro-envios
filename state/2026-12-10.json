@@ -1,0 +1,129 @@
+{
+ "fecha": "2026-12-10",
+ "dia": "jueves (par: Cane Corso 11:00 y 20:30, Bully 15:00)",
+ "threadId": "1a25f559b219e317",
+ "messageId": "1a25f559b219e317",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-10 – responde OK para publicar"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel foto real (ayer carrusel)",
+  "15:00": "carrusel foto real (ayer imagen única IA)",
+  "20:30": "carrusel IA cómic (ayer Reel)"
+ },
+ "tendencias_usadas": [
+  "Formato POV + llegada de zancudos/calor de diciembre en Chile (CNN Chile, Radio Agricultura, Chilevisión: mascotas y calor) -> 11:00",
+  "Metricool Top 10 IG 02-dic: 'Bella Ciao' – Freya Catherine (edición dramática) -> audio IG 11:00",
+  "TikTok 'brr basket' (#burrbasket, que.es 01-dic) llevado al verano chileno 'uff basket' -> 20:30",
+  "Fiestas de fin de año: visitas y niños -> 15:00"
+ ],
+ "drive": "Drive TeamFS revisado 10-dic: sin imágenes/videos nuevos de perros (último material 30-nov/1-dic ya revisado: carpeta 'Jockey' no se usa). Pedido de material en el correo.",
+ "errores": [
+  "Canva generate-image falló 10-dic (respuesta sin jobId): cómic cap. 26 con ilustraciones reutilizadas MAHckbPO8_E y MAHcqQzOjPM",
+  "IG audio 'Yellow' Coldplay sin coincidencia en el catálogo; se usó 'Bella Ciao [Acapella] (Cover) - Freya Catherine' original_sound 25591216470547532",
+  "Post 11:00 IG+FB se creó primero con texto provisorio 'x' (prueba de audio) y se actualizó al texto final (id 462118251 -> 462118427, mismo uuid)",
+  "Export Canva no descargable desde el shell: láminas finales del cap. 26 solo en Metricool/Canva; miniaturas en el repo",
+  "add_repo no disponible como herramienta; clone/push funcionaron"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "POV: 3 AM y tu Cane Corso escucha AL ZANCUDO - zancudos y moscas en verano (pican puntas de orejas, nariz, guata; cero agua quieta; adentro al atardecer + malla; nunca repelente de humanos) + Dato costras/ronchas/rascado -> veterinario, repelente/antiparasitario lo indica él; CTA ¿caza zancudos o los ignora?",
+   "raza": "Cane Corso",
+   "formato": "Reel 18,1 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo: src_1YvbamAzco y src_1t4WTu54o- (2026-11-08 sueño), src_10pEBn_cYX y src_1Tt9u-4u7k (2026-11-10 espigas), src_1v1Mx25C... (2026-11-16)",
+   "isAiGenerated": false,
+   "audio": "IG: Bella Ciao [Acapella] (Cover) – Freya Catherine, audioId 25591216470547532 (original_sound), audio 100/video 0; FB sin música; TikTok elige sonido en la app (sugerido Can I Ride)",
+   "carpeta": "publicaciones/2026-12-10-1100-zancudos-cane-corso",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-3344799466130996868.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 462118427,
+     "uuid": "-4530559232891402021",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 462118980,
+     "uuid": "3658212070359910507",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Llegaron los sobrinos y tu Bully ya los nombró su fans club: niños + Bully en las fiestas, 4 reglas (presentación con calma, pecho y lomo sí/cuello no, comiendo o durmiendo no se molesta + cero sobras, refugio propio/señales de estrés) + Dato siempre un adulto mirando, gruñe/tenso/miedo -> educador profesional; CTA NIÑERA o ESCONDIDO",
+   "raza": "American Bully",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_018, bully_010, bully_001, bully_013",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-10-1500-sobrinos-bully",
+   "metricool": [
+    {
+     "id": 462119002,
+     "uuid": "-6245956954969519700",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 26 'UFF BASKET': versión verano chilena de la brr basket; Kopito abre el refri buscando helado, Queen Regla 1 helado humano NO + Dato 5 claves (agua+bebedero portátil, toalla húmeda, juguete con ración congelada, paseo temprano, cero helado humano chocolate/xilitol; jadeo/babeo espeso/tambaleo -> veterinario); CTA SOMBRA o PISCINA, síguenos cap. 27",
+   "raza": "Cane Corso + American Bully (Queen, Kopito)",
+   "formato": "carrusel 4 láminas (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHckbPO8_E (manada sombra/piscina), MAHcqQzOjPM (Queen refri). generate-image falló 10-dic",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/7Ixw-23czlQtXp- (diseño DAHdUUt13lU, copia de DAHdIWmnPK8)",
+   "carpeta": "publicaciones/2026-12-10-2030-uff-basket-guardianes (miniaturas; láminas finales en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-11496945374436771575.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-14455275242620509227.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-12967140513097251592.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-13435591613440116281.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 462119039,
+     "uuid": "5094515996009450967",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
