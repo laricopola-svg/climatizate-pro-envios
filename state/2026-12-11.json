@@ -1,233 +1,234 @@
 {
- "fecha": "2026-12-11",
- "gmail_threadId": "1a2621d19f38a952",
- "correo_aprobacion": "1a2621d19f38a952",
- "enviado": "2026-12-10T19:40:16-03:00",
- "modo": "automatico",
- "ultima_revision": "2026-12-10T20:06:00-03:00",
- "aprendizaje": "Semana 03–10/12 (Metricool; piezas del 10/12 aún sin datos). TIKTOK mejores: 'POV tía/profe fin de año' 822 (03/12, fotos), 'negocios de verano' 555 (08/12, EMPRESAS, fotos: el mejor B2B hasta ahora), 'POV abuela' 449, 'POV sobrino dibujo' 429, 'familia con humor' 413. Peores: 'profesión parte 2' 108, 'uniforme elige color' 128 (B2B), 'mamá primera Navidad' 163 y 'pyme 3 pasos' 166. INSTAGRAM Reels: mariposas con modelo 95 vistas / 75 alcance / 12 interacciones / skip 49 % (el más bajo), hermanos 44, sobrino 43; peores 'tata' 18 y 'primera Navidad mamá' 19 (skip 69–83 % en la mayoría; 0 compartidos/guardados). FACEBOOK: pareja POV 237, tata 230, profesión 209, pareja parte 2 213, mamá 202; peores 'abuela' 12, 'mamá amigo secreto' 30, 'pymes antes/después' 48. PATRÓN: (1) B2B rinde cuando habla a un NICHO concreto (heladerías/food trucks 555) y no a 'pymes' en general (elige color 128, 3 pasos 166); (2) sigue ganando el POV a una persona concreta + momento con fecha; (3) en IG lo que retiene es la prenda puesta en modelo (mariposas, skip 49 %). APLICADO al 11/12: 10:00 B2B de nicho (talleres/ferreterías/constructoras) con pedido real y POV; 15:00 POV 'organizas la cena del 24' con cuenta regresiva; 19:30 POV humor 'te tocó tu suegra' con modelos. TikTok video/fotos/video. Contexto: CNC (24-11) ropa es la categoría de regalo nº1 (91 %) y 43 % gastará menos: reforzar 'regalo útil y único'.",
- "canva_ia": "sin cupo / error: el 10-12 generate-image (barista con logo inventado) volvió a fallar sin jobId; no se reintentó. create-video tiene límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local Supertonic (tools/voz.py) y fotos del Drive/banco.",
- "investigacion": "Metricool top IG (02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Labour, My Moon My Man, Last Christmas, Christmas Vibes (AndrisMusic). TikTok dic (Qué! 01-12): brr basket, Jingle Bell Rock Brazil, 'espera, limpio el lente'; sonidos Housewife (Tate McRae), Can I Ride, Numbers. Startups.co.uk (01-12): 'Dear Santa, I'm a size…', recap del año, Deck the Halls remix. CNC Encuesta Navidad 2026 (Meganoticias 24-11): 87 % comprará regalos, 43 % gastará menos, ropa 91 % de las categorías. Faltan 13 días para Navidad; colegios sin JEC terminan el 18-12.",
- "publicaciones": [
-  {
-   "numero": 1,
-   "hora": "10:00",
-   "publico": "empresas",
-   "formato": "reel POV con historia B2B de nicho (pedido real taller → jockey real → rubros) con voz en off",
-   "tema": "Pymes de terreno (talleres, ferreterías, constructoras, delivery): POV tu cliente te reconoce antes de que digas tu nombre — poleras piqué con logo adelante y atrás + jockey a juego + termos UV DTF",
-   "carpeta": "2026-12-11-1000-pymes-taller-pov",
-   "spec": "specs/p11_1.json",
-   "voz_en_off": "¿Tienes un taller o una pyme de terreno? ¡Mira esto! Poleras piqué con tu logo adelante y atrás, y el jockey a juego. Tu cliente te reconoce al tiro. ¿De qué es tu pyme? ¡Comenta!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/portada.jpg"
-   },
-   "captions": {
-    "instagram": "POV: tienes un taller o una pyme… y tu cliente te reconoce antes de que digas tu nombre 👀🔧\n\n👕 Poleras piqué con tu logo en el pecho y en la espalda (como este pedido real de un taller mecánico)\n🧢 Súmale el jockey con el mismo logo y todo el equipo queda igual\n🏗️ Talleres, ferreterías, constructoras, delivery, servicios técnicos: polerones, poleras piqué, dryfit y delantales en el color de tu marca\n🎁 Y tu logo también en termos y botellas (UV DTF) para el regalo de fin de año del equipo\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿De qué es tu pyme? Comenta tu rubro 👇 y mándaselo a quien encarga los uniformes.\n\n(Taller y jockey: pedidos reales. Polerón con logo de ejemplo: imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #poleraspique #estampadodtf #santiagochile",
-    "facebook": "POV: tienes un taller o una pyme… y tu cliente te reconoce antes de que digas tu nombre 👀🔧\n\n👕 Poleras piqué con tu logo en el pecho y en la espalda (como este pedido real de un taller mecánico)\n🧢 Súmale el jockey con el mismo logo y todo el equipo queda igual\n🏗️ Talleres, ferreterías, constructoras, delivery, servicios técnicos: polerones, poleras piqué, dryfit y delantales en el color de tu marca\n🎁 Y tu logo también en termos y botellas (UV DTF) para el regalo de fin de año del equipo\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿De qué es tu pyme? Comenta tu rubro 👇 y mándaselo a quien encarga los uniformes.\n\n(Taller y jockey: pedidos reales. Polerón con logo de ejemplo: imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #poleraspique #estampadodtf #santiagochile",
-    "tiktok": "POV: tienes un taller o una pyme… y tu cliente te reconoce antes de que digas tu nombre 👀🔧\n\n👕 Poleras piqué con tu logo en el pecho y en la espalda (como este pedido real de un taller mecánico)\n🧢 Súmale el jockey con el mismo logo y todo el equipo queda igual\n🏗️ Talleres, ferreterías, constructoras, delivery, servicios técnicos: polerones, poleras piqué, dryfit y delantales en el color de tu marca\n🎁 Y tu logo también en termos y botellas (UV DTF) para el regalo de fin de año del equipo\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿De qué es tu pyme? Comenta tu rubro 👇 y mándaselo a quien encarga los uniformes.\n\n(Taller y jockey: pedidos reales. Polerón con logo de ejemplo: imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #poleraspique #estampadodtf #santiagochile"
-   },
-   "audio_ig": "Level Up Giulio Cercato",
-   "audio_candidatos": [
-    "Level Up Giulio Cercato",
-    "Three Hand Jack Brian Withycombe",
-    "Happy Days Giulio Cercato",
-    "Christmas Vibes AndrisMusic",
-    "Hello Sunshine Trout Recording"
-   ],
-   "audio_respaldo": "upbeat / energético instrumental",
-   "audio_motivo": "Pieza B2B con ritmo de 'trabajo bien hecho': pista instrumental enérgica bajo la voz (ya resolvió como music en la cuenta de empresa).",
-   "con_voz": true,
-   "tiktok_formato": "video",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Real: Drive 'Taller.jpeg' y 'Taller 2.jpeg' (pedido real poleras piqué taller mecánico) y 'Negro me.jpeg' (jockey real 410 Ristorante), mejoradas con IA local; maqueta banco/mockups/polo_negro_logo (logo inventado Cerro Alto, referencial).",
-   "aviso": "Se ven los logos de clientes reales 'Taller F.G.S.' (con su teléfono en la espalda, pequeño) y '410 Ristorante' (ya publicados antes). Confirmar que siguen autorizados.",
-   "estado": "programada",
-   "metricool": [
+  "fecha": "2026-12-11",
+  "gmail_threadId": "1a2621d19f38a952",
+  "correo_aprobacion": "1a2621d19f38a952",
+  "enviado": "2026-12-10T19:40:16-03:00",
+  "modo": "automatico",
+  "ultima_revision": "2026-12-10T21:05:00-03:00",
+  "aprendizaje": "Semana 03–10/12 (Metricool; piezas del 10/12 aún sin datos). TIKTOK mejores: 'POV tía/profe fin de año' 822 (03/12, fotos), 'negocios de verano' 555 (08/12, EMPRESAS, fotos: el mejor B2B hasta ahora), 'POV abuela' 449, 'POV sobrino dibujo' 429, 'familia con humor' 413. Peores: 'profesión parte 2' 108, 'uniforme elige color' 128 (B2B), 'mamá primera Navidad' 163 y 'pyme 3 pasos' 166. INSTAGRAM Reels: mariposas con modelo 95 vistas / 75 alcance / 12 interacciones / skip 49 % (el más bajo), hermanos 44, sobrino 43; peores 'tata' 18 y 'primera Navidad mamá' 19 (skip 69–83 % en la mayoría; 0 compartidos/guardados). FACEBOOK: pareja POV 237, tata 230, profesión 209, pareja parte 2 213, mamá 202; peores 'abuela' 12, 'mamá amigo secreto' 30, 'pymes antes/después' 48. PATRÓN: (1) B2B rinde cuando habla a un NICHO concreto (heladerías/food trucks 555) y no a 'pymes' en general (elige color 128, 3 pasos 166); (2) sigue ganando el POV a una persona concreta + momento con fecha; (3) en IG lo que retiene es la prenda puesta en modelo (mariposas, skip 49 %). APLICADO al 11/12: 10:00 B2B de nicho (talleres/ferreterías/constructoras) con pedido real y POV; 15:00 POV 'organizas la cena del 24' con cuenta regresiva; 19:30 POV humor 'te tocó tu suegra' con modelos. TikTok video/fotos/video. Contexto: CNC (24-11) ropa es la categoría de regalo nº1 (91 %) y 43 % gastará menos: reforzar 'regalo útil y único'.",
+  "canva_ia": "sin cupo / error: el 10-12 generate-image (barista con logo inventado) volvió a fallar sin jobId; no se reintentó. create-video tiene límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local Supertonic (tools/voz.py) y fotos del Drive/banco.",
+  "investigacion": "Metricool top IG (02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Labour, My Moon My Man, Last Christmas, Christmas Vibes (AndrisMusic). TikTok dic (Qué! 01-12): brr basket, Jingle Bell Rock Brazil, 'espera, limpio el lente'; sonidos Housewife (Tate McRae), Can I Ride, Numbers. Startups.co.uk (01-12): 'Dear Santa, I'm a size…', recap del año, Deck the Halls remix. CNC Encuesta Navidad 2026 (Meganoticias 24-11): 87 % comprará regalos, 43 % gastará menos, ropa 91 % de las categorías. Faltan 13 días para Navidad; colegios sin JEC terminan el 18-12.",
+  "publicaciones": [
     {
-     "red": "instagram",
-     "id": 463174271,
-     "uuid": "3459619180720440981",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3459619180720440981"
+      "numero": 1,
+      "hora": "10:00",
+      "publico": "empresas",
+      "formato": "reel POV con historia B2B de nicho (pedido real taller → jockey real → rubros) con voz en off",
+      "tema": "Pymes de terreno (talleres, ferreterías, constructoras, delivery): POV tu cliente te reconoce antes de que digas tu nombre — poleras piqué con logo adelante y atrás + jockey a juego + termos UV DTF",
+      "carpeta": "2026-12-11-1000-pymes-taller-pov",
+      "spec": "specs/p11_1.json",
+      "voz_en_off": "¿Tienes un taller o una pyme de terreno? ¡Mira esto! Poleras piqué con tu logo adelante y atrás, y el jockey a juego. Tu cliente te reconoce al tiro. ¿De qué es tu pyme? ¡Comenta!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1000-pymes-taller-pov/portada.jpg"
+      },
+      "captions": {
+        "instagram": "POV: tienes un taller o una pyme… y tu cliente te reconoce antes de que digas tu nombre 👀🔧\n\n👕 Poleras piqué con tu logo en el pecho y en la espalda (como este pedido real de un taller mecánico)\n🧢 Súmale el jockey con el mismo logo y todo el equipo queda igual\n🏗️ Talleres, ferreterías, constructoras, delivery, servicios técnicos: polerones, poleras piqué, dryfit y delantales en el color de tu marca\n🎁 Y tu logo también en termos y botellas (UV DTF) para el regalo de fin de año del equipo\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿De qué es tu pyme? Comenta tu rubro 👇 y mándaselo a quien encarga los uniformes.\n\n(Taller y jockey: pedidos reales. Polerón con logo de ejemplo: imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #poleraspique #estampadodtf #santiagochile",
+        "facebook": "POV: tienes un taller o una pyme… y tu cliente te reconoce antes de que digas tu nombre 👀🔧\n\n👕 Poleras piqué con tu logo en el pecho y en la espalda (como este pedido real de un taller mecánico)\n🧢 Súmale el jockey con el mismo logo y todo el equipo queda igual\n🏗️ Talleres, ferreterías, constructoras, delivery, servicios técnicos: polerones, poleras piqué, dryfit y delantales en el color de tu marca\n🎁 Y tu logo también en termos y botellas (UV DTF) para el regalo de fin de año del equipo\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿De qué es tu pyme? Comenta tu rubro 👇 y mándaselo a quien encarga los uniformes.\n\n(Taller y jockey: pedidos reales. Polerón con logo de ejemplo: imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #poleraspique #estampadodtf #santiagochile",
+        "tiktok": "POV: tienes un taller o una pyme… y tu cliente te reconoce antes de que digas tu nombre 👀🔧\n\n👕 Poleras piqué con tu logo en el pecho y en la espalda (como este pedido real de un taller mecánico)\n🧢 Súmale el jockey con el mismo logo y todo el equipo queda igual\n🏗️ Talleres, ferreterías, constructoras, delivery, servicios técnicos: polerones, poleras piqué, dryfit y delantales en el color de tu marca\n🎁 Y tu logo también en termos y botellas (UV DTF) para el regalo de fin de año del equipo\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿De qué es tu pyme? Comenta tu rubro 👇 y mándaselo a quien encarga los uniformes.\n\n(Taller y jockey: pedidos reales. Polerón con logo de ejemplo: imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #poleraspique #estampadodtf #santiagochile"
+      },
+      "audio_ig": "Level Up Giulio Cercato",
+      "audio_candidatos": [
+        "Level Up Giulio Cercato",
+        "Three Hand Jack Brian Withycombe",
+        "Happy Days Giulio Cercato",
+        "Christmas Vibes AndrisMusic",
+        "Hello Sunshine Trout Recording"
+      ],
+      "audio_respaldo": "upbeat / energético instrumental",
+      "audio_motivo": "Pieza B2B con ritmo de 'trabajo bien hecho': pista instrumental enérgica bajo la voz (ya resolvió como music en la cuenta de empresa).",
+      "con_voz": true,
+      "tiktok_formato": "video",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Real: Drive 'Taller.jpeg' y 'Taller 2.jpeg' (pedido real poleras piqué taller mecánico) y 'Negro me.jpeg' (jockey real 410 Ristorante), mejoradas con IA local; maqueta banco/mockups/polo_negro_logo (logo inventado Cerro Alto, referencial).",
+      "aviso": "Se ven los logos de clientes reales 'Taller F.G.S.' (con su teléfono en la espalda, pequeño) y '410 Ristorante' (ya publicados antes). Confirmar que siguen autorizados.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "red": "instagram",
+          "id": 463174271,
+          "uuid": "3459619180720440981",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3459619180720440981"
+        },
+        {
+          "red": "facebook",
+          "id": 463174618,
+          "uuid": "8442485841384652915",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8442485841384652915"
+        },
+        {
+          "red": "tiktok",
+          "id": 463174647,
+          "uuid": "2007661835711103039",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2007661835711103039"
+        }
+      ],
+      "audio_ig_usado": "Level Up – Giulio Cercato (music, 849342490718599, 18%/100%)"
     },
     {
-     "red": "facebook",
-     "id": 463174618,
-     "uuid": "8442485841384652915",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8442485841384652915"
+      "numero": 2,
+      "hora": "15:00",
+      "publico": "personas",
+      "formato": "reel POV con historia + 'elige 1 a 4' (familia a juego para la cena del 24), con voz en off",
+      "tema": "POV: eres la que organiza la cena del 24 — toda la familia a juego: nombre con gorrito, 'Familia + apellido', inicial navideña, Merry/Christmas para la pareja; comenta cuántos son",
+      "carpeta": "2026-12-11-1500-pov-cena-24-familia",
+      "spec": "specs/p11_2.json",
+      "voz_en_off": "Si eres la que organiza la cena del veinticuatro, ¡esta es tu señal! Todos a juego: su nombre con gorrito, el apellido de la familia o su inicial navideña. ¿Cuántos son en tu casa? ¡Comenta!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_05.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_06.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_05.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_06.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/portada.jpg"
+      },
+      "captions": {
+        "instagram": "POV: eres la que organiza la cena del 24… y este año quieres la foto familiar perfecta 🎄📸 Faltan 13 días 👇\n\n1️⃣ Su nombre con gorrito navideño, uno por cada uno, en rojo, verde, blanco o negro\n2️⃣ \"Familia\" + su apellido, para la foto con todos\n3️⃣ Su inicial navideña con su nombre, para los regalones de la casa\n4️⃣ Merry + Christmas: para la pareja, se completan cuando están juntos\n\n¿Cuántos son en la cena del 24? Comenta el número 👇 y etiqueta a quien organiza en tu familia.\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales, nombres y apellido de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #navidadenfamilia #poleranavideña #saravibes #santiagochile",
+        "facebook": "POV: eres la que organiza la cena del 24… y este año quieres la foto familiar perfecta 🎄📸 Faltan 13 días 👇\n\n1️⃣ Su nombre con gorrito navideño, uno por cada uno, en rojo, verde, blanco o negro\n2️⃣ \"Familia\" + su apellido, para la foto con todos\n3️⃣ Su inicial navideña con su nombre, para los regalones de la casa\n4️⃣ Merry + Christmas: para la pareja, se completan cuando están juntos\n\n¿Cuántos son en la cena del 24? Comenta el número 👇 y etiqueta a quien organiza en tu familia.\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales, nombres y apellido de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #navidadenfamilia #poleranavideña #saravibes #santiagochile",
+        "tiktok": "POV: eres la que organiza la cena del 24… y este año quieres la foto familiar perfecta 🎄📸 Faltan 13 días 👇\n\n1️⃣ Su nombre con gorrito navideño, uno por cada uno, en rojo, verde, blanco o negro\n2️⃣ \"Familia\" + su apellido, para la foto con todos\n3️⃣ Su inicial navideña con su nombre, para los regalones de la casa\n4️⃣ Merry + Christmas: para la pareja, se completan cuando están juntos\n\n¿Cuántos son en la cena del 24? Comenta el número 👇 y etiqueta a quien organiza en tu familia.\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales, nombres y apellido de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #navidadenfamilia #poleranavideña #saravibes #santiagochile"
+      },
+      "audio_ig": "Christmas Vibes AndrisMusic",
+      "audio_candidatos": [
+        "Christmas Vibes AndrisMusic",
+        "Christmas Market Eoneun",
+        "Last Christmas (Instrumental) Wham!",
+        "Deck The Halls (Jazz) Global Genius",
+        "Holiday Bells Scott Dugdale"
+      ],
+      "audio_respaldo": "christmas / festivo alegre",
+      "audio_motivo": "Navidad en familia: 'Christmas Vibes' está en el top 10 de Metricool (semana 02-12) y ya resolvió como music el 08-12.",
+      "con_voz": true,
+      "tiktok_formato": "fotos",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Drive Navidad/2, 4, 5, 6 (familia con nombres y gorro, Familia Gómez, inicial Gabriel, Merry/Christmas; última vez 20-11/30-11), mejoradas con IA local. Imágenes de catálogo/referenciales.",
+      "aviso": "Nombres (Daniel, Emma, Lisa, Gabriel) y apellido 'Gómez' son de ejemplo/catálogo; si fueran de un cliente real, confirmar autorización.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "red": "instagram",
+          "id": 463175989,
+          "uuid": "9138857004843288309",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=9138857004843288309"
+        },
+        {
+          "red": "facebook",
+          "id": 463176007,
+          "uuid": "5604710837875986105",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5604710837875986105"
+        },
+        {
+          "red": "tiktok",
+          "id": 463176026,
+          "uuid": "4660272479022567417",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=4660272479022567417"
+        }
+      ],
+      "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (music, 322565551554019, 18%/100%); 'Christmas Vibes AndrisMusic' no está en la biblioteca y 'Last Christmas (Instrumental)' solo devolvió otras pistas"
     },
     {
-     "red": "tiktok",
-     "id": 463174647,
-     "uuid": "2007661835711103039",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2007661835711103039"
+      "numero": 3,
+      "hora": "19:30",
+      "publico": "personas",
+      "formato": "reel POV con humor + 'elige 1, 2 o 3' con modelos (prenda puesta), con voz en off",
+      "tema": "Amigo secreto familiar: te tocó tu suegra — 1) colibrí en acuarela 2) mariposas en las mangas 3) conjunto polerón+buzo para regalonear; comenta cuál es tu suegra",
+      "carpeta": "2026-12-11-1930-pov-suegra-amigo-secreto",
+      "spec": "specs/p11_3.json",
+      "voz_en_off": "¿Te tocó tu suegra en el amigo secreto? ¡Tranqui! Uno: colibrí en acuarela. Dos: mariposas en las mangas. Tres: un conjunto para regalonear. ¿Cuál es tu suegra? ¡Comenta uno, dos o tres!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/portada.jpg"
+      },
+      "captions": {
+        "instagram": "POV: te tocó tu suegra en el amigo secreto 😅🎁 Tranqui, elige 1, 2 o 3 y quedas regia 👇\n\n1️⃣ La elegante: un colibrí en acuarela adelante y en las mangas 🌸\n2️⃣ La romántica: mariposas en el pecho y subiendo por los brazos 🦋\n3️⃣ La regalona: conjunto de polerón y buzo con un latido y su frase, para la casa y las vacaciones 🖤\n\n¿Cuál es tu suegra: 1, 2 o 3? Comenta 👇 y etiqueta a quien también le tocó la suegra 😂\n\n¿Le gusta otra cosa? Cuéntanos y la diseñamos. Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile",
+        "facebook": "POV: te tocó tu suegra en el amigo secreto 😅🎁 Tranqui, elige 1, 2 o 3 y quedas regia 👇\n\n1️⃣ La elegante: un colibrí en acuarela adelante y en las mangas 🌸\n2️⃣ La romántica: mariposas en el pecho y subiendo por los brazos 🦋\n3️⃣ La regalona: conjunto de polerón y buzo con un latido y su frase, para la casa y las vacaciones 🖤\n\n¿Cuál es tu suegra: 1, 2 o 3? Comenta 👇 y etiqueta a quien también le tocó la suegra 😂\n\n¿Le gusta otra cosa? Cuéntanos y la diseñamos. Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile",
+        "tiktok": "POV: te tocó tu suegra en el amigo secreto 😅🎁 Tranqui, elige 1, 2 o 3 y quedas regia 👇\n\n1️⃣ La elegante: un colibrí en acuarela adelante y en las mangas 🌸\n2️⃣ La romántica: mariposas en el pecho y subiendo por los brazos 🦋\n3️⃣ La regalona: conjunto de polerón y buzo con un latido y su frase, para la casa y las vacaciones 🖤\n\n¿Cuál es tu suegra: 1, 2 o 3? Comenta 👇 y etiqueta a quien también le tocó la suegra 😂\n\n¿Le gusta otra cosa? Cuéntanos y la diseñamos. Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile"
+      },
+      "audio_ig": "Happy Days Giulio Cercato",
+      "audio_candidatos": [
+        "Happy Days Giulio Cercato",
+        "Three Hand Jack Brian Withycombe",
+        "Hello Sunshine Trout Recording",
+        "Rose Petal Love (Instrumental) Shuba",
+        "Romantic (Reels Sound - Photo Dump) Sugartapes"
+      ],
+      "audio_respaldo": "happy / humor ligero instrumental",
+      "audio_motivo": "Humor familiar ligero: pista alegre que no compite con la voz; las de humor anteriores (Three Hand Jack) quedan de respaldo.",
+      "con_voz": true,
+      "tiktok_formato": "video",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "Drive 'Colibri.jpeg' (modelo, última vez 27-11/02-12), banco/mariposas_azul (referencial) y 'conjunto.jpeg' (última vez 04-12), mejoradas con IA local. Fotos de catálogo/referenciales.",
+      "aviso": "Las modelos parecen fotos de catálogo/stock: van como imágenes referenciales.",
+      "estado": "programada",
+      "metricool": [
+        {
+          "red": "instagram",
+          "id": 463176055,
+          "uuid": "-6584283332749211755",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6584283332749211755"
+        },
+        {
+          "red": "facebook",
+          "id": 463176069,
+          "uuid": "-883657918259445317",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-883657918259445317"
+        },
+        {
+          "red": "tiktok",
+          "id": 463176083,
+          "uuid": "-4021388391080311532",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4021388391080311532"
+        }
+      ],
+      "audio_ig_usado": "Happy Days – Giulio Cercato (music, 1388161098514399, 18%/100%)"
     }
-   ],
-   "audio_ig_usado": "Level Up – Giulio Cercato (music, 849342490718599, 18%/100%)"
-  },
-  {
-   "numero": 2,
-   "hora": "15:00",
-   "publico": "personas",
-   "formato": "reel POV con historia + 'elige 1 a 4' (familia a juego para la cena del 24), con voz en off",
-   "tema": "POV: eres la que organiza la cena del 24 — toda la familia a juego: nombre con gorrito, 'Familia + apellido', inicial navideña, Merry/Christmas para la pareja; comenta cuántos son",
-   "carpeta": "2026-12-11-1500-pov-cena-24-familia",
-   "spec": "specs/p11_2.json",
-   "voz_en_off": "Si eres la que organiza la cena del veinticuatro, ¡esta es tu señal! Todos a juego: su nombre con gorrito, el apellido de la familia o su inicial navideña. ¿Cuántos son en tu casa? ¡Comenta!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_05.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/4x5_06.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_05.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/9x16_06.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1500-pov-cena-24-familia/portada.jpg"
-   },
-   "captions": {
-    "instagram": "POV: eres la que organiza la cena del 24… y este año quieres la foto familiar perfecta 🎄📸 Faltan 13 días 👇\n\n1️⃣ Su nombre con gorrito navideño, uno por cada uno, en rojo, verde, blanco o negro\n2️⃣ \"Familia\" + su apellido, para la foto con todos\n3️⃣ Su inicial navideña con su nombre, para los regalones de la casa\n4️⃣ Merry + Christmas: para la pareja, se completan cuando están juntos\n\n¿Cuántos son en la cena del 24? Comenta el número 👇 y etiqueta a quien organiza en tu familia.\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales, nombres y apellido de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #navidadenfamilia #poleranavideña #saravibes #santiagochile",
-    "facebook": "POV: eres la que organiza la cena del 24… y este año quieres la foto familiar perfecta 🎄📸 Faltan 13 días 👇\n\n1️⃣ Su nombre con gorrito navideño, uno por cada uno, en rojo, verde, blanco o negro\n2️⃣ \"Familia\" + su apellido, para la foto con todos\n3️⃣ Su inicial navideña con su nombre, para los regalones de la casa\n4️⃣ Merry + Christmas: para la pareja, se completan cuando están juntos\n\n¿Cuántos son en la cena del 24? Comenta el número 👇 y etiqueta a quien organiza en tu familia.\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales, nombres y apellido de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #navidadenfamilia #poleranavideña #saravibes #santiagochile",
-    "tiktok": "POV: eres la que organiza la cena del 24… y este año quieres la foto familiar perfecta 🎄📸 Faltan 13 días 👇\n\n1️⃣ Su nombre con gorrito navideño, uno por cada uno, en rojo, verde, blanco o negro\n2️⃣ \"Familia\" + su apellido, para la foto con todos\n3️⃣ Su inicial navideña con su nombre, para los regalones de la casa\n4️⃣ Merry + Christmas: para la pareja, se completan cuando están juntos\n\n¿Cuántos son en la cena del 24? Comenta el número 👇 y etiqueta a quien organiza en tu familia.\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales, nombres y apellido de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #navidadenfamilia #poleranavideña #saravibes #santiagochile"
-   },
-   "audio_ig": "Christmas Vibes AndrisMusic",
-   "audio_candidatos": [
-    "Christmas Vibes AndrisMusic",
-    "Christmas Market Eoneun",
-    "Last Christmas (Instrumental) Wham!",
-    "Deck The Halls (Jazz) Global Genius",
-    "Holiday Bells Scott Dugdale"
-   ],
-   "audio_respaldo": "christmas / festivo alegre",
-   "audio_motivo": "Navidad en familia: 'Christmas Vibes' está en el top 10 de Metricool (semana 02-12) y ya resolvió como music el 08-12.",
-   "con_voz": true,
-   "tiktok_formato": "fotos",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Drive Navidad/2, 4, 5, 6 (familia con nombres y gorro, Familia Gómez, inicial Gabriel, Merry/Christmas; última vez 20-11/30-11), mejoradas con IA local. Imágenes de catálogo/referenciales.",
-   "aviso": "Nombres (Daniel, Emma, Lisa, Gabriel) y apellido 'Gómez' son de ejemplo/catálogo; si fueran de un cliente real, confirmar autorización.",
-   "estado": "programada",
-   "metricool": [
-    {
-     "red": "instagram",
-     "id": 463175989,
-     "uuid": "9138857004843288309",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=9138857004843288309"
-    },
-    {
-     "red": "facebook",
-     "id": 463176007,
-     "uuid": "5604710837875986105",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5604710837875986105"
-    },
-    {
-     "red": "tiktok",
-     "id": 463176026,
-     "uuid": "4660272479022567417",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=4660272479022567417"
-    }
-   ],
-   "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (music, 322565551554019, 18%/100%); 'Christmas Vibes AndrisMusic' no está en la biblioteca y 'Last Christmas (Instrumental)' solo devolvió otras pistas"
-  },
-  {
-   "numero": 3,
-   "hora": "19:30",
-   "publico": "personas",
-   "formato": "reel POV con humor + 'elige 1, 2 o 3' con modelos (prenda puesta), con voz en off",
-   "tema": "Amigo secreto familiar: te tocó tu suegra — 1) colibrí en acuarela 2) mariposas en las mangas 3) conjunto polerón+buzo para regalonear; comenta cuál es tu suegra",
-   "carpeta": "2026-12-11-1930-pov-suegra-amigo-secreto",
-   "spec": "specs/p11_3.json",
-   "voz_en_off": "¿Te tocó tu suegra en el amigo secreto? ¡Tranqui! Uno: colibrí en acuarela. Dos: mariposas en las mangas. Tres: un conjunto para regalonear. ¿Cuál es tu suegra? ¡Comenta uno, dos o tres!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/0e5c5d257cfbe4a18932f73a85ae8d4601f3c0d4/publicaciones/2026-12-11-1930-pov-suegra-amigo-secreto/portada.jpg"
-   },
-   "captions": {
-    "instagram": "POV: te tocó tu suegra en el amigo secreto 😅🎁 Tranqui, elige 1, 2 o 3 y quedas regia 👇\n\n1️⃣ La elegante: un colibrí en acuarela adelante y en las mangas 🌸\n2️⃣ La romántica: mariposas en el pecho y subiendo por los brazos 🦋\n3️⃣ La regalona: conjunto de polerón y buzo con un latido y su frase, para la casa y las vacaciones 🖤\n\n¿Cuál es tu suegra: 1, 2 o 3? Comenta 👇 y etiqueta a quien también le tocó la suegra 😂\n\n¿Le gusta otra cosa? Cuéntanos y la diseñamos. Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile",
-    "facebook": "POV: te tocó tu suegra en el amigo secreto 😅🎁 Tranqui, elige 1, 2 o 3 y quedas regia 👇\n\n1️⃣ La elegante: un colibrí en acuarela adelante y en las mangas 🌸\n2️⃣ La romántica: mariposas en el pecho y subiendo por los brazos 🦋\n3️⃣ La regalona: conjunto de polerón y buzo con un latido y su frase, para la casa y las vacaciones 🖤\n\n¿Cuál es tu suegra: 1, 2 o 3? Comenta 👇 y etiqueta a quien también le tocó la suegra 😂\n\n¿Le gusta otra cosa? Cuéntanos y la diseñamos. Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile",
-    "tiktok": "POV: te tocó tu suegra en el amigo secreto 😅🎁 Tranqui, elige 1, 2 o 3 y quedas regia 👇\n\n1️⃣ La elegante: un colibrí en acuarela adelante y en las mangas 🌸\n2️⃣ La romántica: mariposas en el pecho y subiendo por los brazos 🦋\n3️⃣ La regalona: conjunto de polerón y buzo con un latido y su frase, para la casa y las vacaciones 🖤\n\n¿Cuál es tu suegra: 1, 2 o 3? Comenta 👇 y etiqueta a quien también le tocó la suegra 😂\n\n¿Le gusta otra cosa? Cuéntanos y la diseñamos. Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile"
-   },
-   "audio_ig": "Happy Days Giulio Cercato",
-   "audio_candidatos": [
-    "Happy Days Giulio Cercato",
-    "Three Hand Jack Brian Withycombe",
-    "Hello Sunshine Trout Recording",
-    "Rose Petal Love (Instrumental) Shuba",
-    "Romantic (Reels Sound - Photo Dump) Sugartapes"
-   ],
-   "audio_respaldo": "happy / humor ligero instrumental",
-   "audio_motivo": "Humor familiar ligero: pista alegre que no compite con la voz; las de humor anteriores (Three Hand Jack) quedan de respaldo.",
-   "con_voz": true,
-   "tiktok_formato": "video",
-   "instagram_como_reel": true,
-   "ia": false,
-   "fuente": "Drive 'Colibri.jpeg' (modelo, última vez 27-11/02-12), banco/mariposas_azul (referencial) y 'conjunto.jpeg' (última vez 04-12), mejoradas con IA local. Fotos de catálogo/referenciales.",
-   "aviso": "Las modelos parecen fotos de catálogo/stock: van como imágenes referenciales.",
-   "estado": "programada",
-   "metricool": [
-    {
-     "red": "instagram",
-     "id": 463176055,
-     "uuid": "-6584283332749211755",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6584283332749211755"
-    },
-    {
-     "red": "facebook",
-     "id": 463176069,
-     "uuid": "-883657918259445317",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-883657918259445317"
-    },
-    {
-     "red": "tiktok",
-     "id": 463176083,
-     "uuid": "-4021388391080311532",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4021388391080311532"
-    }
-   ],
-   "audio_ig_usado": "Happy Days – Giulio Cercato (music, 1388161098514399, 18%/100%)"
-  }
- ],
- "respuestas_procesadas": [],
- "cambios": [
-  "2026-12-10 20:06: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.8/-18.3/-18.5 dB); programadas las 3 publicaciones del 11-12 en IG (Reel con música: Level Up, Deck The Halls Jazz, Happy Days), FB (Reel) y TikTok (video/fotos/video)."
- ],
- "correo_programada": "1a26234bcb943e68"
+  ],
+  "respuestas_procesadas": [],
+  "cambios": [
+    "2026-12-10 20:06: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.8/-18.3/-18.5 dB); programadas las 3 publicaciones del 11-12 en IG (Reel con música: Level Up, Deck The Halls Jazz, Happy Days), FB (Reel) y TikTok (video/fotos/video).",
+    "2026-12-10 21:05: revisión — sin respuestas de Sara; las 3 siguen programadas (PENDING) en Metricool."
+  ],
+  "correo_programada": "1a26234bcb943e68"
 }

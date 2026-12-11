@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a25cf95182a5058",
   "enviado": "2026-12-09T19:43:02-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-10T19:04:00-03:00",
+  "ultima_revision": "2026-12-10T21:05:00-03:00",
   "aprendizaje": "Semana 02–09/12 (Metricool 7 días; piezas del 09/12 aún sin datos; Instagram Reels casi sin datos por publicación en este rango: solo 'jockeys del curso' 21 vistas/14 alcance/skip 64 %). TIKTOK mejores: 'POV tía/profe fin de año' 813 (03/12, fotos, el mejor desde 'egresados'), 'POV abuela' 447 (fotos), 'POV sobrino dibujo' 429 (fotos), 'familia con humor' 411 (video), 'POV pareja' 407. Peores: 'jockeys del curso' 91, 'profesión parte 2' 107, 'uniforme elige color' 127 (empresas), 'amigo secreto pega' 131 (08/12, madurando). Empresas en TikTok estables en 160–185 (verano 183, antes/después 182, 3 pasos 164). FACEBOOK mejores: 'amiga amigo secreto' 269, 'pareja POV' 236, 'tata' 230; peores 'jardines/equipo con nombre' 3, 'abuela' 12, 'mamá amigo secreto' 30, 'pymes antes/después' 48. PATRÓN: (1) gana el POV dirigido a una persona concreta y a un momento con fecha (fin de año escolar, Navidad) y con pregunta fácil de responder; (2) en TikTok el carrusel de fotos sigue rindiendo igual o mejor que el video con voz; (3) B2B rinde parejo pero bajo. APLICADO al 10/12: 10:00 'parte 2' del ganador tía/profe (quedan pocos días: colegios sin JEC terminan el 18-12) con modelo y pregunta 'comenta su nombre'; 15:00 EMPRESAS con historia POV (cena de fin de año) en vez de lista de pasos; 19:30 POV persona concreta (hermana) + humor + 'elige'. TikTok fotos/video/fotos.",
   "canva_ia": "sin cupo: el 09-12 ~19:40 generate-image volvió a fallar sin jobId (no se reintentó) y create-video (h3max) respondió quota_exceeded: 'monthly AI limit', se reinicia el 01-01-2027 (UTC). Voz local Supertonic (tools/voz.py); piezas con fotos del Drive/banco.",
   "investigacion": "Clases 2026 (El Mostrador 17-11): con JEC terminaron el 04-12; sin JEC terminan el viernes 18-12; licenciaturas de 4° medio según cada colegio. Reels (Qué! 01-12): Deck The Halls (Jazz) Global Genius ~971k (peak), Who You Share It With (gratitud), You Make My Dreams, Three Hand Jack (videos caseros), Easy (procesos). Metricool top 10 (02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Last Christmas, Christmas Vibes. TikTok diciembre (SocialPilot): Brr basket, 'espera, limpio el lente', Christmas reveal, Holiday-rush meme de pequeños negocios, Jingle Bell Rock Brazil.",
@@ -56,28 +56,36 @@
       "ia": false,
       "fuente": "Drive 'Profesora.jpeg' (polerón 'Profesora de diferencial' con modelo, frente y espalda; última vez 21-11) y 'Miss Pauli.jpeg' (última vez 25-11); mejoradas con IA local. Imágenes de catálogo/referenciales, no de clientas.",
       "aviso": "La modelo de 'Profesora.jpeg' parece foto de catálogo/stock; 'Miss Pauli' trae un nombre de ejemplo. Van como imágenes referenciales.",
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "red": "instagram",
           "id": 461624462,
           "uuid": "-2598456679957970219",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2598456679957970219"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2598456679957970219",
+          "publicUrl": "https://www.instagram.com/reel/DgxOLT8hcy7/"
         },
         {
           "red": "facebook",
           "id": 461624487,
           "uuid": "-2173754335876461042",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2173754335876461042"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2173754335876461042",
+          "publicUrl": "https://facebook.com/reel/2723070394807839"
         },
         {
           "red": "tiktok",
           "id": 461624526,
           "uuid": "2347770555044808400",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2347770555044808400"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2347770555044808400",
+          "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7717661725054569746"
         }
       ],
-      "audio_ig_usado": "Belles – cloud cover (music, 1749076469617346, 18%/100%)"
+      "audio_ig_usado": "Belles – cloud cover (music, 1749076469617346, 18%/100%)",
+      "urls_publicas": {
+        "instagram": "https://www.instagram.com/reel/DgxOLT8hcy7/",
+        "facebook": "https://facebook.com/reel/2723070394807839",
+        "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7717661725054569746"
+      }
     },
     {
       "numero": 2,
@@ -125,28 +133,36 @@
       "ia": false,
       "fuente": "Maquetas del banco (polerón gris y rojo con logo inventado 'Cerro Alto') + catálogo de colores de polerón polo del Drive (Poleron Polo / cat_poleron_polo). Sin rostros.",
       "aviso": "Sin rostros ni marcas de clientes (logo inventado). Canva sin cupo de IA hasta el 01-01: no se pudo hacer el video IA del kit corporativo.",
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "red": "instagram",
           "id": 461624573,
           "uuid": "854320642139507683",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=854320642139507683"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=854320642139507683",
+          "publicUrl": "https://www.instagram.com/reel/Dgxw7uJzT0k/"
         },
         {
           "red": "facebook",
           "id": 461624593,
           "uuid": "680921818777995871",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=680921818777995871"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=680921818777995871",
+          "publicUrl": "https://facebook.com/reel/2069536214430902"
         },
         {
           "red": "tiktok",
           "id": 461624621,
           "uuid": "-7201102985432644683",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7201102985432644683"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7201102985432644683",
+          "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7717737758587981057"
         }
       ],
-      "audio_ig_usado": "Holiday Bells – Scott Dugdale (music, 193842924859531, 18%/100%)"
+      "audio_ig_usado": "Holiday Bells – Scott Dugdale (music, 193842924859531, 18%/100%)",
+      "urls_publicas": {
+        "instagram": "https://www.instagram.com/reel/Dgxw7uJzT0k/",
+        "facebook": "https://facebook.com/reel/2069536214430902",
+        "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7717737758587981057"
+      }
     },
     {
       "numero": 3,
@@ -196,28 +212,36 @@
       "ia": false,
       "fuente": "Drive 'frases' (Achorada pero adorable, No me desalineen los chakras, No soy yo eres tú; usadas una vez el 29-11), mejoradas con IA local. Sin rostros.",
       "aviso": "Sin rostros. Estas 3 frases ya salieron el 29-11 (hace 11 días): el banco de fotos sin usar en 14 días se agotó.",
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "red": "instagram",
           "id": 461624662,
           "uuid": "1692445156123430109",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1692445156123430109"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1692445156123430109",
+          "publicUrl": "https://www.instagram.com/reel/DgyO1dfA5Br/"
         },
         {
           "red": "facebook",
           "id": 461624688,
           "uuid": "6756963580019232710",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6756963580019232710"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6756963580019232710",
+          "publicUrl": "https://facebook.com/reel/1745693283587640"
         },
         {
           "red": "tiktok",
           "id": 461624714,
           "uuid": "5900246915080145258",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5900246915080145258"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5900246915080145258",
+          "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7717806484612041991"
         }
       ],
-      "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (music, 322565551554019, 18%/100%)"
+      "audio_ig_usado": "Deck The Halls (Jazz) – Global Genius (music, 322565551554019, 18%/100%)",
+      "urls_publicas": {
+        "instagram": "https://www.instagram.com/reel/DgyO1dfA5Br/",
+        "facebook": "https://facebook.com/reel/1745693283587640",
+        "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7717806484612041991"
+      }
     }
   ],
   "correo_programada": "1a25d0d667ae681f",
@@ -235,6 +259,7 @@
     "2026-12-10 16:04: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
     "2026-12-10 17:03: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
     "2026-12-10 18:03: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
-    "2026-12-10 19:04: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios."
+    "2026-12-10 19:04: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
+    "2026-12-10 21:05: revisión 21:00 — las 3 publicaciones (IG, FB, TikTok) confirmadas PUBLISHED en Metricool; marcadas \"publicada\" con URLs públicas. Sin respuestas de Sara."
   ]
 }
