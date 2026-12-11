@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a2621d19f38a952",
   "enviado": "2026-12-10T19:40:16-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-11T13:03:00-03:00",
+  "ultima_revision": "2026-12-11T14:04:00-03:00",
   "aprendizaje": "Semana 03–10/12 (Metricool; piezas del 10/12 aún sin datos). TIKTOK mejores: 'POV tía/profe fin de año' 822 (03/12, fotos), 'negocios de verano' 555 (08/12, EMPRESAS, fotos: el mejor B2B hasta ahora), 'POV abuela' 449, 'POV sobrino dibujo' 429, 'familia con humor' 413. Peores: 'profesión parte 2' 108, 'uniforme elige color' 128 (B2B), 'mamá primera Navidad' 163 y 'pyme 3 pasos' 166. INSTAGRAM Reels: mariposas con modelo 95 vistas / 75 alcance / 12 interacciones / skip 49 % (el más bajo), hermanos 44, sobrino 43; peores 'tata' 18 y 'primera Navidad mamá' 19 (skip 69–83 % en la mayoría; 0 compartidos/guardados). FACEBOOK: pareja POV 237, tata 230, profesión 209, pareja parte 2 213, mamá 202; peores 'abuela' 12, 'mamá amigo secreto' 30, 'pymes antes/después' 48. PATRÓN: (1) B2B rinde cuando habla a un NICHO concreto (heladerías/food trucks 555) y no a 'pymes' en general (elige color 128, 3 pasos 166); (2) sigue ganando el POV a una persona concreta + momento con fecha; (3) en IG lo que retiene es la prenda puesta en modelo (mariposas, skip 49 %). APLICADO al 11/12: 10:00 B2B de nicho (talleres/ferreterías/constructoras) con pedido real y POV; 15:00 POV 'organizas la cena del 24' con cuenta regresiva; 19:30 POV humor 'te tocó tu suegra' con modelos. TikTok video/fotos/video. Contexto: CNC (24-11) ropa es la categoría de regalo nº1 (91 %) y 43 % gastará menos: reforzar 'regalo útil y único'.",
   "canva_ia": "sin cupo / error: el 10-12 generate-image (barista con logo inventado) volvió a fallar sin jobId; no se reintentó. create-video tiene límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local Supertonic (tools/voz.py) y fotos del Drive/banco.",
   "investigacion": "Metricool top IG (02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Labour, My Moon My Man, Last Christmas, Christmas Vibes (AndrisMusic). TikTok dic (Qué! 01-12): brr basket, Jingle Bell Rock Brazil, 'espera, limpio el lente'; sonidos Housewife (Tate McRae), Can I Ride, Numbers. Startups.co.uk (01-12): 'Dear Santa, I'm a size…', recap del año, Deck the Halls remix. CNC Encuesta Navidad 2026 (Meganoticias 24-11): 87 % comprará regalos, 43 % gastará menos, ropa 91 % de las categorías. Faltan 13 días para Navidad; colegios sin JEC terminan el 18-12.",
@@ -233,7 +233,8 @@
     "2026-12-11 10:05: revisión — sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar. (No existe state del 12-12.)",
     "2026-12-11 11:03: revisión — sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar. (No existe state del 12-12.)",
     "2026-12-11 12:04: revisión — sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar. (No existe state del 12-12.)",
-    "2026-12-11 13:03: revisión — sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar. (No existe state del 12-12.)"
+    "2026-12-11 13:03: revisión — sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar. (No existe state del 12-12.)",
+    "2026-12-11 14:04: revisión — sin respuestas de Sara en el hilo; las publicaciones de 15:00 y 19:30 siguen programadas (PENDING) en Metricool; nada que cambiar. (No existe state del 12-12.)"
   ],
   "correo_programada": "1a26234bcb943e68"
 }
