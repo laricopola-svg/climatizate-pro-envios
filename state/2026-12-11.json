@@ -54,25 +54,28 @@
    ],
    "metricool": [
     {
-     "id": 463652527,
+     "id": 463751652,
      "uuid": "-742601658224521392",
      "redes": [
       "instagram",
       "facebook"
      ],
-     "draft": true
+     "draft": false,
+     "id_anterior": 463652527
     },
     {
-     "id": 463652918,
+     "id": 463751674,
      "uuid": "-3692463121732513984",
      "redes": [
       "tiktok"
      ],
      "autoPublish": false,
-     "draft": true
+     "draft": false,
+     "id_anterior": 463652918
     }
    ],
-   "estado": "borrador"
+   "estado": "programada",
+   "aprobada": "OK de fcosotog7@gmail.com 2026-12-11 07:11 (Chile), msg 1a26496466ece11f"
   },
   {
    "n": 2,
@@ -92,7 +95,7 @@
    ],
    "metricool": [
     {
-     "id": 463652935,
+     "id": 463751685,
      "uuid": "-2757933874944784169",
      "redes": [
       "facebook",
@@ -100,10 +103,12 @@
       "tiktok"
      ],
      "isAiGenerated": true,
-     "draft": true
+     "draft": false,
+     "id_anterior": 463652935
     }
    ],
-   "estado": "borrador"
+   "estado": "programada",
+   "aprobada": "OK de fcosotog7@gmail.com 2026-12-11 07:11 (Chile), msg 1a26496466ece11f"
   },
   {
    "n": 3,
@@ -125,31 +130,38 @@
    ],
    "metricool": [
     {
-     "id": 463653096,
+     "id": 463751718,
      "uuid": "-3675285921896312940",
      "redes": [
       "instagram",
       "facebook"
      ],
-     "draft": true
+     "draft": false,
+     "id_anterior": 463653096
     },
     {
-     "id": 463653178,
+     "id": 463751730,
      "uuid": "-8361670237618093467",
      "redes": [
       "tiktok"
      ],
      "autoPublish": false,
-     "draft": true
+     "draft": false,
+     "id_anterior": 463653178
     }
    ],
-   "estado": "borrador"
+   "estado": "programada",
+   "aprobada": "OK de fcosotog7@gmail.com 2026-12-11 07:11 (Chile), msg 1a26496466ece11f"
   }
  ],
  "revisiones": [
   {
    "hora": "2026-12-11T07:05-03:00",
    "resultado": "sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado); sin cambios"
+  },
+  {
+   "hora": "2026-12-11T08:05-03:00",
+   "resultado": "respuesta 'Ok' de fcosotog7@gmail.com (07:11, msg 1a26496466ece11f) sin números -> aprobadas las 3. updateScheduledPost draft:false en los 5 posts (IG+FB y TikTok de 1 y 3; 2 en FB+IG+TikTok), horas sin cambio (11:00, 15:00, 20:30). TikTok 1 y 3 siguen con autoPublish false (notificación a la app). Borrador ajeno 457601506 (21:15) no se tocó: sigue draft."
   }
  ]
 }
