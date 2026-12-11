@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-11",
+ "fecha": "2026-12-11",
+ "hora": "19:00",
+ "pilar": "Errores (instalación que la lluvia deja a la vista)",
+ "tema": "¿Llueve fuerte? 3 errores de instalación que la lluvia deja a la vista (el 2 casi nadie lo revisa)",
+ "audio_ig": "Deck The Halls (Jazz) Global Genius",
+ "tiktok_title": "Lluvia en Santiago: 3 errores de instalación de aire que se notan con agua",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Si entra agua o gotea adentro, pide una revisión técnica.",
+ "primer_comentario": "📲 ¿Cuál has visto? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu equipo por dentro y por fuera, y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Con lluvia se nota", "titulo": "3 errores que la lluvia destapa", "sub": "El 2 casi nadie lo revisa.",
+   "voz": "¿Llueve fuerte? Ojo… la lluvia destapa tres errores.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg", "pos": [0.75, 0.4], "ajuste": "completa",
+   "chip": "1 · La de afuera", "titulo": "¿Directo en el piso mojado?", "sub": "Firme, nivelada y sobre su base.",
+   "voz": "Uno: la de afuera, directo en el piso mojado.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "2 · La pasada del muro", "titulo": "¿El hoyo del muro sin sellar?", "sub": "Por ahí entra agua y humedad.",
+   "voz": "Dos, ojo… el hoyo del muro sin sellar. Entra agua.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "3 · El recorrido", "titulo": "¿Tubos sueltos al viento?", "sub": "Ordenados y cubiertos, duran más.",
+   "voz": "Y tres: tubos y cables sueltos, sin canaleta.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "Así lo dejamos", "titulo": "Firme, sellado y ordenado", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Nosotros la dejamos firme, sellada y con garantía.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál has visto?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál has visto tú? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Instalación de aire acondicionado y lluvia 🌧 Con lluvia fuerte se notan 3 errores: 1) la unidad de afuera directo en el piso mojado; 2) el hoyo del muro sin sellar (el que casi nadie revisa); 3) tubos y cables sueltos, sin canaleta. ¿Cuál has visto? Comenta el número. Mándaselo a quien tiene el aire en la terraza. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #lluvia #inverter",
+  "facebook": "Hoy viernes y el fin de semana se anuncia lluvia fuerte en Santiago 🌧 (según Meteored, con posibles tormentas eléctricas). Y con agua se notan las instalaciones hechas a la rápida. Fíjate en 3 cosas: 1) la unidad de afuera puesta directo en el piso, donde se junta el agua; 2) la que casi nadie revisa: el hoyo del muro por donde pasan los tubos, sin sellar, por ahí entra agua y humedad; 3) tubos y cables sueltos al viento, sin canaleta. Si entra agua o gotea adentro, pide una revisión técnica. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con la unidad exterior firme y nivelada, la pasada del muro sellada, el recorrido ordenado, tu espacio limpio y 6 meses de garantía de instalación. Y antes de decidir puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál has visto? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado y lluvia en Santiago: 3 errores de instalación que se notan con agua (el 2 casi nadie lo revisa). Instalación de aire acondicionado Inverter, Midea Airvolution entre otros, ordenada y con 6 meses de garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #lluvia #MideaAirvolution"
+ }
+}
