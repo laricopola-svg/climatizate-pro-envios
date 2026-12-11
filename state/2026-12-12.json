@@ -4,12 +4,14 @@
  "correo_aprobacion": "1a2674fdf9808585",
  "enviado": "2026-12-11T19:53:49-03:00",
  "modo": "automatico",
- "ultima_revision": null,
+ "ultima_revision": "2026-12-11T20:05:00-03:00",
  "aprendizaje": "Semana 04–11/12 (Metricool; piezas del 10–11/12 aún madurando). TIKTOK mejores (vistas): 'su primera Navidad como mamá' 711 (09/12, fotos; subió de 163 a 711 en 2 días: el mayor crecimiento de la semana), 'negocios de verano' 556 (08/12, EMPRESAS, fotos), 'POV abuela' 452 (fotos), 'POV sobrino dibujo' 429 (fotos), 'familia con humor' 413 (video), 'POV pareja' 408 (video). Peores: 'pyme 3 errores' 71 (09/12, B2B guía de texto, video), 'profesión parte 2' 108, 'pareja parte 2' 127, 'uniforme elige color' 128 (B2B), 'pyme 3 pasos' 166. Post manual de Sara 'medallas' 45. FACEBOOK (vistas Reel): pareja POV 237, tata 230, pareja p2 215, profe p2 213, profesión 209, mamá primera Navidad 204, uniforme color 201; peores 'hermana' 5, 'abuela' 13, 'mamá amigo secreto' 30. INSTAGRAM: solo 1 Reel con datos por publicación en el rango ('mamá amigo secreto' 28 vistas, 23 alcance, 3 interacciones, 0 compartidos/guardados, skip 81,8 %). PATRÓN: (1) ganan los HITOS con persona concreta y fecha (primera Navidad como mamá, abuela, tata) y en formato FOTOS en TikTok (5 de los 6 mejores); (2) B2B solo funciona con nicho concreto y pedido real; las guías B2B de texto son lo peor; (3) las 'parte 2' rinden menos que el original salvo la de la profe (371). APLICADO al 12/12: 10:00 'primera Navidad como papá' (hito + elige 1-2-3, TikTok fotos); 15:00 B2B nicho pastelerías/cafeterías en peak de pan de pascua con pedidos reales (antes/después del logo, TikTok video para seguir el A/B); 19:30 tía del JARDÍN (variante del mejor TikTok) con modelo y pregunta por su nombre (TikTok fotos).",
  "canva_ia": "sin cupo / error: el 11-12 ~19:45 generate-image (cafetería con taza y termo con logo inventado) volvió a fallar sin jobId ('Structured content does not match... jobId'); no se reintentó. create-video con límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local Supertonic (tools/voz.py) y fotos del Drive/banco.",
  "investigacion": "Metricool top IG (semana 02-12, la más reciente publicada): Y Viva España, Un Beso y Una Flor, La Nieve, Labour, My Moon My Man, Last Christmas, Christmas Vibes (AndrisMusic), Luxury, Callaita, Bella Ciao; plantilla 'Dog Days Are Over'. TikTok dic (Qué! 01-12): Housewife (Tate McRae), Can I Ride, Numbers, Coming Up Roses, Jingle Bell Rock Brazil; formatos brr basket (canasta de regalo de invierno), 'espera, limpio el lente', baile navideño de 3. Chile: CNC/encuestas (24-11 y 09-12) Navidad más austera, 43 % gastará menos y gasto promedio cae ~7 %; ventas con tarjeta crecerían ~8 % en diciembre (Navidad y Año Nuevo) → reforzar 'regalo útil, único y con significado'. Faltan 12 días para Navidad; jardines y colegios cierran el año a mediados/fines de diciembre.",
  "respuestas_procesadas": [],
- "cambios": [],
+ "cambios": [
+  "2026-12-11 20:05: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.8/-18.9/-18.6 dB); programadas las 3 del 12-12 en IG (Reel, música Holiday Bells / Hello Sunshine / Belles, 18/100), FB (Reel) y TikTok (fotos/video/fotos). Correo \"Publicación programada\" enviado."
+ ],
  "publicaciones": [
   {
    "numero": 1,
@@ -59,8 +61,28 @@
    "ia": false,
    "fuente": "Fotos del Drive (Papá/15, Papá/18 y polerón negro del banco), mejoradas con IA (nitidez, luz, superresolución)",
    "aviso": "Los nombres en las huellas/manitos (Nicole, Mario, Lucía, Rosario, Exequiel, Mauricio…) son de los diseños del Drive: si son de clientes reales, confirma que se pueden mostrar. Modelo sin rostro visible.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 464632614,
+     "uuid": "-3800852669585601706",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3800852669585601706"
+    },
+    {
+     "red": "facebook",
+     "id": 464632628,
+     "uuid": "-1103201074587283572",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1103201074587283572"
+    },
+    {
+     "red": "tiktok",
+     "id": 464632651,
+     "uuid": "-3394469328470390192",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3394469328470390192"
+    }
+   ],
+   "audio_ig_usado": "Holiday Bells – Scott Dugdale (193842924859531)"
   },
   {
    "numero": 2,
@@ -110,8 +132,28 @@
    "ia": false,
    "fuente": "Diseños reales del Drive (8.png Pastelería Ita; 33/34.png Grupo Austral), mejorados con IA",
    "aviso": "Muestra logos de CLIENTES reales (Pastelería Ita, con su Instagram y teléfono; Grupo Austral): confirma que tienes su autorización para publicarlos. Si no, responde NO 2.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 464633701,
+     "uuid": "-5130113733410467969",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5130113733410467969"
+    },
+    {
+     "red": "facebook",
+     "id": 464633002,
+     "uuid": "-8136715049309746401",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8136715049309746401"
+    },
+    {
+     "red": "tiktok",
+     "id": 464633072,
+     "uuid": "1456900145511354145",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1456900145511354145"
+    }
+   ],
+   "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819)"
   },
   {
    "numero": 3,
@@ -161,8 +203,28 @@
    "ia": false,
    "fuente": "Foto del Drive (Educadora.jpeg, última vez 27-11), mejorada con IA",
    "aviso": "Modelo de mockup (rostro visible) del Drive, ya publicado antes; sin nombres de clientes.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 464633724,
+     "uuid": "-3510428817753880697",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3510428817753880697"
+    },
+    {
+     "red": "facebook",
+     "id": 464633738,
+     "uuid": "-4441055514894513596",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4441055514894513596"
+    },
+    {
+     "red": "tiktok",
+     "id": 464633757,
+     "uuid": "-5640704592916690719",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5640704592916690719"
+    }
+   ],
+   "audio_ig_usado": "Belles – cloud cover (1749076469617346)"
   }
  ]
 }
