@@ -394,6 +394,11 @@
    "fecha": "2026-12-09",
    "carpeta": "publicaciones/2026-12-09-2030-locked-in-manada",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-11",
+   "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
+   "portada": true
   }
  ],
  "marca/fichas/dakota_poster.jpg": [
@@ -499,6 +504,11 @@
   {
    "fecha": "2026-12-09",
    "carpeta": "publicaciones/2026-12-09-2030-locked-in-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-11",
+   "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
    "portada": false
   }
  ],
@@ -1107,6 +1117,11 @@
   {
    "fecha": "2026-12-09",
    "carpeta": "publicaciones/2026-12-09-2030-locked-in-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-11",
+   "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
    "portada": false
   }
  ],
@@ -1802,6 +1817,42 @@
     "titulo": "c0180f41.JPG (Bully merle)",
     "carpeta": "publicaciones/2026-11-14-1500-helado-casero-bully",
     "portada": true
+   }
+  ],
+  "16220CfmZODrVBKdt1xNUvJdX8rK62fXb": [
+   {
+    "fecha": "2026-12-11",
+    "titulo": "TeamFS_Camada_RxD_reel.mp4",
+    "hora": "1100",
+    "carpeta": "publicaciones/2026-12-11-1100-nacieron-12-camada",
+    "portada": true
+   }
+  ],
+  "1q08eg3Rtx6lVU_U5e1LBNhkw_DCFLHIi": [
+   {
+    "fecha": "2026-12-11",
+    "titulo": "929095095_...WEBP (Dakota con camada)",
+    "hora": "2030",
+    "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
+    "portada": false
+   }
+  ],
+  "1brEu4cCcUTnuQqTe0l5nf3i25SZuzLzQ": [
+   {
+    "fecha": "2026-12-11",
+    "titulo": "IMG_0989.jpeg (cachorros merle)",
+    "hora": "2030",
+    "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
+    "portada": false
+   }
+  ],
+  "1Tvhnjay86M5yfIo5TjYLlFnTtJj7yGFx": [
+   {
+    "fecha": "2026-12-11",
+    "titulo": "932656301_...jpg (Dakota con 2 cachorros)",
+    "hora": "2030",
+    "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
+    "portada": false
    }
   ]
  },

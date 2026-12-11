@@ -1,0 +1,150 @@
+{
+ "fecha": "2026-12-11",
+ "dia": "viernes",
+ "threadId": "1a2647b073de9251",
+ "messageId": "1a2647b073de9251",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-11 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "threadId_autorizacion": "1a2610991eb89899",
+  "respuesta": "OK del dueño 10-dic 14:49 (Chile)",
+  "interpretacion": "la camada reemplaza el slot educativo de las 11:00 (opción sugerida); avisado en el correo",
+  "dia": "1/15 (Vie 11: Reel Nacieron 12)"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel video real camada (ayer Reel: excepción por calendario de campaña aprobado)",
+  "15:00": "imagen única IA cómic (ayer carrusel)",
+  "20:30": "Reel foto real (ayer carrusel IA cómic)"
+ },
+ "tendencias_usadas": [
+  "Campaña camada + Last Christmas (Instrumental) Wham!, Top Metricool IG 02-dic -> 11:00",
+  "Formato POV/reacción 'te enteras de que eres papá de 12' + audio DROP IT LIKE IT'S HOT x STAYIN' ALIVE (ALTÉGO MIX), que.es 01-dic -> 20:30",
+  "Fin de año: peluquería/veterinario antes de las fiestas -> 15:00"
+ ],
+ "drive": "Drive TeamFS revisado 11-dic: material nuevo en la carpeta 'Camada Dakota vs Ragnar' (1SoKPQAlhtq6VN1frucz9ieNNBRGoww2I) y piezas TeamFS_Camada_RxD_* (otra sesión). Se usaron el reel de la camada y 3 fotos. Los 3 .MOV de ~20 MB no se descargaron (pedido de versión liviana en el correo). Motocross.png (10-dic) no corresponde a perros.",
+ "errores": [
+  "Canva generate-image falló 11-dic (respuesta sin jobId), 2 intentos",
+  "Canva create-design: quota_exceeded (créditos de IA agotados)",
+  "Vercel AI Gateway image: sin teams en la cuenta, no se pudo usar",
+  "Pieza 15:00 hecha con copia de diseño (DAHdad68df4 desde DAHdOTmZOCI) + IA reutilizada MAHZwRowPco",
+  "IG audio 'DROP IT LIKE IT'S HOT x STAYIN' ALIVE' con 4 coincidencias; se usó 35471216759159857 (ALTÉGO MIX, original_sound)",
+  "add_repo no disponible como herramienta; clone/push funcionaron",
+  "Hay un borrador ajeno a esta tanda hoy 21:15 (id 457601506, 'Cane Corso vs American Bully', creado 07-dic): avisado en el correo, no se tocó"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 1: 'El regalo llegó antes: nacieron 12 Bullies' Ragnar x Dakota ABKC, 5M/7H, 07.12.2026 + Dato criador serio muestra padres/registros/crianza; CTA nombre navideño, lista de espera por DM",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "Reel 17,6 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "video real",
+   "voz": false,
+   "fuente": "Drive id 16220CfmZODrVBKdt1xNUvJdX8rK62fXb (TeamFS_Camada_RxD_reel.mp4)",
+   "isAiGenerated": false,
+   "audio": "IG: Last Christmas (Instrumental) – Wham!, audioId 2216589442049555 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-11-1100-nacieron-12-camada",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-11-1100-nacieron-12-camada/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-1206430709688556856.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 463652527,
+     "uuid": "-742601658224521392",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 463652918,
+     "uuid": "-3692463121732513984",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 27 'Queen en la pelu: ¡solo las puntas!': peluquería y veterinario sin drama en 4 pasos (juego de revisión en casa, visitas de paseo, bozal como juego, día de consulta con calma) + Dato 50 kg que se dejan tocar, miedo intenso -> educador profesional y avisar al veterinario; CTA CLIENTE VIP o ESCAPISTA, síguenos cap. 28",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZwRowPco (Queen en la peluquería, generada 2-nov). generate-image falló 11-dic",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "https://www.canva.com/d/h-ItHHWp7fEpc_V (diseño DAHdad68df4, copia de DAHdOTmZOCI)",
+   "carpeta": "publicaciones/2026-12-11-1500-pelu-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-6551347596970876957.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 463652935,
+     "uuid": "-2757933874944784169",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "POV: te enteras de que eres papá de 12 - Ragnar hace cuentas (12 platos, bolsa de comida), Dakota la verdadera jefa, Kopito (8 meses) ya no es la guagua, los 12 durmiendo + Dato primeras semanas mamá tranquila/lugar tibio/pocas visitas, mamá decaída/fiebre/sin comer -> veterinario YA; CTA nombre para uno, síguenos",
+   "raza": "American Bully (Ragnar, Dakota, Kopito, camada)",
+   "formato": "Reel 18,9 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas + Drive)",
+   "voz": false,
+   "fuente": "repo marca/fichas (ragnar_poster, ragnar_xl_ficha, kopito_poster) + Drive 1q08eg3Rtx6lVU_U5e1LBNhkw_DCFLHIi, 1brEu4cCcUTnuQqTe0l5nf3i25SZuzLzQ, 1Tvhnjay86M5yfIo5TjYLlFnTtJj7yGFx",
+   "isAiGenerated": false,
+   "audio": "IG: DROP IT LIKE ITS HOT x STAYIN ALIVE (ALTÉGO MIX), audioId 35471216759159857 (original_sound), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-11-2030-ragnar-papa-de-12/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-16681547868025917403.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 463653096,
+     "uuid": "-3675285921896312940",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 463653178,
+     "uuid": "-8361670237618093467",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
