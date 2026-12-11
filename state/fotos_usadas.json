@@ -321,7 +321,8 @@
   "1Mwk-ftkoKkQnfo8JqC-kbgnd9hppPiKt": {
     "nombre": "Educadora.jpeg",
     "usada": [
-      "2026-11-27"
+      "2026-11-27",
+      "2026-12-12"
     ]
   },
   "1LkSgrwAIsGp3m3EQ1McSrisUGPxWnbAM": {
@@ -367,13 +368,15 @@
   "1wBHzA-a7YhHq3EeD8otQOLonJOfWITKz": {
     "nombre": "Papá/15.jpeg (huellas El mejor papá)",
     "usada": [
-      "2026-11-28"
+      "2026-11-28",
+      "2026-12-12"
     ]
   },
   "1DekwqSLf8buVbPJEoelJlva9rqbds0Kc": {
     "nombre": "Papá/18.jpeg (Este papá increíble pertenece a)",
     "usada": [
-      "2026-11-28"
+      "2026-11-28",
+      "2026-12-12"
     ]
   },
   "1X4ghACNTjo4cnFX8pqcwwiwq6yNMW2Xc": {
@@ -583,5 +586,25 @@
   "_banco_2026-12-10": "banco/: prof_dif_frente/prof_dif_espalda (de Drive Profesora.jpeg), miss_pauli.jpg (Miss Pauli.jpeg), mockups polo_gris_logo/polo_rojo_logo (logo inventado), cat_poleron_polo.jpg (catálogo polerón polo), frase_achorada/frase_chakras/frase_no_soy_yo (Drive frases, reuso 11 días).",
   "_descartadas_09-12b": "Enamorados 3.jpeg (Stitch/Angel, licencia).",
   "_banco_2026-12-11": "banco/: nav_nombres_gorro, nav_familia_gomez, polera_gabriel, nav_merry_christmas (Drive Navidad/2,4,5,6), mariposas_azul (referencial), mockups/polo_negro_logo (Cerro Alto).",
-  "_descartadas_10-12": "corazon.jpg (conjunto de niño, no calza con 'suegra'); Canva generate-image sin jobId."
+  "_descartadas_10-12": "corazon.jpg (conjunto de niño, no calza con 'suegra'); Canva generate-image sin jobId.",
+  "1HH2UQAZcFrv5E1lkonLQcPAhR3am67vu": {
+    "nombre": "8.png (polera Pastelería Ita, cliente real)",
+    "usada": [
+      "2026-12-12"
+    ]
+  },
+  "1rM5vLLUDnFDtN3Z7ASy6lmv0T7L4HbVA": {
+    "nombre": "33.png (polo Grupo Austral hombre, cliente real)",
+    "usada": [
+      "2026-12-12"
+    ]
+  },
+  "125g57QZtM1vQXHjMsrKTZFNHd29ysdZ5": {
+    "nombre": "34.png (polo Grupo Austral mujer, cliente real)",
+    "usada": [
+      "2026-12-12"
+    ]
+  },
+  "_banco_2026-12-12": "banco/: papa_huellas, papa_manos, papa_huella_negro (reuso >14 días), educadora_frente_espalda/detalle/mockup (Educadora.jpeg), ita_polera.png + ita_logo.jpg (8.png, primera vez), austral_polo_h/m.png (33/34.png, primera vez).",
+  "_descartadas_11-12": "Motocross.png (marca Honda), Poleron.jpeg / Póleron 2.jpeg / Conjunto Buzo.jpeg (personajes KPop Demon Hunters), Papá 14 y 21 (Spider-Man/Marvel), Body bebé (rostros de menores), Navidad/Familia.jpeg (Grinch), Enamorados 2 (Simpsons), 1.png (Dragon Ball), 16/17.png (Miss Pauli/Pabla, ya usados <14 días). Canva generate-image sin jobId."
 }

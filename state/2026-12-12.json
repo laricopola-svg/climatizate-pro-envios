@@ -1,0 +1,168 @@
+{
+ "fecha": "2026-12-12",
+ "gmail_threadId": "1a2674fdf9808585",
+ "correo_aprobacion": "1a2674fdf9808585",
+ "enviado": "2026-12-11T19:53:49-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 04–11/12 (Metricool; piezas del 10–11/12 aún madurando). TIKTOK mejores (vistas): 'su primera Navidad como mamá' 711 (09/12, fotos; subió de 163 a 711 en 2 días: el mayor crecimiento de la semana), 'negocios de verano' 556 (08/12, EMPRESAS, fotos), 'POV abuela' 452 (fotos), 'POV sobrino dibujo' 429 (fotos), 'familia con humor' 413 (video), 'POV pareja' 408 (video). Peores: 'pyme 3 errores' 71 (09/12, B2B guía de texto, video), 'profesión parte 2' 108, 'pareja parte 2' 127, 'uniforme elige color' 128 (B2B), 'pyme 3 pasos' 166. Post manual de Sara 'medallas' 45. FACEBOOK (vistas Reel): pareja POV 237, tata 230, pareja p2 215, profe p2 213, profesión 209, mamá primera Navidad 204, uniforme color 201; peores 'hermana' 5, 'abuela' 13, 'mamá amigo secreto' 30. INSTAGRAM: solo 1 Reel con datos por publicación en el rango ('mamá amigo secreto' 28 vistas, 23 alcance, 3 interacciones, 0 compartidos/guardados, skip 81,8 %). PATRÓN: (1) ganan los HITOS con persona concreta y fecha (primera Navidad como mamá, abuela, tata) y en formato FOTOS en TikTok (5 de los 6 mejores); (2) B2B solo funciona con nicho concreto y pedido real; las guías B2B de texto son lo peor; (3) las 'parte 2' rinden menos que el original salvo la de la profe (371). APLICADO al 12/12: 10:00 'primera Navidad como papá' (hito + elige 1-2-3, TikTok fotos); 15:00 B2B nicho pastelerías/cafeterías en peak de pan de pascua con pedidos reales (antes/después del logo, TikTok video para seguir el A/B); 19:30 tía del JARDÍN (variante del mejor TikTok) con modelo y pregunta por su nombre (TikTok fotos).",
+ "canva_ia": "sin cupo / error: el 11-12 ~19:45 generate-image (cafetería con taza y termo con logo inventado) volvió a fallar sin jobId ('Structured content does not match... jobId'); no se reintentó. create-video con límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local Supertonic (tools/voz.py) y fotos del Drive/banco.",
+ "investigacion": "Metricool top IG (semana 02-12, la más reciente publicada): Y Viva España, Un Beso y Una Flor, La Nieve, Labour, My Moon My Man, Last Christmas, Christmas Vibes (AndrisMusic), Luxury, Callaita, Bella Ciao; plantilla 'Dog Days Are Over'. TikTok dic (Qué! 01-12): Housewife (Tate McRae), Can I Ride, Numbers, Coming Up Roses, Jingle Bell Rock Brazil; formatos brr basket (canasta de regalo de invierno), 'espera, limpio el lente', baile navideño de 3. Chile: CNC/encuestas (24-11 y 09-12) Navidad más austera, 43 % gastará menos y gasto promedio cae ~7 %; ventas con tarjeta crecerían ~8 % en diciembre (Navidad y Año Nuevo) → reforzar 'regalo útil, único y con significado'. Faltan 12 días para Navidad; jardines y colegios cierran el año a mediados/fines de diciembre.",
+ "respuestas_procesadas": [],
+ "cambios": [],
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel 'elige 1, 2 o 3' con modelo (prenda puesta) + reveal de detalle, con voz en off",
+   "tema": "Parte 2 del ganador 'primera Navidad como mamá' (711 vistas TikTok): su primera Navidad como papá — 1) huellitas de su bebé con nombre 2) 'Este papá increíble pertenece a' con manitos y nombres 3) el mismo diseño en polerón",
+   "carpeta": "2026-12-12-1000-primera-navidad-papa",
+   "spec": "specs/p12_1.json",
+   "voz_en_off": "¡Este año se convirtió en papá! Elige su regalo: uno, las huellitas de su bebé. Dos, sus manitos con su nombre. Tres, el mismo diseño en polerón. ¿Uno, dos o tres? ¡Comenta!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1000-primera-navidad-papa/portada.jpg"
+   },
+   "captions": {
+    "instagram": "Este año se convirtió en papá… y es su primera Navidad 🥹🎄 Elige su regalo 👇\n\n1️⃣ Las huellitas de su bebé, con el nombre de su guagua (o de todos sus hijos) 👣\n2️⃣ \"Este papá increíble pertenece a…\": una manito de color y un nombre por cada hijo 🖐️\n3️⃣ El mismo diseño en polerón, para las noches frescas del verano 🖤\n\n¿1, 2 o 3? Comenta 👇 y etiqueta al nuevo papá (o a quien se lo va a regalar).\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile",
+    "facebook": "Este año se convirtió en papá… y es su primera Navidad 🥹🎄 Elige su regalo 👇\n\n1️⃣ Las huellitas de su bebé, con el nombre de su guagua (o de todos sus hijos) 👣\n2️⃣ \"Este papá increíble pertenece a…\": una manito de color y un nombre por cada hijo 🖐️\n3️⃣ El mismo diseño en polerón, para las noches frescas del verano 🖤\n\n¿1, 2 o 3? Comenta 👇 y etiqueta al nuevo papá (o a quien se lo va a regalar).\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile",
+    "tiktok": "Este año se convirtió en papá… y es su primera Navidad 🥹🎄 Elige su regalo 👇\n\n1️⃣ Las huellitas de su bebé, con el nombre de su guagua (o de todos sus hijos) 👣\n2️⃣ \"Este papá increíble pertenece a…\": una manito de color y un nombre por cada hijo 🖐️\n3️⃣ El mismo diseño en polerón, para las noches frescas del verano 🖤\n\n¿1, 2 o 3? Comenta 👇 y etiqueta al nuevo papá (o a quien se lo va a regalar).\n\nTú eliges los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile"
+   },
+   "audio_ig": "Holiday Bells Scott Dugdale",
+   "audio_candidatos": [
+    "Holiday Bells Scott Dugdale",
+    "Christmas Market Eoneun",
+    "Last Christmas (Instrumental) Wham!",
+    "Deck The Halls (Jazz) Global Genius",
+    "Rose Petal Love (Instrumental) Shuba"
+   ],
+   "audio_respaldo": "christmas / emotivo suave",
+   "audio_motivo": "Momento emotivo de Navidad: campanitas navideñas instrumentales bajo la voz (ya resolvió como music en la cuenta de empresa; 'Last Christmas' sigue en el top 10 de Metricool como respaldo).",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Fotos del Drive (Papá/15, Papá/18 y polerón negro del banco), mejoradas con IA (nitidez, luz, superresolución)",
+   "aviso": "Los nombres en las huellas/manitos (Nicole, Mario, Lucía, Rosario, Exequiel, Mauricio…) son de los diseños del Drive: si son de clientes reales, confirma que se pueden mostrar. Modelo sin rostro visible.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "empresas",
+   "formato": "reel antes/después B2B de nicho (logo → polera real del cliente) con voz en off",
+   "tema": "Pastelerías y cafeterías en plena temporada de pan de pascua: tu logo, de Instagram a la polera del equipo (pedido real Pastelería Ita) + piqué corte hombre y mujer (pedido real Grupo Austral) + delantales, jockeys, tazas y cajas UV DTF",
+   "carpeta": "2026-12-12-1500-pastelerias-logo-polera",
+   "spec": "specs/p12_2.json",
+   "voz_en_off": "¿Tienes una pastelería y en diciembre no das abasto? Mándanos tu logo y lo llevamos a la polera de tu equipo, a todo color. Corte hombre y mujer. ¿Qué vende tu negocio? ¡Cuéntanos!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1500-pastelerias-logo-polera/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tienes una pastelería o cafetería y en diciembre no das abasto con el pan de pascua? 🎄🧁\n\nQue tus clientes te reconozcan apenas entran 👇\n\n📱 Antes: tu logo vive en tu Instagram\n👕 Después: a todo color en la polera de tu equipo (estampado DTF), con tu Instagram y tu WhatsApp si quieres\n👩‍🍳 Piqué corte hombre y corte mujer, logo en el pecho y en la manga\n➕ Y tu logo también en delantales, jockeys, tazas y cajas (UV DTF)\n\n¿Qué vende tu negocio? Cuéntanos en los comentarios 👇 y mándaselo a quien encarga los uniformes.\n\nMándanos tu logo en la mejor calidad que tengas y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #emprendimientochileno #estampadodtf #santiagochile",
+    "facebook": "¿Tienes una pastelería o cafetería y en diciembre no das abasto con el pan de pascua? 🎄🧁\n\nQue tus clientes te reconozcan apenas entran 👇\n\n📱 Antes: tu logo vive en tu Instagram\n👕 Después: a todo color en la polera de tu equipo (estampado DTF), con tu Instagram y tu WhatsApp si quieres\n👩‍🍳 Piqué corte hombre y corte mujer, logo en el pecho y en la manga\n➕ Y tu logo también en delantales, jockeys, tazas y cajas (UV DTF)\n\n¿Qué vende tu negocio? Cuéntanos en los comentarios 👇 y mándaselo a quien encarga los uniformes.\n\nMándanos tu logo en la mejor calidad que tengas y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #emprendimientochileno #estampadodtf #santiagochile",
+    "tiktok": "¿Tienes una pastelería o cafetería y en diciembre no das abasto con el pan de pascua? 🎄🧁\n\nQue tus clientes te reconozcan apenas entran 👇\n\n📱 Antes: tu logo vive en tu Instagram\n👕 Después: a todo color en la polera de tu equipo (estampado DTF), con tu Instagram y tu WhatsApp si quieres\n👩‍🍳 Piqué corte hombre y corte mujer, logo en el pecho y en la manga\n➕ Y tu logo también en delantales, jockeys, tazas y cajas (UV DTF)\n\n¿Qué vende tu negocio? Cuéntanos en los comentarios 👇 y mándaselo a quien encarga los uniformes.\n\nMándanos tu logo en la mejor calidad que tengas y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #emprendimientochileno #estampadodtf #santiagochile"
+   },
+   "audio_ig": "Hello Sunshine Trout Recording",
+   "audio_candidatos": [
+    "Hello Sunshine Trout Recording",
+    "Level Up Giulio Cercato",
+    "Three Hand Jack Brian Withycombe",
+    "Happy Days Giulio Cercato",
+    "Christmas Vibes AndrisMusic"
+   ],
+   "audio_respaldo": "upbeat / alegre instrumental",
+   "audio_motivo": "Antes/después de marca: pista alegre y luminosa (la misma de 'negocios de verano', el mejor B2B con 555 vistas) que no compite con la voz.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Diseños reales del Drive (8.png Pastelería Ita; 33/34.png Grupo Austral), mejorados con IA",
+   "aviso": "Muestra logos de CLIENTES reales (Pastelería Ita, con su Instagram y teléfono; Grupo Austral): confirma que tienes su autorización para publicarlos. Si no, responde NO 2.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel prueba de prenda con modelo (adelante → espalda → manga → detalles) + pregunta de nombre, con voz en off",
+   "tema": "Fin del año en el jardín: el regalo para la tía que cuidó a tu hijo todo el año — polerón 'Educadora' con ilustración adelante, frase en la espalda y dibujitos en la manga; comenta cómo se llama la tía",
+   "carpeta": "2026-12-12-1930-tia-del-jardin",
+   "spec": "specs/p12_3.json",
+   "voz_en_off": "¿Tu hijo termina el jardín? Regálale a su tía algo que la emocione: su profesión adelante, una frase linda en la espalda y dibujitos en la manga. ¿Cómo se llama la tía? ¡Comenta!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d872157e1ab5883a24fd58df561d233649222b7b/publicaciones/2026-12-12-1930-tia-del-jardin/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tu hijo termina el jardín? 🎒💗 Este es el regalo para la tía que lo cuidó todo el año 👇\n\n🧸 Adelante: su profesión, con una ilustración de ella y los niños del jardín\n💬 En la espalda: una frase que la emocione (\"El trabajo de un niño es equivocarse y aprender. El mío es hacerlo sentir feliz y capaz todos los días\")\n🌈 En la manga: dibujitos que suben por el brazo\n✨ Y si quieres, su nombre\n\n¿Cómo se llama la tía de tu hijo? Comenta su nombre 👇 y mándaselo al grupo de apoderados para regalárselo entre todos.\n\nTú eliges la frase, el color y la prenda (polerón o polera), y te mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#findeañoescolar #regaloparaeducadora #poleronpersonalizado #saravibes #santiagochile",
+    "facebook": "¿Tu hijo termina el jardín? 🎒💗 Este es el regalo para la tía que lo cuidó todo el año 👇\n\n🧸 Adelante: su profesión, con una ilustración de ella y los niños del jardín\n💬 En la espalda: una frase que la emocione (\"El trabajo de un niño es equivocarse y aprender. El mío es hacerlo sentir feliz y capaz todos los días\")\n🌈 En la manga: dibujitos que suben por el brazo\n✨ Y si quieres, su nombre\n\n¿Cómo se llama la tía de tu hijo? Comenta su nombre 👇 y mándaselo al grupo de apoderados para regalárselo entre todos.\n\nTú eliges la frase, el color y la prenda (polerón o polera), y te mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#findeañoescolar #regaloparaeducadora #poleronpersonalizado #saravibes #santiagochile",
+    "tiktok": "¿Tu hijo termina el jardín? 🎒💗 Este es el regalo para la tía que lo cuidó todo el año 👇\n\n🧸 Adelante: su profesión, con una ilustración de ella y los niños del jardín\n💬 En la espalda: una frase que la emocione (\"El trabajo de un niño es equivocarse y aprender. El mío es hacerlo sentir feliz y capaz todos los días\")\n🌈 En la manga: dibujitos que suben por el brazo\n✨ Y si quieres, su nombre\n\n¿Cómo se llama la tía de tu hijo? Comenta su nombre 👇 y mándaselo al grupo de apoderados para regalárselo entre todos.\n\nTú eliges la frase, el color y la prenda (polerón o polera), y te mostramos la maqueta antes de estampar. Pide con tiempo.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#findeañoescolar #regaloparaeducadora #poleronpersonalizado #saravibes #santiagochile"
+   },
+   "audio_ig": "Belles cloud cover",
+   "audio_candidatos": [
+    "Belles cloud cover",
+    "Rose Petal Love (Instrumental) Shuba",
+    "Who You Share it with Layup",
+    "Hello Sunshine Trout Recording",
+    "Christmas Market Eoneun"
+   ],
+   "audio_respaldo": "dreamy / tierno instrumental",
+   "audio_motivo": "Tema tierno y de agradecimiento: pista suave y 'dreamy' (la usada en la parte 2 de la profe del 10-12, que ya resolvió como music).",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Foto del Drive (Educadora.jpeg, última vez 27-11), mejorada con IA",
+   "aviso": "Modelo de mockup (rostro visible) del Drive, ya publicado antes; sin nombres de clientes.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  }
+ ]
+}
