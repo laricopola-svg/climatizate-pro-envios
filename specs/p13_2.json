@@ -1,0 +1,48 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/egresados_crop.jpg",
+"pos": [
+0.5,
+0.4
+],
+"chip": "Se licenció este año",
+"titulo": "El regalo de Navidad para tu egresado",
+"resaltar": [
+"egresado"
+],
+"sub": "Pedido real: mira el detalle"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/egresados_magali.jpg",
+"ajuste": "completa",
+"chip": "En la espalda",
+"titulo": "Egresados + su año, su nombre y franjas en la manga",
+"resaltar": [
+"Egresados"
+],
+"sub": "Con la letra y el color de su generación. Tú eliges todo."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/cuarto_medio_morado.jpg",
+"ajuste": "completa",
+"chip": "O el diseño de su curso",
+"titulo": "Un recuerdo para toda la vida",
+"resaltar": [
+"toda la vida"
+],
+"sub": "Polerón de generación con su nombre adelante."
+},
+{
+"tipo": "cta",
+"titulo": "¿Quién se licenció en tu familia? Etiquétalo",
+"resaltar": [
+"Etiquétalo"
+],
+"sub": "Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad."
+}
+]
+}

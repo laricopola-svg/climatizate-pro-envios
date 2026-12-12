@@ -1,0 +1,57 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/mama_desde.jpg",
+"pos": [
+0.5,
+0.35
+],
+"chip": "Navidad para la mamá",
+"titulo": "Si tu mamá dice que ya lo tiene todo…",
+"resaltar": [],
+"sub": "Mira lo que lleva en la manga"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/mama_desde_pecho.jpg",
+"ajuste": "completa",
+"chip": "Adelante",
+"titulo": "Mamá desde el año en que todo cambió",
+"resaltar": [
+"Mamá desde"
+],
+"sub": "El año en que nació su primer hijo, con la letra y el color que elijas."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/mama_desde_manga.jpg",
+"ajuste": "completa",
+"chip": "En la manga",
+"titulo": "El nombre de cada hijo",
+"resaltar": [
+"cada hijo"
+],
+"sub": "Uno debajo del otro, con un corazón."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/mama_desde.jpg",
+"ajuste": "completa",
+"chip": "Polerón o polera",
+"titulo": "Un regalo que nadie más tiene",
+"resaltar": [
+"nadie más"
+],
+"sub": "Organízate con tus hermanos y regálenselo entre todos."
+},
+{
+"tipo": "cta",
+"titulo": "¿Qué año pondrías en el de tu mamá? Comenta",
+"resaltar": [
+"Comenta"
+],
+"sub": "Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad."
+}
+]
+}

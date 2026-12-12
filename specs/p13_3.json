@@ -1,0 +1,7 @@
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/asistente_top.jpg","pos":[0.3,0.3],"chip":"Amigo secreto de la pega","titulo":"¿Te tocó tu colega y no sabes qué regalarle?","resaltar":["colega"],"sub":"Elige 1, 2 o 3"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/asistente_parvulos.jpg","ajuste":"completa","chip":"1 · La del jardín","titulo":"Su nombre adelante, su profesión atrás","resaltar":["profesión"],"sub":"Y dibujitos que suben por las mangas."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/psicologa.jpg","ajuste":"completa","chip":"2 · La psicóloga","titulo":"Su vocación en la espalda","resaltar":["vocación"],"sub":"Con los símbolos que la representan, también en las mangas."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/fonoaudiologa.jpg","ajuste":"completa","chip":"3 · La fono","titulo":"Hecho para su profesión","resaltar":["su profesión"],"sub":"Con su frase favorita y en el color que le guste."},
+{"tipo":"cta","titulo":"¿Cuál es tu colega: 1, 2 o 3? Comenta","resaltar":["Comenta"],"sub":"¿Su profesión no salió? Coméntala y la diseñamos. Te mostramos la maqueta antes de estampar."}
+]}
