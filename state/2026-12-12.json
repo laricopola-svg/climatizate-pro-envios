@@ -158,7 +158,11 @@
   {
    "hora": "2026-12-12T12:05-03:00",
    "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el envío). Sin cambios. Post 1 (11:00) sigue en borrador sin aprobación; si se aprueba más tarde se reprograma a ahora+10 min."
+  },
+  {
+   "hora": "2026-12-12T13:05-03:00",
+   "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el envío). Sin cambios. Post 1 (11:00) sigue en borrador; su hora ya pasó."
   }
  ],
- "ultima_revision": "2026-12-12T12:05-03:00"
+ "ultima_revision": "2026-12-12T13:05-03:00"
 }
