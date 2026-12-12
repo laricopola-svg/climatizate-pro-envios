@@ -1,0 +1,70 @@
+{
+ "clips": [
+  {
+   "photo": "marca/fichas/bella_poster.jpg",
+   "fx": 0.5,
+   "fy": 0.2,
+   "text": "Bella posa al primer intento.",
+   "sub": "Tu Bully en la foto de Navidad: intento N° 47 (y salió movido)",
+   "size": 86,
+   "dur": 2.6,
+   "text_y": 1180
+  },
+  {
+   "photo": "banco/american-bully/bully_006.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "text": "Paso 1: SENTADO",
+   "sub": "Premio a la altura de la nariz, lo subes y se sienta solo. Premio al tiro.",
+   "size": 84,
+   "dur": 3.4,
+   "text_y": 1250
+  },
+  {
+   "photo": "banco/american-bully/bully_045.jpg",
+   "fx": 0.5,
+   "fy": 0.35,
+   "text": "Paso 2: QUIETO",
+   "sub": "Palma abierta, 1-2 segundos y premio. Sumas de a poco: 3, 5, 10 s.",
+   "size": 84,
+   "dur": 3.4,
+   "text_y": 1250
+  },
+  {
+   "photo": "banco/american-bully/bully_023.jpg",
+   "fx": 0.5,
+   "fy": 0.35,
+   "text": "Paso 3: un paso atrás… y VUELVES tú",
+   "sub": "Si él se levanta, empieza de nuevo más corto. Nunca lo llames desde el quieto.",
+   "size": 80,
+   "dur": 3.6,
+   "text_y": 1250
+  },
+  {
+   "photo": "banco/american-bully/bully_057.jpg",
+   "fx": 0.5,
+   "fy": 0.5,
+   "fit": "contain",
+   "text": "Paso 4: el día de la foto",
+   "sub": "Paseo antes, premio arriba del lente y máximo 5 minutos.",
+   "size": 80,
+   "dur": 3.4,
+   "text_y": 1400
+  },
+  {
+   "photo": "banco/american-bully/bully_003.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "text": "Dato TeamFS",
+   "sub": "Gorro o disfraz solo si lo tolera: si se lo saca o se esconde, fuera. Luces y cables lejos de su hocico.",
+   "size": 84,
+   "dur": 4.4,
+   "text_y": 1250
+  }
+ ],
+ "end": {
+  "title": "Síguenos: molosos sin cuento",
+  "sub": "Cane Corso KCC · American Bully ABKC",
+  "dur": 2.5
+ }
+}
