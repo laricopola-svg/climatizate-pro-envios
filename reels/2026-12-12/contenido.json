@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-12",
+ "fecha": "2026-12-12",
+ "hora": "19:00",
+ "pilar": "Instalación real (serie «Así quedó en Santiago»)",
+ "tema": "Así quedó en Santiago: hoy temporal y el martes 32 °C… un mismo aire para los dos, en 3 espacios reales (la 3 es un negocio)",
+ "audio_ig": "Three Hand Jack Brian Withycombe",
+ "tiktok_title": "Hoy lluvia, el martes 32 °C: así quedó el aire en 3 espacios reales de Santiago",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación de cada equipo según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Cuál se parece al tuyo? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Así quedó en Santiago", "titulo": "Hoy lluvia, el martes 32 °C", "sub": "Un mismo aire para los dos. La 3 es un negocio.",
+   "voz": "¿Hoy temporal y el martes treinta y dos? Mira esto.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "1 · Dormitorio", "titulo": "Arriba y derechito", "sub": "Frío y calor con el mismo equipo.",
+   "voz": "Uno: el dormitorio. Arriba, derechito, frío y calor.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "2 · Living", "titulo": "Donde reparte el aire", "sub": "Sin cables colgando por el muro.",
+   "voz": "Dos: el living. Donde reparte, sin cables colgando.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_13.jpg", "pos": [0.62, 0.2], "ajuste": "auto",
+   "chip": "3 · Local comercial", "titulo": "La de afuera, en altura", "sub": "Fuera del paso de tus clientes.",
+   "voz": "Y tres, ojo… el local: la de afuera, en altura.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Así lo dejamos", "titulo": "Ordenado y con garantía", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Ordenado, tu espacio limpio, y seis meses de garantía.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál es el tuyo?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál es el tuyo? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Instalación de aire acondicionado en Santiago 🌧☀️ Hoy temporal y el martes hasta 32 °C: el mismo equipo Inverter frío/calor te sirve para los dos. Así quedó en 3 espacios reales: 1) dormitorio, arriba y derechito; 2) living, donde reparte el aire; 3) un local, con la de afuera en altura (la que casi nadie se imagina). ¿Cuál se parece al tuyo? Comenta el número. Mándaselo a quien está pensando en instalar. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #inverter #lluvia",
+  "facebook": "Hoy sábado es el día más lluvioso del temporal en Santiago 🌧 y, según Meteored, el lunes ya vuelven los 28 °C y el martes hasta 32 °C ☀️ Un equipo Inverter frío/calor bien instalado te sirve para los dos: climatiza todo el año. Así quedó en 3 espacios reales que instalamos: 1) un dormitorio, con el equipo arriba y derechito; 2) un living, donde reparte el aire y sin cables colgando; 3) un local comercial, con la unidad de afuera en altura, fuera del paso de los clientes. Siempre con el recorrido ordenado, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. Y antes de decidir, sube una foto de tu muro al simulador de climatizatepro.cl y mira cómo queda. Equipos Inverter, Midea Airvolution entre otros. ¿En qué comuna estás y cuál se parece a tu casa o negocio? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Instalación de aire acondicionado en Santiago: así quedó en 3 espacios reales (dormitorio, living y local comercial). Hoy lluvia y el martes 32 °C: un aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con instalación ordenada y 6 meses de garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #hogar"
+ }
+}

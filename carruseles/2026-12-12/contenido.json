@@ -1,0 +1,89 @@
+{
+ "tema": "Pasa el temporal y el martes 32 °C: checklist de 7 cosas que revisar en tu aire después de la lluvia (la 7 casi nadie la hace)",
+ "fecha": "2026-12-12",
+ "id": "2026-12-12",
+ "pilar": "Checklist (después del temporal, antes del calor)",
+ "primer_comentario": "📲 ¿Cuántas cumple el tuyo? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu equipo por dentro y por fuera, y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "Checklist · Después del temporal",
+   "titulo": "Pasa la lluvia, <span class=f>el martes 32 °C</span>: revisa tu aire",
+   "texto": "7 cosas para mirar el domingo o el lunes, antes del calor. La 7 casi nadie la hace. Guárdalo y cuenta cuántas cumple el tuyo."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Afuera · 1 al 4",
+   "titulo": "Lo que dejó <span class=c>el viento y el agua</span>",
+   "items": [
+    {"icono": "🌿", "t": "1. La de afuera, despejada", "d": "Sin hojas, ramas ni basura que trajo el viento. Necesita respirar."},
+    {"icono": "🌧", "t": "2. ¿La tapaste? Destápala", "d": "Con plástico encima encierra la humedad y no puede trabajar."},
+    {"icono": "💧", "t": "3. El agua sale sin barro", "d": "Que el desagüe no quede tapado ni con agua estancada al lado."},
+    {"icono": "🔎", "t": "4. Todo firme, solo mirando", "d": "Soporte y tubos en su lugar después de las rachas. Si algo se movió, revisión técnica.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Adentro · 5 al 7",
+   "titulo": "Lo que <span class=f>casi nadie hace</span>",
+   "items": [
+    {"icono": "🧱", "t": "5. El muro, seco", "d": "Sin manchas de humedad donde pasan los tubos."},
+    {"icono": "🧼", "t": "6. Filtros limpios", "d": "Con el equipo apagado y según su manual. I-Clean ayuda a secarlo por dentro (según modelo)."},
+    {"icono": "⏱", "t": "7. Pruébalo antes del calor", "d": "Un rato el lunes, no el martes a las 3 de la tarde. ¿Gotea o suena raro? Revisión técnica.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Después del temporal",
+   "titulo": "¿Qué hago <span class=f>si…</span>?",
+   "filas": [
+    ["Está lleno de hojas", "Despéjala con el equipo apagado"],
+    ["Huele a humedad", "Filtros limpios + I-Clean"],
+    ["Gotea adentro", "Revisión técnica, antes del martes"],
+    ["Aún no tienes aire", "Foto del muro + comuna por WhatsApp"]
+   ],
+   "nota": "Funciones según modelo y control. Nada de abrir el equipo: eso lo hace un técnico."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "La pregunta del finde",
+   "titulo": "¿Esperar el calor o <span class=f>revisarlo antes</span>?",
+   "a": {"t": "Esperar al martes", "xs": ["Te enteras con la casa caliente", "Todos piden técnico el mismo día", "Trabaja forzado si quedó sucio"]},
+   "b": {"t": "El domingo o el lunes", "xs": ["Tiempo para corregir lo que falte", "Llegas al calor con todo listo", "Rinde parejo desde el primer día"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg",
+   "pos": "75% 40%",
+   "ajuste": "completa",
+   "kicker": "Instalación real",
+   "titulo": "La de afuera, firme y despejada",
+   "texto": "En la terraza, con espacio para respirar y el agua bien resuelta: así aguanta lluvia y calor.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "¿Aún no tienes aire?",
+   "titulo": "Así lo <span class=c>instalamos</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "La de afuera firme y la pasada sellada", "d": "Nivelada, con espacio y el recorrido ordenado con canaleta si se ve."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Terminaciones limpias y tu espacio limpio al terminar."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Cuántas cumple el tuyo?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos una foto de tu equipo (o de tu muro) por dentro y por fuera, y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado después del temporal 🌧→☀️ El martes vuelven los 32 °C. Checklist: 1) la de afuera despejada; 2) si la tapaste, destápala; 3) el agua sale sin barro; 4) todo firme (solo mirando); 5) el muro seco; 6) filtros limpios; 7) la que casi nadie hace: pruébalo antes del calor. ¿Cuántas cumple el tuyo? Comenta el número. Guárdalo y mándaselo a quien tiene el aire en la terraza. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #lluvia #inverter #hogar",
+  "facebook": "¿Cómo quedó tu aire después del temporal? 🌧 Según Meteored, hoy sábado es el día más lluvioso, con rachas de viento en el valle, y el lunes vuelven los 28 °C y el martes hasta 32 °C ☀️ Antes del calor, revisa 7 cosas: 1) la unidad de afuera despejada de hojas y ramas; 2) si la tapaste con plástico, destápala: necesita respirar; 3) que el agua del desagüe salga sin barro ni quede estancada; 4) que el soporte y los tubos sigan firmes (solo mirando; si algo se movió, pide una revisión técnica); 5) el muro seco, sin manchas de humedad donde pasan los tubos; 6) filtros limpios, con el equipo apagado y según su manual (I-Clean ayuda a secarlo por dentro, según modelo); 7) la que casi nadie hace: pruébalo el lunes, no el martes con 32 °C. Si gotea adentro o suena raro, revisión técnica. ¿Aún no tienes aire? Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con la unidad exterior firme y nivelada, la pasada del muro sellada, recorrido ordenado, tu espacio limpio y 6 meses de garantía de instalación; y puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuántas cumple el tuyo? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado después de la lluvia en Santiago: checklist de 7 cosas que revisar antes del calor del martes (la 7 casi nadie la hace). Unidad exterior, desagüe, filtros y muro. Instalación de aire acondicionado Inverter, Midea Airvolution entre otros, con garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #lluvia #instalación #MideaAirvolution",
+  "linkedin": "Después de un temporal poco habitual para diciembre y con temperaturas de hasta 32 °C anunciadas para el martes en Santiago, conviene revisar la climatización de oficinas, consultas y locales antes de que vuelva el calor: unidades exteriores despejadas de hojas y sin cubiertas plásticas, desagües sin obstrucciones, soportes y recorridos firmes tras el viento, muros sin humedad en la pasada de tuberías y filtros limpios. Probar los equipos antes del primer día caluroso evita urgencias con clientes y equipos de trabajo en la oficina. Cualquier goteo o ruido anormal es motivo de revisión técnica. En Climatízate Pro instalamos equipos split muro Inverter frío/calor con la unidad exterior firme y nivelada, la pasada del muro sellada, recorrido ordenado y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
