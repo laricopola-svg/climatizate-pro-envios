@@ -1,0 +1,137 @@
+{
+ "fecha": "2026-12-12",
+ "dia": "sábado",
+ "threadId": "1a269a231d0a956e",
+ "messageId": "1a269a231d0a956e",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-12 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "2/15 (Sáb 12: Carrusel 6 láminas)",
+  "siguiente": "Dom 13: Reel POV 'Dakota, mamá de 12'"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel (ayer Reel)",
+  "15:00": "Reel foto real (ayer imagen única IA)",
+  "20:30": "imagen única IA cómic (ayer Reel)"
+ },
+ "tendencias_usadas": [
+  "Calendario campaña camada -> 11:00",
+  "Foto familiar de Navidad + Jingle Bells Disco (Oshi) -> 15:00; 'Christmas Vibes' AndrisMusic (Top Metricool 02-dic) no está en catálogo API",
+  "Serie Guardianes cruzada con la camada -> 20:30"
+ ],
+ "drive": "Drive TeamFS revisado 12-dic: sin material nuevo desde 10-dic. Usadas las 6 láminas TeamFS_Camada_RxD_01..06 (ids 1nptqpj5sOxV6yYfUOBNFqjD-lBPCcn9i, 18wiJ0AfSNChrwNmF6ykmKGtcu7NSO0H2, 1AmKDAiU09UWaFug5CPuuVq77IQwR4-GM, 1OFvCi43YNw8lnSueIVAO0nXM5IQkCE8S, 1HePIExadxo7Ia1oXH9-QgXh7qvo3X4Fs, 1_vBHkM5vVdS-sE6OiRBZKAEKVpnjn-GA).",
+ "errores": [
+  "Canva generate-image falló 12-dic (respuesta sin jobId), 2 intentos",
+  "Vercel AI Gateway: sin teams",
+  "Banco Cane Corso: todas las fotos usadas en <14 días; banco Bully: ninguna libre para portada (30 días) -> portada del Reel con ficha de Bella",
+  "IG audio 'Christmas Vibes' sin match exacto; 'Labour' Paris Paloma solo original_sound -> Jingle Bells Disco 709755712163848",
+  "Gmail: adjuntos por referencia solo funcionan desde scratchpad; máx 10 adjuntos",
+  "add_repo no disponible; clone/push funcionaron"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 2: carrusel 'El regalo llegó antes: nacieron 12 Bullies' (portada, papá Ragnar, mamá Dakota, ¿qué heredan? merle×chocolate + dato nunca merle×merle, semana 1, lista de espera + WhatsApp); CTA team MERLE o SÓLIDO",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "carrusel 6 láminas (IG+FB+TikTok)",
+   "estilo": "foto real",
+   "fuente": "Drive (6 ids en 'drive')",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-12-1100-camada-carrusel",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-12-1100-camada-carrusel/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-12-1100-camada-carrusel/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-12-1100-camada-carrusel/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-12-1100-camada-carrusel/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-12-1100-camada-carrusel/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-12-1100-camada-carrusel/slide_06.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 465007950,
+     "uuid": "-2525220998945487403",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Instructivo Bully: 'Foto familiar de Navidad: intento N° 47 y tu Bully salió movido' - QUIETO en 4 pasos (sentado, quieto 1-2 s sumando, paso atrás y vuelves tú, día de la foto: paseo antes/premio sobre el lente/5 min) + Dato gorro solo si lo tolera, luces y cables lejos; CTA MODELO o BORROSO",
+   "raza": "American Bully (Bella + banco sin nombrar)",
+   "formato": "Reel 21,2 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo (marca/fichas/bella_poster.jpg + bully_006, 045, 023, 057, 003)",
+   "isAiGenerated": false,
+   "audio": "IG: Jingle Bells Disco – Oshi, audioId 709755712163848 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-12-1500-foto-navidad-bully",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-12-1500-foto-navidad-bully/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-2281510670451203071.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 465008327,
+     "uuid": "-41062822847100704",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 465008337,
+     "uuid": "2362326020474748966",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 28 'Tía Queen se nombró guardia de los 12': camada + otros perros en casa (paridera aparte, mamá tranquila/pocas visitas/manos limpias, respetar su espacio si gruñe, presentaciones más adelante supervisadas) + Dato mamá decaída/fiebre/sin comer -> veterinario YA; CTA TÍO NIÑERO o TÍO CELOSO, síguenos cap. 29",
+   "raza": "Cane Corso (Queen) + camada Bully",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "fuente": "IA Canva MAHZw1TxprE (reutilizada), diseño DAHdgXt4rCM copiado de DAHdad68df4",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-12-2030-tia-queen-guardianes",
+   "canva": "https://www.canva.com/d/3i__PmokCk2zOJP",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-13975370251632661936.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 465008008,
+     "uuid": "-2936314209330052815",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ]
+}
