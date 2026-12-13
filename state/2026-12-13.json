@@ -1,225 +1,226 @@
 {
- "fecha": "2026-12-13",
- "gmail_threadId": "1a26c6b1b1c31a80",
- "correo_aprobacion": "1a26c6b1b1c31a80",
- "enviado": "2026-12-12T19:41:51-03:00",
- "modo": "automatico",
- "ultima_revision": "2026-12-12T20:07:00-03:00",
- "aprendizaje": "Semana 05–12/12 (Metricool; piezas del 11–12/12 aún madurando). TIKTOK mejores: 'primera Navidad como mamá' 713 (fotos), 'abuela' 452 (fotos), 'amigo secreto de la pega' 447 (fotos), 'sobrino dibujo' 429 (fotos), 'familia con humor' 413 (video), 'pareja POV' 408 (video); post manual de Sara 'medallas' 391. Peores: 'pyme 3 errores' 71 (guía B2B, video), 'profesión parte 2' 108, 'pareja parte 2' 127, 'uniforme elige color' 128; 'suegra' 66 y 'Juan José' (manual) 69 con <1 día. INSTAGRAM: lo mejor son los posts MANUALES y reales de Sara ('Buen viaje Juan José' 141 vistas/114 alcance, 'medallas' 85/64, 8 interacciones); de los nuestros, 'mariposas' con modelo 98 (skip 50 %, 1 compartido); el resto 14–49 vistas, skip 55–85 %, 0 guardados. FACEBOOK: la mayoría 106–237 (pareja POV 237, pareja p2 216, profe p2 213), pero 'hermana' 6, 'abuela' 13, 'suegra' 2. PATRÓN: (1) siguen ganando los hitos familiares con persona concreta + pregunta fácil (año, número, etiqueta); (2) TikTok en FOTOS gana 4 de los 6 mejores; (3) en IG funciona lo auténtico (pedido real recién entregado, con nombre propio) por sobre las láminas; (4) las 'parte 2' y las guías B2B de texto rinden menos. APLICADO al 13/12 (domingo, 3 personas): 10:00 hito mamá ('Mamá desde' + nombres de hijos en la manga, modelo, TikTok video); 15:00 retomamos el récord 'egresados' (986) con otro ángulo, regalo de Navidad para quien se licenció (pedido real, TikTok fotos); 19:30 'amigo secreto de la pega' (variante del 3.º mejor) con colega por profesión y modelo (TikTok video). Sugerido a Sara subir al Drive fotos reales de pedidos recién entregados para Reels con voz.",
- "canva_ia": "sin cupo / error: el 12-12 ~19:50 generate-image (amigas en terraza con poleras con frases) volvió a fallar sin jobId ('Structured content does not match... jobId'); no se reintentó. create-video con límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local Supertonic (tools/voz.py) y fotos del banco/Drive.",
- "investigacion": "Chile: año escolar 2026 terminó el 04-12 en colegios con JEC y termina el 18-12 sin JEC; 4° medio cierra antes por la PAES y las licenciaturas son actividades de cierre de cada colegio (El Mostrador 17-11). Navidad más austera: 43 % gastará menos, gasto promedio cae ~7 % (encuestas 24-11 y 09-12) → regalo con significado. Metricool top IG (semana 02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Labour, My Moon My Man, Last Christmas, Christmas Vibes (AndrisMusic), Luxury, Callaita, Bella Ciao. TikTok dic (Qué! 01-12): Housewife (Tate McRae), Can I Ride, Numbers (TEMPOREX), Coming Up Roses (Harry Styles), Huss Huss Huss; formatos brr basket, 'espera, limpio el lente', baile Jingle Bell Rock Brazil. Faltan 11 días para Navidad; semana de amigos secretos.",
- "publicaciones": [
-  {
-   "numero": 1,
-   "hora": "10:00",
-   "publico": "personas",
-   "formato": "reel POV con historia + reveal de detalle (pecho → manga) con modelo, con voz en off",
-   "tema": "Navidad para la mamá que 'ya lo tiene todo': polerón 'Mamá desde' + el año de su primer hijo, con el nombre de cada hijo en la manga — comenta qué año pondrías y etiqueta a tus hermanos",
-   "carpeta": "2026-12-13-1000-mama-desde-nombres",
-   "spec": "specs/p13_1.json",
-   "audio_ig": "Last Christmas (Instrumental) Wham!",
-   "audio_candidatos": [
-    "Last Christmas (Instrumental) Wham!",
-    "Christmas Vibes AndrisMusic",
-    "Rose Petal Love (Instrumental) Shuba",
-    "Deck The Halls (Jazz) Global Genius",
-    "Christmas Market Eoneun"
-   ],
-   "audio_respaldo": "christmas / tierno instrumental",
-   "audio_motivo": "Regalo emotivo de Navidad para la mamá: 'Last Christmas' está en el top de Reels de Metricool (02-12) y su versión instrumental ya resolvió como music el 09-12; va bajo la voz.",
-   "tiktok_formato": "video",
-   "fuente": "Fotos del Drive (8.jpeg 'Mamá desde 2013', última vez 28-11) mejoradas con IA; diseño de ejemplo",
-   "ia": false,
-   "voz_en_off": "Si tu mamá dice que ya lo tiene todo, mira esto: Mamá desde el año en que nació su primer hijo, y en la manga, el nombre de cada uno. ¿Qué año pondrías? ¡Comenta!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/portada.jpg"
-   },
-   "captions": {
-    "instagram": "Si tu mamá dice que este año \"ya lo tiene todo\"… mira lo que lleva en la manga 👀🎄\n\n🤍 Adelante: \"Mamá desde\" + el año en que nació su primer hijo\n❤️ En la manga: el nombre de cada hijo, uno debajo del otro, con un corazón\n🧥 En polerón o polera, en el color y la letra que elijas\n\n¿Qué año pondrías en el de tu mamá? Comenta 👇 y etiqueta a tus hermanos para regalárselo entre todos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile",
-    "facebook": "Si tu mamá dice que este año \"ya lo tiene todo\"… mira lo que lleva en la manga 👀🎄\n\n🤍 Adelante: \"Mamá desde\" + el año en que nació su primer hijo\n❤️ En la manga: el nombre de cada hijo, uno debajo del otro, con un corazón\n🧥 En polerón o polera, en el color y la letra que elijas\n\n¿Qué año pondrías en el de tu mamá? Comenta 👇 y etiqueta a tus hermanos para regalárselo entre todos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile",
-    "tiktok": "Si tu mamá dice que este año \"ya lo tiene todo\"… mira lo que lleva en la manga 👀🎄\n\n🤍 Adelante: \"Mamá desde\" + el año en que nació su primer hijo\n❤️ En la manga: el nombre de cada hijo, uno debajo del otro, con un corazón\n🧥 En polerón o polera, en el color y la letra que elijas\n\n¿Qué año pondrías en el de tu mamá? Comenta 👇 y etiqueta a tus hermanos para regalárselo entre todos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile"
-   },
-   "con_voz": true,
-   "instagram_como_reel": true,
-   "estado": "programada",
-   "metricool": [
+  "fecha": "2026-12-13",
+  "gmail_threadId": "1a26c6b1b1c31a80",
+  "correo_aprobacion": "1a26c6b1b1c31a80",
+  "enviado": "2026-12-12T19:41:51-03:00",
+  "modo": "automatico",
+  "ultima_revision": "2026-12-12T21:03:00-03:00",
+  "aprendizaje": "Semana 05–12/12 (Metricool; piezas del 11–12/12 aún madurando). TIKTOK mejores: 'primera Navidad como mamá' 713 (fotos), 'abuela' 452 (fotos), 'amigo secreto de la pega' 447 (fotos), 'sobrino dibujo' 429 (fotos), 'familia con humor' 413 (video), 'pareja POV' 408 (video); post manual de Sara 'medallas' 391. Peores: 'pyme 3 errores' 71 (guía B2B, video), 'profesión parte 2' 108, 'pareja parte 2' 127, 'uniforme elige color' 128; 'suegra' 66 y 'Juan José' (manual) 69 con <1 día. INSTAGRAM: lo mejor son los posts MANUALES y reales de Sara ('Buen viaje Juan José' 141 vistas/114 alcance, 'medallas' 85/64, 8 interacciones); de los nuestros, 'mariposas' con modelo 98 (skip 50 %, 1 compartido); el resto 14–49 vistas, skip 55–85 %, 0 guardados. FACEBOOK: la mayoría 106–237 (pareja POV 237, pareja p2 216, profe p2 213), pero 'hermana' 6, 'abuela' 13, 'suegra' 2. PATRÓN: (1) siguen ganando los hitos familiares con persona concreta + pregunta fácil (año, número, etiqueta); (2) TikTok en FOTOS gana 4 de los 6 mejores; (3) en IG funciona lo auténtico (pedido real recién entregado, con nombre propio) por sobre las láminas; (4) las 'parte 2' y las guías B2B de texto rinden menos. APLICADO al 13/12 (domingo, 3 personas): 10:00 hito mamá ('Mamá desde' + nombres de hijos en la manga, modelo, TikTok video); 15:00 retomamos el récord 'egresados' (986) con otro ángulo, regalo de Navidad para quien se licenció (pedido real, TikTok fotos); 19:30 'amigo secreto de la pega' (variante del 3.º mejor) con colega por profesión y modelo (TikTok video). Sugerido a Sara subir al Drive fotos reales de pedidos recién entregados para Reels con voz.",
+  "canva_ia": "sin cupo / error: el 12-12 ~19:50 generate-image (amigas en terraza con poleras con frases) volvió a fallar sin jobId ('Structured content does not match... jobId'); no se reintentó. create-video con límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local Supertonic (tools/voz.py) y fotos del banco/Drive.",
+  "investigacion": "Chile: año escolar 2026 terminó el 04-12 en colegios con JEC y termina el 18-12 sin JEC; 4° medio cierra antes por la PAES y las licenciaturas son actividades de cierre de cada colegio (El Mostrador 17-11). Navidad más austera: 43 % gastará menos, gasto promedio cae ~7 % (encuestas 24-11 y 09-12) → regalo con significado. Metricool top IG (semana 02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Labour, My Moon My Man, Last Christmas, Christmas Vibes (AndrisMusic), Luxury, Callaita, Bella Ciao. TikTok dic (Qué! 01-12): Housewife (Tate McRae), Can I Ride, Numbers (TEMPOREX), Coming Up Roses (Harry Styles), Huss Huss Huss; formatos brr basket, 'espera, limpio el lente', baile Jingle Bell Rock Brazil. Faltan 11 días para Navidad; semana de amigos secretos.",
+  "publicaciones": [
     {
-     "id": 465697645,
-     "uuid": "-7160022064792056430",
-     "red": "instagram",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7160022064792056430"
+      "numero": 1,
+      "hora": "10:00",
+      "publico": "personas",
+      "formato": "reel POV con historia + reveal de detalle (pecho → manga) con modelo, con voz en off",
+      "tema": "Navidad para la mamá que 'ya lo tiene todo': polerón 'Mamá desde' + el año de su primer hijo, con el nombre de cada hijo en la manga — comenta qué año pondrías y etiqueta a tus hermanos",
+      "carpeta": "2026-12-13-1000-mama-desde-nombres",
+      "spec": "specs/p13_1.json",
+      "audio_ig": "Last Christmas (Instrumental) Wham!",
+      "audio_candidatos": [
+        "Last Christmas (Instrumental) Wham!",
+        "Christmas Vibes AndrisMusic",
+        "Rose Petal Love (Instrumental) Shuba",
+        "Deck The Halls (Jazz) Global Genius",
+        "Christmas Market Eoneun"
+      ],
+      "audio_respaldo": "christmas / tierno instrumental",
+      "audio_motivo": "Regalo emotivo de Navidad para la mamá: 'Last Christmas' está en el top de Reels de Metricool (02-12) y su versión instrumental ya resolvió como music el 09-12; va bajo la voz.",
+      "tiktok_formato": "video",
+      "fuente": "Fotos del Drive (8.jpeg 'Mamá desde 2013', última vez 28-11) mejoradas con IA; diseño de ejemplo",
+      "ia": false,
+      "voz_en_off": "Si tu mamá dice que ya lo tiene todo, mira esto: Mamá desde el año en que nació su primer hijo, y en la manga, el nombre de cada uno. ¿Qué año pondrías? ¡Comenta!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1000-mama-desde-nombres/portada.jpg"
+      },
+      "captions": {
+        "instagram": "Si tu mamá dice que este año \"ya lo tiene todo\"… mira lo que lleva en la manga 👀🎄\n\n🤍 Adelante: \"Mamá desde\" + el año en que nació su primer hijo\n❤️ En la manga: el nombre de cada hijo, uno debajo del otro, con un corazón\n🧥 En polerón o polera, en el color y la letra que elijas\n\n¿Qué año pondrías en el de tu mamá? Comenta 👇 y etiqueta a tus hermanos para regalárselo entre todos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile",
+        "facebook": "Si tu mamá dice que este año \"ya lo tiene todo\"… mira lo que lleva en la manga 👀🎄\n\n🤍 Adelante: \"Mamá desde\" + el año en que nació su primer hijo\n❤️ En la manga: el nombre de cada hijo, uno debajo del otro, con un corazón\n🧥 En polerón o polera, en el color y la letra que elijas\n\n¿Qué año pondrías en el de tu mamá? Comenta 👇 y etiqueta a tus hermanos para regalárselo entre todos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile",
+        "tiktok": "Si tu mamá dice que este año \"ya lo tiene todo\"… mira lo que lleva en la manga 👀🎄\n\n🤍 Adelante: \"Mamá desde\" + el año en que nació su primer hijo\n❤️ En la manga: el nombre de cada hijo, uno debajo del otro, con un corazón\n🧥 En polerón o polera, en el color y la letra que elijas\n\n¿Qué año pondrías en el de tu mamá? Comenta 👇 y etiqueta a tus hermanos para regalárselo entre todos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparamama #poleronpersonalizado #saravibes #santiagochile"
+      },
+      "con_voz": true,
+      "instagram_como_reel": true,
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 465697645,
+          "uuid": "-7160022064792056430",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7160022064792056430"
+        },
+        {
+          "id": 465697929,
+          "uuid": "-2859795046795556351",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2859795046795556351"
+        },
+        {
+          "id": 465697941,
+          "uuid": "6749320688995354496",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6749320688995354496"
+        }
+      ],
+      "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
     },
     {
-     "id": 465697929,
-     "uuid": "-2859795046795556351",
-     "red": "facebook",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2859795046795556351"
+      "numero": 2,
+      "hora": "15:00",
+      "publico": "personas",
+      "formato": "reel reveal de pedido real (espalda → nombre → diseño del curso), sin persona, con voz en off",
+      "tema": "Licenciaturas de 4° medio: el regalo de Navidad para el que egresó este año — polerón 'Egresados + año' con su nombre (pedido real) o el diseño de su curso; etiqueta a quien se licenció",
+      "carpeta": "2026-12-13-1500-egresados-regalo-navidad",
+      "spec": "specs/p13_2.json",
+      "audio_ig": "Who You Share it with Layup",
+      "audio_candidatos": [
+        "Who You Share it with Layup",
+        "Level Up Giulio Cercato",
+        "Happy Days Giulio Cercato",
+        "Hello Sunshine Trout Recording",
+        "Three Hand Jack Brian Withycombe"
+      ],
+      "audio_respaldo": "upbeat / celebración instrumental",
+      "audio_motivo": "Logro y celebración de fin de etapa: pista alegre y luminosa de la biblioteca comercial (no se usa desde el 06-12), apta bajo la voz.",
+      "tiktok_formato": "fotos",
+      "fuente": "Fotos reales del Drive (Polerones cuarto medio 2 y 6, pedido real 'Egresados 2024 – Magali', última vez 29-11) mejoradas con IA",
+      "ia": false,
+      "voz_en_off": "¿Tu hija o tu hijo se licenció este año? Regálale para Navidad su polerón de egresado: el año en grande, su nombre y los colores de su curso. ¿Quién egresó en tu familia? ¡Etiquétalo!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Tu hija o tu hijo se licenció este año? 🎓🎄 Este es el regalo de Navidad que va a guardar para siempre 👇\n\n🖤 En la espalda: \"Egresados\" + su año, en grande\n💜 Su nombre, con un detalle suyo (aquí, una mariposa) y franjas en la manga\n🎓 O el diseño de su curso, con su nombre adelante\n\nTú eliges el año, el nombre, la letra y los colores de su generación.\n\n¿Quién se licenció en tu familia? Etiquétalo 👇 y cuéntanos el año.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Pedidos reales de generaciones anteriores; el año y el nombre los eliges tú)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #egresados2026 #poleronpersonalizado #saravibes #santiagochile",
+        "facebook": "¿Tu hija o tu hijo se licenció este año? 🎓🎄 Este es el regalo de Navidad que va a guardar para siempre 👇\n\n🖤 En la espalda: \"Egresados\" + su año, en grande\n💜 Su nombre, con un detalle suyo (aquí, una mariposa) y franjas en la manga\n🎓 O el diseño de su curso, con su nombre adelante\n\nTú eliges el año, el nombre, la letra y los colores de su generación.\n\n¿Quién se licenció en tu familia? Etiquétalo 👇 y cuéntanos el año.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Pedidos reales de generaciones anteriores; el año y el nombre los eliges tú)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #egresados2026 #poleronpersonalizado #saravibes #santiagochile",
+        "tiktok": "¿Tu hija o tu hijo se licenció este año? 🎓🎄 Este es el regalo de Navidad que va a guardar para siempre 👇\n\n🖤 En la espalda: \"Egresados\" + su año, en grande\n💜 Su nombre, con un detalle suyo (aquí, una mariposa) y franjas en la manga\n🎓 O el diseño de su curso, con su nombre adelante\n\nTú eliges el año, el nombre, la letra y los colores de su generación.\n\n¿Quién se licenció en tu familia? Etiquétalo 👇 y cuéntanos el año.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Pedidos reales de generaciones anteriores; el año y el nombre los eliges tú)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #egresados2026 #poleronpersonalizado #saravibes #santiagochile"
+      },
+      "con_voz": true,
+      "instagram_como_reel": true,
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 465698662,
+          "uuid": "966370236976287043",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=966370236976287043"
+        },
+        {
+          "id": 465698678,
+          "uuid": "-3251540379656697605",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3251540379656697605"
+        },
+        {
+          "id": 465698705,
+          "uuid": "-786759669869230195",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-786759669869230195"
+        }
+      ],
+      "audio_ig_usado": "Level Up – Giulio Cercato (849342490718599)"
     },
     {
-     "id": 465697941,
-     "uuid": "6749320688995354496",
-     "red": "tiktok",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6749320688995354496"
+      "numero": 3,
+      "hora": "19:30",
+      "publico": "personas",
+      "formato": "reel POV + 'elige 1, 2 o 3' (modelo con la prenda puesta + diseños por profesión), con voz en off",
+      "tema": "Amigo secreto de la pega: te tocó tu colega — 1) asistente de párvulos 'Miss + nombre' 2) psicóloga 3) fonoaudióloga; comenta 1, 2 o 3 y etiqueta a tu colega",
+      "carpeta": "2026-12-13-1930-amigo-secreto-colega",
+      "spec": "specs/p13_3.json",
+      "audio_ig": "Christmas Market Eoneun",
+      "audio_candidatos": [
+        "Christmas Market Eoneun",
+        "Happy Days Giulio Cercato",
+        "Deck The Halls (Jazz) Global Genius",
+        "Holiday Bells Scott Dugdale",
+        "Christmas Vibes AndrisMusic"
+      ],
+      "audio_respaldo": "christmas / happy instrumental",
+      "audio_motivo": "Amigo secreto con humor y ambiente navideño: pista festiva de la biblioteca comercial (última vez 04-12), suave para ir bajo la voz.",
+      "tiktok_formato": "video",
+      "fuente": "Fotos del Drive (Asistente de párvulos, Psicóloga, Fonoaudióloga; última vez 21-11/29-11) mejoradas con IA; diseños de ejemplo",
+      "ia": false,
+      "voz_en_off": "¿Te tocó tu colega en el amigo secreto de la pega? Regálale su profesión en un polerón: su nombre, su vocación en la espalda y detalles en las mangas. ¿Uno, dos o tres? ¡Comenta!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/portada.jpg"
+      },
+      "captions": {
+        "instagram": "POV: te tocó tu colega en el amigo secreto de la pega… y no tienes idea qué regalarle 😅🎁 Elige 1, 2 o 3 👇\n\n1️⃣ La del jardín: \"Miss\" + su nombre adelante, \"Asistente de párvulos\" en la espalda y dibujitos por las mangas\n2️⃣ La psicóloga: su vocación en la espalda, con los símbolos que la representan, también en las mangas\n3️⃣ La fono: un diseño hecho para su profesión, con su frase y en el color que le guste\n\n¿Cuál es tu colega: 1, 2 o 3? Comenta 👇 y etiquétala. ¿Su profesión no salió? Coméntala y la diseñamos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile",
+        "facebook": "POV: te tocó tu colega en el amigo secreto de la pega… y no tienes idea qué regalarle 😅🎁 Elige 1, 2 o 3 👇\n\n1️⃣ La del jardín: \"Miss\" + su nombre adelante, \"Asistente de párvulos\" en la espalda y dibujitos por las mangas\n2️⃣ La psicóloga: su vocación en la espalda, con los símbolos que la representan, también en las mangas\n3️⃣ La fono: un diseño hecho para su profesión, con su frase y en el color que le guste\n\n¿Cuál es tu colega: 1, 2 o 3? Comenta 👇 y etiquétala. ¿Su profesión no salió? Coméntala y la diseñamos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile",
+        "tiktok": "POV: te tocó tu colega en el amigo secreto de la pega… y no tienes idea qué regalarle 😅🎁 Elige 1, 2 o 3 👇\n\n1️⃣ La del jardín: \"Miss\" + su nombre adelante, \"Asistente de párvulos\" en la espalda y dibujitos por las mangas\n2️⃣ La psicóloga: su vocación en la espalda, con los símbolos que la representan, también en las mangas\n3️⃣ La fono: un diseño hecho para su profesión, con su frase y en el color que le guste\n\n¿Cuál es tu colega: 1, 2 o 3? Comenta 👇 y etiquétala. ¿Su profesión no salió? Coméntala y la diseñamos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile"
+      },
+      "con_voz": true,
+      "instagram_como_reel": true,
+      "estado": "programada",
+      "metricool": [
+        {
+          "id": 465699315,
+          "uuid": "8367985001050294726",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8367985001050294726"
+        },
+        {
+          "id": 465699333,
+          "uuid": "-2802332707268312167",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2802332707268312167"
+        },
+        {
+          "id": 465699344,
+          "uuid": "390481690062049217",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=390481690062049217"
+        }
+      ],
+      "audio_ig_usado": "Happy Days – Giulio Cercato (1388161098514399)"
     }
-   ],
-   "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
-  },
-  {
-   "numero": 2,
-   "hora": "15:00",
-   "publico": "personas",
-   "formato": "reel reveal de pedido real (espalda → nombre → diseño del curso), sin persona, con voz en off",
-   "tema": "Licenciaturas de 4° medio: el regalo de Navidad para el que egresó este año — polerón 'Egresados + año' con su nombre (pedido real) o el diseño de su curso; etiqueta a quien se licenció",
-   "carpeta": "2026-12-13-1500-egresados-regalo-navidad",
-   "spec": "specs/p13_2.json",
-   "audio_ig": "Who You Share it with Layup",
-   "audio_candidatos": [
-    "Who You Share it with Layup",
-    "Level Up Giulio Cercato",
-    "Happy Days Giulio Cercato",
-    "Hello Sunshine Trout Recording",
-    "Three Hand Jack Brian Withycombe"
-   ],
-   "audio_respaldo": "upbeat / celebración instrumental",
-   "audio_motivo": "Logro y celebración de fin de etapa: pista alegre y luminosa de la biblioteca comercial (no se usa desde el 06-12), apta bajo la voz.",
-   "tiktok_formato": "fotos",
-   "fuente": "Fotos reales del Drive (Polerones cuarto medio 2 y 6, pedido real 'Egresados 2024 – Magali', última vez 29-11) mejoradas con IA",
-   "ia": false,
-   "voz_en_off": "¿Tu hija o tu hijo se licenció este año? Regálale para Navidad su polerón de egresado: el año en grande, su nombre y los colores de su curso. ¿Quién egresó en tu familia? ¡Etiquétalo!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/4x5_04.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/9x16_04.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1500-egresados-regalo-navidad/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Tu hija o tu hijo se licenció este año? 🎓🎄 Este es el regalo de Navidad que va a guardar para siempre 👇\n\n🖤 En la espalda: \"Egresados\" + su año, en grande\n💜 Su nombre, con un detalle suyo (aquí, una mariposa) y franjas en la manga\n🎓 O el diseño de su curso, con su nombre adelante\n\nTú eliges el año, el nombre, la letra y los colores de su generación.\n\n¿Quién se licenció en tu familia? Etiquétalo 👇 y cuéntanos el año.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Pedidos reales de generaciones anteriores; el año y el nombre los eliges tú)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #egresados2026 #poleronpersonalizado #saravibes #santiagochile",
-    "facebook": "¿Tu hija o tu hijo se licenció este año? 🎓🎄 Este es el regalo de Navidad que va a guardar para siempre 👇\n\n🖤 En la espalda: \"Egresados\" + su año, en grande\n💜 Su nombre, con un detalle suyo (aquí, una mariposa) y franjas en la manga\n🎓 O el diseño de su curso, con su nombre adelante\n\nTú eliges el año, el nombre, la letra y los colores de su generación.\n\n¿Quién se licenció en tu familia? Etiquétalo 👇 y cuéntanos el año.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Pedidos reales de generaciones anteriores; el año y el nombre los eliges tú)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #egresados2026 #poleronpersonalizado #saravibes #santiagochile",
-    "tiktok": "¿Tu hija o tu hijo se licenció este año? 🎓🎄 Este es el regalo de Navidad que va a guardar para siempre 👇\n\n🖤 En la espalda: \"Egresados\" + su año, en grande\n💜 Su nombre, con un detalle suyo (aquí, una mariposa) y franjas en la manga\n🎓 O el diseño de su curso, con su nombre adelante\n\nTú eliges el año, el nombre, la letra y los colores de su generación.\n\n¿Quién se licenció en tu familia? Etiquétalo 👇 y cuéntanos el año.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Pedidos reales de generaciones anteriores; el año y el nombre los eliges tú)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#licenciatura #egresados2026 #poleronpersonalizado #saravibes #santiagochile"
-   },
-   "con_voz": true,
-   "instagram_como_reel": true,
-   "estado": "programada",
-   "metricool": [
-    {
-     "id": 465698662,
-     "uuid": "966370236976287043",
-     "red": "instagram",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=966370236976287043"
-    },
-    {
-     "id": 465698678,
-     "uuid": "-3251540379656697605",
-     "red": "facebook",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3251540379656697605"
-    },
-    {
-     "id": 465698705,
-     "uuid": "-786759669869230195",
-     "red": "tiktok",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-786759669869230195"
-    }
-   ],
-   "audio_ig_usado": "Level Up – Giulio Cercato (849342490718599)"
-  },
-  {
-   "numero": 3,
-   "hora": "19:30",
-   "publico": "personas",
-   "formato": "reel POV + 'elige 1, 2 o 3' (modelo con la prenda puesta + diseños por profesión), con voz en off",
-   "tema": "Amigo secreto de la pega: te tocó tu colega — 1) asistente de párvulos 'Miss + nombre' 2) psicóloga 3) fonoaudióloga; comenta 1, 2 o 3 y etiqueta a tu colega",
-   "carpeta": "2026-12-13-1930-amigo-secreto-colega",
-   "spec": "specs/p13_3.json",
-   "audio_ig": "Christmas Market Eoneun",
-   "audio_candidatos": [
-    "Christmas Market Eoneun",
-    "Happy Days Giulio Cercato",
-    "Deck The Halls (Jazz) Global Genius",
-    "Holiday Bells Scott Dugdale",
-    "Christmas Vibes AndrisMusic"
-   ],
-   "audio_respaldo": "christmas / happy instrumental",
-   "audio_motivo": "Amigo secreto con humor y ambiente navideño: pista festiva de la biblioteca comercial (última vez 04-12), suave para ir bajo la voz.",
-   "tiktok_formato": "video",
-   "fuente": "Fotos del Drive (Asistente de párvulos, Psicóloga, Fonoaudióloga; última vez 21-11/29-11) mejoradas con IA; diseños de ejemplo",
-   "ia": false,
-   "voz_en_off": "¿Te tocó tu colega en el amigo secreto de la pega? Regálale su profesión en un polerón: su nombre, su vocación en la espalda y detalles en las mangas. ¿Uno, dos o tres? ¡Comenta!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/89dbc7cd1ccd209b2870f8ec1c6d64a6c71aff20/publicaciones/2026-12-13-1930-amigo-secreto-colega/portada.jpg"
-   },
-   "captions": {
-    "instagram": "POV: te tocó tu colega en el amigo secreto de la pega… y no tienes idea qué regalarle 😅🎁 Elige 1, 2 o 3 👇\n\n1️⃣ La del jardín: \"Miss\" + su nombre adelante, \"Asistente de párvulos\" en la espalda y dibujitos por las mangas\n2️⃣ La psicóloga: su vocación en la espalda, con los símbolos que la representan, también en las mangas\n3️⃣ La fono: un diseño hecho para su profesión, con su frase y en el color que le guste\n\n¿Cuál es tu colega: 1, 2 o 3? Comenta 👇 y etiquétala. ¿Su profesión no salió? Coméntala y la diseñamos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile",
-    "facebook": "POV: te tocó tu colega en el amigo secreto de la pega… y no tienes idea qué regalarle 😅🎁 Elige 1, 2 o 3 👇\n\n1️⃣ La del jardín: \"Miss\" + su nombre adelante, \"Asistente de párvulos\" en la espalda y dibujitos por las mangas\n2️⃣ La psicóloga: su vocación en la espalda, con los símbolos que la representan, también en las mangas\n3️⃣ La fono: un diseño hecho para su profesión, con su frase y en el color que le guste\n\n¿Cuál es tu colega: 1, 2 o 3? Comenta 👇 y etiquétala. ¿Su profesión no salió? Coméntala y la diseñamos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile",
-    "tiktok": "POV: te tocó tu colega en el amigo secreto de la pega… y no tienes idea qué regalarle 😅🎁 Elige 1, 2 o 3 👇\n\n1️⃣ La del jardín: \"Miss\" + su nombre adelante, \"Asistente de párvulos\" en la espalda y dibujitos por las mangas\n2️⃣ La psicóloga: su vocación en la espalda, con los símbolos que la representan, también en las mangas\n3️⃣ La fono: un diseño hecho para su profesión, con su frase y en el color que le guste\n\n¿Cuál es tu colega: 1, 2 o 3? Comenta 👇 y etiquétala. ¿Su profesión no salió? Coméntala y la diseñamos.\n\nTe mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #poleronpersonalizado #saravibes #santiagochile"
-   },
-   "con_voz": true,
-   "instagram_como_reel": true,
-   "estado": "programada",
-   "metricool": [
-    {
-     "id": 465699315,
-     "uuid": "8367985001050294726",
-     "red": "instagram",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8367985001050294726"
-    },
-    {
-     "id": 465699333,
-     "uuid": "-2802332707268312167",
-     "red": "facebook",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2802332707268312167"
-    },
-    {
-     "id": 465699344,
-     "uuid": "390481690062049217",
-     "red": "tiktok",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=390481690062049217"
-    }
-   ],
-   "audio_ig_usado": "Happy Days – Giulio Cercato (1388161098514399)"
-  }
- ],
- "respuestas_procesadas": [],
- "cambios": [
-  "2026-12-12 20:07: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.5/-18.2/-18.7 dB); programadas las 3 del 13-12 en IG (Reel 18/100: Rose Petal Love / Level Up / Happy Days — Last Christmas, Christmas Vibes, Who You Share It With y Christmas Market sin versión music), FB (Reel) y TikTok (video/fotos/video). Correo \"Publicación programada\" enviado."
- ]
+  ],
+  "respuestas_procesadas": [],
+  "cambios": [
+    "2026-12-12 20:07: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.5/-18.2/-18.7 dB); programadas las 3 del 13-12 en IG (Reel 18/100: Rose Petal Love / Level Up / Happy Days — Last Christmas, Christmas Vibes, Who You Share It With y Christmas Market sin versión music), FB (Reel) y TikTok (video/fotos/video). Correo \"Publicación programada\" enviado.",
+    "2026-12-12 21:03: sin respuestas de Sara en el hilo; las 3 del 13-12 siguen programadas (10:00, 15:00, 19:30)."
+  ]
 }
