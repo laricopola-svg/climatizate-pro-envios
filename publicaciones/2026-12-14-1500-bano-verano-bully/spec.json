@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Instructivo · American Bully",
+   "title": "Bañar a tu Bully en verano: tragedia griega en 4 actos",
+   "title_size": 66,
+   "subtitle": "Del drama al «ya, báñame no más», sin que termines tú más mojado.",
+   "cta": "Desliza →",
+   "big": "4"
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_044.jpg",
+   "fx": 0.5,
+   "fy": 0.3,
+   "label": "Acto 1 · Antes del agua",
+   "headline": "Paseo y cepillado primero",
+   "body": "Un Bully cansado negocia mejor. Cepíllalo antes: saca pelo muerto y tierra, y el baño dura la mitad. Ten todo a mano: toalla, champú para perros y premios."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_052.jpg",
+   "fx": 0.45,
+   "fy": 0.35,
+   "label": "Acto 2 · El agua",
+   "headline": "Tibia, de las patas hacia arriba",
+   "body": "Ni helada ni caliente. Moja patas, lomo y al final la cabeza, con la mano: nada de chorro en la cara, ojos ni orejas. Premio cada vez que se queda quieto."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_014.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "label": "Acto 3 · El champú",
+   "headline": "Solo champú para perros",
+   "body": "El de humanos le reseca la piel. Masajea entre pliegues y axilas, y enjuaga hasta que el agua salga limpia: los restos de champú pican y dan ganas de rascarse."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_015.jpg",
+   "fx": 0.5,
+   "fy": 0.3,
+   "label": "Acto 4 · El secado",
+   "headline": "Pliegues y orejas bien secos",
+   "body": "Toalla primero y después sombra, no al sol de las 15:00. La humedad entre pliegues y en las orejas es fiesta para los hongos. Termina con juego: que el baño acabe con algo bueno."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "Más baño no es más limpio",
+   "body": "En general basta cada 4 a 6 semanas o cuando de verdad se ensucia. Para refrescarlo en el calor: sombra, agua fresca y paño húmedo. ¿Picazón, mal olor o piel roja después del baño? Consulta a tu veterinario."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Tu Bully es ACTOR DE TELENOVELA en el baño o un SPA BOY?",
+   "highlight": "Comenta: TELENOVELA o SPA",
+   "bullets": [
+    "Guárdalo para el próximo baño",
+    "Compártelo con quien siempre termina mojado",
+    "Síguenos para más tips de molosos"
+   ]
+  }
+ ]
+}

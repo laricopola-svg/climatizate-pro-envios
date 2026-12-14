@@ -1035,6 +1035,11 @@
    "fecha": "2026-11-26",
    "carpeta": "publicaciones/2026-11-26-1500-saludo-perros-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-14",
+   "carpeta": "publicaciones/2026-12-14-1500-bano-verano-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_001.jpg": [
@@ -1087,6 +1092,11 @@
   {
    "fecha": "2026-11-26",
    "carpeta": "publicaciones/2026-11-26-1100-garrapatas-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-14",
+   "carpeta": "publicaciones/2026-12-14-1500-bano-verano-bully",
    "portada": false
   }
  ],
@@ -1195,6 +1205,11 @@
   {
    "fecha": "2026-11-26",
    "carpeta": "publicaciones/2026-11-26-1100-garrapatas-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-14",
+   "carpeta": "publicaciones/2026-12-14-1500-bano-verano-bully",
    "portada": false
   }
  ],
@@ -1929,6 +1944,11 @@
   {
    "fecha": "2026-11-30",
    "carpeta": "publicaciones/2026-11-30-1500-bano-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-14",
+   "carpeta": "publicaciones/2026-12-14-1500-bano-verano-bully",
    "portada": false
   }
  ],
@@ -2888,6 +2908,20 @@
   {
    "fecha": "2026-12-12",
    "carpeta": "publicaciones/2026-12-12-1100-camada-carrusel",
+   "portada": false
+  }
+ ],
+ "drive:1-OeBvNCfdXTOjLigGmuqQ2LiMOSDUcbl": [
+  {
+   "fecha": "2026-12-14",
+   "carpeta": "publicaciones/2026-12-14-1100-dakota-mama-de-12",
+   "portada": false
+  }
+ ],
+ "drive:1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC": [
+  {
+   "fecha": "2026-12-14",
+   "carpeta": "publicaciones/2026-12-14-1100-dakota-mama-de-12",
    "portada": false
   }
  ]
