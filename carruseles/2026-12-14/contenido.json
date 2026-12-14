@@ -1,0 +1,88 @@
+{
+ "tema": "Vuelven los 30 °C: ¿tu pieza es un horno en la tarde? 6 claves para el sol de tarde con tu aire (la 6 casi nadie la piensa)",
+ "fecha": "2026-12-14",
+ "id": "2026-12-14",
+ "pilar": "Educativo (sol de tarde y orientación poniente)",
+ "primer_comentario": "📲 ¿Tu pieza mira al poniente? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con los m², una foto del muro y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "Vuelve el calor · Guía fácil",
+   "titulo": "¿Tu pieza es <span class=f>un horno en la tarde</span>?",
+   "texto": "6 claves para el sol de tarde con tu aire. La 6 casi nadie la piensa. Guárdalo antes de los 30 °C."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Antes de que pegue · 1 al 3",
+   "titulo": "Adelántate <span class=f>al sol</span>",
+   "items": [
+    {"icono": "🌇", "t": "1. Cortinas cerradas desde temprano", "d": "Ciérralas antes de que el sol llegue a la ventana, no cuando ya está caliente."},
+    {"icono": "🚪", "t": "2. Puerta y ventanas cerradas", "d": "Con el aire prendido, todo cerrado. Si no, enfrías el pasillo."},
+    {"icono": "⏱", "t": "3. Préndelo antes del peak", "d": "Con Timer o la app WiFi (según modelo), antes de las 4 de la tarde, y no cuando ya es un horno.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Lo que se decide al instalar · 4 al 6",
+   "titulo": "La pieza con sol <span class=c>pide más</span>",
+   "items": [
+    {"icono": "📐", "t": "4. Capacidad pensando en el sol", "d": "Una pieza con sol de tarde o ventanal puede pedir más BTU. Se confirma al evaluar tu espacio."},
+    {"icono": "🌬", "t": "5. La de afuera, con espacio", "d": "Despejada y donde el aire circule, para que bote bien el calor."},
+    {"icono": "🎯", "t": "6. Que apunte a donde más se calienta", "d": "El equipo bien ubicado reparte hacia la zona del ventanal. La que casi nadie piensa.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Tu tarde de calor",
+   "titulo": "¿Qué hago <span class=f>a qué hora</span>?",
+   "filas": [
+    ["Mediodía", "Cortinas cerradas"],
+    ["15:00", "Préndelo: Turbo un ratito"],
+    ["Ya fresco", "Moderado + ECO+"],
+    ["Noche", "Abre si refrescó afuera"]
+   ],
+   "nota": "Funciones según modelo y control."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "La pregunta de la tarde",
+   "titulo": "¿Esperar el horno o <span class=f>adelantarte</span>?",
+   "a": {"t": "Prenderlo con 30 °C adentro", "xs": ["Trabaja forzado un buen rato", "Lo pones al mínimo y gasta más", "Tardas en estar cómodo"]},
+   "b": {"t": "Cortinas y aire antes del peak", "xs": ["Mantiene parejo, sin esfuerzo", "Temperatura moderada alcanza", "Llegas a la tarde fresco"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": "92% 30%",
+   "ajuste": "auto",
+   "kicker": "Instalación real",
+   "titulo": "Arriba y despejado, reparte parejo",
+   "texto": "Bien ubicado, el aire llega a todo el espacio aunque pegue el sol de la tarde.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "¿Aún no tienes aire?",
+   "titulo": "Así lo <span class=c>instalamos</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Capacidad y ubicación pensando en tu sol", "d": "Recorrido ordenado, terminaciones limpias y tu espacio limpio."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Equipos Inverter, Midea Airvolution entre otros."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Tu pieza mira al poniente?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos los m², una foto del muro y de la ventana, y tu comuna. Equipos Inverter frío/calor. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado y sol de tarde ☀️ Vuelven los 30 °C a Santiago. 1) Cortinas cerradas desde temprano. 2) Puerta y ventanas cerradas. 3) Préndelo antes del peak. 4) Capacidad pensando en el sol. 5) La de afuera con espacio. 6) La que casi nadie piensa: que apunte a donde más se calienta. ¿Cuántas haces? Comenta el número. Guárdalo y mándaselo a quien tiene la pieza al poniente. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #calor #inverter #hogar",
+  "facebook": "¿Tu pieza o tu living se vuelven un horno en la tarde? ☀️ Pasó el temporal y, según Megatiempo, el martes vuelven los 30 °C en sectores como Colina. Si tu casa mira al poniente, esto te sirve: 1) cierra las cortinas desde temprano, antes de que el sol llegue a la ventana; 2) con el aire prendido, puerta y ventanas cerradas; 3) préndelo antes del peak de la tarde (con Timer o la app WiFi, según modelo), no cuando ya hace 30 °C adentro; 4) una pieza con sol de tarde o ventanal puede necesitar más capacidad: eso se confirma al evaluar tu espacio; 5) la unidad de afuera despejada, con espacio para botar el calor; 6) la que casi nadie piensa: que el equipo quede ubicado para repartir hacia la zona que más se calienta. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación; y puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y hacia dónde mira tu pieza? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado y sol de tarde en Santiago: 6 claves para que tu pieza al poniente no sea un horno (la 6 casi nadie la piensa). Cortinas, horario, capacidad y ubicación del aire acondicionado Inverter, Midea Airvolution entre otros. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #calor #instalación #MideaAirvolution",
+  "linkedin": "Con el regreso de temperaturas cercanas a 30 °C en Santiago, las oficinas, consultas y locales con fachada al poniente son los que más sufren en la tarde. Tres hábitos ayudan: bajar cortinas o persianas antes de que el sol llegue a los ventanales, mantener puertas cerradas con el equipo encendido y programar el encendido antes del peak de calor en vez de esperar a que el espacio esté sobrecalentado. A la hora de instalar, la orientación también define la capacidad del equipo y su ubicación, para que el aire llegue a la zona más expuesta. En Climatízate Pro evaluamos cada espacio e instalamos equipos split muro Inverter frío/calor con recorrido ordenado, terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}

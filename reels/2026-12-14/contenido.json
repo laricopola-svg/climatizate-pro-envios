@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-14",
+ "fecha": "2026-12-14",
+ "hora": "19:00",
+ "pilar": "Tips Midea (serie «Tu Midea puede más»)",
+ "tema": "Tu Midea puede más #13: pasó la lluvia y vuelven los 30 °C… 3 cosas que tu Midea hace por ti (la 3 casi nadie la usa)",
+ "audio_ig": "Who You Share It With Layup",
+ "tiktok_title": "Pasó la lluvia y vuelven los 30 °C: 3 trucos de tu Midea Airvolution",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Cuál no usabas? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Tu Midea puede más #13", "titulo": "Pasó la lluvia, vuelven los 30 °C", "sub": "La 3 casi nadie la usa",
+   "voz": "¿Pasó la lluvia y vuelve el calor? Tu Midea, así.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "1 · I-Clean", "titulo": "Sécalo por dentro", "sub": "Después de días húmedos.",
+   "voz": "Uno: I-Clean lo seca por dentro… chao olor a humedad.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "2 · ECO+", "titulo": "Ya fresco, gasta menos", "sub": "Después de un ratito en Turbo.",
+   "voz": "Dos: ya fresco, pasa a ECO+ y gasta menos.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "3 · App WiFi", "titulo": "Préndelo desde el camino", "sub": "Llegas a la casa fresca.",
+   "voz": "Y tres, ojo… préndelo desde la app antes de llegar.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Así lo dejamos", "titulo": "Bien instalado, rinde más", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Bien instalado y ordenado… enfría parejo sin ir al máximo.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál no usabas?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál no usabas? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution después de la lluvia ☀️ Pasó el temporal y vuelven los 30 °C a Santiago. 1) I-Clean: lo seca por dentro y chao olor a humedad. 2) Ya fresco, ECO+ y gasta menos. 3) La que casi nadie usa: préndelo desde la app WiFi antes de llegar. ¿Cuál no usabas? Comenta el número. Mándaselo a quien tiene Midea en la casa. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #inverter #calor",
+  "facebook": "Pasó el temporal y vuelve el calor a Santiago ☀️ Según Megatiempo, hoy lunes rondamos los 26 °C y el martes vuelven los 30 °C en sectores como Colina. Si tienes un Midea Airvolution, aprovecha 3 cosas que hace por ti: 1) I-Clean, para secarlo por dentro después de tantos días húmedos y evitar el olor a humedad; 2) cuando ya esté fresco (después de un ratito en Turbo), pásalo a ECO+ y gasta menos; 3) la que casi nadie usa: préndelo desde la app WiFi en el camino y llegas a la casa fresca (funciones según modelo y control). Y ojo: un equipo bien ubicado y bien instalado enfría parejo sin tener que ponerlo al máximo. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. ¿En qué comuna estás y cuál no usabas? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution: pasó la lluvia y vuelve el calor a Santiago. 3 trucos del aire acondicionado: I-Clean, ECO+ y la app WiFi (la 3 casi nadie la usa). Aire acondicionado Inverter con instalación ordenada y garantía. Funciones según modelo y control. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #instalación #calor"
+ }
+}
