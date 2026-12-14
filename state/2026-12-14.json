@@ -3,15 +3,131 @@
  "dia": "lunes (par: Cane Corso 20:30, Bully 15:00; 11:00 = campaña camada Bully)",
  "threadId": "1a273ee579825445",
  "messageId": "1a273ee579825445",
- "correo": {"para": "fcosotog7@gmail.com", "asunto": "[TeamFS] Propuesta 2026-12-14 – responde OK para publicar"},
- "campana_camada": {"dia": "3/15 (Lun 14: Reel POV 'Dakota, mamá de 12' + diario semana 1; recupera el día 13 que no se armó)", "siguiente": "Mar 15: Carrusel '5 cosas que exigir antes de reservar'"},
- "rotacion_formatos": {"11:00": "Reel video real (12-dic carrusel; 13-dic sin tanda)", "15:00": "carrusel foto real (12-dic Reel)", "20:30": "imagen única IA cómic (12-dic también imagen única IA, pero 13-dic sin tanda: no hay dos días seguidos)"},
- "tendencias_usadas": ["Formato POV + serie diaria de la camada -> 11:00", "Audio IG navideño 'Home For The Holidays (Reels Sound - Before & After)' Bryan Todd 862607939632718 -> 11:00", "Calor de diciembre en Chile (g5noticias 09-dic, Radio Agricultura 09-dic: golpe de calor en mascotas) -> 15:00 baño de verano", "Vacaciones de verano enero-febrero -> 20:30 hotel canino / cuidador"],
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-14 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "3/15 (Lun 14: Reel POV 'Dakota, mamá de 12' + diario semana 1; recupera el día 13 que no se armó)",
+  "siguiente": "Mar 15: Carrusel '5 cosas que exigir antes de reservar'"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel video real (12-dic carrusel; 13-dic sin tanda)",
+  "15:00": "carrusel foto real (12-dic Reel)",
+  "20:30": "imagen única IA cómic (12-dic también imagen única IA, pero 13-dic sin tanda: no hay dos días seguidos)"
+ },
+ "tendencias_usadas": [
+  "Formato POV + serie diaria de la camada -> 11:00",
+  "Audio IG navideño 'Home For The Holidays (Reels Sound - Before & After)' Bryan Todd 862607939632718 -> 11:00",
+  "Calor de diciembre en Chile (g5noticias 09-dic, Radio Agricultura 09-dic: golpe de calor en mascotas) -> 15:00 baño de verano",
+  "Vacaciones de verano enero-febrero -> 20:30 hotel canino / cuidador"
+ ],
  "drive": "Drive TeamFS revisado 14-dic: sin material nuevo desde el 10-dic. Usados: video 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC (cachorros, ya usado en el reel del 11-dic vía TeamFS_Camada_RxD_reel) y foto IMG_0997 1-OeBvNCfdXTOjLigGmuqQ2LiMOSDUcbl (Dakota). Descargados sin usar: 335cc018 (afiche embarazo) e IMG_0995 (Bully chocolate, sexo/identidad sin confirmar). Pedido de material en el correo.",
- "errores": ["Sin tanda el 13-dic (no hay state ni propuesta de ese día)", "Canva generate-image falló 14-dic (respuesta sin jobId): pieza IA con ilustración reutilizada MAHZwbedLFc", "add_repo no disponible; clone/push funcionaron"],
+ "errores": [
+  "Sin tanda el 13-dic (no hay state ni propuesta de ese día)",
+  "Canva generate-image falló 14-dic (respuesta sin jobId): pieza IA con ilustración reutilizada MAHZwbedLFc",
+  "add_repo no disponible; clone/push funcionaron"
+ ],
  "publicaciones": [
-  {"n": 1, "hora": "11:00", "tema": "Campaña Camada día 3: 'POV: eres Dakota y te llegaron 12 regalos al mismo tiempo' - diario semana 1 (comer/dormir/repetir, Dakota turno 24/7, 5M/7H 07.12.2026 ABKC) + Dato semana 1 lugar tibio/mamá tranquila/pocas visitas, mamá decaída/fiebre/sin comer -> veterinario YA; CTA team MERLE o SÓLIDO, síguenos semana 2", "raza": "American Bully (camada Ragnar x Dakota, Dakota)", "formato": "Reel 17,5 s (IG+FB) + TikTok aparte (autoPublish false)", "estilo": "video real", "voz": false, "fuente": "Drive 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC (video) + Drive 1-OeBvNCfdXTOjLigGmuqQ2LiMOSDUcbl (Dakota)", "isAiGenerated": false, "audio": "IG: Home For The Holidays (Reels Sound - Before & After) – Bryan Todd, audioId 862607939632718 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app", "carpeta": "publicaciones/2026-12-14-1100-dakota-mama-de-12", "media": ["https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-14-1100-dakota-mama-de-12/reel.mp4"], "media_metricool": ["https://static.metricool.com/planner/202612/7551690-file-1868612234943470185.mp4"], "metricool": [{"id": 467360849, "uuid": "8599007075788671173", "redes": ["instagram", "facebook"], "draft": true}, {"id": 467361526, "uuid": "7546719297535756190", "redes": ["tiktok"], "autoPublish": false, "draft": true}], "estado": "borrador"},
-  {"n": 2, "hora": "15:00", "tema": "Instructivo Bully: 'Bañar a tu Bully en verano: tragedia griega en 4 actos' (paseo+cepillado antes, agua tibia de patas hacia arriba sin chorro en cara/ojos/orejas, solo champú de perros y enjuague total, secar pliegues/orejas a la sombra) + Dato más baño no es más limpio, cada 4-6 semanas, picazón/mal olor/piel roja -> veterinario; CTA TELENOVELA o SPA", "raza": "American Bully (banco, sin nombrar)", "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)", "estilo": "foto real", "fuente": "repo (bully_044, 052, 014, 015)", "isAiGenerated": false, "audio": "TikTok autoAddMusic", "carpeta": "publicaciones/2026-12-14-1500-bano-verano-bully", "metricool": [{"id": 467361553, "uuid": "-7748067813944376718", "redes": ["instagram", "facebook", "tiktok"], "draft": true}], "estado": "borrador"},
-  {"n": 3, "hora": "20:30", "tema": "Guardianes TeamFS Cap. 29 'Queen, de incógnito para no ir al hotel canino' (bigote): vacaciones con o sin tu moloso en 4 claves (decidir con tiempo, si viaja pet friendly/vacunas/placa, si se queda visita de prueba/comida/rutina, contacto del veterinario y nada de 'el vecino') + Dato enero-febrero se llenan, reserva ya y veterinario antes de viajar; CTA VACACIONES o HOTEL, síguenos cap. 30", "raza": "Cane Corso (Queen)", "formato": "imagen única (Canva)", "estilo": "IA cómic (reutilizada)", "fuente": "IA Canva MAHZwbedLFc", "isAiGenerated": true, "audio": "TikTok autoAddMusic", "carpeta": "publicaciones/2026-12-14-2030-queen-incognito-guardianes", "canva": "DAHdsa1AzqU", "media_metricool": ["https://static.metricool.com/planner/202612/7551690-file-9601654703767431725.jpeg"], "metricool": [{"id": 467361582, "uuid": "-4833916361384113329", "redes": ["instagram", "facebook", "tiktok"], "draft": true}], "estado": "borrador"}
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 3: 'POV: eres Dakota y te llegaron 12 regalos al mismo tiempo' - diario semana 1 (comer/dormir/repetir, Dakota turno 24/7, 5M/7H 07.12.2026 ABKC) + Dato semana 1 lugar tibio/mamá tranquila/pocas visitas, mamá decaída/fiebre/sin comer -> veterinario YA; CTA team MERLE o SÓLIDO, síguenos semana 2",
+   "raza": "American Bully (camada Ragnar x Dakota, Dakota)",
+   "formato": "Reel 17,5 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "video real",
+   "voz": false,
+   "fuente": "Drive 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC (video) + Drive 1-OeBvNCfdXTOjLigGmuqQ2LiMOSDUcbl (Dakota)",
+   "isAiGenerated": false,
+   "audio": "IG: Home For The Holidays (Reels Sound - Before & After) – Bryan Todd, audioId 862607939632718 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-14-1100-dakota-mama-de-12",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-14-1100-dakota-mama-de-12/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-1868612234943470185.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 467360849,
+     "uuid": "8599007075788671173",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 467361526,
+     "uuid": "7546719297535756190",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Instructivo Bully: 'Bañar a tu Bully en verano: tragedia griega en 4 actos' (paseo+cepillado antes, agua tibia de patas hacia arriba sin chorro en cara/ojos/orejas, solo champú de perros y enjuague total, secar pliegues/orejas a la sombra) + Dato más baño no es más limpio, cada 4-6 semanas, picazón/mal olor/piel roja -> veterinario; CTA TELENOVELA o SPA",
+   "raza": "American Bully (banco, sin nombrar)",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "fuente": "repo (bully_044, 052, 014, 015)",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-14-1500-bano-verano-bully",
+   "metricool": [
+    {
+     "id": 467361553,
+     "uuid": "-7748067813944376718",
+     "redes": [
+      "instagram",
+      "facebook",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 29 'Queen, de incógnito para no ir al hotel canino' (bigote): vacaciones con o sin tu moloso en 4 claves (decidir con tiempo, si viaja pet friendly/vacunas/placa, si se queda visita de prueba/comida/rutina, contacto del veterinario y nada de 'el vecino') + Dato enero-febrero se llenan, reserva ya y veterinario antes de viajar; CTA VACACIONES o HOTEL, síguenos cap. 30",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "fuente": "IA Canva MAHZwbedLFc",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-14-2030-queen-incognito-guardianes",
+   "canva": "DAHdsa1AzqU",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-9601654703767431725.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 467361582,
+     "uuid": "-4833916361384113329",
+     "redes": [
+      "instagram",
+      "facebook",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": [
+  {
+   "hora": "2026-12-14T07:05-03:00",
+   "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo la propuesta). Sin cambios; las 3 siguen en borrador."
+  }
  ]
 }
