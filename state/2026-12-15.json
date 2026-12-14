@@ -4,12 +4,14 @@
  "correo_aprobacion": "1a276b7db052d392",
  "enviado": "2026-12-14T19:41:34-03:00",
  "modo": "automatico",
- "ultima_revision": null,
+ "ultima_revision": "2026-12-14T20:06:00-03:00",
  "aprendizaje": "Semana 07–14/12 (Metricool; piezas del 13/12 con <2 días). TIKTOK mejores (vistas): 'primera Navidad como mamá' 714 (09/12, fotos), 'POV hermanos regalo mamá' 582 (08/12, video), 'negocios de verano' 559 (08/12, EMPRESAS, fotos: sigue siendo el mejor B2B), 'abuela nietos' 455 (fotos), 'amigo secreto modo vacaciones' 448 (fotos), 'tía del jardín' 420 (12/12, fotos, en 2 días). Peores: 'pyme 3 errores' 71 (guía B2B), 'egresados regalo' 115 y 'colega' 116 (13/12, aún madurando), 'pareja parte 2' 128, 'pastelerías' 138 (B2B), 'mamá desde' 140 (13/12). INSTAGRAM: otra vez gana lo manual y real de Sara ('Buen viaje Juan José' 174 vistas/143 alcance, 'medallas' 89/68 con 8 interacciones); de los nuestros 'hermanos regalo mamá' 52/38 y 'botas' 39; pastelerías 14 (la peor), skip 55–100 %, 0 guardados y 0 compartidos en todos. FACEBOOK: 'pareja parte 2' 217, 'profe parte 2' 215, 'cena del 24' 200, 'mamá desde' 198; casi 0 en 'papá' 1, 'suegra' 3, 'hermana' 7, 'abuela' 13. PATRÓN: (1) hitos familiares con persona concreta + pregunta de número/etiqueta (mamá, abuela, hermanos) siguen arriba; (2) TikTok en FOTOS gana 5 de los 6 mejores; (3) en B2B solo rinde el ángulo verano/temporada, no las guías; (4) en IG necesitamos contenido auténtico (pedido real con nombre). APLICADO al 15/12: 10:00 'el tata no quiere nada' (espejo masculino del ganador 'abuela', con modelo, TikTok fotos); 15:00 'primera Navidad de casados' (misma estructura que el récord 'primera Navidad como mamá': 'si tu hermana o tu amiga…', TikTok video); 19:30 EMPRESAS ángulo verano 'equipo al sol' con pedidos reales de jockeys (TikTok fotos). No hubo publicaciones el 14/12 (no existe state/2026-12-14.json).",
  "canva_ia": "sin cupo / error: el 14-12 ~19:35 generate-image (amigas en terraza de playa con poleras 'Modo vacaciones') volvió a fallar sin jobId ('Structured content does not match... jobId'); no se reintentó. create-video con límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local (tools/voz.py) y fotos del banco/Drive.",
  "investigacion": "Chile: Navidad más austera (43 % gastará menos, encuestas 24-11; gasto promedio cae ~7 %), crece la búsqueda de regalos y la comparación de precios (G5noticias 11-12) → regalo con significado y personalizado. Faltan 10 días para Navidad; semana de amigos secretos y paseos de fin de año; calor de verano en Santiago. Audio IG en alza (SocialPilot 14-12): December Magic y Hot Cocoa Swing (Peaceful Reveries, instrumentales), Rockin' Around the Christmas Tree, Holly Jolly Christmas; CreatorDB (sem. 09-12): All I Want for Christmas Is You, Who You Share It With, Deck the Halls (Jazz). TikTok (SocialPilot 01–10/12): Housewife, Can I Ride, Numbers; formatos 'Brr Basket', 'espera, limpio el lente', Jingle Bell Rock Brazil, 'December really said…'.",
  "respuestas_procesadas": [],
- "cambios": [],
+ "cambios": [
+  "14-12 20:06: sin respuestas de Sara; marca SaraVibes verificada; voz OK en los 3 reels (mean ~-19 dB); 1, 2 y 3 programadas en IG/FB/TikTok. Audio IG: December Magic, Hot Cocoa Swing y Deck The Halls (Jazz) solo existen como 'original sound' y Christmas Vibes no existe → 1 Holiday Bells, 2 Rose Petal Love (Instrumental); 3 'Can I Ride' no está en la biblioteca → Hello Sunshine (Trout Recording)."
+ ],
  "publicaciones": [
   {
    "numero": 1,
@@ -58,8 +60,28 @@
    "instagram_como_reel": true,
    "ia": false,
    "fuente": "Drive Papá/9.jpeg (primera vez, polerón en colgador) + padre_abuelo.jpg (modelo; última vez 04-12) mejoradas con IA",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 468592946,
+     "uuid": "5304915812121133351",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5304915812121133351"
+    },
+    {
+     "id": 468593340,
+     "uuid": "2622532196978278585",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2622532196978278585"
+    },
+    {
+     "id": 468593372,
+     "uuid": "9083221229988495501",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=9083221229988495501"
+    }
+   ],
+   "audio_ig_usado": "Holiday Bells – Scott Dugdale (193842924859531)"
   },
   {
    "numero": 2,
@@ -108,8 +130,28 @@
    "instagram_como_reel": true,
    "ia": false,
    "fuente": "Banco (pareja_te_veo_amo con modelos, nav_mr_mrs, pareja_bendecidos; última vez 05-12) mejoradas con IA",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 468593871,
+     "uuid": "3201556301447122606",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3201556301447122606"
+    },
+    {
+     "id": 468593890,
+     "uuid": "8269937176027348994",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8269937176027348994"
+    },
+    {
+     "id": 468593912,
+     "uuid": "5967244544971457954",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5967244544971457954"
+    }
+   ],
+   "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
   },
   {
    "numero": 3,
@@ -156,8 +198,28 @@
    "instagram_como_reel": true,
    "ia": false,
    "fuente": "Jockeys con nombres (pedidos reales, Drive Rojos/Verdes; última vez 02-12) + catálogo de colores dryfit (referencial) mejoradas con IA",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 468594324,
+     "uuid": "3004122749391293275",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3004122749391293275"
+    },
+    {
+     "id": 468594689,
+     "uuid": "6498237630032793510",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6498237630032793510"
+    },
+    {
+     "id": 468594711,
+     "uuid": "-250717098336170137",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-250717098336170137"
+    }
+   ],
+   "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819)"
   }
  ]
 }
