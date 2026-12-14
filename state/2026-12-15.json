@@ -1,0 +1,163 @@
+{
+ "fecha": "2026-12-15",
+ "gmail_threadId": "1a276b7db052d392",
+ "correo_aprobacion": "1a276b7db052d392",
+ "enviado": "2026-12-14T19:41:34-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 07–14/12 (Metricool; piezas del 13/12 con <2 días). TIKTOK mejores (vistas): 'primera Navidad como mamá' 714 (09/12, fotos), 'POV hermanos regalo mamá' 582 (08/12, video), 'negocios de verano' 559 (08/12, EMPRESAS, fotos: sigue siendo el mejor B2B), 'abuela nietos' 455 (fotos), 'amigo secreto modo vacaciones' 448 (fotos), 'tía del jardín' 420 (12/12, fotos, en 2 días). Peores: 'pyme 3 errores' 71 (guía B2B), 'egresados regalo' 115 y 'colega' 116 (13/12, aún madurando), 'pareja parte 2' 128, 'pastelerías' 138 (B2B), 'mamá desde' 140 (13/12). INSTAGRAM: otra vez gana lo manual y real de Sara ('Buen viaje Juan José' 174 vistas/143 alcance, 'medallas' 89/68 con 8 interacciones); de los nuestros 'hermanos regalo mamá' 52/38 y 'botas' 39; pastelerías 14 (la peor), skip 55–100 %, 0 guardados y 0 compartidos en todos. FACEBOOK: 'pareja parte 2' 217, 'profe parte 2' 215, 'cena del 24' 200, 'mamá desde' 198; casi 0 en 'papá' 1, 'suegra' 3, 'hermana' 7, 'abuela' 13. PATRÓN: (1) hitos familiares con persona concreta + pregunta de número/etiqueta (mamá, abuela, hermanos) siguen arriba; (2) TikTok en FOTOS gana 5 de los 6 mejores; (3) en B2B solo rinde el ángulo verano/temporada, no las guías; (4) en IG necesitamos contenido auténtico (pedido real con nombre). APLICADO al 15/12: 10:00 'el tata no quiere nada' (espejo masculino del ganador 'abuela', con modelo, TikTok fotos); 15:00 'primera Navidad de casados' (misma estructura que el récord 'primera Navidad como mamá': 'si tu hermana o tu amiga…', TikTok video); 19:30 EMPRESAS ángulo verano 'equipo al sol' con pedidos reales de jockeys (TikTok fotos). No hubo publicaciones el 14/12 (no existe state/2026-12-14.json).",
+ "canva_ia": "sin cupo / error: el 14-12 ~19:35 generate-image (amigas en terraza de playa con poleras 'Modo vacaciones') volvió a fallar sin jobId ('Structured content does not match... jobId'); no se reintentó. create-video con límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local (tools/voz.py) y fotos del banco/Drive.",
+ "investigacion": "Chile: Navidad más austera (43 % gastará menos, encuestas 24-11; gasto promedio cae ~7 %), crece la búsqueda de regalos y la comparación de precios (G5noticias 11-12) → regalo con significado y personalizado. Faltan 10 días para Navidad; semana de amigos secretos y paseos de fin de año; calor de verano en Santiago. Audio IG en alza (SocialPilot 14-12): December Magic y Hot Cocoa Swing (Peaceful Reveries, instrumentales), Rockin' Around the Christmas Tree, Holly Jolly Christmas; CreatorDB (sem. 09-12): All I Want for Christmas Is You, Who You Share It With, Deck the Halls (Jazz). TikTok (SocialPilot 01–10/12): Housewife, Can I Ride, Numbers; formatos 'Brr Basket', 'espera, limpio el lente', Jingle Bell Rock Brazil, 'December really said…'.",
+ "respuestas_procesadas": [],
+ "cambios": [],
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel POV con historia + prueba de prenda (modelo) + reveal de detalle (hijos arriba, nietos abajo), con voz en off",
+   "tema": "Navidad para el tata que 'no quiere nada': polerón 'Primero padre, ahora abuelo' con huellitas de colores y el nombre de cada hijo y cada nieto — comenta cuántos nietos tiene",
+   "carpeta": "2026-12-15-1000-tata-nietos-huellitas",
+   "spec": "specs/p15_1.json",
+   "voz_en_off": "¿El tata dice que este año no quiere nada? Ponle los nombres de sus hijos y de todos sus nietos, con huellitas de colores. ¿Cuántos nietos tiene tu tata? ¡Comenta!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1000-tata-nietos-huellitas/portada.jpg"
+   },
+   "captions": {
+    "instagram": "POV: el tata dice que este año no quiere nada para Navidad… 🎄\n\n…hasta que ve los nombres de todos sus nietos 🥹👣\n\n👣 Arriba: \"Primero padre\", con una huellita de color y el nombre de cada hijo\n👣 Abajo: \"Ahora abuelo\", con una huellita por cada nieto\n🧥 En polerón o polera, en el color que elijas\n\n¿Cuántos nietos tiene tu tata? Comenta el número 👇 y etiqueta a tus primos para regalárselo entre todos.\n\nTú eliges los nombres, los colores y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales, nombres de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparaabuelo #poleronpersonalizado #saravibes #santiagochile",
+    "facebook": "POV: el tata dice que este año no quiere nada para Navidad… 🎄\n\n…hasta que ve los nombres de todos sus nietos 🥹👣\n\n👣 Arriba: \"Primero padre\", con una huellita de color y el nombre de cada hijo\n👣 Abajo: \"Ahora abuelo\", con una huellita por cada nieto\n🧥 En polerón o polera, en el color que elijas\n\n¿Cuántos nietos tiene tu tata? Comenta el número 👇 y etiqueta a tus primos para regalárselo entre todos.\n\nTú eliges los nombres, los colores y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales, nombres de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparaabuelo #poleronpersonalizado #saravibes #santiagochile",
+    "tiktok": "POV: el tata dice que este año no quiere nada para Navidad… 🎄\n\n…hasta que ve los nombres de todos sus nietos 🥹👣\n\n👣 Arriba: \"Primero padre\", con una huellita de color y el nombre de cada hijo\n👣 Abajo: \"Ahora abuelo\", con una huellita por cada nieto\n🧥 En polerón o polera, en el color que elijas\n\n¿Cuántos nietos tiene tu tata? Comenta el número 👇 y etiqueta a tus primos para regalárselo entre todos.\n\nTú eliges los nombres, los colores y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales, nombres de ejemplo)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparaabuelo #poleronpersonalizado #saravibes #santiagochile"
+   },
+   "audio_ig": "December Magic Peaceful Reveries",
+   "audio_candidatos": [
+    "December Magic Peaceful Reveries",
+    "Hot Cocoa Swing Peaceful Reveries",
+    "Deck The Halls (Jazz) Global Genius",
+    "Christmas Vibes AndrisMusic",
+    "Holiday Bells Scott Dugdale"
+   ],
+   "audio_respaldo": "christmas / dreamy instrumental",
+   "audio_motivo": "Hito familiar emotivo y navideño: instrumental suave en alza esta semana en Reels (SocialPilot 14-12), ideal bajo la voz.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Drive Papá/9.jpeg (primera vez, polerón en colgador) + padre_abuelo.jpg (modelo; última vez 04-12) mejoradas con IA",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "personas",
+   "formato": "reel 'elige 1, 2 o 3' con modelos (pareja con la prenda puesta), con voz en off",
+   "tema": "Su primera Navidad de casados: 1) Mr. y Mrs. con gorrito 2) Bendecido/Bendecida 3) 'Te veo… Amo' que se completa juntos — comenta 1, 2 o 3 y etiqueta a los recién casados",
+   "carpeta": "2026-12-15-1500-primera-navidad-casados",
+   "spec": "specs/p15_2.json",
+   "voz_en_off": "¿Tu hermana o tu amiga se casó este año? ¡Es su primera Navidad de casados! Regálales poleras a juego: Mister y Misses, bendecidos, o su propia frase. ¿Uno, dos o tres? ¡Comenta!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1500-primera-navidad-casados/portada.jpg"
+   },
+   "captions": {
+    "instagram": "Si tu hermana o tu amiga se casó este año… esta es su primera Navidad de casados 🥹💍🎄 Elige su regalo 👇\n\n1️⃣ Mr. y Mrs. con gorrito navideño, para la foto del 24 🎅\n2️⃣ \"Bendecido / Bendecida por Dios\", mimado por mi esposa y mimada por mi esposo 💞\n3️⃣ \"Teee… veo… Amooo\": se completa cuando están juntos, en polerón para las noches frescas 🤍\n\n¿1, 2 o 3? Comenta 👇 y etiqueta a los recién casados (o a quien se los va a regalar).\n\nTú eliges la frase, los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #reciencasados #regalosparapareja #saravibes #santiagochile",
+    "facebook": "Si tu hermana o tu amiga se casó este año… esta es su primera Navidad de casados 🥹💍🎄 Elige su regalo 👇\n\n1️⃣ Mr. y Mrs. con gorrito navideño, para la foto del 24 🎅\n2️⃣ \"Bendecido / Bendecida por Dios\", mimado por mi esposa y mimada por mi esposo 💞\n3️⃣ \"Teee… veo… Amooo\": se completa cuando están juntos, en polerón para las noches frescas 🤍\n\n¿1, 2 o 3? Comenta 👇 y etiqueta a los recién casados (o a quien se los va a regalar).\n\nTú eliges la frase, los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #reciencasados #regalosparapareja #saravibes #santiagochile",
+    "tiktok": "Si tu hermana o tu amiga se casó este año… esta es su primera Navidad de casados 🥹💍🎄 Elige su regalo 👇\n\n1️⃣ Mr. y Mrs. con gorrito navideño, para la foto del 24 🎅\n2️⃣ \"Bendecido / Bendecida por Dios\", mimado por mi esposa y mimada por mi esposo 💞\n3️⃣ \"Teee… veo… Amooo\": se completa cuando están juntos, en polerón para las noches frescas 🤍\n\n¿1, 2 o 3? Comenta 👇 y etiqueta a los recién casados (o a quien se los va a regalar).\n\nTú eliges la frase, los nombres, el color y la prenda, y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #reciencasados #regalosparapareja #saravibes #santiagochile"
+   },
+   "audio_ig": "Hot Cocoa Swing Peaceful Reveries",
+   "audio_candidatos": [
+    "Hot Cocoa Swing Peaceful Reveries",
+    "December Magic Peaceful Reveries",
+    "Rose Petal Love (Instrumental) Shuba",
+    "Romantic (Reels Sound - Photo Dump) Sugartapes",
+    "Deck The Halls (Jazz) Global Genius"
+   ],
+   "audio_respaldo": "romantic / christmas instrumental",
+   "audio_motivo": "Pareja + Navidad: swing instrumental acogedor en alza en Reels esta semana; suave para la voz.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Banco (pareja_te_veo_amo con modelos, nav_mr_mrs, pareja_bendecidos; última vez 05-12) mejoradas con IA",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "empresas",
+   "formato": "reel POV B2B de nicho (verano) con pedidos reales + checklist, con voz en off",
+   "tema": "Pymes de terreno en verano (piscinas, jardines, climatización, delivery, ferias): dryfit en el color de la marca con logo + jockeys con logo o nombre + botellas y termos UV DTF — comenta tu rubro",
+   "carpeta": "2026-12-15-1930-pymes-equipo-al-sol",
+   "spec": "specs/p15_3.json",
+   "voz_en_off": "¿Tu equipo trabaja al sol este verano? Poleras dryfit en el color de tu marca, con tu logo, y jockeys con el nombre de cada uno. ¿De qué es tu pyme? ¡Comenta!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/4x5_04.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/9x16_04.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/406f02fdd020cd744f7a4ae8b8eafc1d7705fe57/publicaciones/2026-12-15-1930-pymes-equipo-al-sol/portada.jpg"
+   },
+   "captions": {
+    "instagram": "POV: 35° en Santiago y tu equipo trabajando al sol todo el verano ☀️🧢\n\nPiscinas, jardines, climatización, delivery, ferias: que tu cliente reconozca a tu equipo apenas llega 👇\n\n1️⃣ Poleras dryfit frescas, en el color de tu marca, con tu logo en el pecho y en la espalda (estampado DTF)\n2️⃣ Jockeys con tu logo o con el nombre de cada uno (como estos pedidos reales), así nadie confunde el suyo\n➕ Y tu logo también en botellas y termos (UV DTF) para el calor\n\n¿De qué es tu pyme? Comenta tu rubro 👇 y mándaselo a quien encarga los uniformes.\n\nTe mostramos la maqueta antes de producir. Pide con tiempo para partir el verano uniformados.\n\n(Jockeys: pedidos reales. Catálogo de colores: imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #poleradryfit #estampadodtf #santiagochile",
+    "facebook": "POV: 35° en Santiago y tu equipo trabajando al sol todo el verano ☀️🧢\n\nPiscinas, jardines, climatización, delivery, ferias: que tu cliente reconozca a tu equipo apenas llega 👇\n\n1️⃣ Poleras dryfit frescas, en el color de tu marca, con tu logo en el pecho y en la espalda (estampado DTF)\n2️⃣ Jockeys con tu logo o con el nombre de cada uno (como estos pedidos reales), así nadie confunde el suyo\n➕ Y tu logo también en botellas y termos (UV DTF) para el calor\n\n¿De qué es tu pyme? Comenta tu rubro 👇 y mándaselo a quien encarga los uniformes.\n\nTe mostramos la maqueta antes de producir. Pide con tiempo para partir el verano uniformados.\n\n(Jockeys: pedidos reales. Catálogo de colores: imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #poleradryfit #estampadodtf #santiagochile",
+    "tiktok": "POV: 35° en Santiago y tu equipo trabajando al sol todo el verano ☀️🧢\n\nPiscinas, jardines, climatización, delivery, ferias: que tu cliente reconozca a tu equipo apenas llega 👇\n\n1️⃣ Poleras dryfit frescas, en el color de tu marca, con tu logo en el pecho y en la espalda (estampado DTF)\n2️⃣ Jockeys con tu logo o con el nombre de cada uno (como estos pedidos reales), así nadie confunde el suyo\n➕ Y tu logo también en botellas y termos (UV DTF) para el calor\n\n¿De qué es tu pyme? Comenta tu rubro 👇 y mándaselo a quien encarga los uniformes.\n\nTe mostramos la maqueta antes de producir. Pide con tiempo para partir el verano uniformados.\n\n(Jockeys: pedidos reales. Catálogo de colores: imagen referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#uniformesempresa #pymechile #poleradryfit #estampadodtf #santiagochile"
+   },
+   "audio_ig": "Can I Ride SIDEPIECE",
+   "audio_candidatos": [
+    "Can I Ride SIDEPIECE",
+    "Hello Sunshine Trout Recording",
+    "Level Up Giulio Cercato",
+    "Happy Days Giulio Cercato",
+    "Three Hand Jack Brian Withycombe"
+   ],
+   "audio_respaldo": "summer / upbeat instrumental",
+   "audio_motivo": "Verano y energía de equipo: primero el sonido en tendencia en TikTok ('Can I Ride'); si no está en la biblioteca de empresa, pista alegre de verano.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Jockeys con nombres (pedidos reales, Drive Rojos/Verdes; última vez 02-12) + catálogo de colores dryfit (referencial) mejoradas con IA",
+   "estado": "pendiente_programar",
+   "metricool": []
+  }
+ ]
+}

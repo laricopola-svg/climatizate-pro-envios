@@ -388,7 +388,8 @@
   "nombre": "Papá/22.jpeg (Primero padre, primero abuelo)",
   "usada": [
    "2026-11-28",
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-15"
   ]
  },
  "1lB1mV_JPAR4rdOq2VFhpGMZG8QlpR6M3": {
@@ -450,14 +451,16 @@
   "nombre": "Día del amor/3.jpeg (Bendecido/Bendecida)",
   "usada": [
    "2026-11-30",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-15"
   ]
  },
  "1PAL8eine4EYyr-xFvIE8VW2s7ZCzeNKt": {
   "nombre": "Día del amor/8.jpeg (Teee… veo Amooo, recortada)",
   "usada": [
    "2026-11-30",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-15"
   ]
  },
  "_descartadas_30-11": "Día del padre 1-5 (Homero, Corona, personaje Flork), Día del amor 7 y 9 (estilo Disney), catálogos de proveedor con precios (Polerón canguro adulto 1, Short Dryfit adulto, Polera cuello V), Día de la madre 2/4/7 (tema mamá usado el 28-11).",
@@ -495,13 +498,15 @@
  "1xysSWgFFRq3pXXn7-49wMmyUP4EGBjQH": {
   "nombre": "Rojos.jpeg (jockeys con nombres)",
   "usada": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-15"
   ]
  },
  "1wMMxLPqhxpSh2_hIPW5VQ9Fxvv1NieIB": {
   "nombre": "Verdes.jpeg (jockeys con nombres)",
   "usada": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-15"
   ]
  },
  "1tn4gNYniyIoELmHUvdxyoS1TZ6gVQlhY": {
@@ -613,5 +618,13 @@
  },
  "_banco_2026-12-12": "banco/: papa_huellas, papa_manos, papa_huella_negro (reuso >14 días), educadora_frente_espalda/detalle/mockup (Educadora.jpeg), ita_polera.png + ita_logo.jpg (8.png, primera vez), austral_polo_h/m.png (33/34.png, primera vez).",
  "_descartadas_11-12": "Motocross.png (marca Honda), Poleron.jpeg / Póleron 2.jpeg / Conjunto Buzo.jpeg (personajes KPop Demon Hunters), Papá 14 y 21 (Spider-Man/Marvel), Body bebé (rostros de menores), Navidad/Familia.jpeg (Grinch), Enamorados 2 (Simpsons), 1.png (Dragon Ball), 16/17.png (Miss Pauli/Pabla, ya usados <14 días). Canva generate-image sin jobId.",
- "_banco_2026-12-13": "banco/: mama_desde, mama_desde_pecho, mama_desde_manga; egresados_crop, egresados_magali, cuarto_medio_morado; asistente_top, asistente_parvulos, psicologa, fonoaudiologa (todas reuso >14 días). Drive sin fotos nuevas aptas (Motocross.png ya descartada por marca Honda)."
+ "_banco_2026-12-13": "banco/: mama_desde, mama_desde_pecho, mama_desde_manga; egresados_crop, egresados_magali, cuarto_medio_morado; asistente_top, asistente_parvulos, psicologa, fonoaudiologa (todas reuso >14 días). Drive sin fotos nuevas aptas (Motocross.png ya descartada por marca Honda).",
+ "1gu69GgASykA-A9wKviBVKi-CbKnTYwZ4": {
+  "nombre": "Papá/9.jpeg (Primero padre, primero abuelo, polerón en colgador)",
+  "usada": [
+   "2026-12-15"
+  ]
+ },
+ "_banco_2026-12-15": "banco/: tata_padre_abuelo, tata_colgador, tata_detalle_padre, tata_detalle_abuelo (Drive Papá/9.jpeg, primera vez); padre_abuelo, pareja_te_veo_amo_vert/_crop, pareja_bendecidos, nav_mr_mrs (reuso 10–11 días, no había fotos nuevas aptas con personas); jockeys_rojos, jockeys_verdes (13 días), cat_dryfit_nino.",
+ "_descartadas_14-12": "Drive: Día del amor 9.jpeg (estilo Mickey, licencia); Papá 11 y 12 (diseños 'Este papá increíble' y 'huellas El mejor papá' usados el 12-12); Día de la madre 2.jpeg (palabras MADRE, tema mamá usado el 13-12) y 4.jpeg 'Mama Bear' (parece mockup de stock). Canva generate-image sin jobId."
 }
