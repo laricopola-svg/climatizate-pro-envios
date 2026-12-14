@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a26c6b1b1c31a80",
   "enviado": "2026-12-12T19:41:51-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-12T21:03:00-03:00",
+  "ultima_revision": "2026-12-13T21:03:00-03:00",
   "aprendizaje": "Semana 05–12/12 (Metricool; piezas del 11–12/12 aún madurando). TIKTOK mejores: 'primera Navidad como mamá' 713 (fotos), 'abuela' 452 (fotos), 'amigo secreto de la pega' 447 (fotos), 'sobrino dibujo' 429 (fotos), 'familia con humor' 413 (video), 'pareja POV' 408 (video); post manual de Sara 'medallas' 391. Peores: 'pyme 3 errores' 71 (guía B2B, video), 'profesión parte 2' 108, 'pareja parte 2' 127, 'uniforme elige color' 128; 'suegra' 66 y 'Juan José' (manual) 69 con <1 día. INSTAGRAM: lo mejor son los posts MANUALES y reales de Sara ('Buen viaje Juan José' 141 vistas/114 alcance, 'medallas' 85/64, 8 interacciones); de los nuestros, 'mariposas' con modelo 98 (skip 50 %, 1 compartido); el resto 14–49 vistas, skip 55–85 %, 0 guardados. FACEBOOK: la mayoría 106–237 (pareja POV 237, pareja p2 216, profe p2 213), pero 'hermana' 6, 'abuela' 13, 'suegra' 2. PATRÓN: (1) siguen ganando los hitos familiares con persona concreta + pregunta fácil (año, número, etiqueta); (2) TikTok en FOTOS gana 4 de los 6 mejores; (3) en IG funciona lo auténtico (pedido real recién entregado, con nombre propio) por sobre las láminas; (4) las 'parte 2' y las guías B2B de texto rinden menos. APLICADO al 13/12 (domingo, 3 personas): 10:00 hito mamá ('Mamá desde' + nombres de hijos en la manga, modelo, TikTok video); 15:00 retomamos el récord 'egresados' (986) con otro ángulo, regalo de Navidad para quien se licenció (pedido real, TikTok fotos); 19:30 'amigo secreto de la pega' (variante del 3.º mejor) con colega por profesión y modelo (TikTok video). Sugerido a Sara subir al Drive fotos reales de pedidos recién entregados para Reels con voz.",
   "canva_ia": "sin cupo / error: el 12-12 ~19:50 generate-image (amigas en terraza con poleras con frases) volvió a fallar sin jobId ('Structured content does not match... jobId'); no se reintentó. create-video con límite mensual agotado hasta 01-01-2027 (no se intentó). Voz local Supertonic (tools/voz.py) y fotos del banco/Drive.",
   "investigacion": "Chile: año escolar 2026 terminó el 04-12 en colegios con JEC y termina el 18-12 sin JEC; 4° medio cierra antes por la PAES y las licenciaturas son actividades de cierre de cada colegio (El Mostrador 17-11). Navidad más austera: 43 % gastará menos, gasto promedio cae ~7 % (encuestas 24-11 y 09-12) → regalo con significado. Metricool top IG (semana 02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Labour, My Moon My Man, Last Christmas, Christmas Vibes (AndrisMusic), Luxury, Callaita, Bella Ciao. TikTok dic (Qué! 01-12): Housewife (Tate McRae), Can I Ride, Numbers (TEMPOREX), Coming Up Roses (Harry Styles), Huss Huss Huss; formatos brr basket, 'espera, limpio el lente', baile Jingle Bell Rock Brazil. Faltan 11 días para Navidad; semana de amigos secretos.",
@@ -56,25 +56,28 @@
       },
       "con_voz": true,
       "instagram_como_reel": true,
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "id": 465697645,
           "uuid": "-7160022064792056430",
           "red": "instagram",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7160022064792056430"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7160022064792056430",
+          "publicUrl": "https://www.instagram.com/reel/Dg48Yb9BbqR/"
         },
         {
           "id": 465697929,
           "uuid": "-2859795046795556351",
           "red": "facebook",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2859795046795556351"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2859795046795556351",
+          "publicUrl": "https://facebook.com/reel/1152118007463491"
         },
         {
           "id": 465697941,
           "uuid": "6749320688995354496",
           "red": "tiktok",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6749320688995354496"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6749320688995354496",
+          "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7718773732298312968"
         }
       ],
       "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
@@ -124,25 +127,28 @@
       },
       "con_voz": true,
       "instagram_como_reel": true,
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "id": 465698662,
           "uuid": "966370236976287043",
           "red": "instagram",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=966370236976287043"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=966370236976287043",
+          "publicUrl": "https://www.instagram.com/reel/Dg5e-2sSP7V/"
         },
         {
           "id": 465698678,
           "uuid": "-3251540379656697605",
           "red": "facebook",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3251540379656697605"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3251540379656697605",
+          "publicUrl": "https://facebook.com/reel/3005188189846431"
         },
         {
           "id": 465698705,
           "uuid": "-786759669869230195",
           "red": "tiktok",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-786759669869230195"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-786759669869230195",
+          "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7718851645433449734"
         }
       ],
       "audio_ig_usado": "Level Up – Giulio Cercato (849342490718599)"
@@ -194,25 +200,28 @@
       },
       "con_voz": true,
       "instagram_como_reel": true,
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "id": 465699315,
           "uuid": "8367985001050294726",
           "red": "instagram",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8367985001050294726"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8367985001050294726",
+          "publicUrl": "https://www.instagram.com/reel/Dg59RUihhmW/"
         },
         {
           "id": 465699333,
           "uuid": "-2802332707268312167",
           "red": "facebook",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2802332707268312167"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2802332707268312167",
+          "publicUrl": "https://facebook.com/reel/1791506299154415"
         },
         {
           "id": 465699344,
           "uuid": "390481690062049217",
           "red": "tiktok",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=390481690062049217"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=390481690062049217",
+          "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7718919658174287110"
         }
       ],
       "audio_ig_usado": "Happy Days – Giulio Cercato (1388161098514399)"
@@ -221,6 +230,7 @@
   "respuestas_procesadas": [],
   "cambios": [
     "2026-12-12 20:07: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok correctos); contacto OK; voz OK (-18.5/-18.2/-18.7 dB); programadas las 3 del 13-12 en IG (Reel 18/100: Rose Petal Love / Level Up / Happy Days — Last Christmas, Christmas Vibes, Who You Share It With y Christmas Market sin versión music), FB (Reel) y TikTok (video/fotos/video). Correo \"Publicación programada\" enviado.",
-    "2026-12-12 21:03: sin respuestas de Sara en el hilo; las 3 del 13-12 siguen programadas (10:00, 15:00, 19:30)."
+    "2026-12-12 21:03: sin respuestas de Sara en el hilo; las 3 del 13-12 siguen programadas (10:00, 15:00, 19:30).",
+    "2026-12-13 21:03: sin respuestas de Sara en el hilo; getScheduledPosts confirma PUBLISHED las 9 (10:00, 15:00, 19:30 en IG/FB/TikTok); marcadas 'publicada' con URLs públicas. No existe state/2026-12-14.json aún."
   ]
 }
