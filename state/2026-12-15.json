@@ -51,17 +51,18 @@
    ],
    "metricool": [
     {
-     "id": 469137268,
+     "id": 469422526,
      "uuid": "2353528524422859705",
      "redes": [
       "facebook",
       "instagram",
       "tiktok"
      ],
-     "draft": true
+     "draft": false,
+     "id_anterior": 469137268
     }
    ],
-   "estado": "borrador"
+   "estado": "programada"
   },
   {
    "n": 2,
@@ -81,7 +82,7 @@
    ],
    "metricool": [
     {
-     "id": 469137297,
+     "id": 469422551,
      "uuid": "-7118133148524068676",
      "redes": [
       "facebook",
@@ -89,10 +90,11 @@
       "tiktok"
      ],
      "isAiGenerated": true,
-     "draft": true
+     "draft": false,
+     "id_anterior": 469137297
     }
    ],
-   "estado": "borrador"
+   "estado": "programada"
   },
   {
    "n": 3,
@@ -114,25 +116,27 @@
    ],
    "metricool": [
     {
-     "id": 469137669,
+     "id": 469422606,
      "uuid": "-2922969408298596352",
      "redes": [
       "instagram",
       "facebook"
      ],
-     "draft": true
+     "draft": false,
+     "id_anterior": 469137669
     },
     {
-     "id": 469137685,
+     "id": 469422627,
      "uuid": "-7749559248449092451",
      "redes": [
       "tiktok"
      ],
      "autoPublish": false,
-     "draft": true
+     "draft": false,
+     "id_anterior": 469137685
     }
    ],
-   "estado": "borrador"
+   "estado": "programada"
   }
  ],
  "revisiones": [
@@ -147,6 +151,10 @@
   {
    "hora": "2026-12-15 09:05 -03",
    "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado 06:40). Sin cambios; las 3 siguen en borrador."
+  },
+  {
+   "hora": "2026-12-15 10:06 -03",
+   "resultado": "Respuesta de fcosotog7@gmail.com 09:33 -03 (msg 1a279b1a04af25f4): 'Ok' sin números -> aprobadas las 3. updateScheduledPost draft:false en Metricool (469422526 11:00, 469422551 15:00, 469422606 IG+FB 20:30, 469422627 TikTok 20:30 autoPublish false), horarios originales conservados (todos en el futuro). Estado: programada."
   }
  ]
 }
