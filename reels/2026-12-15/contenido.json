@@ -1,0 +1,101 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-15",
+ "fecha": "2026-12-15",
+ "hora": "19:00",
+ "pilar": "Errores y mitos (serie «¿Mito o verdad?»)",
+ "tema": "¿Mito o verdad? Hoy 30 °C en Santiago: 3 mitos del aire que te hacen pasar calor (el 3 casi nadie lo sabe)",
+ "audio_ig": "Hot Cocoa Swing Peaceful Reveries",
+ "tiktok_title": "¿Mito o verdad? 3 mitos del aire acondicionado con 30 °C en Santiago",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Equipos Inverter frío/calor: climatizan todo el año.",
+ "primer_comentario": "📲 ¿Cuál creías? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_05.jpg",
+   "pos": [
+    0.4,
+    0.3
+   ],
+   "ajuste": "auto",
+   "chip": "¿Mito o verdad?",
+   "titulo": "Hoy 30 °C: 3 mitos que te dan calor",
+   "sub": "El 3 casi nadie lo sabe",
+   "voz": "¿Treinta grados hoy? Tres mitos que te dan calor.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg",
+   "pos": [
+    0.55,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "Mito 1",
+   "titulo": "«A 16 °C enfría más rápido»",
+   "sub": "Mito: solo trabaja más.",
+   "voz": "Uno: a dieciséis no enfría más rápido… gasta más.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg",
+   "pos": [
+    0.35,
+    0.25
+   ],
+   "ajuste": "auto",
+   "chip": "Mito 2",
+   "titulo": "«Apagarlo a cada rato ahorra»",
+   "sub": "Mito: el Inverter ahorra parejo.",
+   "voz": "Dos: apagarlo y prenderlo a cada rato no ahorra.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": [
+    0.5,
+    0.0
+   ],
+   "ajuste": "completa",
+   "chip": "Mito 3",
+   "titulo": "«Da lo mismo dónde lo instalen»",
+   "sub": "Mito: la ubicación manda.",
+   "voz": "Y tres, ojo… dónde lo instalan cambia cuánto enfría.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": [
+    0.55,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "Así lo dejamos",
+   "titulo": "Bien ubicado y ordenado",
+   "sub": "Garantía de instalación 6 meses.",
+   "voz": "Bien ubicado y ordenado… enfría parejo.",
+   "zoom": "in"
+  },
+  {
+   "foto": null,
+   "pos": [
+    0.5,
+    0.5
+   ],
+   "ajuste": "auto",
+   "chip": "¿Cuál creías?",
+   "titulo": "Comenta el número",
+   "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál creías? Comenta el número… o escríbenos AIRE.",
+   "zoom": "out"
+  }
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado: ¿mito o verdad? ☀️ Hoy 30 °C en Santiago. 1) «A 16 °C enfría más rápido»: mito, solo trabaja más y gasta más. 2) «Apagarlo a cada rato ahorra»: mito, el Inverter ahorra manteniendo parejo. 3) El que casi nadie sabe: «da lo mismo dónde lo instalen»: mito, la ubicación cambia cuánto enfría. ¿Cuál creías? Comenta el número. Mándaselo a quien lo pone a 16. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #calor #inverter #mitos",
+  "facebook": "¿Hoy martes con 30 °C en Santiago? ☀️ (según Meganoticias, y la DMC tiene aviso por altas temperaturas hasta el jueves). Antes de prender el aire, ojo con 3 mitos que te hacen pasar calor y gastar más: 1) «ponerlo a 16 °C enfría más rápido»: mito, enfría al mismo ritmo, solo sigue trabajando más rato y gasta más; mejor una temperatura moderada. 2) «Apagarlo y prenderlo a cada rato ahorra»: mito, un equipo Inverter ahorra justamente manteniendo la temperatura pareja mientras estás. 3) El que casi nadie sabe: «da lo mismo dónde lo instalen»: mito, si queda mal ubicado o tapado, nunca reparte bien el aire. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, bien ubicados, con recorrido ordenado, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación; y puedes ver cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál creías? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "¿Mito o verdad? 3 mitos del aire acondicionado con 30 °C en Santiago: ponerlo a 16, apagarlo a cada rato y dónde lo instalan (el 3 casi nadie lo sabe). Instalación de aire acondicionado Inverter, Midea Airvolution entre otros, con garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #calor #MideaAirvolution"
+ }
+}

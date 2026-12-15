@@ -1,0 +1,88 @@
+{
+ "tema": "Aviso por calor hasta el jueves: 6 cosas que cuidan tu Midea Airvolution en días de 30 °C (la 6 casi nadie la mira)",
+ "fecha": "2026-12-15",
+ "id": "2026-12-15",
+ "pilar": "Midea (cuidado del equipo y ahorro en días de calor)",
+ "primer_comentario": "📲 ¿Cuántas haces? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "Tu Midea puede más · Guía fácil",
+   "titulo": "Días de 30 °C: <span class=f>cuida tu Midea</span>",
+   "texto": "6 cosas para que rinda y no trabaje forzado. La 6 casi nadie la mira. Guárdalo para esta semana."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Por dentro · 1 al 3",
+   "titulo": "Que respire <span class=c>limpio</span>",
+   "items": [
+    {"icono": "🧽", "t": "1. Filtros limpios", "d": "Con el equipo apagado y según su manual. Sucios, el aire no pasa y trabaja forzado."},
+    {"icono": "💧", "t": "2. I-Clean de vez en cuando", "d": "Seca y limpia por dentro, y chao olor a humedad (según modelo)."},
+    {"icono": "🛡", "t": "3. Golden Fin, ya viene", "d": "Protección del intercambiador de fábrica en modelos que la traen. Tú solo cuídalo limpio.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "En el uso y afuera · 4 al 6",
+   "titulo": "Que no trabaje <span class=f>a la fuerza</span>",
+   "items": [
+    {"icono": "⚡", "t": "4. Turbo solo al llegar", "d": "Un ratito para bajar el calor y después ECO+."},
+    {"icono": "🌡", "t": "5. Nada de 16 °C", "d": "Temperatura moderada: enfría igual de rápido y gasta menos."},
+    {"icono": "🌬", "t": "6. La de afuera, despejada", "d": "Sin cosas encima, sin tapar y con espacio para botar el calor. La que casi nadie mira.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Tu día de calor con Midea",
+   "titulo": "¿Qué botón <span class=f>cuándo</span>?",
+   "filas": [
+    ["Llegas acalorado", "Turbo un ratito"],
+    ["Ya fresco", "ECO+ y moderado"],
+    ["De noche", "Sleep"],
+    ["¿Cuánto gasta?", "Mira la app WiFi"]
+   ],
+   "nota": "Funciones según modelo y control."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "La pregunta del calor",
+   "titulo": "¿Forzarlo o <span class=f>cuidarlo</span>?",
+   "a": {"t": "A 16 °C y filtros sucios", "xs": ["Trabaja forzado todo el día", "Sube la cuenta de la luz", "Enfría peor"]},
+   "b": {"t": "Moderado, ECO+ y limpio", "xs": ["Mantiene parejo, sin esfuerzo", "Ves el consumo en la app", "Rinde todo el verano"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": "55% 20%",
+   "ajuste": "auto",
+   "kicker": "Instalación real",
+   "titulo": "Bien ubicado, se cuida solo",
+   "texto": "Arriba, despejado y con el recorrido ordenado: reparte parejo sin ir al máximo.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "¿Aún no tienes aire?",
+   "titulo": "Así lo <span class=c>instalamos</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Buena ubicación, adentro y afuera", "d": "Recorrido ordenado, canaleta, terminaciones limpias y tu espacio limpio."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Equipos Inverter, Midea Airvolution entre otros."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Cuántas haces?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y te ayudamos",
+   "texto": "Mándanos una foto de tu muro y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution en días de 30 °C ☀️ 1) Filtros limpios. 2) I-Clean de vez en cuando. 3) Golden Fin ya viene (según modelo). 4) Turbo solo al llegar y luego ECO+. 5) Nada de 16 °C. 6) La que casi nadie mira: la unidad de afuera despejada. ¿Cuántas haces? Comenta el número. Guárdalo y mándaselo a quien tiene Midea en la casa. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #inverter #calor",
+  "facebook": "¿Tu aire va a trabajar harto esta semana? ☀️ Hoy martes Santiago anda por los 30 °C y la DMC tiene aviso por altas temperaturas hasta el jueves. Si tienes un Midea Airvolution, así lo cuidas para que rinda y no trabaje forzado: 1) filtros limpios, con el equipo apagado y según su manual; 2) I-Clean de vez en cuando, para secarlo y limpiarlo por dentro; 3) Golden Fin ya viene de fábrica en los modelos que lo traen, tú solo mantenlo limpio; 4) Turbo solo un ratito al llegar y después ECO+; 5) nada de 16 °C: una temperatura moderada enfría igual y gasta menos; 6) la que casi nadie mira: la unidad de afuera despejada, sin cosas encima ni tapada. Y en la app WiFi puedes ver cuánto consume (funciones según modelo y control). Si gotea adentro o suena raro, pide una revisión técnica. ¿Aún no tienes aire? Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, bien ubicados, con recorrido ordenado, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación; mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuántas haces? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution con 30 °C en Santiago: 6 cosas que cuidan tu aire acondicionado (la 6 casi nadie la mira). Filtros, I-Clean, Golden Fin, Turbo y ECO+, temperatura y unidad exterior. Aire acondicionado Inverter con instalación y garantía. Funciones según modelo y control. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #instalación #calor",
+  "linkedin": "Con aviso de altas temperaturas en Santiago hasta el jueves, los equipos de oficinas, consultas y locales van a trabajar muchas horas seguidas. Unos pocos cuidados evitan que operen forzados: filtros limpios según el manual, funciones de autolimpieza como I-Clean, encender en Turbo solo al inicio y luego mantener una temperatura moderada con ECO+, revisar el consumo en la app WiFi y mantener despejada la unidad exterior (funciones según modelo y control). Cualquier goteo o ruido anormal es motivo de revisión técnica. En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con buena ubicación, recorrido ordenado, terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
