@@ -1,0 +1,12 @@
+{
+"clips": [
+{"photo": "marca/fichas/ragnar_dakota.jpg", "fit": "contain", "text": "SIDE QUESTS 2026", "sub": "Lo que la manada TeamFS desbloqueó este año", "size": 92, "dur": 2.4},
+{"photo": "marca/fichas/ragnar_poster.jpg", "fit": "contain", "text": "Ragnar: ser papá de 12", "sub": "Desbloqueado el 07.12.2026. Sigue haciendo cuentas de comida", "size": 80, "dur": 2.8},
+{"photo": "marca/fichas/dakota_poster.jpg", "fit": "contain", "text": "Dakota: turno 24/7", "sub": "12 bocas, cero vacaciones. La verdadera jefa", "size": 84, "dur": 2.6},
+{"photo": "marca/fichas/bella_poster.jpg", "fit": "contain", "text": "Bella: 365 días posando", "sub": "No falló ni un día. Ni uno", "size": 80, "dur": 2.4},
+{"photo": "marca/fichas/krypto_vs_bella.jpg", "fit": "contain", "text": "Krypto: pose de campeón", "sub": "Lleva todo el año practicándola. El trofeo, en 2027", "size": 80, "dur": 2.6},
+{"photo": "marca/fichas/kopito_poster.jpg", "fit": "contain", "text": "Kopito (8 meses): 37 zapatillas", "sub": "Misión cumplida. Ninguna de pares", "size": 76, "dur": 2.6},
+{"photo": "marca/fichas/camada_abkc.jpg", "fit": "contain", "text": "Dato TeamFS", "sub": "Las 12 uvas de Año Nuevo son TUYAS: uvas y pasas son tóxicas para perros. ¿Se comió alguna? Al veterinario ese mismo día", "size": 86, "dur": 4.8}
+],
+"end": {"title": "¿Cuál fue el side quest de tu perro? Síguenos", "sub": "Cane Corso KCC · American Bully ABKC", "dur": 2.6}
+}
