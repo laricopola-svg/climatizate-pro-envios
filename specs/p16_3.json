@@ -1,0 +1,7 @@
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/papa_mundo_mundial_portada.jpg","pos":[0.5,0.25],"chip":"Navidad para el papá","titulo":"¿Otra vez calcetines para tu papá?","resaltar":["calcetines"],"sub":"Este año, elige 1, 2 o 3"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_mundo_mundial.jpg","ajuste":"completa","chip":"1","titulo":"El mejor papá del mundo mundial","resaltar":["mundo mundial"],"sub":"En polera o polerón, en el color que elijas."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_puno_nombres.jpg","ajuste":"completa","chip":"2","titulo":"Sus puños con el nombre de cada hijo","resaltar":["cada hijo"],"sub":"Un puñito por cada hijo, con su nombre."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/nada_me_asusta.jpg","ajuste":"completa","chip":"3","titulo":"«Nada me asusta, tengo 3 hijos»","resaltar":["3 hijos"],"sub":"Con el número de hijos de tu papá."},
+{"tipo":"cta","titulo":"¿1, 2 o 3? Comenta","resaltar":["Comenta"],"sub":"Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad."}
+]}
