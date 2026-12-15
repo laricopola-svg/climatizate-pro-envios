@@ -1,0 +1,170 @@
+{
+ "fecha": "2026-12-16",
+ "gmail_threadId": "1a27bdd3c7266a23",
+ "correo_aprobacion": "1a27bdd3c7266a23",
+ "enviado": "2026-12-15T19:40:30-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 08–15/12 (Metricool; piezas del 15/12 con <1 día, TikTok del 15 aún sin datos). TIKTOK mejores: 'primera Navidad como mamá' 714 (fotos), 'POV hermanos regalo mamá' 584 (video), 'negocios de verano' 559 (EMPRESAS, fotos), 'amigo secreto modo vacaciones' 450, 'tía del jardín' 449 (fotos), 'profe parte 2' 377; además el post manual de Sara 'medallas' 396 y 'Buen viaje Juan José' 263. Peores: 'pyme 3 errores' 71 (guía B2B), 'pareja parte 2' 130, 'pastelerías' 139 (B2B), 'mamá desde' 150. INSTAGRAM: gana lo real/manual de Sara ('Buen viaje Juan José' 175 vistas/144 alcance, 'medallas' 89/68 y 8 interacciones); de los nuestros 'hermanos' 56/39, 'egresados' 37, 'colega' 31; pastelerías 20 (peor); skip 60–86 %, 0 guardados y 0 compartidos. FACEBOOK: 'pareja parte 2' 219, 'profe' 215, 'primera mamá' 205, 'cena del 24' 201, 'mamá desde' 199; casi 0 en 'papá' 1, 'casados' 1 (15/12, recién publicado), 'suegra' 3, 'hermana' 7. PATRÓN: (1) hitos familiares con persona concreta + pregunta de número/etiqueta siguen arriba; (2) TikTok fotos gana 4 de los 5 mejores; (3) B2B solo rinde con ángulo de temporada (verano), no guías; (4) en IG rinde lo auténtico. APLICADO al 16/12: 10:00 EMPRESAS verano de nicho nuevo (colonias y escuelas de verano, pedidos reales de jockeys y mochilas con nombre, pregunta de número); 15:00 POV amiga 'sin filtro' + etiqueta (TikTok fotos); 19:30 papá 'otra vez calcetines' elige 1-2-3 + cuántos hijos (TikTok video). Recomendación pendiente: pedir a Sara fotos/videos de pedidos reales recientes para IG.",
+ "canva_ia": "sin cupo / error: el 15-12 ~19:40 generate-image (termo, taza y botella con logo inventado en oficina navideña) volvió a fallar sin jobId ('Structured content does not match... jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según el state anterior). Voz local (tools/voz.py) y fotos del banco/Drive.",
+ "investigacion": "Chile: faltan 8 días para Navidad; Navidad más austera (43 % reducirá el gasto, gasto promedio cae ~7 % a ~$88 mil, dic-2026) → regalo con significado/personalizado; semana de amigos secretos y cierre de año; verano y temporada de colonias/escuelas de verano. Audio Reels (SocialPilot 14-12): Hot Cocoa Swing y December Magic (Peaceful Reveries), Rockin' Around the Christmas Tree, Holly Jolly Christmas, Driving Home for Christmas, Snowman (Slowed), Summer Love (J. Timberlake), Human Nature. TikTok (SocialPilot/que.es dic-2026): Housewife (Tate McRae), Can I Ride (SIDEPIECE), Numbers (TEMPOREX), Coming Up Roses (Harry Styles); formatos 'Brr basket', 'wait, let me wipe the lens' reveal, 'Dear Santa, I'm a size…', recap del año 'I feel like I haven't done much this year'.",
+ "drive": "Sin fotos nuevas en el Drive desde el 11-12 (Motocross.png, descartada por marca Honda). Se usaron fotos del banco con ≥14 días sin uso salvo el polerón de mariposas (10 días).",
+ "respuestas_procesadas": [],
+ "cambios": [],
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "empresas",
+   "formato": "reel 'kit' B2B de temporada (verano) con pedidos reales, checklist 1-2-3, con voz en off",
+   "tema": "Colonias de verano, escuelas deportivas, academias y jardines: kit con nombre para cada niño — jockey con su nombre + mochila de tela con tu logo/diseño y su nombre (+ botellas y vasos UV DTF) — comenta cuántos niños llegan",
+   "carpeta": "2026-12-16-1000-colonias-verano-kit",
+   "spec": "specs/p16_1.json",
+   "voz_en_off": "¿Tienes una colonia de verano o una escuela deportiva? Jockey con el nombre de cada niño, mochila de tela con tu logo… ¡y nadie pierde nada! ¿Cuántos niños llegan este verano? ¡Comenta!",
+   "por_que": "El único ángulo B2B que rinde es la temporada de verano ('negocios de verano' 559 vistas en TikTok, el mejor B2B). Llegamos a un nicho nuevo (colonias y escuelas de verano que arman su kit en diciembre) con pedidos reales de jockeys y mochilas con nombre, y una pregunta de número fácil de responder.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1000-colonias-verano-kit/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tienes una colonia de verano, una escuela deportiva o una academia? ☀️⚽🎨\n\nQue cada niño tenga lo suyo… y que nadie pierda nada en todo el verano 👇\n\n1️⃣ Jockey con el nombre de cada niño, en el color de tu colonia (como este pedido real)\n2️⃣ Mochila de tela con tu logo o tu diseño + su nombre, a todo color (estampado DTF)\n3️⃣ Y también personalizamos botellas y vasos con tu logo (UV DTF) para completar el kit\n\n¿Cuántos niños llegan este verano? Comenta el número 👇 y mándaselo a quien organiza la colonia.\n\nTe mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada con todo listo.\n\n(Jockeys y mochilas: pedidos reales; tú eliges los nombres y el diseño)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#coloniasdeverano #uniformesempresa #pymechile #estampadodtf #santiagochile",
+    "facebook": "¿Tienes una colonia de verano, una escuela deportiva o una academia? ☀️⚽🎨\n\nQue cada niño tenga lo suyo… y que nadie pierda nada en todo el verano 👇\n\n1️⃣ Jockey con el nombre de cada niño, en el color de tu colonia (como este pedido real)\n2️⃣ Mochila de tela con tu logo o tu diseño + su nombre, a todo color (estampado DTF)\n3️⃣ Y también personalizamos botellas y vasos con tu logo (UV DTF) para completar el kit\n\n¿Cuántos niños llegan este verano? Comenta el número 👇 y mándaselo a quien organiza la colonia.\n\nTe mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada con todo listo.\n\n(Jockeys y mochilas: pedidos reales; tú eliges los nombres y el diseño)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#coloniasdeverano #uniformesempresa #pymechile #estampadodtf #santiagochile",
+    "tiktok": "¿Tienes una colonia de verano, una escuela deportiva o una academia? ☀️⚽🎨\n\nQue cada niño tenga lo suyo… y que nadie pierda nada en todo el verano 👇\n\n1️⃣ Jockey con el nombre de cada niño, en el color de tu colonia (como este pedido real)\n2️⃣ Mochila de tela con tu logo o tu diseño + su nombre, a todo color (estampado DTF)\n3️⃣ Y también personalizamos botellas y vasos con tu logo (UV DTF) para completar el kit\n\n¿Cuántos niños llegan este verano? Comenta el número 👇 y mándaselo a quien organiza la colonia.\n\nTe mostramos la maqueta antes de producir. Pide con tiempo para partir la temporada con todo listo.\n\n(Jockeys y mochilas: pedidos reales; tú eliges los nombres y el diseño)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#coloniasdeverano #uniformesempresa #pymechile #estampadodtf #santiagochile"
+   },
+   "audio_ig": "Summer Love Justin Timberlake",
+   "audio_candidatos": [
+    "Summer Love Justin Timberlake",
+    "Happy Days Giulio Cercato",
+    "Hello Sunshine Trout Recording",
+    "Can I Ride SIDEPIECE",
+    "Level Up Giulio Cercato"
+   ],
+   "audio_respaldo": "summer / happy / upbeat instrumental",
+   "audio_motivo": "Verano y energía de colonia: 'Summer Love' está en alza en Reels (SocialPilot 14-12); si la cuenta de empresa no la tiene, pista alegre de verano de la biblioteca comercial.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Real: jockeys con nombres (Drive, pedido de curso, última vez 02-12) y mochilas 'Día del alumno' (pedido real, última vez 26-11), mejoradas con IA local",
+   "avisos": "Los jockeys y mochilas muestran nombres de pila de niños de un pedido real (ya publicados antes, sin rostros). Si prefieres no mostrarlos otra vez, responde NO 1.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "personas",
+   "formato": "reel POV con historia ('tu amiga sin filtro') + prueba de prenda (modelo de espalda), con voz en off",
+   "tema": "Para tu amiga: POV tu amiga habla sin filtro… y aun así es tu persona favorita — 1) 'Hablo sin filtro' 2) la romántica: mariposas y flores en la espalda — etiqueta a tu amiga",
+   "carpeta": "2026-12-16-1500-amiga-sin-filtro",
+   "spec": "specs/p16_2.json",
+   "voz_en_off": "Si tu amiga habla sin filtro… y aun así es tu persona favorita, ¡esto es para ella! Su frase, en polera o polerón, para Navidad. ¡Etiquétala en los comentarios!",
+   "por_que": "POV con historia y persona concreta + 'etiqueta a tu amiga' es el gesto que más alcance nuevo trae (cada etiqueta lleva el post a otra cuenta). Retoma el tema amigas (último 02-12) en plena semana de amigos secretos y despedidas de año.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/4x5_04.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/9x16_04.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1500-amiga-sin-filtro/portada.jpg"
+   },
+   "captions": {
+    "instagram": "POV: tu amiga habla sin filtro… y aun así es tu persona favorita 🫶😂\n\nEste año regálale algo que sea 100 % ella 👇\n\n1️⃣ La sincera: \"Hablo sin filtro\" → para la que te dice la verdad aunque duela\n2️⃣ La romántica: mariposas y flores en la espalda 🦋 → para la que se emociona con todo\n\n¿Tu amiga es 1 o 2? Etiquétala en los comentarios 👇\n\n¿Tiene su propia frase? La diseñamos en polera o polerón y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #polerapersonalizada #saravibes #santiagochile",
+    "facebook": "POV: tu amiga habla sin filtro… y aun así es tu persona favorita 🫶😂\n\nEste año regálale algo que sea 100 % ella 👇\n\n1️⃣ La sincera: \"Hablo sin filtro\" → para la que te dice la verdad aunque duela\n2️⃣ La romántica: mariposas y flores en la espalda 🦋 → para la que se emociona con todo\n\n¿Tu amiga es 1 o 2? Etiquétala en los comentarios 👇\n\n¿Tiene su propia frase? La diseñamos en polera o polerón y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #polerapersonalizada #saravibes #santiagochile",
+    "tiktok": "POV: tu amiga habla sin filtro… y aun así es tu persona favorita 🫶😂\n\nEste año regálale algo que sea 100 % ella 👇\n\n1️⃣ La sincera: \"Hablo sin filtro\" → para la que te dice la verdad aunque duela\n2️⃣ La romántica: mariposas y flores en la espalda 🦋 → para la que se emociona con todo\n\n¿Tu amiga es 1 o 2? Etiquétala en los comentarios 👇\n\n¿Tiene su propia frase? La diseñamos en polera o polerón y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#amigosecreto #regalosdenavidad #polerapersonalizada #saravibes #santiagochile"
+   },
+   "audio_ig": "Housewife Tate McRae",
+   "audio_candidatos": [
+    "Housewife Tate McRae",
+    "Coming Up Roses Harry Styles",
+    "Belles cloud cover",
+    "Romantic (Reels Sound - Photo Dump) Sugartapes",
+    "Who You Share it with Layup"
+   ],
+   "audio_respaldo": "playful / dreamy / friends",
+   "audio_motivo": "Tono juguetón de amigas: 'Housewife' y 'Coming Up Roses' son los sonidos de la semana (SocialPilot / que.es dic-2026); si no están en la biblioteca de empresa, pista alegre o dreamy.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Real/catálogo: polera 'Hablo sin filtro' (Drive frases/9, última vez 29-11) y polerón mariposas con modelo de espalda (misma foto que el 06-12, 10 días), mejoradas con IA local",
+   "avisos": "La foto del polerón de mariposas es la misma del 06-12 (no hay fotos nuevas aptas en el Drive). Modelo de espalda, sin rostro.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel 'elige 1, 2 o 3' con modelo (prenda puesta), con voz en off",
+   "tema": "Navidad para el papá: '¿Otra vez calcetines?' — 1) El mejor papá del mundo mundial 2) puños con el nombre de cada hijo 3) 'Nada me asusta, tengo 3 hijos' — comenta 1, 2 o 3 y cuántos hijos tiene",
+   "carpeta": "2026-12-16-1930-papa-calcetines",
+   "spec": "specs/p16_3.json",
+   "voz_en_off": "¿Otra vez calcetines para tu papá? Elige: uno, el mejor papá del mundo mundial. Dos, sus puños con el nombre de cada hijo. Tres, nada me asusta, tengo tres hijos. ¡Comenta!",
+   "por_que": "Hito familiar con persona concreta + pregunta de número (la fórmula de 'mamá', 'abuela' y 'hermanos', 450–714 vistas en TikTok). Gancho con humor reconocible ('otra vez calcetines') a 8 días de Navidad y diseños de papá que no se usan hace 15 días.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee58f6d8ddcf965c2c1948f355f18480fb366b0a/publicaciones/2026-12-16-1930-papa-calcetines/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Otra vez calcetines para tu papá? 🧦😅 Este año no. Elige 1, 2 o 3 👇\n\n1️⃣ \"Eres el mejor papá del mundo mundial\", a todo color\n2️⃣ \"El mejor papá\": su puño con el puñito y el nombre de cada hijo 👊\n3️⃣ \"Nada me asusta, tengo 3 hijos\" (con el número de hijos de tu papá) 😂\n\n¿1, 2 o 3? Comenta 👇 y cuéntanos cuántos hijos tiene. Etiqueta a tus hermanos para regalárselo entre todos.\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile",
+    "facebook": "¿Otra vez calcetines para tu papá? 🧦😅 Este año no. Elige 1, 2 o 3 👇\n\n1️⃣ \"Eres el mejor papá del mundo mundial\", a todo color\n2️⃣ \"El mejor papá\": su puño con el puñito y el nombre de cada hijo 👊\n3️⃣ \"Nada me asusta, tengo 3 hijos\" (con el número de hijos de tu papá) 😂\n\n¿1, 2 o 3? Comenta 👇 y cuéntanos cuántos hijos tiene. Etiqueta a tus hermanos para regalárselo entre todos.\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile",
+    "tiktok": "¿Otra vez calcetines para tu papá? 🧦😅 Este año no. Elige 1, 2 o 3 👇\n\n1️⃣ \"Eres el mejor papá del mundo mundial\", a todo color\n2️⃣ \"El mejor papá\": su puño con el puñito y el nombre de cada hijo 👊\n3️⃣ \"Nada me asusta, tengo 3 hijos\" (con el número de hijos de tu papá) 😂\n\n¿1, 2 o 3? Comenta 👇 y cuéntanos cuántos hijos tiene. Etiqueta a tus hermanos para regalárselo entre todos.\n\nTú eliges los nombres, el color y la prenda (polera o polerón), y te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad.\n\n(Imágenes referenciales)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#regalosdenavidad #regaloparapapa #polerapersonalizada #saravibes #santiagochile"
+   },
+   "audio_ig": "Driving Home for Christmas Chris Rea",
+   "audio_candidatos": [
+    "Driving Home for Christmas Chris Rea",
+    "Rockin' Around the Christmas Tree Brenda Lee",
+    "Christmas Market Eoneun",
+    "Holiday Bells Scott Dugdale",
+    "Last Christmas (Instrumental) Wham!"
+   ],
+   "audio_respaldo": "christmas / warm / nostalgic instrumental",
+   "audio_motivo": "Navidad familiar y cálida: 'Driving Home for Christmas' y 'Rockin' Around…' están en tendencia en Reels (SocialPilot 14-12); si no están, pista navideña instrumental de la biblioteca comercial.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "Catálogo/maquetas del Drive (Papá/17 y 19 con modelo, Papá/6 en colgador; última vez 01-12), mejoradas con IA local; portada oscurecida abajo para leer el texto",
+   "avisos": "Modelos de catálogo sin rostro completo; diseños originales (sin personajes con licencia).",
+   "estado": "pendiente_programar",
+   "metricool": []
+  }
+ ]
+}

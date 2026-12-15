@@ -430,7 +430,8 @@
  "1JltBMC1vcCkR3KTPRB64HXcFD31a3ozA": {
   "nombre": "frases/9.jpeg (Hablo sin filtro)",
   "usada": [
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-16"
   ]
  },
  "1pj8k26npfZTqVb0pEFEWWxry0R6aR9Fk": {
@@ -467,19 +468,22 @@
  "1o5qpn3kRyD7rKvHfIxNAXVCZpm7ddNRS": {
   "nombre": "Papá/6.jpeg (Nada me asusta, tengo 3 hijos)",
   "usada": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-16"
   ]
  },
  "1uQZ_HUZeINEkICLPEJ6cK0K9z_CT3tiR": {
   "nombre": "Papá/17.jpeg (Eres el mejor papá del mundo mundial, con modelo)",
   "usada": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-16"
   ]
  },
  "1gnHz9VLzOEgbI3Y1fITl14zVp0LpWUGu": {
   "nombre": "Papá/19.jpeg (El mejor papá, puños con nombres, con modelo)",
   "usada": [
-   "2026-12-01"
+   "2026-12-01",
+   "2026-12-16"
   ]
  },
  "1KuFFee_lHGmsOsoArQfnSg-PYxshQiRF": {
@@ -492,7 +496,8 @@
  "1HCfbfcB9316LDcV2xgZ8IbnMO1-7TBf8": {
   "nombre": "Azules.jpeg (jockeys con nombres)",
   "usada": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-16"
   ]
  },
  "1xysSWgFFRq3pXXn7-49wMmyUP4EGBjQH": {
@@ -512,7 +517,8 @@
  "1tn4gNYniyIoELmHUvdxyoS1TZ6gVQlhY": {
   "nombre": "WhatsApp Image 2026-11-30 at 9.08.27 PM.jpeg (4 jockeys azules)",
   "usada": [
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-16"
   ]
  },
  "1lHIzV9iWPL8fH6yMGqKA1d_Zi8X4psPl": {
@@ -626,5 +632,6 @@
   ]
  },
  "_banco_2026-12-15": "banco/: tata_padre_abuelo, tata_colgador, tata_detalle_padre, tata_detalle_abuelo (Drive Papá/9.jpeg, primera vez); padre_abuelo, pareja_te_veo_amo_vert/_crop, pareja_bendecidos, nav_mr_mrs (reuso 10–11 días, no había fotos nuevas aptas con personas); jockeys_rojos, jockeys_verdes (13 días), cat_dryfit_nino.",
- "_descartadas_14-12": "Drive: Día del amor 9.jpeg (estilo Mickey, licencia); Papá 11 y 12 (diseños 'Este papá increíble' y 'huellas El mejor papá' usados el 12-12); Día de la madre 2.jpeg (palabras MADRE, tema mamá usado el 13-12) y 4.jpeg 'Mama Bear' (parece mockup de stock). Canva generate-image sin jobId."
+ "_descartadas_14-12": "Drive: Día del amor 9.jpeg (estilo Mickey, licencia); Papá 11 y 12 (diseños 'Este papá increíble' y 'huellas El mejor papá' usados el 12-12); Día de la madre 2.jpeg (palabras MADRE, tema mamá usado el 13-12) y 4.jpeg 'Mama Bear' (parece mockup de stock). Canva generate-image sin jobId.",
+ "_banco_2026-12-16": "banco/: jockeys_azules, jockeys_4_azules (Drive Azules + WhatsApp 30-11, 14 días), mochilas_alumno y mochila.png (pedido 'Día del alumno', última vez 19/26-11), frase_sin_filtro (frases/9, 29-11), mariposa2_alta (reuso 10 días, mismo diseño del 06-12), papa_mundo_mundial (+ _portada oscurecida), papa_puno_nombres, nada_me_asusta (Papá/17, 19, 6; 01-12). Drive sin fotos nuevas desde 11-12; Canva generate-image sin jobId."
 }
