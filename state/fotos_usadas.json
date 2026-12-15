@@ -1172,6 +1172,11 @@
    "fecha": "2026-11-28",
    "carpeta": "publicaciones/2026-11-28-1500-espera-puerta-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-15",
+   "carpeta": "publicaciones/2026-12-15-1100-exigir-antes-de-reservar",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_006.jpg": [
@@ -1261,6 +1266,11 @@
   {
    "fecha": "2026-11-29",
    "carpeta": "publicaciones/2026-11-29-1100-condicion-corporal-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-15",
+   "carpeta": "publicaciones/2026-12-15-1100-exigir-antes-de-reservar",
    "portada": false
   }
  ],
@@ -1352,6 +1362,11 @@
    "fecha": "2026-11-29",
    "carpeta": "publicaciones/2026-11-29-1100-condicion-corporal-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-15",
+   "carpeta": "publicaciones/2026-12-15-1100-exigir-antes-de-reservar",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_033.jpg": [
@@ -1414,6 +1429,11 @@
   {
    "fecha": "2026-11-29",
    "carpeta": "publicaciones/2026-11-29-1100-condicion-corporal-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-15",
+   "carpeta": "publicaciones/2026-12-15-1100-exigir-antes-de-reservar",
    "portada": false
   }
  ],
@@ -2923,6 +2943,14 @@
    "fecha": "2026-12-14",
    "carpeta": "publicaciones/2026-12-14-1100-dakota-mama-de-12",
    "portada": false
+  }
+ ],
+ "publicaciones/2026-12-15-1100-exigir-antes-de-reservar/src_camada_frame.jpg": [
+  {
+   "fecha": "2026-12-15",
+   "carpeta": "publicaciones/2026-12-15-1100-exigir-antes-de-reservar",
+   "portada": false,
+   "drive_id": "11JNhlsCAP5m76lGWwkc8rx6CxjaKWSQ8"
   }
  ]
 }

@@ -1,0 +1,139 @@
+{
+ "fecha": "2026-12-15",
+ "dia": "martes (impar: Bully 11:00 y 20:30, Cane Corso 15:00; 11:00 = campaña camada Bully)",
+ "threadId": "1a279130f9d4f4d7",
+ "messageId": "1a279130f9d4f4d7",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-15 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "4/15 (Mar 15: carrusel '5 cosas que exigir antes de reservar')",
+  "siguiente": "Mié 16: Concurso nombres navideños"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (14-dic Reel)",
+  "15:00": "imagen única IA (14-dic carrusel)",
+  "20:30": "Reel foto real/fichas (14-dic imagen única IA)"
+ },
+ "tendencias_usadas": [
+  "Trend 'side quests' de fin de año (audio 'oh yeah?' Steve Lacy, que.es 01-dic) + 12 uvas de Año Nuevo -> 20:30",
+  "Calor + sobrepeso en mascotas (g5noticias 10-dic) + pan de pascua -> 15:00",
+  "Calendario aprobado de la campaña camada -> 11:00"
+ ],
+ "drive": "Drive TeamFS revisado 15-dic: único archivo nuevo TeamFS_semana15dic_camada_frame.jpg (11JNhlsCAP5m76lGWwkc8rx6CxjaKWSQ8, fotograma del video ya usado, creado por la tanda semanal 14-dic) -> usado en lámina 2 de las 11:00. Sin fotos/videos nuevos del dueño desde el 10-dic: pedido en el correo.",
+ "errores": [
+  "Canva generate-image falló 15-dic (respuesta sin jobId): pieza IA con ilustración reutilizada MAHZw1TxprE",
+  "Audio IG 'oh yeah?' Steve Lacy sin versión music en el catálogo (solo original_sound): se usó Jingle Bells Disco 709755712163848",
+  "add_repo no disponible; clone/push funcionaron"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 4: 'Antes de reservar un cachorro, exige estas 5 cosas' (mamá y dónde vive, registro de padres con nombre ABKC/KCC, carnet vacunas/desparasitaciones + salud de padres, entrega desde 8 semanas, compromiso escrito y acompañamiento) + red flag 'te lo mando hoy, sin fotos de la mamá'; CTA pregunta para criador, síguenos concurso nombres",
+   "raza": "American Bully (camada Ragnar x Dakota; banco sin nombrar)",
+   "formato": "carrusel 8 láminas (5 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "fuente": "Drive 11JNhlsCAP5m76lGWwkc8rx6CxjaKWSQ8 (fotograma camada) + repo (bully_051, 046, 039, 047)",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-15-1100-exigir-antes-de-reservar",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-15-1100-exigir-antes-de-reservar/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-15-1100-exigir-antes-de-reservar/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-15-1100-exigir-antes-de-reservar/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-15-1100-exigir-antes-de-reservar/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-15-1100-exigir-antes-de-reservar/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-15-1100-exigir-antes-de-reservar/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-15-1100-exigir-antes-de-reservar/slide_07.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-15-1100-exigir-antes-de-reservar/slide_08.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 469137268,
+     "uuid": "2353528524422859705",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 30 'Queen hace la RONDA para bajar el pan de pascua': test de peso en 4 pasos (costillas al tacto, cintura desde arriba, premios se restan de la ración/cero sobras navideñas, ejercicio en hora fresca) + Dato kilo extra carga articulaciones, dudas -> veterinario; CTA ATLETA o PAN DE PASCUA, síguenos cap. 31",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA ilustración (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZw1TxprE (Queen nocturna, usada 27-nov y 07-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHdyVOzSeU (copia de DAHdCeZUrE0)",
+   "carpeta": "publicaciones/2026-12-15-1500-sobrepeso-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-4880142149211800906.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 469137297,
+     "uuid": "-7118133148524068676",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "SIDE QUESTS 2026 de la manada: Ragnar papá de 12, Dakota turno 24/7, Bella 365 días posando, Krypto pose de campeón (trofeo 2027), Kopito (8 meses) 37 zapatillas + Dato 12 uvas de Año Nuevo: uvas y pasas tóxicas, se comió -> veterinario ese día; CTA side quest de tu perro, síguenos parte 2",
+   "raza": "American Bully (manada: Ragnar, Dakota, Bella, Krypto, Kopito)",
+   "formato": "Reel 20,3 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas)",
+   "voz": false,
+   "fuente": "repo (marca/fichas)",
+   "isAiGenerated": false,
+   "audio": "IG: Jingle Bells Disco – Oshi, audioId 709755712163848 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app (sugerido 'oh yeah?' Steve Lacy)",
+   "carpeta": "publicaciones/2026-12-15-2030-side-quests-manada",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-15-2030-side-quests-manada/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-3895046757880832006.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 469137669,
+     "uuid": "-2922969408298596352",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 469137685,
+     "uuid": "-7749559248449092451",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
