@@ -1,0 +1,140 @@
+{
+ "fecha": "2026-12-16",
+ "dia": "miércoles (par: Cane Corso 20:30, Bully 15:00; 11:00 = campaña camada Bully)",
+ "threadId": "1a27e3c19e3dd10e",
+ "messageId": "1a27e3c19e3dd10e",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-16 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "5/15 (Mié 16: Concurso nombres navideños)",
+  "siguiente": "Jue 17: Reel ojos abiertos (falta material nuevo del Drive)",
+  "compromiso_concurso": "12 nombres con más likes = nombres de cuna, revelar el 24-dic (carrusel 12 retratos)"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel fotos reales (15-dic carrusel)",
+  "15:00": "carrusel foto real (15-dic imagen única IA)",
+  "20:30": "imagen única IA (15-dic Reel)"
+ },
+ "tendencias_usadas": [
+  "Deck The Halls (Jazz) – Global Genius, 971k Reels en pico (que.es 01-dic) + concurso de comentarios -> 11:00",
+  "Nochebuena con visitas / comida de la mesa -> 15:00",
+  "Golpe de calor: nunca en el auto ni con ventanas abiertas (g5noticias 09-dic, Rubén Muñoz, Hospital Veterinario USS) + compras navideñas -> 20:30"
+ ],
+ "drive": "Drive TeamFS revisado 16-dic: sin fotos/videos nuevos desde el 10-dic (único reciente: fotograma 11JNhlsCAP5m76lGWwkc8rx6CxjaKWSQ8, creado por la tanda semanal). Se reusaron fotos camada ya descargadas (1brEu4cC, 1q08eg3R, 1Tvhnjay, frame 11JNhlsC). Pedido material en el correo.",
+ "errores": [
+  "Canva generate-image falló 2 veces el 16-dic (respuesta sin jobId): pieza IA con ilustración reutilizada MAHZqYnFSDQ (usada 5-dic)",
+  "Audio IG 'Deck The Halls (Jazz) Global Genius' daba solo original_sound; buscando 'Deck The Halls' apareció la versión music 322565551554019",
+  "Gmail: máximo 10 adjuntos por referencia; miniatura lámina 4 del carrusel omitida",
+  "add_repo no disponible; clone/push funcionaron"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 5: CONCURSO nombres navideños para los 12 de Ragnar x Dakota (comenta 1 nombre, los 12 con más likes = nombres de cuna, se revelan 24-dic) + Dato nombres de 2 sílabas, nunca para retar",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "Reel 16,6 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo (fotos camada Drive 1brEu4cC, 1q08eg3R, 1Tvhnjay, 11JNhlsC + marca/fichas/ragnar_dakota.jpg)",
+   "isAiGenerated": false,
+   "audio": "IG: Deck The Halls (Jazz) – Global Genius 322565551554019 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-16-1100-concurso-nombres-camada",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-16-1100-concurso-nombres-camada/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-938296394347853765.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 470839033,
+     "uuid": "-6197563126033790259",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 470839049,
+     "uuid": "6336413047929917109",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Instructivo Bully: 'Llegan las visitas y tu Bully cree que la fiesta es para él' - A TU LUGAR en 4 pasos (lugar fijo, guía y premia, suma tiempo, ensayo con timbre) + Dato no convidarle de la mesa (huesos cocidos, chocolate) -> veterinario",
+   "raza": "American Bully",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "fuente": "repo (bully_061, 004, 064, 050)",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-16-1500-a-tu-lugar-bully",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-16-1500-a-tu-lugar-bully/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-16-1500-a-tu-lugar-bully/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-16-1500-a-tu-lugar-bully/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-16-1500-a-tu-lugar-bully/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-16-1500-a-tu-lugar-bully/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-16-1500-a-tu-lugar-bully/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-16-1500-a-tu-lugar-bully/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 470838520,
+     "uuid": "-2130399886921347697",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 31 'Queen no se queda en el auto. Ni 5 minutitos': auto al sol, ventana abierta no basta, mall de regalos -> casa a la sombra, viaje con AC y agua + Dato señales golpe de calor -> sombra, agua fresca, veterinario YA; CTA comenta CALOR, síguenos cap. 32",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA ilustración (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZqYnFSDQ (Queen en auto con arnés, usada 5-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHd4TP_2tM (copia de DAHdyVOzSeU)",
+   "carpeta": "publicaciones/2026-12-16-2030-queen-auto-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-5119133850415240828.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 470838071,
+     "uuid": "3033525924108652530",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
