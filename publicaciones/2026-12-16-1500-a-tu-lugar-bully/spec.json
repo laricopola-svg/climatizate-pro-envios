@@ -1,0 +1,66 @@
+{
+"slides": [
+{
+"type": "cover",
+"kicker": "Instructivo Bully · Nochebuena",
+"title": "Llegan las visitas y tu Bully cree que la fiesta es para él",
+"title_size": 66,
+"subtitle": "Enséñale «A TU LUGAR» en 4 pasos",
+"cta": "Desliza →",
+"big": "24"
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_061.jpg",
+"fx": 0.0,
+"fy": 0.5,
+"label": "1 · El lugar",
+"headline": "Elige UN lugar fijo y cómodo",
+"body": "Su cama o una manta, lejos de la puerta y de la mesa. Siempre el mismo: ese es su palco VIP de la Nochebuena."
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_004.jpg",
+"fx": 0.6,
+"fy": 0.4,
+"label": "2 · Guía y premia",
+"headline": "Llévalo con un premio y paga en la cama",
+"body": "Di «a tu lugar», guíalo con el premio hasta la manta y paga apenas pise con las 4 patas. 5 repeticiones, 2 veces al día."
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_064.jpg",
+"fx": 0.5,
+"fy": 0.3,
+"label": "3 · Suma tiempo",
+"headline": "Primero 3 segundos, después 3 minutos",
+"body": "Premia mientras sigue echado, no cuando se levanta. Sube de a poco el tiempo y la distancia. Si se para, vuelve a llevarlo sin retarlo."
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_050.jpg",
+"fx": 0.5,
+"fy": 0.4,
+"label": "4 · Ensayo general",
+"headline": "Practica con el timbre antes del 24",
+"body": "Que alguien toque el timbre: «a tu lugar» + premio. En Nochebuena déjale un juguete para morder en su lugar y que el plan sea aburrido… pero rico."
+},
+{
+"type": "point",
+"label": "Dato TeamFS",
+"big": "!",
+"headline": "Avisa a las visitas: nada de convidarle de la mesa",
+"body": "Los huesos cocidos de pavo o pollo se astillan y el chocolate es tóxico para perros. ¿Se comió algo así o lo ves raro? Consulta a tu veterinario."
+},
+{
+"type": "cta",
+"headline": "¿Tu Bully recibe a las visitas o las «revisa» primero?",
+"highlight": "Cuéntanos en comentarios",
+"bullets": [
+"Guárdalo para practicar esta semana",
+"Compártelo con quien recibe la Nochebuena",
+"Síguenos: mañana, más de la camada de 12"
+]
+}
+]
+}
