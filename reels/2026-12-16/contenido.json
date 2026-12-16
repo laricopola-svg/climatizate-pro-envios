@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-16",
+ "fecha": "2026-12-16",
+ "hora": "19:00",
+ "pilar": "Instalación real (serie «Así quedó en Santiago»)",
+ "tema": "Así quedó en Santiago: ¿la cena de Navidad en el living? 3 decisiones de una instalación que se notan (la 3 casi nadie la piensa)",
+ "audio_ig": "December Magic Peaceful Reveries",
+ "tiktok_title": "¿Cena de Navidad en el living? Así quedó un aire bien instalado en Santiago",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación de cada equipo según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Recibes en Navidad? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu living y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "Así quedó en Santiago", "titulo": "¿La cena de Navidad en el living?", "sub": "3 decisiones que se notan. La 3 casi nadie la piensa.",
+   "voz": "¿La cena de Navidad en el living? Mira esto.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "1 · Ubicación", "titulo": "Arriba y repartiendo", "sub": "Sin soplar directo a la mesa.",
+   "voz": "Uno: arriba, repartiendo parejo, sin soplar a la mesa.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "2 · Recorrido", "titulo": "Corto y ordenado", "sub": "Nada colgando por el muro.",
+   "voz": "Dos: nada colgando por el muro… sale lindo en las fotos.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "3 · La de afuera", "titulo": "Donde no estorba", "sub": "Con espacio para respirar y fuera del paso.",
+   "voz": "Y tres, ojo… la de afuera, lejos de la parrilla.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "Así lo dejamos", "titulo": "Limpio y con garantía", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Tu espacio limpio, y seis meses de garantía.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál te importa más?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál te importa más? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Instalación de aire acondicionado en Santiago 🎄 ¿La cena de Navidad va en el living? Así quedó un aire bien instalado: 1) arriba, repartiendo parejo sin soplar directo a la mesa; 2) recorrido corto, nada colgando por el muro; 3) la que casi nadie piensa: la unidad de afuera con espacio y fuera del paso (lejos de la parrilla). ¿Cuál te importa más? Comenta el número. Mándaselo a quien recibe la cena este año. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #navidad #inverter",
+  "facebook": "¿Este año la cena de Navidad es en tu casa? 🎄 Faltan 9 días y esta semana Santiago anda con calor. Así quedó un aire que instalamos pensando en el living: 1) el equipo arriba, repartiendo parejo, sin soplar directo a la mesa ni al sillón; 2) el recorrido corto y ordenado, sin cables ni tubos colgando por el muro (sale bien hasta en las fotos de la cena); 3) la unidad de afuera con espacio para respirar y fuera del paso, lejos de la parrilla del patio o del balcón. Siempre con terminaciones limpias, tu espacio limpio al terminar y 6 meses de garantía de instalación. Equipos Inverter frío/calor, Midea Airvolution entre otros. Antes de decidir, sube una foto de tu muro al simulador de climatizatepro.cl y mira cómo queda. ¿En qué comuna estás y dónde va la cena? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Instalación de aire acondicionado en Santiago: así quedó en el living antes de la cena de Navidad. Ubicación, recorrido ordenado y unidad exterior fuera del paso. Aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #navidad #MideaAirvolution"
+ }
+}
