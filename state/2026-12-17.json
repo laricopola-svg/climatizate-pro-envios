@@ -4,13 +4,15 @@
  "correo_aprobacion": "1a2810431194bdf7",
  "enviado": "2026-12-16T20:05:00-03:00",
  "modo": "automatico",
- "ultima_revision": null,
+ "ultima_revision": "2026-12-16T20:07:00-03:00",
  "aprendizaje": "Semana 09–16/12 (Metricool; piezas del 15–16/12 con <2 días; Instagram Reels sin datos por publicación salvo 'primera Navidad juntos' 34 vistas/21 alcance/6 interacciones/skip 71 %, 0 guardados y 0 compartidos). TIKTOK mejores: 'primera Navidad como mamá' 714 (09/12, fotos), 'tía del jardín' 474 (12/12, fotos), post manual de Sara 'medallas' 396, 'profe fin de año' 377 (fotos), 'colega amigo secreto' 292 (video). Peores: 'pymes al sol' 68 (15/12, 1 día), 'pyme polerones del equipo' 71 (guía B2B), 'primera Navidad juntos' 130, 'pastelerías' 139 (B2B), 'mamá ya lo tiene todo' 150. FACEBOOK (vistas Reels): 'primera Navidad juntos' 219, 'profe' 215, 'casados' 206, 'primera mamá' 205, 'cena del 24' 202; casi 0 en 'papá primera Navidad' 1, 'suegra' 3, 'hermana' 7, 'tata' 15. PATRÓN: (1) hitos con persona concreta femenina (mamá, tía, profe) + etiqueta/pregunta fácil arriba; los de papá/tata/suegra rinden poco en FB; (2) TikTok fotos gana 3 de los 4 mejores nuestros; (3) B2B genérico es el peor, solo funciona con nicho de temporada; (4) lo real de Sara rinde. APLICADO al 17/12: 10:00 público nuevo 'perrhijo' con pedido real (Zeus) + pregunta de nombre (TikTok fotos); 15:00 EMPRESAS nicho nuevo 'kit de bienvenida para enero' (TikTok video); 19:30 'la mejor tía' + etiqueta (TikTok fotos). Sigue pendiente: fotos/videos nuevos de pedidos reales (el Drive no tiene nada nuevo desde el 11-12).",
  "canva_ia": "sin cupo / error: el 16-12 ~19:45 generate-image (RR.HH. con tazas, termos y polos con logo inventado en oficina navideña) volvió a fallar sin jobId ('Structured content does not match... jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco.",
  "investigacion": "Chile: faltan 8 días para Navidad; CNC (The Clinic 14-12): presupuesto promedio de regalos $117.300 (-5,4 %), 87 % comprará regalos, 43 % gastará menos, compras por redes sociales 19,7 % (35 % entre 18–30 años), 28,4 % en ferias y negocios locales. Audio Reels (Metricool 02-12): Last Christmas, Christmas Vibes (AndrisMusic), Un Beso y Una Flor, Callaita, Labour. TikTok (que.es 01-12 / SocialPilot dic): Housewife, Can I Ride, Numbers (TEMPOREX), Coming Up Roses, Jingle Bell Rock Brazil; formatos 'brr basket', 'wait, let me wipe the lens' reveal, 'in this town' storytelling.",
  "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días: zeus (03-12), poleron_suyai (03-12), tia (03-12), maquetas polo azul rey/rojo/marino.",
  "respuestas_procesadas": [],
- "cambios": [],
+ "cambios": [
+  "16-12 20:07: sin respuestas de Sara; redes OK (8188736); audio de los 3 videos OK (-18,5 a -18,7 dB); WhatsApp OK; 9 posts programados (IG Reel/FB Reel/TikTok: 10:00 fotos, 15:00 video, 19:30 fotos). IG: Jingle Bell Rock Brazil y Hot Cocoa Swing solo original_sound, Christmas Vibes sin match → Letters To The North Pole (TrackTribe, de la lista de candidatos); Numbers TEMPOREX resolvió a original_sound → corregido con updateScheduledPost a Level Up (cand. 3); Last Christmas y December Magic sin match → Christmas Medley (Ecklectic Music). Correo 'Publicación programada' enviado."
+ ],
  "publicaciones": [
   {
    "numero": 1,
@@ -59,8 +61,28 @@
    "ia": false,
    "fuente": "Real: polerón Zeus (pedido real, foto recortada para sacar el logo antiguo) y polerón Suyai (diseño de mascota), mejoradas con IA local",
    "avisos": "Aparece la foto y el nombre de la mascota de un cliente (Zeus) y el nombre 'Suyai': confirma que el cliente autoriza mostrarlos. Sin personas en esta pieza.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 471986268,
+     "uuid": "1524965587243845802",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1524965587243845802"
+    },
+    {
+     "red": "facebook",
+     "id": 471986559,
+     "uuid": "1878003263559451666",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1878003263559451666"
+    },
+    {
+     "red": "tiktok",
+     "id": 471986596,
+     "uuid": "-9169162173024940651",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-9169162173024940651"
+    }
+   ],
+   "audio_ig_usado": "Letters To The North Pole (Reels Sound - Photo Dump) – TrackTribe (1851683862392778)"
   },
   {
    "numero": 2,
@@ -111,8 +133,28 @@
    "ia": false,
    "fuente": "Maquetas referenciales con logo inventado 'Cerro Alto' (banco/mockups) y catálogo de piqué, mejoradas con IA local",
    "avisos": "Sin rostros ni marcas de clientes (logo inventado). Canva generate-image volvió a fallar, por eso no hay persona en esta pieza.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 471986985,
+     "uuid": "-4237741166053799347",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4237741166053799347"
+    },
+    {
+     "red": "facebook",
+     "id": 471987277,
+     "uuid": "-4391403087832396143",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4391403087832396143"
+    },
+    {
+     "red": "tiktok",
+     "id": 471987290,
+     "uuid": "-1448240059024717464",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1448240059024717464"
+    }
+   ],
+   "audio_ig_usado": "Level Up – Giulio Cercato (849342490718599)"
   },
   {
    "numero": 3,
@@ -159,8 +201,28 @@
    "ia": false,
    "fuente": "Real: polerón 'La mejor tía del mundo' con modelo (sin rostro), última vez 03-12, mejorada con IA local",
    "avisos": "Modelo de frente con la cara fuera de cuadro. Foto ya usada el 03-12 (14 días).",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 471987913,
+     "uuid": "-2183831548688972643",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2183831548688972643"
+    },
+    {
+     "red": "facebook",
+     "id": 471987941,
+     "uuid": "661759021208192317",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=661759021208192317"
+    },
+    {
+     "red": "tiktok",
+     "id": 471987968,
+     "uuid": "6054665692229552818",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6054665692229552818"
+    }
+   ],
+   "audio_ig_usado": "Christmas Medley (Reels Sound - Listicle) – Ecklectic Music (1563654357995417)"
   }
  ],
  "personas_en_piezas": "1 de 3 con persona (19:30). Canva IA falló, por eso la pieza de empresas va con maquetas sin persona."
