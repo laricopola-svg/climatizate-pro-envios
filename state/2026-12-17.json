@@ -1,0 +1,140 @@
+{
+ "fecha": "2026-12-17",
+ "dia": "jueves (impar: Bully 11:00 y 20:30, Cane Corso 15:00; 11:00 = campaña camada Bully)",
+ "threadId": "1a283624a617add4",
+ "messageId": "1a283624a617add4",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-17 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "6/15 (Jue 17: 'semana de los ojos', carrusel en vez de Reel por falta de video nuevo y por rotación de formatos)",
+  "siguiente": "Vie 18: Fichas de los padres (peso, ABKC) - pedido al dueño"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (16-dic Reel)",
+  "15:00": "imagen única IA (16-dic carrusel)",
+  "20:30": "Reel fichas reales (16-dic imagen única IA)"
+ },
+ "tendencias_usadas": [
+  "My Moon My Man – Speetha (top 10 Reels, metricool.com/trending-instagram-songs 02-dic; trend 'My Moon My Meow' en TikTok) -> 20:30, audio IG no disponible: December Magic",
+  "Verano Chile: temporada de garrapatas (calor, notas g5noticias/CNN Chile dic-2026) -> 15:00",
+  "Calendario aprobado campaña camada (día 10 de vida) -> 11:00"
+ ],
+ "drive": "Drive TeamFS revisado 17-dic: sin fotos/videos nuevos desde el 10-dic. Se reusaron fotos camada ya descargadas (1brEu4cC, 1q08eg3R, 1Tvhnjay, frame 11JNhlsC). Pedido en el correo video de ojos abriéndose + peso/papeles ABKC de los padres.",
+ "errores": [
+  "Canva generate-image falló 2 veces el 17-dic (respuesta sin jobId): pieza IA con ilustración reutilizada MAHcqQzOjPM (usada 10-dic)",
+  "Audio IG 'My Moon My Man' sin versión en catálogo; la búsqueda 'My Moon My Man Speetha' resolvió por error a 'Cut You Off' (Gihon The Lion) y creó el post con texto provisional 'x': corregido al tiro con updateScheduledPost (December Magic 1149816874296018 + texto completo)",
+  "Gmail: los adjuntos por referencia deben estar en la carpeta de trabajo (/home/claude/climatizate-pro-envios), no en /home/claude/teamfs-media",
+  "add_repo no disponible; clone/push funcionaron"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 6: 'Día 10: llega la semana de los ojos, 24 ojitos por abrirse' (abren días 10-14, ojos azulados de bebé, luz suave sin flash, nunca abrir con los dedos -> veterinario) + Dato oídos semana 3; CTA apuesta color de ojos, concurso nombres, síguenos fichas de los padres",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "fuente": "Drive (1brEu4cC, 1q08eg3R, 11JNhlsC, 1Tvhnjay; ya usadas) vía repo",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-17-1100-semana-de-los-ojos",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-17-1100-semana-de-los-ojos/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-17-1100-semana-de-los-ojos/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-17-1100-semana-de-los-ojos/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-17-1100-semana-de-los-ojos/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-17-1100-semana-de-los-ojos/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-17-1100-semana-de-los-ojos/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-17-1100-semana-de-los-ojos/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 472523927,
+     "uuid": "2843579777436567829",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 32 'Queen revisa todo lo que entra. Tú revisa lo que trae ella': revisión de garrapatas en 4 pasos (orejas/cuello/collar, dedos-axilas-ingle, a contrapelo, no apretar ni quemar: pinza fina o veterinario) + Dato antiparasitario con el veterinario; CTA ADUANA, síguenos cap. 33",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA ilustración (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHcqQzOjPM (Queen calcada de cc_006, refri; usada 10-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHd-cO0ylg (copia de DAHd4TP_2tM)",
+   "carpeta": "publicaciones/2026-12-17-1500-garrapatas-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-16371071440146411814.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 472521359,
+     "uuid": "-5357801960119975569",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Trend 'My Moon My Man': Bella y Krypto 'pareja del año'? Spoiler: compañeros de pega (Bella posa, Krypto pose de campeón, Bella ni lo mira) + Dato: parejas de cría por registro, salud, temperamento y edad (Ragnar x Dakota); CTA votar pareja/colegas, síguenos fichas de los padres",
+   "raza": "American Bully (Bella, Krypto, Ragnar, Dakota)",
+   "formato": "Reel 17,5 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas)",
+   "voz": false,
+   "fuente": "repo marca/fichas (bella_krypto, krypto_vs_bella, bella_poster, ragnar_dakota, ragnar_xl_ficha)",
+   "isAiGenerated": false,
+   "audio": "IG: December Magic – Peaceful Reveries 1149816874296018 (music), audio 100/video 0 (My Moon My Man no está en catálogo); FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-17-2030-my-moon-bella-krypto",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-17-2030-my-moon-bella-krypto/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-11912519234262031517.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 472524562,
+     "id_anterior": 472524265,
+     "uuid": "2857904771988604136",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 472524699,
+     "uuid": "3072549272088627805",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
