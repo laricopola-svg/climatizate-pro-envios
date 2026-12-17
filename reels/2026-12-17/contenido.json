@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-17",
+ "fecha": "2026-12-17",
+ "hora": "19:00",
+ "pilar": "Tips Midea (serie «Tu Midea puede más»)",
+ "tema": "Tu Midea puede más #14: después de 34 °C hoy baja a 27 °C… 3 funciones de tu Midea para un día templado (la 3 casi nadie la usa)",
+ "audio_ig": "Deck The Halls (Jazz) Global Genius",
+ "tiktok_title": "Hoy baja a 27 °C: 3 funciones de tu Midea Airvolution para un día templado",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Cuál vas a probar? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "Tu Midea puede más #14", "titulo": "Hoy baja a 27 °C: ¿qué hago con el aire?", "sub": "La 3 casi nadie la usa",
+   "voz": "¿Hoy baja a veintisiete grados? Tu Midea, así.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "1 · Timer", "titulo": "Que se apague solo", "sub": "Cuando baja el calor de la tarde.",
+   "voz": "Uno: Timer… se apaga solito cuando baja el sol.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "2 · Follow Me", "titulo": "Mide donde estás tú", "sub": "Según modelo y control.",
+   "voz": "Dos: Follow Me mide el aire donde estás tú.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "3 · App WiFi", "titulo": "Mira cuánto gastó", "sub": "Después de tres días de calor.",
+   "voz": "Y tres, ojo… la app te muestra cuánto gastó.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Así lo dejamos", "titulo": "Bien instalado, gasta justo", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Bien instalado, no trabaja de más… ni en el calorón.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál vas a probar?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál vas a probar? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution en un día templado 🌤️ Después de los 34 °C, hoy Santiago baja a unos 27 °C. 1) Timer: que se apague solito cuando baja el calor de la tarde. 2) Follow Me: mide la temperatura donde estás tú. 3) La que casi nadie usa: en la app WiFi ves cuánto gastó en los días de calor. ¿Cuál vas a probar? Comenta el número. Mándaselo a quien tiene Midea en la casa. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #inverter #verano",
+  "facebook": "Después de varios días de calor fuerte (hasta 34 °C el martes, según Meteored), hoy jueves Santiago baja a unos 27 °C y podrían caer chubascos aislados, sobre todo hacia la precordillera 🌤️ Si tienes un Midea Airvolution, aprovecha 3 funciones para un día templado: 1) Timer, para que se apague solito cuando baja el calor de la tarde; 2) Follow Me, que mide la temperatura donde está el control, o sea donde estás tú; 3) la que casi nadie usa: en la app WiFi puedes ver cuánto consumió el equipo en estos días de calor (funciones según modelo y control). Y ojo: un equipo bien ubicado y bien instalado no tiene que trabajar de más, ni en los días de calorón. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. ¿En qué comuna estás y cuál vas a probar? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution: hoy baja a 27 °C en Santiago. 3 funciones del aire acondicionado para un día templado: Timer, Follow Me y el consumo en la app WiFi (la 3 casi nadie la usa). Aire acondicionado Inverter con instalación ordenada y garantía. Funciones según modelo y control. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #instalación #verano"
+ }
+}

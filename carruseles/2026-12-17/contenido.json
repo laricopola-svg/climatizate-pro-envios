@@ -1,0 +1,88 @@
+{
+ "tema": "Hoy refresca y el viernes viento: ¿mito o verdad? 6 creencias sobre tu aire en días templados (la 6 casi nadie la cree)",
+ "fecha": "2026-12-17",
+ "id": "2026-12-17",
+ "pilar": "Mitos (aire en días templados, chubascos y viento)",
+ "primer_comentario": "📲 ¿Cuántas creías? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro, dónde iría la unidad de afuera y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "¿Mito o verdad?",
+   "titulo": "6 creencias sobre tu aire <span class=c>en días templados</span>",
+   "texto": "Hoy baja a 27 °C, puede haber chubascos y el viernes viento. La 6 casi nadie la cree. Guárdalo."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Mitos del 1 al 3",
+   "titulo": "Cuando <span class=f>refresca</span>",
+   "items": [
+    {"icono": "🌤", "t": "1. «Si refresca, el aire no sirve»: MITO", "d": "Es Inverter frío/calor: mantiene la pieza pareja todo el año, con poco esfuerzo."},
+    {"icono": "🚪", "t": "2. «Cerrar la pieza da lo mismo»: MITO", "d": "Puertas y ventanas cerradas = el equipo trabaja menos."},
+    {"icono": "⚡", "t": "3. «Turbo todo el día enfría mejor»: MITO", "d": "Turbo un ratito al llegar; ya fresco, ECO+ (según modelo).", "calor": true}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Mitos del 4 al 6",
+   "titulo": "Chubascos y <span class=c>viento</span>",
+   "items": [
+    {"icono": "☔", "t": "4. «Con lluvia hay que taparla»: MITO", "d": "La de afuera está hecha para estar afuera. Tapada con plástico no respira."},
+    {"icono": "⏱", "t": "5. «El Timer es solo para dormir»: MITO", "d": "También sirve para que se apague solo cuando baja el calor de la tarde (según modelo)."},
+    {"icono": "🔩", "t": "6. «Afuera da lo mismo cómo la fijen»: MITO", "d": "Con rachas de viento se nota: base firme, nivelada y con espacio para botar el aire.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Para un día como hoy",
+   "titulo": "¿Qué hago <span class=f>a qué hora</span>?",
+   "filas": [
+    ["Mañana fresca", "Apagado o ventilar"],
+    ["Tarde tibia", "Temperatura moderada + ECO+"],
+    ["Baja el sol", "Timer, se apaga solo"],
+    ["Noche fresca", "Modo calor, mismo equipo"]
+   ],
+   "nota": "Funciones según modelo y control."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "La 6, explicada",
+   "titulo": "¿A la rápida o <span class=f>bien fijada</span>?",
+   "a": {"t": "A la rápida", "xs": ["Base que se mueve", "Pegada a un muro, sin aire", "Cañerías sueltas al viento"]},
+   "b": {"t": "Bien instalada", "xs": ["Base firme y nivelada", "Espacio para respirar", "Recorrido ordenado y protegido"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": "50% 0%",
+   "ajuste": "completa",
+   "kicker": "Instalación real · mito 6",
+   "titulo": "Adentro arriba, afuera firme y despejada",
+   "texto": "La unidad de afuera en el balcón, con espacio para respirar y el recorrido corto y ordenado.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Así lo instalamos",
+   "titulo": "Bien fijado <span class=c>y bien terminado</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Pensamos dónde va la de afuera", "d": "Base firme, espacio para respirar y el agua bien resuelta."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Canaleta, terminaciones limpias y tu espacio limpio al terminar."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Cuántas creías?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos una foto de tu muro, dónde iría la de afuera y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado en días templados 🌤️ ¿Mito o verdad? 1) Si refresca, el aire no sirve: mito, es frío/calor. 2) Cerrar la pieza da lo mismo: mito. 3) Turbo todo el día enfría mejor: mito. 4) Con lluvia hay que tapar la de afuera: mito. 5) El Timer es solo para dormir: mito. 6) La que casi nadie cree: afuera SÍ importa cómo la fijen. ¿Cuántas creías? Comenta el número. Guárdalo y mándaselo a quien está por instalar. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #inverter #mitos #verano",
+  "facebook": "Hoy jueves Santiago baja a unos 27 °C, con posibles chubascos aislados, y para el viernes Meteored anticipa rachas de viento de más de 40 km/h en comunas del poniente 🌬️ ¿Mito o verdad? 1) «Si refresca, el aire no sirve»: mito, los equipos Inverter frío/calor climatizan todo el año. 2) «Cerrar la pieza da lo mismo»: mito, con puertas y ventanas cerradas el equipo trabaja menos. 3) «Turbo todo el día enfría mejor»: mito, Turbo un ratito al llegar y después ECO+. 4) «Con lluvia hay que tapar la unidad de afuera»: mito, está hecha para estar afuera y tapada con plástico no respira. 5) «El Timer es solo para dormir»: mito, también sirve para que se apague solo cuando baja el calor de la tarde (funciones según modelo y control). 6) La que casi nadie cree: «afuera da lo mismo cómo la fijen»… mito: con viento se nota una base firme, nivelada y con espacio para respirar. Por eso en Climatízate Pro pensamos dónde va cada unidad, con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación; puedes ver cómo queda con el simulador de climatizatepro.cl. ¿En qué comuna estás y dónde iría tu unidad de afuera? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Mitos del aire acondicionado en días templados en Santiago: frío/calor, Turbo, Timer, lluvia y viento (la 6 casi nadie la cree). Aire acondicionado Inverter, Midea Airvolution entre otros, con instalación firme, ordenada y garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #mitos",
+  "linkedin": "En oficinas, consultas y locales comerciales, la climatización no es solo para los días de calor extremo. En jornadas templadas, con chubascos o viento, algunas prácticas marcan la diferencia: mantener espacios cerrados mientras el equipo funciona, usar modos de alta potencia solo al inicio y luego modos de ahorro, programar el apagado cuando baja la demanda de la tarde y no cubrir las unidades exteriores, que están diseñadas para la intemperie y necesitan circulación de aire. La instalación también cuenta: una unidad exterior con base firme y nivelada, espacio para disipar calor y recorridos ordenados y protegidos resiste mejor rachas de viento y lluvia. En Climatízate Pro instalamos equipos split muro Inverter frío/calor con terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
