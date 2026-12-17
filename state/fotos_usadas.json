@@ -357,6 +357,11 @@
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-17",
+   "carpeta": "publicaciones/2026-12-17-2030-my-moon-bella-krypto",
+   "portada": false
   }
  ],
  "marca/fichas/ragnar_poster.jpg": [
@@ -473,6 +478,11 @@
    "fecha": "2026-12-12",
    "carpeta": "publicaciones/2026-12-12-1500-foto-navidad-bully",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-17",
+   "carpeta": "publicaciones/2026-12-17-2030-my-moon-bella-krypto",
+   "portada": false
   }
  ],
  "marca/fichas/kopito_poster.jpg": [
@@ -551,6 +561,11 @@
   {
    "fecha": "2026-12-09",
    "carpeta": "publicaciones/2026-12-09-2030-locked-in-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-17",
+   "carpeta": "publicaciones/2026-12-17-2030-my-moon-bella-krypto",
    "portada": false
   }
  ],
@@ -1076,6 +1091,11 @@
    "fecha": "2026-10-25",
    "carpeta": "publicaciones/2026-10-25-2030-estoy-bien-manada",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-17",
+   "carpeta": "publicaciones/2026-12-17-2030-my-moon-bella-krypto",
+   "portada": true
   }
  ],
  "banco/american-bully/bully_015.jpg": [
@@ -1142,6 +1162,11 @@
   {
    "fecha": "2026-12-11",
    "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-17",
+   "carpeta": "publicaciones/2026-12-17-2030-my-moon-bella-krypto",
    "portada": false
   }
  ],
@@ -2971,6 +2996,34 @@
    "carpeta": "publicaciones/2026-12-15-1100-exigir-antes-de-reservar",
    "portada": false,
    "drive_id": "11JNhlsCAP5m76lGWwkc8rx6CxjaKWSQ8"
+  }
+ ],
+ "publicaciones/2026-12-17-1100-semana-de-los-ojos/src_cachorros_1brEu4cC.jpg": [
+  {
+   "fecha": "2026-12-17",
+   "carpeta": "publicaciones/2026-12-17-1100-semana-de-los-ojos",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-17-1100-semana-de-los-ojos/src_dakota_camada_1q08eg3R.jpg": [
+  {
+   "fecha": "2026-12-17",
+   "carpeta": "publicaciones/2026-12-17-1100-semana-de-los-ojos",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-17-1100-semana-de-los-ojos/src_camada_frame.jpg": [
+  {
+   "fecha": "2026-12-17",
+   "carpeta": "publicaciones/2026-12-17-1100-semana-de-los-ojos",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-17-1100-semana-de-los-ojos/src_dakota_2cach_1Tvhnjay.jpg": [
+  {
+   "fecha": "2026-12-17",
+   "carpeta": "publicaciones/2026-12-17-1100-semana-de-los-ojos",
+   "portada": false
   }
  ]
 }

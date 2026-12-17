@@ -1,0 +1,49 @@
+{
+"clips": [
+{
+"photo": "marca/fichas/bella_krypto.jpg",
+"fit": "contain",
+"text": "Internet: «son la pareja del año»",
+"sub": "Bella y Krypto de TeamFS",
+"size": 90,
+"dur": 2.4
+},
+{
+"photo": "marca/fichas/krypto_vs_bella.jpg",
+"fit": "contain",
+"text": "Spoiler: son compañeros de pega",
+"sub": "Ella posa 365 días al año. Él hace pose de campeón.",
+"size": 86,
+"dur": 3.0
+},
+{
+"photo": "marca/fichas/bella_poster.jpg",
+"fit": "contain",
+"text": "Bella cuando le dicen «tu pololo»",
+"sub": "…ni lo mira",
+"size": 86,
+"dur": 2.8
+},
+{
+"photo": "marca/fichas/ragnar_dakota.jpg",
+"fit": "contain",
+"text": "En TeamFS las parejas no se eligen por química",
+"sub": "Ragnar × Dakota: 12 cachorros ABKC, elegidos con criterio",
+"size": 80,
+"dur": 3.4
+},
+{
+"photo": "marca/fichas/ragnar_xl_ficha.jpg",
+"fit": "contain",
+"text": "Dato TeamFS",
+"sub": "Pareja de cría = registro de ambos, salud revisada, buen temperamento y edad adulta. No es química: es criterio",
+"size": 86,
+"dur": 5.0
+}
+],
+"end": {
+"title": "Síguenos: mañana, las fichas de papá y mamá",
+"sub": "American Bully ABKC · Cane Corso KCC",
+"dur": 2.6
+}
+}
