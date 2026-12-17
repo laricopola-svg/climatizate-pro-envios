@@ -1,0 +1,48 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/mockups/poleron_marino_logo_lumi.jpg",
+"pos": [
+0.5,
+0.42
+],
+"chip": "Peluquerías, barberías y salones",
+"titulo": "¿En diciembre tu salón no da abasto?",
+"resaltar": [
+"no da abasto"
+],
+"sub": "Que tu equipo se vea como marca"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/cat_pique_hombre.jpg",
+"ajuste": "completa",
+"chip": "1 · Polera piqué",
+"titulo": "Con tu logo, en el color de tu salón",
+"resaltar": [
+"tu logo"
+],
+"sub": "Estampado DTF en pecho y espalda."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/cat_poleron_polo_colores.jpg",
+"ajuste": "completa",
+"chip": "2 · Polerón",
+"titulo": "Para la tarde, con el mismo logo",
+"resaltar": [
+"mismo logo"
+],
+"sub": "También delantales. Imagen referencial, logo inventado."
+},
+{
+"tipo": "cta",
+"titulo": "¿Cuántas son en tu salón? Comenta",
+"resaltar": [
+"Comenta"
+],
+"sub": "También frascos, botellas y tazas con tu logo (UV DTF). Te mostramos la maqueta antes."
+}
+]
+}

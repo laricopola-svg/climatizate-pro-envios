@@ -1,0 +1,59 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/educadora_top.jpg",
+"pos": [
+0.3,
+0.35
+],
+"chip": "Querido Viejito Pascuero",
+"titulo": "Soy talla M… y este año cuidé a todo el mundo",
+"resaltar": [
+"talla M"
+],
+"sub": "Ahora me toca a mí"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/prof_diferencial_top.jpg",
+"ajuste": "completa",
+"chip": "Mi profesión",
+"titulo": "Adelante y en la espalda",
+"resaltar": [
+"en la espalda"
+],
+"sub": "Con los símbolos y colores que me representan."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/matrona_roja.jpg",
+"ajuste": "completa",
+"chip": "Mi vocación",
+"titulo": "Con mi frase y en las mangas",
+"resaltar": [
+"mangas"
+],
+"sub": "Educadora, profe, matrona… tú eliges."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/cat_canguro.jpg",
+"ajuste": "completa",
+"chip": "Mi color",
+"titulo": "El polerón en el color que yo quiera",
+"resaltar": [
+"yo quiera"
+],
+"sub": "Estampado DTF. Te mostramos la maqueta antes."
+},
+{
+"tipo": "cta",
+"titulo": "¿Qué talla eres? Comenta y mándaselo a quien te regala",
+"resaltar": [
+"mándaselo"
+],
+"sub": "Cotiza por WhatsApp. Pide con tiempo."
+}
+]
+}

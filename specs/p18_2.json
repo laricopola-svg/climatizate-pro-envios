@@ -1,0 +1,59 @@
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/paciencia.jpg",
+"pos": [
+0.5,
+0.45
+],
+"chip": "Faltan 7 días",
+"titulo": "¿Eres de las que compra el regalo el 23?",
+"resaltar": [
+"el 23"
+],
+"sub": "Estas 3 frases nunca fallan"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/paciencia.jpg",
+"ajuste": "completa",
+"chip": "1",
+"titulo": "Bajo nivel de paciencia",
+"resaltar": [
+"paciencia"
+],
+"sub": "Para la que avisa antes de explotar."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/pollito_zoom.jpg",
+"ajuste": "completa",
+"chip": "2",
+"titulo": "Me cansé de ser buena onda",
+"resaltar": [
+"buena onda"
+],
+"sub": "Para el que presta todo y nunca le devuelven."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/frase_pausa_dramatica.jpg",
+"ajuste": "completa",
+"chip": "3",
+"titulo": "Pausa dramática.",
+"resaltar": [
+"dramática"
+],
+"sub": "Para la reina del drama de la familia."
+},
+{
+"tipo": "cta",
+"titulo": "¿1, 2 o 3? Comenta y etiqueta a quien se la regalarías",
+"resaltar": [
+"etiqueta"
+],
+"sub": "O tu propia frase. Cotiza por WhatsApp."
+}
+]
+}
