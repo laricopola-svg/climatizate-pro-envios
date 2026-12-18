@@ -1,6 +1,7 @@
 {"slides":[
-{"tipo":"portada","foto":"/home/claude/svmedia/banco/colibri.jpg","pos":[0.5,0.45],"chip":"Guía rápida","titulo":"Cómo pedir tu polerón personalizado en 4 pasos","resaltar":["4 pasos"],"sub":"Guárdalo para tu pedido de Navidad"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/conjunto.jpg","pos":[0.5,0.45],"chip":"Paso 1","titulo":"Elige la prenda","resaltar":["prenda"],"sub":"Polera, polerón canguro, buzo, short, bolsa o mochila. También hay línea niños."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/corazon.jpg","pos":[0.5,0.4],"chip":"Paso 2","titulo":"Elige el diseño: frase, nombre o tu propio archivo","resaltar":["tu propio archivo"],"sub":"Un dibujo simple, una frase que te represente o el logo de tu equipo."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/colibri.jpg","pos":[0.5,0.68],"chip":"Paso 3","titulo":"Decide dónde va: pecho, espalda o mangas","resaltar":["mangas"],"sub":"Las mangas cambian todo el polerón. Mira este colibrí."},
-{"tipo":"cta","titulo":"Paso 4: apruebas tu maqueta y la estampamos","resaltar":["maqueta"],"sub":"Te mostramos cómo quedará antes de producir. Pide con tiempo para Navidad."}]}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/educadora_parvulos_top.jpg","pos":[0.2,0.3],"chip":"Directoras de jardín y colegios","titulo":"¿Qué le regalas a tu equipo este año?","resaltar":["tu equipo"],"sub":"Que se note que son un equipo"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/educadora_parvulos.jpg","ajuste":"completa","chip":"1 · Polerón con su nombre","titulo":"Su nombre adelante, su profesión atrás","resaltar":["su profesión"],"sub":"Estampado DTF, con dibujitos en las mangas."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/miss_pabla.jpg","ajuste":"completa","chip":"2 · Su ilustración","titulo":"Cada tía, con su propio diseño","resaltar":["propio diseño"],"sub":"Pedido real. Tú eliges el color."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/bolsa.png","ajuste":"completa","chip":"3 · Bolsa de tela","titulo":"Y una bolsa para el material","resaltar":["bolsa"],"sub":"También tazas y botellas con UV DTF."},
+{"tipo":"cta","titulo":"¿Cuántas son en tu equipo? Comenta","resaltar":["Comenta"],"sub":"Te mostramos la maqueta antes de producir. Pide con tiempo."}
+]}

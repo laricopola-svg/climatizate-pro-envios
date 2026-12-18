@@ -1,2 +1,7 @@
 {"slides":[
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/mochila.png","ajuste":"completa","chip":"Fin de año escolar","titulo":"Una mochila con SU nombre para cerrar el año","resaltar":["SU nombre"],"sub":"Diseño y nombre a elección: para tu peque, el curso o la tía del jardín."}]}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/bendecida.jpg","pos":[0.5,0.35],"chip":"Faltan 5 días","titulo":"¿Te dijo “no me regales nada”?","resaltar":["no me regales nada"],"sub":"No le creas"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/bendecida.jpg","ajuste":"completa","chip":"1 · La romántica","titulo":"Bendecida, con mariposas en las mangas","resaltar":["mariposas"],"sub":"Estampado DTF a todo color."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/corazon.jpg","ajuste":"completa","chip":"2 · El regalón","titulo":"Polerón y buzo con un latido","resaltar":["latido"],"sub":"Para regalonear en el sillón."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/frase_sentido_comun.jpg","ajuste":"completa","chip":"3 · El que discute todo","titulo":"Si tan solo el sentido común fuese común…","resaltar":["sentido común"],"sub":"Para el que siempre tiene la razón."},
+{"tipo":"cta","titulo":"¿1, 2 o 3? Comenta y etiquétalo","resaltar":["etiquétalo"],"sub":"Tu frase, su nombre o tu diseño. Te mostramos la maqueta antes."}
+]}
