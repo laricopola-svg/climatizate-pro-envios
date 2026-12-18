@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a286299b40489f7",
   "enviado": "2026-12-17T19:40:22-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-18T07:04:00-03:00",
+  "ultima_revision": "2026-12-18T08:04:00-03:00",
   "aprendizaje": "Semana 10–17/12 (Metricool). TIKTOK mejores: 'tía del jardín' 483 (12/12, fotos), post manual de Sara 'medallas' 396, 'profe fin de año' 377 (fotos), 'colega amigo secreto' 293 (video), 'primera Navidad como papá' 280, 'licenciados' 277 (fotos), 'cena del 24' 273; B2B 'colonias de verano' 250 en 1 día (video). Peores: 'calcetines papá' 89 (1 día), 'pymes al sol' 93, 'pastelerías' 139, 'mamá ya lo tiene todo' 151, 'casados' 154, 'tata' 168. FACEBOOK (vistas Reels): profe 215, casados 210, cena 24 203, mamá todo 199, tía jardín 187, colega 163, pyme cena 149; casi 0: papá 1, suegra 3, hermana 7, tata 15. INSTAGRAM: solo 'profe' con datos por Reel (33 vistas, 27 alcance, 7 interacciones, 0 guardados/compartidos, skip 77,8 %). PATRÓN: (1) profesiones/persona femenina concreta siguen siendo lo mejor en TikTok y FB; (2) TikTok fotos gana la mayoría de los top; (3) B2B solo rinde con nicho de temporada (colonias); (4) papá/tata/suegra/hermana rinden casi 0 en FB. APLICADO al 18/12: 10:00 profesiones con ángulo nuevo (trend 'Querido Viejito Pascuero, soy talla M', auto-regalo + 'mándaselo a quien te regala', TikTok video); 15:00 humor 'regalo de último minuto' elige 1-2-3 + etiqueta (TikTok fotos); 19:30 EMPRESAS nicho nuevo de temporada: peluquerías, barberías y salones (TikTok video).",
   "canva_ia": "sin cupo / error: el 17-12 ~19:50 generate-image falló 2 veces con 'Structured content does not match the tool's output schema: data must have required property jobId' (sin jobId); no se reintentó más. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco; personas solo en la pieza 1 (modelos del catálogo).",
   "investigacion": "Chile: faltan 7 días para Navidad. Emol/WTW (15-12): 74 % de las grandes empresas da aguinaldo (promedio $173.000), 36 % entrega regalos y 54 % hace celebración de Navidad. Tendencias TikTok (SocialPilot 15-12, 15–25 dic): sonidos 'boom clap' (sped up), 'DOD' JT, 'Everything On Fire', 'Christmas' Cipta Santika & neozilla, 'Deck the Halls x Blow the Whistle' Dj Izzy Duzzit; formatos Boss vs. New Guy, 'Losing Our Baby Faces Together', vlogmas; 18-12 National Ugly Christmas Sweater Day. YPulse (11-12): trend 'Dear Santa, I'm a size 3'. Metricool IG (última lista 02-12): Y Viva España, Un Beso y Una Flor, La Nieve, Labour, Last Christmas, Christmas Vibes.",
@@ -13,7 +13,8 @@
   "cambios": [
     "17-12 20:05: sin respuestas de Sara; redes OK (8188736); audio de los 3 videos OK (-18,2 a -19,1 dB); WhatsApp OK; 9 posts programados (IG Reel/FB Reel/TikTok: 10:00 video, 15:00 fotos, 19:30 video). IG: 'Christmas Cipta Santika' sin match → Deck The Halls (Jazz) Global Genius (cand. 3); 'Deck the Halls x Blow the Whistle' sin match → Three Hand Jack (Brian Withycombe); Hello Sunshine (Trout Recording) OK. Correo 'Publicación programada' enviado.",
     "2026-12-17 21:03 revisión: sin respuestas de Sara; las 3 siguen programadas.",
-    "2026-12-18 07:04 revisión: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+    "2026-12-18 07:04 revisión: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar.",
+    "2026-12-18 08:04 revisión: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
   ],
   "publicaciones": [
     {
