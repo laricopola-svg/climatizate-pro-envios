@@ -1,0 +1,88 @@
+{
+ "tema": "Vuelven los 32 °C: ¿tu aire no da abasto? 6 razones por las que tu pieza no enfría (la 6 casi nadie la sospecha)",
+ "fecha": "2026-12-18",
+ "id": "2026-12-18",
+ "pilar": "Educativo (por qué la pieza no enfría con calor)",
+ "primer_comentario": "📲 ¿Cuál es la tuya? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu equipo o de tu muro, los m² de la pieza y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "Vuelve el calor · Guía fácil",
+   "titulo": "¿Tu aire <span class=c>no da abasto</span>?",
+   "texto": "6 razones por las que tu pieza no enfría con 32 °C. La 6 casi nadie la sospecha. Guárdalo."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Razones 1 a 3",
+   "titulo": "Lo que puedes <span class=f>revisar hoy</span>",
+   "items": [
+    {"icono": "🧼", "t": "1. Filtros con polvo", "d": "El aire no pasa y trabaja forzado. Límpialos con el equipo apagado y según su manual."},
+    {"icono": "☀", "t": "2. Sol directo por la ventana", "d": "Cierra cortinas desde el mediodía, antes de que la pieza se caliente."},
+    {"icono": "🚪", "t": "3. Puerta o ventana abierta", "d": "Enfría la pieza, no el pasillo ni la calle.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Razones 4 a 6",
+   "titulo": "Lo que depende de <span class=c>la instalación</span>",
+   "items": [
+    {"icono": "📏", "t": "4. Capacidad chica para tus m²", "d": "Si quedó justo o corto, con 32 °C no alcanza. Se confirma al evaluar tu espacio."},
+    {"icono": "🌬", "t": "5. La de afuera sin aire", "d": "Encerrada, tapada o con cosas encima no bota el calor."},
+    {"icono": "🎯", "t": "6. Mal ubicado", "d": "En un rincón o tapado por un mueble, solo enfría cerca de él. La que casi nadie sospecha.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Para este finde",
+   "titulo": "¿Qué hago <span class=f>si…</span>?",
+   "filas": [
+    ["Entra mucho sol", "Cortinas desde el mediodía"],
+    ["Filtros con polvo", "Limpiar con el equipo apagado"],
+    ["Enfría solo cerca", "Revisar ubicación y capacidad"],
+    ["Gotea o suena raro", "Revisión técnica"]
+   ],
+   "nota": "Nada de abrir el equipo ni tocar el gas: eso lo hace un técnico."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "El error de siempre",
+   "titulo": "¿Bajarle al control o <span class=f>ver la causa</span>?",
+   "a": {"t": "Bajarle a 16 °C", "xs": ["Trabaja más rato", "Sube la cuenta", "La causa sigue ahí"]},
+   "b": {"t": "Revisar la causa", "xs": ["Filtros, sol y puertas", "Temperatura moderada", "Ubicación y capacidad justas"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": "92% 30%",
+   "ajuste": "auto",
+   "kicker": "Instalación real · razón 6",
+   "titulo": "Arriba y despejado, reparte a todo el espacio",
+   "texto": "Sin muebles ni cortinas delante: el aire llega a toda la pieza, no solo al rincón.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Así lo instalamos",
+   "titulo": "Que enfríe <span class=c>donde estás tú</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Capacidad y ubicación justas", "d": "Según tus m², el sol y dónde va la de afuera."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, terminaciones limpias y tu espacio limpio."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Cuál es la tuya?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos una foto de tu equipo o de tu muro, los m² y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado que no enfría ☀️ Vuelven los 32 °C a Santiago. 6 razones: 1) filtros con polvo; 2) sol directo por la ventana; 3) puerta o ventana abierta; 4) capacidad chica para tus m²; 5) la de afuera sin aire; 6) la que casi nadie sospecha: el equipo mal ubicado. ¿Cuál es la tuya? Comenta el número. Guárdalo y mándaselo a quien dice que su aire «no enfría». Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #calor #inverter #verano",
+  "facebook": "¿Tu aire no da abasto cuando aprieta el calor? ☀️ Según BioBioChile, el domingo Santiago llegaría a 32 °C (33 °C en Colina) y Megatiempo anticipa más calor para la semana de Navidad. Antes de bajarle a 16 °C, revisa estas 6 razones: 1) filtros con polvo: límpialos con el equipo apagado y según su manual; 2) sol directo: cierra las cortinas desde el mediodía; 3) puerta o ventana abierta: enfría la pieza, no el pasillo; 4) capacidad chica para tus m²: con 32 °C no alcanza; 5) la unidad de afuera encerrada, tapada o con cosas encima; 6) la que casi nadie sospecha: el equipo en un rincón o tapado por un mueble, que solo enfría cerca de él. Si gotea o suena raro, pide una revisión técnica (nada de abrir el equipo ni tocar el gas). Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con capacidad y ubicación pensadas para tu espacio, recorrido ordenado, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación; mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál es la tuya? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado que no enfría con calor en Santiago: 6 razones (la 6 casi nadie la sospecha). Filtros, sol, puertas, capacidad, unidad exterior e instalación. Aire acondicionado Inverter, Midea Airvolution entre otros, con instalación y garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #calor #MideaAirvolution",
+  "linkedin": "Con el regreso del calor a Santiago (32 °C previstos para el domingo y más calor hacia Navidad), muchas oficinas, consultas y locales descubren que su climatización no da abasto. Las causas suelen ser simples: filtros sucios, radiación solar directa sin control, puertas abiertas hacia zonas de alto tráfico, capacidad insuficiente para los m² y la ocupación real, unidades exteriores sin espacio para disipar calor o equipos ubicados donde no distribuyen el aire. Bajar la temperatura del control no resuelve la causa y aumenta el consumo. En Climatízate Pro evaluamos capacidad y ubicación antes de instalar equipos split muro Inverter frío/calor, con terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
