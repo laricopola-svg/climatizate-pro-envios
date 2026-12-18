@@ -1,0 +1,11 @@
+{
+"clips": [
+{"photo": "marca/fichas/ragnar_dakota.jpg", "fit": "contain", "text": "ELIGE TU PERSONAJE", "sub": "Los papás de los 12 cachorros", "size": 96, "dur": 2.2},
+{"photo": "marca/fichas/ragnar_poster.jpg", "fit": "contain", "text": "JUGADOR 1: RAGNAR", "sub": "American Bully XL · merle · ABKC", "size": 88, "dur": 2.8},
+{"photo": "marca/fichas/ragnar_xl_ficha.jpg", "fit": "contain", "text": "Habilidad especial: oler la bolsa de comida a 3 cuadras", "sub": "Nivel: 60 kilos de disciplina", "size": 76, "dur": 3.2},
+{"photo": "marca/fichas/dakota_poster.jpg", "fit": "contain", "text": "JUGADORA 2: DAKOTA", "sub": "American Bully · chocolate · ABKC", "size": 88, "dur": 2.8},
+{"photo": "marca/fichas/dakota_poster.jpg", "fit": "contain", "fy": 0.3, "text": "Habilidad especial: turno 24/7 con 12 a la vez", "sub": "Nivel: jefa de la casa", "size": 76, "dur": 3.0},
+{"photo": "marca/fichas/ragnar_dakota.jpg", "fit": "contain", "text": "Dato TeamFS", "sub": "Antes de reservar, pide ver al papá, a la mamá y el registro ABKC de AMBOS. Si no te los muestran, sigue buscando", "size": 86, "dur": 5.0}
+],
+"end": {"title": "Síguenos: mañana, la carta de la camada al Viejito Pascuero", "sub": "American Bully ABKC · Cane Corso KCC", "dur": 2.6}
+}

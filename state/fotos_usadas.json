@@ -1504,6 +1504,11 @@
    "fecha": "2026-12-01",
    "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-18",
+   "carpeta": "publicaciones/2026-12-18-1500-paseo-sin-tirones-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_030.jpg": [
@@ -2061,6 +2066,11 @@
    "fecha": "2026-12-01",
    "carpeta": "publicaciones/2026-12-01-1100-plato-al-sol-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-18",
+   "carpeta": "publicaciones/2026-12-18-1500-paseo-sin-tirones-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_066.jpg": [
@@ -2106,6 +2116,11 @@
   {
    "fecha": "2026-12-01",
    "carpeta": "publicaciones/2026-12-01-1100-plato-al-sol-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-18",
+   "carpeta": "publicaciones/2026-12-18-1500-paseo-sin-tirones-bully",
    "portada": false
   }
  ],
@@ -2280,6 +2295,11 @@
   {
    "fecha": "2026-12-01",
    "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-18",
+   "carpeta": "publicaciones/2026-12-18-1500-paseo-sin-tirones-bully",
    "portada": false
   }
  ],

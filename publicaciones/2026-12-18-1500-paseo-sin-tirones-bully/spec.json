@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Instructivo Bully · verano",
+   "title": "¿Quién pasea a quién? Tu Bully te lleva como trineo del Viejito",
+   "title_size": 64,
+   "subtitle": "Paseo sin tirones en 4 pasos",
+   "cta": "Desliza →",
+   "big": "4"
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_026.jpg",
+   "fx": 0.5,
+   "fy": 0.4,
+   "label": "1 · El equipo",
+   "headline": "Arnés de pecho y correa de 1,5–2 m",
+   "body": "El arnés reparte la fuerza y cuida el cuello. Nada de correa extensible para aprender: con 30–40 kg de músculo, controlas poco y premias el tirón."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_065.jpg",
+   "fx": 0.0,
+   "fy": 0.3,
+   "label": "2 · Modo árbol",
+   "headline": "¿Tira? Te quedas quieto como árbol",
+   "body": "Cero tirones de vuelta. Esperas a que la correa se suelte (aunque sea un poquito) y recién ahí sigues caminando. Tirar = no avanzar."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_055.jpg",
+   "fx": 0.5,
+   "fy": 0.0,
+   "label": "3 · Paga a tu lado",
+   "headline": "El premio va junto a tu pierna",
+   "body": "Cada vez que camina a tu lado con la correa floja: premio a la altura de tu pierna. Así aprende que el mejor lugar del paseo es al lado tuyo."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_058.jpg",
+   "fx": 0.4,
+   "fy": 0.5,
+   "label": "4 · Cambia de rumbo",
+   "headline": "Media vuelta y que te siga",
+   "body": "Si se adelanta, gira y camina al otro lado con voz alegre. Cuando te alcance, premio. Sesiones de 5–10 min, 2 veces al día, mejor en casa o en una calle tranquila."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "En verano, pasea temprano o de noche",
+   "body": "Los molosos se acaloran rápido. Prueba el suelo con la mano 7 segundos y lleva agua. Si lo ves jadear mucho, decaído o con la lengua muy roja, a la sombra y consulta a tu veterinario."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Tu Bully camina a tu lado o te saca a pasear a ti?",
+   "highlight": "Cuéntanos en comentarios",
+   "bullets": [
+    "Guárdalo para el paseo de mañana",
+    "Compártelo con quien vuela detrás de su perro",
+    "Síguenos: más de la camada de 12"
+   ]
+  }
+ ]
+}
