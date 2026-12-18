@@ -1,0 +1,142 @@
+{
+ "fecha": "2026-12-18",
+ "dia": "viernes (par: Cane Corso 20:30, Bully 15:00; 11:00 = campaña camada Bully)",
+ "threadId": "1a28887f4ed13718",
+ "messageId": "1a28887f4ed13718",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-18 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "7/15 (Vie 18: Fichas de los padres como Reel 'Elige tu personaje'; sin peso/papeles nuevos del dueño)",
+  "siguiente": "Sáb 19: Reel trend 'Querido Viejito Pascuero / Christmas list' de la camada"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel fichas reales (17-dic carrusel)",
+  "15:00": "carrusel foto real (17-dic imagen única IA)",
+  "20:30": "imagen única IA (17-dic Reel)"
+ },
+ "tendencias_usadas": [
+  "Formato 'character select / reveal' + audio IG 'This Is So Me (Reels Sound - Reveal)' Ciel -> 11:00 ('Numbers' TEMPOREX, top TikTok dic según que.es, solo existe como original_sound en el catálogo IG)",
+  "Calor en Chile / golpes de calor (g5noticias 09-dic) -> Dato 15:00",
+  "Cuenta regresiva a Nochebuena -> 20:30"
+ ],
+ "drive": "Drive TeamFS revisado 18-dic: sin fotos/videos nuevos desde el 10-dic. No se usó material del Drive hoy. Pedido en el correo: videos ojos abiertos, peso y papeles ABKC de Ragnar y Dakota, fotos nuevas de Queen.",
+ "errores": [
+  "add_repo no disponible; clone/push funcionaron",
+  "Canva generate-image falló 2 veces (respuesta sin jobId): pieza 20:30 con ilustración reutilizada MAHZw1TxprE (usada 27-nov y 07-dic, 11 días: excepción a la regla de 14 días)",
+  "Vercel AI Gateway generate image: cuenta sin equipos (list_teams vacío), no se pudo usar",
+  "Audio 'Numbers TEMPOREX' resolvió a original_sound de un usuario (1541894477057510): corregido con updateScheduledPost a 1273234617125820 (music)",
+  "Gmail: máximo 10 adjuntos por referencia; se mostraron 6 de 7 láminas del carrusel",
+  "export-download.canva.com bloqueado por proxy: miniatura desde el thumbnail de Canva"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 7: 'ELIGE TU PERSONAJE' fichas de los papás de los 12 (Ragnar XL merle ABKC: oler la bolsa a 3 cuadras / 60 kilos de disciplina; Dakota chocolate ABKC: turno 24/7 con 12 / jefa de la casa) + Dato: pide ver papá, mamá y registro ABKC de ambos; CTA votar Ragnar o Dakota, concurso nombres, síguenos carta al Viejito",
+   "raza": "American Bully (Ragnar, Dakota)",
+   "formato": "Reel 19,5 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas)",
+   "voz": false,
+   "fuente": "repo marca/fichas (ragnar_dakota, ragnar_poster, ragnar_xl_ficha, dakota_poster)",
+   "isAiGenerated": false,
+   "audio": "IG: This Is So Me (Reels Sound - Reveal) – Ciel 1273234617125820 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-18-1100-fichas-padres",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-18-1100-fichas-padres/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-106290586865992952.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 474175811,
+     "id_anterior": 474175217,
+     "uuid": "3972304261259938958",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 474176276,
+     "uuid": "-3081239642089700998",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Instructivo Bully: '¿Quién pasea a quién? Tu Bully te lleva como trineo del Viejito' - paseo sin tirones en 4 pasos (arnés + correa 1,5-2 m, modo árbol, premio junto a la pierna, media vuelta) + Dato calor: pasear temprano/noche, test suelo 7 s, agua, veterinario ante síntomas; CTA camina a tu lado o te pasea",
+   "raza": "American Bully",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "fuente": "repo banco (bully_026, bully_065, bully_055, bully_058)",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-18-1500-paseo-sin-tirones-bully",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-18-1500-paseo-sin-tirones-bully/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-18-1500-paseo-sin-tirones-bully/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-18-1500-paseo-sin-tirones-bully/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-18-1500-paseo-sin-tirones-bully/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-18-1500-paseo-sin-tirones-bully/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-18-1500-paseo-sin-tirones-bully/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-18-1500-paseo-sin-tirones-bully/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 474176286,
+     "uuid": "8486447447726705783",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 33 'Queen espera al Viejito: nadie entra sin revisión': visitas de Nochebuena en 4 pasos (timbre: correa o a su lugar, tú saludas primero, la visita la ignora al inicio, premia cuando se relaje) + Dato socialización desde cachorro / educador profesional; CTA comenta CARNET, síguenos cap. 34",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA ilustración (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZw1TxprE (Queen nocturna, usada 27-nov y 07-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHeEc0wxQQ (copia de DAHdCeZUrE0) https://www.canva.com/d/UgcsPkqEjI2LYZ1",
+   "carpeta": "publicaciones/2026-12-18-2030-queen-viejito-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-502988354448802898.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 474176299,
+     "uuid": "-7927103742782651743",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
