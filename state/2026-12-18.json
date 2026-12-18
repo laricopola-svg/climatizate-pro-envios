@@ -170,6 +170,10 @@
   {
    "hora": "2026-12-18T14:05-03:00",
    "resultado": "Hilo con 1 mensaje (solo la propuesta enviada 06:42). Sin respuesta de fcosotog7@gmail.com. Sin cambios. La publicación 1 (11:00) sigue en borrador con hora vencida; la 2 (15:00) vence en <1 h. Si se aprueban, las vencidas o a <5 min se programarán a ahora + 10 min."
+  },
+  {
+   "hora": "2026-12-18T15:05-03:00",
+   "resultado": "Hilo con 1 mensaje (solo la propuesta enviada 06:42). Sin respuesta de fcosotog7@gmail.com. Sin cambios. Publicaciones 1 (11:00) y 2 (15:00) siguen en borrador con hora vencida; la 3 (20:30) pendiente. Si se aprueban, las vencidas o a <5 min se programarán a ahora + 10 min."
   }
  ]
 }
