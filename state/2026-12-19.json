@@ -1,0 +1,184 @@
+{
+ "fecha": "2026-12-19",
+ "gmail_threadId": "1a28b51347760edb",
+ "correo_aprobacion": "1a28b51347760edb",
+ "enviado": "2026-12-18T20:05:00-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 11–18/12 (Metricool). TIKTOK mejores: 'tía del jardín' 496 (fotos), 'medallas' (post manual de Sara) 396, 'colega amigo secreto' 293 (video), 'colonias de verano' B2B 288 (video), 'primera Navidad como papá' 281, 'licenciados' 277, 'cena del 24' 273, 'Juan José' (manual de Sara) 264. Peores: 'pymes al sol' 93, 'perrhijo' 124, 'pastelerías' 139, 'mamá ya lo tiene todo' 151, 'casados' 154. INSTAGRAM Reels: 'Juan José' (manual) 184 vistas, 'calcetines papá' 147 (131 alcance, skip 58 %), 'medallas' 91; el resto 13–45 vistas, 0 guardados y 0 compartidos, skip 47–90 %. FACEBOOK: casados 212, cena 24 203, calcetines 201, mamá 199, tía jardín 188, colega 164, hermana tía 144, pymes al sol 135; casi 0: amiga sin filtro 1, colonias 1, papá primera Navidad 1, suegra 3, kit bienvenida 8. PATRÓN: (1) educación/profesiones femeninas siguen arriba en TikTok; (2) los posts manuales de Sara con trabajos reales (medallas, Juan José) rinden igual o más que los nuestros: lo real y cercano conecta; (3) B2B solo rinde con nicho concreto de temporada; (4) en Instagram el gancho con pregunta directa y humor ('¿Otra vez calcetines?') baja el skip. APLICADO al 19/12: 10:00 EMPRESAS mezclando el nicho que más rinde (educadoras) con B2B (directoras que regalan al equipo), modelo en el gancho, TikTok fotos; 15:00 humor de pareja 'no me regales nada' + elige 1-2-3 + etiqueta (Facebook premió parejas), TikTok video; 19:30 POV mamá ahora abuela con reveal de nombres y pregunta de número, TikTok fotos.",
+ "canva_ia": "sin cupo / error: el 18-12 ~19:45 generate-image (educadoras en jardín con polerones del equipo) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco.",
+ "investigacion": "Ferias navideñas y campaña Sercotec 'Yo compro en mi barrio' (Pauta, 15-12). Audios: Metricool top Reels semana 2-12 (Last Christmas, Christmas Vibes AndrisMusic); SocialPilot Reels dic. 14-12 (Hot Cocoa Swing, December Magic – Peaceful Reveries; las canciones navideñas con sello pueden estar restringidas para cuentas de empresa); SocialPilot TikTok 15–25 dic (boom clap sped up, Christmas – Cipta Santika, Deck the Halls x Blow the Whistle).",
+ "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Fotos del banco sin uso en 14 días: educadora_parvulos, miss_pabla, bolsa, bendecida, corazon, frase_sentido_comun, abuela_primero_madre, madre_palabras (+ recortes nuevos educadora_parvulos_top, abuela_pm_top/bottom, abuela_portada).",
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "empresas",
+   "formato": "reel POV B2B de nicho con modelo (prenda puesta) 1-2-3 + pregunta de número, con voz en off",
+   "tema": "Directoras de jardines infantiles y colegios: el regalo de fin de año para su equipo — polerón con el nombre adelante y la profesión atrás (dibujitos en mangas), ilustración propia de cada tía, bolsa de tela + tazas y botellas UV DTF — comenta cuántas son en tu equipo",
+   "carpeta": "2026-12-19-1000-jardines-equipo-educadoras",
+   "spec": "specs/p19_1.json",
+   "voz_en_off": "¿Eres directora de jardín y quieres regalarle algo lindo a tu equipo? ¡Un polerón con el nombre y la profesión de cada tía! ¿Cuántas son en tu equipo? ¡Comenta!",
+   "por_que": "Las profesiones del mundo educación son lo que más rinde (tía del jardín 496 vistas TikTok, la mejor de la semana) y el B2B solo funciona con un nicho de temporada (colonias 288). Esto junta ambas cosas: le habla a quien compra para el equipo completo, con una modelo con la prenda puesta en el primer segundo.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1000-jardines-equipo-educadoras/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Eres directora de jardín o colegio y quieres regalarle algo lindo a tu equipo este fin de año? 🎄🍎\n\nQue se note que son un equipo 👇\n\n1️⃣ Polerón con su nombre adelante y su profesión en la espalda, con dibujitos por las mangas (estampado DTF)\n2️⃣ Cada tía con su propia ilustración, en el color que elijas\n3️⃣ Una bolsa de tela para el material, y también tazas y botellas con UV DTF\n\n¿Cuántas son en tu equipo? Comenta el número 👇\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosparaeducadoras #jardininfantil #santiagochile #estampadodtf",
+    "facebook": "¿Eres directora de jardín o colegio y quieres regalarle algo lindo a tu equipo este fin de año? 🎄🍎\n\nQue se note que son un equipo 👇\n\n1️⃣ Polerón con su nombre adelante y su profesión en la espalda, con dibujitos por las mangas (estampado DTF)\n2️⃣ Cada tía con su propia ilustración, en el color que elijas\n3️⃣ Una bolsa de tela para el material, y también tazas y botellas con UV DTF\n\n¿Cuántas son en tu equipo? Comenta el número 👇\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosparaeducadoras #jardininfantil #santiagochile #estampadodtf",
+    "tiktok": "¿Eres directora de jardín o colegio y quieres regalarle algo lindo a tu equipo este fin de año? 🎄🍎\n\nQue se note que son un equipo 👇\n\n1️⃣ Polerón con su nombre adelante y su profesión en la espalda, con dibujitos por las mangas (estampado DTF)\n2️⃣ Cada tía con su propia ilustración, en el color que elijas\n3️⃣ Una bolsa de tela para el material, y también tazas y botellas con UV DTF\n\n¿Cuántas son en tu equipo? Comenta el número 👇\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosparaeducadoras #jardininfantil #santiagochile #estampadodtf"
+   },
+   "audio_ig": "Christmas Vibes AndrisMusic",
+   "audio_candidatos": [
+    "Christmas Vibes AndrisMusic",
+    "Holiday Bells Scott Dugdale",
+    "Level Up Giulio Cercato",
+    "Happy Days Giulio Cercato",
+    "Hello Sunshine Trout Recording"
+   ],
+   "audio_respaldo": "happy",
+   "audio_motivo": "Christmas Vibes está en el top de Reels de Metricool (semana 2-12) y es instrumental alegre: va bien bajo la voz y suena a fin de año.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "fotos reales del banco/Drive mejoradas con IA (modelo de catálogo con pedido 'Miss Erika', pedido real 'Miss Pabla', bolsa referencial)",
+   "aviso": "Aparecen nombres de clientas (Miss Erika, Miss Pabla): confirma que se pueden mostrar. La modelo es de foto de catálogo.",
+   "fotos": [
+    "educadora_parvulos.jpg",
+    "miss_pabla.jpg",
+    "bolsa.png"
+   ],
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "personas",
+   "formato": "reel POV con humor + 'elige 1, 2 o 3' con modelo (prenda puesta), con voz en off",
+   "tema": "Faltan 5 días: tu pololo/a o esposo/a te dijo 'no me regales nada' (no le creas) — 1) la romántica: Bendecida con mariposas en las mangas 2) el regalón: conjunto polerón y buzo con un latido 3) el que discute todo: 'Si tan solo el sentido común fuese común…' — comenta 1, 2 o 3 y etiquétalo",
+   "carpeta": "2026-12-19-1500-no-me-regales-nada",
+   "spec": "specs/p19_2.json",
+   "voz_en_off": "¿Te dijo “no me regales nada”? ¡No le creas! Elige: la romántica con mariposas, el conjunto regalón, o la frase con humor. ¿Uno, dos o tres? ¡Comenta y etiquétalo!",
+   "por_que": "Parejas fue lo más visto en Facebook (casados 212) y el 'elige 1, 2 o 3' con humor da comentarios fáciles. La frase 'no me regales nada' es algo que todos han escuchado; eso empuja a etiquetar. Modelo con la prenda puesta en el gancho y cuenta regresiva de 5 días.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1500-no-me-regales-nada/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tu pololo, tu polola o tu pareja te dijo “no me regales nada”? 🙄🎄 No le creas 😅\n\nFaltan 5 días, elige 1, 2 o 3 👇\n\n1️⃣ La romántica: “Bendecida”, con una mariposa en el pecho y más mariposas por las mangas 🦋\n2️⃣ El regalón: conjunto de polerón y buzo con un latido, para el sillón 🖤\n3️⃣ El que discute todo: “Si tan solo el sentido común fuese común…” 😂\n\n¿1, 2 o 3? Comenta 👇 y etiqueta a quien te dijo “no me regales nada”\n\nTu frase, su nombre o tu diseño, con estampado DTF. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regalospersonalizados #poleronpersonalizado #santiagochile",
+    "facebook": "¿Tu pololo, tu polola o tu pareja te dijo “no me regales nada”? 🙄🎄 No le creas 😅\n\nFaltan 5 días, elige 1, 2 o 3 👇\n\n1️⃣ La romántica: “Bendecida”, con una mariposa en el pecho y más mariposas por las mangas 🦋\n2️⃣ El regalón: conjunto de polerón y buzo con un latido, para el sillón 🖤\n3️⃣ El que discute todo: “Si tan solo el sentido común fuese común…” 😂\n\n¿1, 2 o 3? Comenta 👇 y etiqueta a quien te dijo “no me regales nada”\n\nTu frase, su nombre o tu diseño, con estampado DTF. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regalospersonalizados #poleronpersonalizado #santiagochile",
+    "tiktok": "¿Tu pololo, tu polola o tu pareja te dijo “no me regales nada”? 🙄🎄 No le creas 😅\n\nFaltan 5 días, elige 1, 2 o 3 👇\n\n1️⃣ La romántica: “Bendecida”, con una mariposa en el pecho y más mariposas por las mangas 🦋\n2️⃣ El regalón: conjunto de polerón y buzo con un latido, para el sillón 🖤\n3️⃣ El que discute todo: “Si tan solo el sentido común fuese común…” 😂\n\n¿1, 2 o 3? Comenta 👇 y etiqueta a quien te dijo “no me regales nada”\n\nTu frase, su nombre o tu diseño, con estampado DTF. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regalospersonalizados #poleronpersonalizado #santiagochile"
+   },
+   "audio_ig": "Hot Cocoa Swing Peaceful Reveries",
+   "audio_candidatos": [
+    "Hot Cocoa Swing Peaceful Reveries",
+    "Christmas Market Eoneun",
+    "December Magic Peaceful Reveries",
+    "Belles cloud cover",
+    "Rose Petal Love (Instrumental) Shuba"
+   ],
+   "audio_respaldo": "romantic",
+   "audio_motivo": "Hot Cocoa Swing encabeza la lista de audios de Reels de diciembre (SocialPilot, 14-12); swing navideño juguetón que calza con el tono de humor de pareja.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "fotos reales del banco/Drive mejoradas con IA (modelo de catálogo, conjunto y polera con frase)",
+   "aviso": "La modelo es de foto de catálogo; sin nombres ni marcas de clientes.",
+   "fotos": [
+    "bendecida.jpg",
+    "corazon.jpg",
+    "frase_sentido_comun.jpg"
+   ],
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel POV con historia + reveal de detalle (arriba hijos → abajo nietos), sin persona, con voz en off",
+   "tema": "POV: este año tu mamá se convirtió en abuela — polera 'Primero madre' con el nombre de sus hijos y 'Ahora abuela' con el de sus nietos (o la de palabras: sabia, cariñosa, valiente…) — comenta cuántos nietos tiene",
+   "carpeta": "2026-12-19-1930-mama-ahora-abuela",
+   "spec": "specs/p19_3.json",
+   "voz_en_off": "¿Este año tu mamá se convirtió en abuela? Arriba, el nombre de sus hijos. Abajo, el de sus nietos. ¿Cuántos nietos tiene tu mamá? ¡Comenta!",
+   "por_que": "Mamá rinde bien en Facebook (199) y el reveal de nombres engancha (el tata con nietos tuvo buen alcance en TikTok). Ahora el ángulo es la abuela nueva, con la pregunta fácil '¿cuántos nietos?' para comentar, y TikTok en fotos, que ganó en la mayoría de los top.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/937e0389a694656db353e0ba3c7d2c00c7b1dba3/publicaciones/2026-12-19-1930-mama-ahora-abuela/portada.jpg"
+   },
+   "captions": {
+    "instagram": "POV: este año tu mamá se convirtió en abuela… 🥹🎄\n\nMira lo que dice su polera 👇\n\n💗 Arriba: “Primero madre” + el nombre de cada uno de sus hijos\n💛 Abajo: “Ahora abuela” + el nombre de cada uno de sus nietos\n👕 En polera o polerón, en el color que elijas (estampado DTF)\n\n¿O es más de palabras? También está la de “Sabia, cariñosa, valiente, fuerte, bella… Madre” 💐\n\n¿Cuántos nietos tiene tu mamá? Comenta 👇 y etiqueta a tus hermanos\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regaloparamama #polerapersonalizada #santiagochile",
+    "facebook": "POV: este año tu mamá se convirtió en abuela… 🥹🎄\n\nMira lo que dice su polera 👇\n\n💗 Arriba: “Primero madre” + el nombre de cada uno de sus hijos\n💛 Abajo: “Ahora abuela” + el nombre de cada uno de sus nietos\n👕 En polera o polerón, en el color que elijas (estampado DTF)\n\n¿O es más de palabras? También está la de “Sabia, cariñosa, valiente, fuerte, bella… Madre” 💐\n\n¿Cuántos nietos tiene tu mamá? Comenta 👇 y etiqueta a tus hermanos\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regaloparamama #polerapersonalizada #santiagochile",
+    "tiktok": "POV: este año tu mamá se convirtió en abuela… 🥹🎄\n\nMira lo que dice su polera 👇\n\n💗 Arriba: “Primero madre” + el nombre de cada uno de sus hijos\n💛 Abajo: “Ahora abuela” + el nombre de cada uno de sus nietos\n👕 En polera o polerón, en el color que elijas (estampado DTF)\n\n¿O es más de palabras? También está la de “Sabia, cariñosa, valiente, fuerte, bella… Madre” 💐\n\n¿Cuántos nietos tiene tu mamá? Comenta 👇 y etiqueta a tus hermanos\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regaloparamama #polerapersonalizada #santiagochile"
+   },
+   "audio_ig": "December Magic Peaceful Reveries",
+   "audio_candidatos": [
+    "December Magic Peaceful Reveries",
+    "Last Christmas (Instrumental) Wham!",
+    "Holiday Bells Scott Dugdale",
+    "Christmas Vibes AndrisMusic",
+    "Belles cloud cover"
+   ],
+   "audio_respaldo": "christmas",
+   "audio_motivo": "December Magic está en la lista de audios de Reels de diciembre (SocialPilot, 14-12); suave y emotivo, ideal para un regalo familiar.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "diseños reales del banco/Drive mejorados con IA (recortes de detalle del mismo diseño)",
+   "aviso": "Los nombres de la polera (Mateo, Isla, Maya, José, Diego, Lucía) son del diseño de muestra: confirma que no son de una clienta.",
+   "fotos": [
+    "abuela_primero_madre.jpg",
+    "madre_palabras.jpg"
+   ],
+   "estado": "pendiente_programar",
+   "metricool": []
+  }
+ ]
+}
