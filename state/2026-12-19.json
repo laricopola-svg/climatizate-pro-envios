@@ -1,0 +1,141 @@
+{
+ "fecha": "2026-12-19",
+ "dia": "sábado (impar: Bully 11:00 y 20:30, Cane Corso 15:00; 11:00 = campaña camada Bully)",
+ "threadId": "1a28daf3023f9418",
+ "messageId": "1a28daf3023f9418",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-19 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "8/15 (Sáb 19: 'Christmas list' hecha como carrusel 'Querido Viejito: te escriben los 12' en vez de Reel, por rotación: 18-dic 11:00 fue Reel)",
+  "siguiente": "Dom 20: Carrusel merle vs sólido"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (18-dic Reel)",
+  "15:00": "imagen única IA (18-dic carrusel)",
+  "20:30": "Reel fichas/fotos reales (18-dic imagen única IA)"
+ },
+ "tendencias_usadas": [
+  "Formato 'carta al Viejito / Christmas list' -> 11:00",
+  "Formato 'POV' + comida navideña peligrosa para mascotas (notas de fin de año: CNN Chile, publimetro 14-dic) -> 20:30",
+  "Compras navideñas / salir de casa -> 15:00",
+  "Audio IG: top Reels dic (metricool 02-dic: Last Christmas) sin versión con licencia; se usó 'Santa Season Is Here' Global Genius 777396301710135 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 19-dic: sin fotos/videos nuevos desde el 14-dic. Se descargó el MP4 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC (ya usado 14-dic) y se sacaron 4 fotogramas nuevos (t1,t7,t13,t16) para el carrusel 11:00. Pedido en el correo: videos ojos abiertos, foto de cada cachorro con collar/número, fotos de Queen.",
+ "errores": [
+  "add_repo no disponible; clone/push funcionaron",
+  "Canva generate-image falló 3 veces el 19-dic (respuesta sin jobId): pieza 15:00 con ilustración reutilizada MAHceZxMPL4 (usada 1-dic, 18 días; incluye mano con cepillo al borde, recortada con zoom)",
+  "Vercel AI Gateway no usado (sin equipos, según 18-dic)",
+  "Audio IG 'Jingle Bell Rock' y 'Last Christmas' sin versión music en el catálogo (solo original_sound): se eligió Santa Season Is Here",
+  "export-download.canva.com bloqueado por proxy: miniatura 15:00 desde el thumbnail de Canva"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 8: 'Querido Viejito Pascuero: te escriben los 12' - 4 pedidos (leche = mamá Dakota, papilla sem 3-4 según vet; calor sin pasarse; cero visitas/higiene, vacunas según vet; peso diario) + Dato: ningún cachorro antes de 8 semanas, desconfía del 'listo para el 24'; CTA qué le pedirías al Viejito, concurso nombres, síguenos diario semana 2",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "carrusel 7 láminas (4 fotogramas + 3 de diseño)",
+   "estilo": "foto real (fotogramas de video real)",
+   "fuente": "Drive 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC (fotogramas nuevos) vía repo",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-19-1100-carta-de-los-12",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-19-1100-carta-de-los-12/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-19-1100-carta-de-los-12/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-19-1100-carta-de-los-12/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-19-1100-carta-de-los-12/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-19-1100-carta-de-los-12/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-19-1100-carta-de-los-12/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-19-1100-carta-de-los-12/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 475669028,
+     "uuid": "-6990155844119411145",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 34 'Compras de Navidad: el guardián queda a cargo': dejarlo solo en 4 pasos (paseo/juego antes, juguete relleno con comida, salir y volver sin drama, practicar 5-15-30 min + agua y sombra) + Dato: si llora/destroza/se orina al quedarse solo -> veterinario o educador; CTA comenta SOLO, síguenos cap. 35",
+   "raza": "Cane Corso (sin nombre)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA ilustración (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHceZxMPL4 (Cane Corso negro orejas naturales, usada 1-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHeKY6atpA (copia de DAHeEc0wxQQ) https://www.canva.com/d/ZO3lxvuru_Z0gDS",
+   "carpeta": "publicaciones/2026-12-19-1500-solo-en-casa-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-8748581093933931522.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 475669044,
+     "uuid": "3676345621395427048",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Humor manada 'POV: huele a cena de Navidad y tu Bully ya se sentó a la mesa' - lo que pide vs lo que le toca (pan de pascua/cola de mono, huesos cocidos, chocolate, cebolla/ajo/grasa: NO; sí: su comida + premio para perros) + Dato: si se comió algo, veterinario al tiro; CTA etiqueta a quien le pasa comida bajo la mesa, síguenos Navidad de los 12",
+   "raza": "American Bully (Ragnar, Kopito, Krypto, Bella + banco)",
+   "formato": "Reel 22,1 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas + banco)",
+   "voz": false,
+   "fuente": "repo marca/fichas (ragnar_poster, kopito_poster, krypto_vs_bella, bella_poster) + banco bully_066, bully_032",
+   "isAiGenerated": false,
+   "audio": "IG: Santa Season Is Here – Global Genius 777396301710135 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-19-2030-menu-navideno-bully",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-19-2030-menu-navideno-bully/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-17621788193326111034.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 475669405,
+     "uuid": "-353805805103070074",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 475669416,
+     "uuid": "6484810532388686519",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
