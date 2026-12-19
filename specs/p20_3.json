@@ -1,2 +1,7 @@
 {"slides":[
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/nav_familia_gomez.jpg","ajuste":"completa","chip":"Navidad en familia","titulo":"¿Cómo diría la polera de tu familia?","resaltar":["tu familia?"],"sub":"Comenta tu apellido y te contamos cómo quedaría."}]}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/matrona_real.jpg","pos":[0.5,0.45],"chip":"Navidad","titulo":"Para la que trabajó hasta el último día del año","resaltar":["último día"],"sub":"Regálale su profesión"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/matrona_real.jpg","ajuste":"completa","chip":"Matrona","titulo":"Su profesión en la espalda, con flores en la manga","resaltar":["flores"],"sub":"Estampado DTF a todo color."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/profe_leo_espalda.jpg","ajuste":"completa","chip":"Profe","titulo":"Su nombre y lo que más le gusta","resaltar":["su nombre"],"sub":"Para el profe de educación física, de música o de lo que sea."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/miss_paula.jpg","ajuste":"completa","chip":"Educadora","titulo":"“Miss” + su nombre, con sus colores","resaltar":["Miss"],"sub":"También enfermera, fonoaudióloga, psicóloga…"},
+{"tipo":"cta","titulo":"¿Qué profesión tiene tu regalón? Comenta","resaltar":["Comenta"],"sub":"Su nombre, sus colores y sus símbolos. Te mostramos la maqueta antes."}
+]}
