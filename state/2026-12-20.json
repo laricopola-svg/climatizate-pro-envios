@@ -1,0 +1,172 @@
+{
+ "fecha": "2026-12-20",
+ "gmail_threadId": "1a29076d2b44c213",
+ "correo_aprobacion": "1a29076d2b44c213",
+ "enviado": "2026-12-19T20:10:00-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 12–19/12 (Metricool; piezas del 19/12 aún sin datos). TIKTOK mejores: 'tía del jardín' 501 (fotos), 'tía regalona' 485 (17/12 19:30, fotos), 'colega amigo secreto' 293 (video), 'colonias de verano' B2B 292 (video), 'primera Navidad como papá' 281, 'licenciados' 278, 'Juan José' (manual de Sara) 264. Peores: 'pymes al sol' 93, 'regalo del 23' 94, 'Viejito Pascuero talla M' 114, 'pastelerías' 139, 'mamá ya lo tiene todo' 151, 'perrhijo' 154, 'casados' 154. INSTAGRAM Reels: solo 'Juan José' (manual) con datos por publicación: 190 vistas, 149 alcance, 7 interacciones, skip 58 %, 0 guardados/compartidos. FACEBOOK: casados 212, salones de belleza 206, calcetines 201, mamá 199, tía jardín 188, colega 164, tía regalona 147, pymes al sol 135; las piezas de las 10:00 casi 0 (1–37) y la de 15:00 del 18/12 solo 4. PATRÓN: (1) 'tía' y profesiones femeninas dominan TikTok; (2) Facebook premia la noche (19:30) y temas familiares/pareja; (3) humor genérico de frases ('regalo del 23') no funciona sin una persona concreta; (4) B2B solo funciona con nicho concreto. APLICADO al 20/12 (domingo, 3 personas): 10:00 tía + dibujo del sobrino (dos ganadores juntos), TikTok video; 15:00 parte 2 de 'hermanos regalo mamá' (584 el 08/12), TikTok fotos; 19:30 profesiones como regalo familiar en el horario fuerte de Facebook, TikTok video.",
+ "canva_ia": "sin cupo / error: el 19-12 ~19:50 generate-image (mamá abriendo regalo en living navideño) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
+ "investigacion": "CNC Encuesta de Navidad 2026 (The Clinic, 14-12): presupuesto promedio $117.300 (-5,4 %), 43 % gastará menos, 89 % prioriza precio, compras por redes sociales suben a 19,7 % (35 % entre 18–30 años), ferias y emprendimientos 28,4 %. Audios: SocialPilot Reels 14-12 (Hot Cocoa Swing y December Magic – Peaceful Reveries en alza; clásicos navideños con sello probablemente restringidos para cuentas de empresa); SocialPilot TikTok dic. (Housewife, Can I Ride, Numbers, Jingle Bell Rock funk brasileño); Metricool 02-12 (Last Christmas, Christmas Vibes AndrisMusic).",
+ "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días.",
+ "respuestas_procesadas": [],
+ "cambios": [],
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel POV con historia + reveal de detalle (dibujo de niño → polerón), sin persona, con voz en off",
+   "tema": "Para la tía regalona: '¿Tus hijos no saben qué regalarle a la tía? Que le regalen su dibujo' — el dibujo del sobrino tal cual en su polerón (pedido real 'Te amo tía Diana'); comenta quién lo lloraría más",
+   "carpeta": "2026-12-20-1000-dibujo-para-la-tia",
+   "spec": "specs/p20_1.json",
+   "voz_en_off": "¿Tus hijos no saben qué regalarle a la tía? ¡Que le regalen su dibujo! Lo pasamos tal cual a su polerón, con cada rayita y cada te amo. ¿Quién lo lloraría más? ¡Comenta!",
+   "por_que": "Junta los dos ganadores de TikTok: 'tía' (tía del jardín 501 y tía regalona 485, las más vistas de la semana) y 'dibujo del sobrino' (440 en TikTok y 83 en Instagram, de lo mejor desde noviembre). Es un regalo emocional e imposible de comprar en tienda: invita a etiquetar a la tía.",
+   "audio_candidatos": [
+    "Letters To The North Pole TrackTribe",
+    "December Magic Peaceful Reveries",
+    "Belles cloud cover",
+    "Christmas Market Eoneun",
+    "Tinsel and Memories Daria Novo"
+   ],
+   "audio_respaldo": "dreamy",
+   "audio_motivo": "Pista instrumental navideña y tierna de la biblioteca comercial (formato 'photo dump' de Reels), ideal bajo una voz emotiva; December Magic (top de Reels de diciembre, SocialPilot 14-12) queda de 2.ª opción porque ya sonó ayer.",
+   "tiktok_formato": "video",
+   "ia": false,
+   "fuente": "real (pedido real del banco, mejorado con IA: ruido, resolución, luz)",
+   "avisos": "El dibujo trae nombres ('Franco', 'Tía Diana'): confirma que el cliente autoriza mostrarlo (ya se publicó el 06-12).",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1000-dibujo-para-la-tia/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tus hijos no saben qué regalarle a la tía? 🎨💗 Que le regalen SU dibujo 🥹\n\nLo pasamos tal cual a su polerón:\n🖍️ Cada rayita y cada color, como lo dibujó\n💌 Hasta el “te amo” con su letra\n🧥 En polerón o polera, en el color que elijas\n\n(Pedido real: “Te amo tía Diana”)\n\n¿Quién lo lloraría más: la tía, la abuela o la mamá? Comenta 👇 y etiquétala\n\nNos mandas la foto del dibujo y te mostramos la maqueta antes de producir. Estampado DTF. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regalospersonalizados #poleronpersonalizado #santiagochile",
+    "facebook": "¿Tus hijos no saben qué regalarle a la tía? 🎨💗 Que le regalen SU dibujo 🥹\n\nLo pasamos tal cual a su polerón:\n🖍️ Cada rayita y cada color, como lo dibujó\n💌 Hasta el “te amo” con su letra\n🧥 En polerón o polera, en el color que elijas\n\n(Pedido real: “Te amo tía Diana”)\n\n¿Quién lo lloraría más: la tía, la abuela o la mamá? Comenta 👇 y etiquétala\n\nNos mandas la foto del dibujo y te mostramos la maqueta antes de producir. Estampado DTF. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regalospersonalizados #poleronpersonalizado #santiagochile",
+    "tiktok": "¿Tus hijos no saben qué regalarle a la tía? 🎨💗 Que le regalen SU dibujo 🥹\n\nLo pasamos tal cual a su polerón:\n🖍️ Cada rayita y cada color, como lo dibujó\n💌 Hasta el “te amo” con su letra\n🧥 En polerón o polera, en el color que elijas\n\n(Pedido real: “Te amo tía Diana”)\n\n¿Quién lo lloraría más: la tía, la abuela o la mamá? Comenta 👇 y etiquétala\n\nNos mandas la foto del dibujo y te mostramos la maqueta antes de producir. Estampado DTF. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regalospersonalizados #poleronpersonalizado #santiagochile"
+   },
+   "audio_ig": "Letters To The North Pole TrackTribe",
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "personas",
+   "formato": "reel POV con historia (grupo de hermanos) + 'opción 1, 2 o 3' con modelo (prenda puesta), con voz en off",
+   "tema": "Faltan 4 días: POV los hermanos llevan un mes en el grupo sin ponerse de acuerdo para el regalo de la mamá — 1) manitos con el nombre de cada hijo 2) MAMÁ + corazón con nombres 3) 'mama' + su año; etiqueta a tus hermanos",
+   "carpeta": "2026-12-20-1500-hermanos-regalo-mama",
+   "spec": "specs/p20_2.json",
+   "voz_en_off": "¡Hermanos! Llevan un mes en el grupo sin ponerse de acuerdo para el regalo de la mamá. Aquí está: una manito por cada hijo, con su nombre. ¿Cuántos son? ¡Etiquétalos!",
+   "por_que": "Parte 2 de 'POV hermanos regalo mamá' (584 vistas en TikTok, el 2.º mejor de diciembre). La situación del grupo de WhatsApp que no se pone de acuerdo es universal y empuja a etiquetar a los hermanos; un regalo 'de parte de todos' calza con el presupuesto más apretado de esta Navidad (CNC: $117.300 promedio, 43 % gastará menos).",
+   "audio_candidatos": [
+    "Christmas Cipta Santika",
+    "Holiday Bells Scott Dugdale",
+    "Hot Cocoa Swing Peaceful Reveries",
+    "Christmas Medley Ecklectic Music",
+    "Happy Days Giulio Cercato"
+   ],
+   "audio_respaldo": "happy",
+   "audio_motivo": "'Christmas' de Cipta Santika aparece entre los sonidos navideños de TikTok de la segunda quincena de diciembre (SocialPilot) y es alegre e instrumental; no repetimos Hot Cocoa Swing en el mismo horario de ayer.",
+   "tiktok_formato": "fotos",
+   "ia": false,
+   "fuente": "real (fotos del banco/catálogo, mejoradas con IA)",
+   "avisos": "Las prendas muestran nombres (Valery, Josué, Jan; Anna, Johnathan, Erica): si alguna es de un cliente real, confirma su autorización.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1500-hermanos-regalo-mama/portada.jpg"
+   },
+   "captions": {
+    "instagram": "POV: llevan un mes en el grupo de los hermanos y todavía no se ponen de acuerdo para el regalo de la mamá 😅📱🎄\n\nAquí está, de parte de todos 👇\n\n1️⃣ Una manito por cada hijo, con su nombre y corazones de colores 🖐️💛\n2️⃣ MAMÁ + un corazón con el nombre de cada uno y el año en que se convirtió en mamá ❤️\n3️⃣ “mama” + su año, simple y elegante 🤍\n\n¿Cuántos hermanos son? Comenta 👇 y etiquétalos para que se decidan hoy\n\nEstampado DTF en polerón o polera. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regaloparamama #regalospersonalizados #santiagochile",
+    "facebook": "POV: llevan un mes en el grupo de los hermanos y todavía no se ponen de acuerdo para el regalo de la mamá 😅📱🎄\n\nAquí está, de parte de todos 👇\n\n1️⃣ Una manito por cada hijo, con su nombre y corazones de colores 🖐️💛\n2️⃣ MAMÁ + un corazón con el nombre de cada uno y el año en que se convirtió en mamá ❤️\n3️⃣ “mama” + su año, simple y elegante 🤍\n\n¿Cuántos hermanos son? Comenta 👇 y etiquétalos para que se decidan hoy\n\nEstampado DTF en polerón o polera. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regaloparamama #regalospersonalizados #santiagochile",
+    "tiktok": "POV: llevan un mes en el grupo de los hermanos y todavía no se ponen de acuerdo para el regalo de la mamá 😅📱🎄\n\nAquí está, de parte de todos 👇\n\n1️⃣ Una manito por cada hijo, con su nombre y corazones de colores 🖐️💛\n2️⃣ MAMÁ + un corazón con el nombre de cada uno y el año en que se convirtió en mamá ❤️\n3️⃣ “mama” + su año, simple y elegante 🤍\n\n¿Cuántos hermanos son? Comenta 👇 y etiquétalos para que se decidan hoy\n\nEstampado DTF en polerón o polera. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #regaloparamama #regalospersonalizados #santiagochile"
+   },
+   "audio_ig": "Christmas Cipta Santika",
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel prueba de prenda con modelos (espalda) + 'comenta la profesión', con voz en off",
+   "tema": "Navidad para la que trabajó hasta el último día del año: regálale su profesión — matrona con flores en la manga, profe con su nombre y lo que le gusta, educadora 'Miss + nombre'; comenta qué profesión tiene tu regalón",
+   "carpeta": "2026-12-20-1930-poleron-con-profesion",
+   "spec": "specs/p20_3.json",
+   "voz_en_off": "¿En tu familia hay alguien que trabajó hasta el último día del año? Regálale su profesión: matrona, profe o educadora, con su nombre y sus colores. ¿Qué profesión tiene? ¡Comenta!",
+   "por_que": "Las profesiones (educación y salud) son el tema más constante en TikTok (tía del jardín 501, profe fin de año 377, colega 293). Ahora como regalo de Navidad familiar y en el horario de la noche, que es el que mejor rinde en Facebook (19:30: 135–212 vistas vs. 10:00: casi 0). 'Comenta la profesión' es una respuesta fácil de una palabra.",
+   "audio_candidatos": [
+    "Jingle Bell Rock Brazil",
+    "Christmas Vibes AndrisMusic",
+    "Numbers TEMPOREX",
+    "Happy Days Giulio Cercato",
+    "Level Up Giulio Cercato"
+   ],
+   "audio_respaldo": "upbeat",
+   "audio_motivo": "El remix funk de Jingle Bell Rock es el sonido navideño en tendencia de diciembre (SocialPilot TikTok, apto para empresas); ya resolvió en la biblioteca comercial el 17-12. Ritmo alegre para una prueba de prenda.",
+   "tiktok_formato": "video",
+   "ia": false,
+   "fuente": "real (pedidos y maquetas del banco, mejorados con IA)",
+   "avisos": "Aparecen nombres ('Leo', 'Paula') y una persona de espaldas (matrona): confirma autorización si son clientes reales.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/a57f38d4035b3bd4a31515ff46a07a5b86d5d14b/publicaciones/2026-12-20-1930-poleron-con-profesion/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿En tu familia hay alguien que trabajó hasta el último día del año? 🩺📚💗 Esta Navidad, regálale su profesión 👇\n\n🌸 Matrona: su profesión en la espalda, con flores en la manga\n⚽ Profe: su nombre y lo que más le gusta\n🎀 Educadora: “Miss” + su nombre, con sus colores\n\nTambién enfermera, fonoaudióloga, psicóloga, técnico… la que tú quieras.\n\n¿Qué profesión tiene tu regalón o tu regalona? Comenta 👇\n\nSu nombre, sus colores y sus símbolos, con estampado DTF. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #poleronpersonalizado #regalospersonalizados #santiagochile",
+    "facebook": "¿En tu familia hay alguien que trabajó hasta el último día del año? 🩺📚💗 Esta Navidad, regálale su profesión 👇\n\n🌸 Matrona: su profesión en la espalda, con flores en la manga\n⚽ Profe: su nombre y lo que más le gusta\n🎀 Educadora: “Miss” + su nombre, con sus colores\n\nTambién enfermera, fonoaudióloga, psicóloga, técnico… la que tú quieras.\n\n¿Qué profesión tiene tu regalón o tu regalona? Comenta 👇\n\nSu nombre, sus colores y sus símbolos, con estampado DTF. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #poleronpersonalizado #regalospersonalizados #santiagochile",
+    "tiktok": "¿En tu familia hay alguien que trabajó hasta el último día del año? 🩺📚💗 Esta Navidad, regálale su profesión 👇\n\n🌸 Matrona: su profesión en la espalda, con flores en la manga\n⚽ Profe: su nombre y lo que más le gusta\n🎀 Educadora: “Miss” + su nombre, con sus colores\n\nTambién enfermera, fonoaudióloga, psicóloga, técnico… la que tú quieras.\n\n¿Qué profesión tiene tu regalón o tu regalona? Comenta 👇\n\nSu nombre, sus colores y sus símbolos, con estampado DTF. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #poleronpersonalizado #regalospersonalizados #santiagochile"
+   },
+   "audio_ig": "Jingle Bell Rock Brazil",
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "pendiente_programar",
+   "metricool": []
+  }
+ ]
+}
