@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a28b51347760edb",
   "enviado": "2026-12-18T20:05:00-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-19T17:03:00-03:00",
+  "ultima_revision": "2026-12-19T18:03:00-03:00",
   "aprendizaje": "Semana 11–18/12 (Metricool). TIKTOK mejores: 'tía del jardín' 496 (fotos), 'medallas' (post manual de Sara) 396, 'colega amigo secreto' 293 (video), 'colonias de verano' B2B 288 (video), 'primera Navidad como papá' 281, 'licenciados' 277, 'cena del 24' 273, 'Juan José' (manual de Sara) 264. Peores: 'pymes al sol' 93, 'perrhijo' 124, 'pastelerías' 139, 'mamá ya lo tiene todo' 151, 'casados' 154. INSTAGRAM Reels: 'Juan José' (manual) 184 vistas, 'calcetines papá' 147 (131 alcance, skip 58 %), 'medallas' 91; el resto 13–45 vistas, 0 guardados y 0 compartidos, skip 47–90 %. FACEBOOK: casados 212, cena 24 203, calcetines 201, mamá 199, tía jardín 188, colega 164, hermana tía 144, pymes al sol 135; casi 0: amiga sin filtro 1, colonias 1, papá primera Navidad 1, suegra 3, kit bienvenida 8. PATRÓN: (1) educación/profesiones femeninas siguen arriba en TikTok; (2) los posts manuales de Sara con trabajos reales (medallas, Juan José) rinden igual o más que los nuestros: lo real y cercano conecta; (3) B2B solo rinde con nicho concreto de temporada; (4) en Instagram el gancho con pregunta directa y humor ('¿Otra vez calcetines?') baja el skip. APLICADO al 19/12: 10:00 EMPRESAS mezclando el nicho que más rinde (educadoras) con B2B (directoras que regalan al equipo), modelo en el gancho, TikTok fotos; 15:00 humor de pareja 'no me regales nada' + elige 1-2-3 + etiqueta (Facebook premió parejas), TikTok video; 19:30 POV mamá ahora abuela con reveal de nombres y pregunta de número, TikTok fotos.",
   "canva_ia": "sin cupo / error: el 18-12 ~19:45 generate-image (educadoras en jardín con polerones del equipo) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco.",
   "investigacion": "Ferias navideñas y campaña Sercotec 'Yo compro en mi barrio' (Pauta, 15-12). Audios: Metricool top Reels semana 2-12 (Last Christmas, Christmas Vibes AndrisMusic); SocialPilot Reels dic. 14-12 (Hot Cocoa Swing, December Magic – Peaceful Reveries; las canciones navideñas con sello pueden estar restringidas para cuentas de empresa); SocialPilot TikTok 15–25 dic (boom clap sped up, Christmas – Cipta Santika, Deck the Halls x Blow the Whistle).",
@@ -255,7 +255,8 @@
     "2026-12-19T14:03 revisión: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
     "2026-12-19T15:03 revisión: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
     "2026-12-19T16:03 revisión: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
-    "2026-12-19T17:03 revisión: sin respuestas de Sara en el hilo; redes OK (8188736); 10:00 y 15:00 PUBLISHED en Metricool, 19:30 PENDING; sin cambios."
+    "2026-12-19T17:03 revisión: sin respuestas de Sara en el hilo; redes OK (8188736); 10:00 y 15:00 PUBLISHED en Metricool, 19:30 PENDING; sin cambios.",
+    "2026-12-19T18:03 revisión: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas (10:00 y 15:00 ya salieron, 19:30 pendiente); sin cambios."
   ],
   "correo_programada": "1a28b6811503d637"
 }
