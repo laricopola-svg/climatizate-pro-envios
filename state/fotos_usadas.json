@@ -409,6 +409,16 @@
    "fecha": "2026-12-11",
    "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-2030-menu-navideno-bully",
+   "portada": true
+  },
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-2030-menu-navideno-bully",
+   "portada": false
   }
  ],
  "marca/fichas/dakota_poster.jpg": [
@@ -483,6 +493,11 @@
    "fecha": "2026-12-17",
    "carpeta": "publicaciones/2026-12-17-2030-my-moon-bella-krypto",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-2030-menu-navideno-bully",
+   "portada": false
   }
  ],
  "marca/fichas/kopito_poster.jpg": [
@@ -530,6 +545,11 @@
    "fecha": "2026-12-11",
    "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-2030-menu-navideno-bully",
+   "portada": false
   }
  ],
  "marca/fichas/krypto_vs_bella.jpg": [
@@ -566,6 +586,11 @@
   {
    "fecha": "2026-12-17",
    "carpeta": "publicaciones/2026-12-17-2030-my-moon-bella-krypto",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-2030-menu-navideno-bully",
    "portada": false
   }
  ],
@@ -1180,6 +1205,11 @@
    "fecha": "2026-11-26",
    "carpeta": "publicaciones/2026-11-26-1100-garrapatas-bully",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-2030-menu-navideno-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_046.jpg": [
@@ -1959,6 +1989,15 @@
     "carpeta": "publicaciones/2026-12-11-2030-ragnar-papa-de-12",
     "portada": false
    }
+  ],
+  "1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC": [
+   {
+    "fecha": "2026-12-19",
+    "titulo": "058b6082-...MP4 (fotogramas t1,t7,t13,t16)",
+    "hora": "1100",
+    "carpeta": "publicaciones/2026-12-19-1100-carta-de-los-12",
+    "portada": false
+   }
   ]
  },
  "banco/american-bully/bully_050.jpg": [
@@ -2082,6 +2121,11 @@
   {
    "fecha": "2026-11-30",
    "carpeta": "publicaciones/2026-11-30-1500-bano-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-2030-menu-navideno-bully",
    "portada": false
   }
  ],
@@ -3043,6 +3087,34 @@
   {
    "fecha": "2026-12-17",
    "carpeta": "publicaciones/2026-12-17-1100-semana-de-los-ojos",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-19-1100-carta-de-los-12/src_video_1yQYv2x7_t1.jpg": [
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-1100-carta-de-los-12",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-19-1100-carta-de-los-12/src_video_1yQYv2x7_t7.jpg": [
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-1100-carta-de-los-12",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-19-1100-carta-de-los-12/src_video_1yQYv2x7_t13.jpg": [
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-1100-carta-de-los-12",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-19-1100-carta-de-los-12/src_video_1yQYv2x7_t16.jpg": [
+  {
+   "fecha": "2026-12-19",
+   "carpeta": "2026-12-19-1100-carta-de-los-12",
    "portada": false
   }
  ]
