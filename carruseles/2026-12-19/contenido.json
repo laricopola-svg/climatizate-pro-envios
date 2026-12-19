@@ -1,0 +1,90 @@
+{
+ "tema": "Domingo 33 °C con tu Midea Airvolution: tu día botón por botón, de la mañana a la noche (el último casi nadie lo usa)",
+ "fecha": "2026-12-19",
+ "id": "2026-12-19",
+ "pilar": "Midea (guía del control por horario y ahorro)",
+ "primer_comentario": "📲 ¿Cuál botón no usabas? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "Tu Midea puede más · Guía del control",
+   "titulo": "Domingo 33 °C: <span class=c>tu día botón por botón</span>",
+   "texto": "De la mañana a la noche con tu Midea Airvolution. El último casi nadie lo usa. Guárdalo."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Mañana y mediodía",
+   "titulo": "Antes de que <span class=c>apriete el calor</span>",
+   "items": [
+    {"icono": "☀", "t": "1. Cortinas cerradas temprano", "d": "Si el sol no entra, el equipo después trabaja menos."},
+    {"icono": "⏱", "t": "2. Timer para que prenda solo", "d": "Programa que parta antes del peak de la tarde."},
+    {"icono": "📱", "t": "3. O préndelo desde la app WiFi", "d": "Llegas a la casa y ya está fresca.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Tarde y noche",
+   "titulo": "En el peak y <span class=f>después</span>",
+   "items": [
+    {"icono": "⚡", "t": "4. Turbo, solo un ratito", "d": "Para bajar rápido la temperatura al llegar. Después lo sacas."},
+    {"icono": "🍃", "t": "5. ECO+ cuando ya está fresco", "d": "Mantiene el ambiente gastando menos."},
+    {"icono": "🌙", "t": "6. Sleep para dormir", "d": "Ajusta la temperatura de a poco durante la noche."},
+    {"icono": "✨", "t": "7. I-Clean al otro día", "d": "Seca y limpia por dentro. El que casi nadie usa.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Pégalo junto al control",
+   "titulo": "¿Qué botón <span class=f>a qué hora</span>?",
+   "filas": [
+    ["Mañana", "Cortinas + Timer o app"],
+    ["15:00, peak", "Turbo un ratito"],
+    ["Tarde, ya fresco", "ECO+"],
+    ["Noche", "Sleep"],
+    ["Al otro día", "I-Clean"]
+   ],
+   "nota": "Funciones según modelo y control."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "El error del calorón",
+   "titulo": "¿Todo al máximo o <span class=f>cada botón a su hora</span>?",
+   "a": {"t": "Al máximo todo el día", "xs": ["Turbo sin parar", "Gasta más", "Sopla frío y no parejo"]},
+   "b": {"t": "Cada botón a su hora", "xs": ["Parte antes del peak", "ECO+ cuando ya está fresco", "Sleep e I-Clean de noche y al otro día"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": "55% 20%",
+   "ajuste": "auto",
+   "kicker": "Instalación real",
+   "titulo": "Bien ubicado, cada botón rinde más",
+   "texto": "Arriba y despejado reparte parejo: no tiene que ir al máximo para enfriar todo el living.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Así lo instalamos",
+   "titulo": "Que tu Midea <span class=c>trabaje tranquilo</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Capacidad y ubicación justas", "d": "Según tus m², el sol y dónde va la de afuera."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, canaleta, terminaciones limpias y tu espacio limpio."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Cuál no usabas?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos una foto de tu muro, los m² y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution: guía del control para el calor ☀️ El domingo hasta 33 °C en Santiago. Tu día botón por botón: mañana, cortinas + Timer o app WiFi; peak, Turbo un ratito; ya fresco, ECO+; noche, Sleep; y el que casi nadie usa: I-Clean al otro día. ¿Cuál no usabas? Comenta el número. Guárdalo y mándaselo a quien tiene Midea en la casa. Funciones según modelo y control. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #inverter #verano",
+  "facebook": "¿Tienes un Midea Airvolution y el domingo te pilla el calorón? ☀️ Según Meteored, el domingo 20 Santiago llegaría a 32 °C en el centro y Maipú, y hasta 33 °C en Colina. Así puedes usar tu equipo de la mañana a la noche: 1) cortinas cerradas temprano; 2) Timer para que prenda antes del peak; 3) o préndelo desde la app WiFi antes de llegar; 4) Turbo solo un ratito para bajar rápido la temperatura; 5) ECO+ cuando ya está fresco; 6) Sleep para dormir; 7) el que casi nadie usa: I-Clean al otro día, que lo seca y limpia por dentro. Funciones según modelo y control. Y ojo: un equipo con la capacidad justa y bien ubicado no tiene que ir al máximo. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación; puedes ver cómo queda con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál no usabas? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution con 33 °C en Santiago: guía del control botón por botón (Timer, app WiFi, Turbo, ECO+, Sleep e I-Clean). El último casi nadie lo usa. Aire acondicionado Inverter con instalación ordenada y garantía. Funciones según modelo y control. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #instalación #verano",
+  "linkedin": "Con máximas de 32 a 33 °C previstas para este domingo en Santiago, la forma de usar la climatización pesa tanto como el equipo. En oficinas, consultas y locales, una rutina simple ayuda a mantener el confort y moderar el consumo: controlar la radiación solar desde temprano, programar el encendido antes del peak de la tarde (Timer o app WiFi, según modelo), usar modos de alta potencia solo al inicio, pasar a modos de ahorro como ECO+ cuando el ambiente ya está fresco y aprovechar funciones de autolimpieza como I-Clean. La instalación también cuenta: un equipo con la capacidad correcta y bien ubicado no necesita trabajar al máximo. En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}

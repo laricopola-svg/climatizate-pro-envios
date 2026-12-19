@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-19",
+ "fecha": "2026-12-19",
+ "hora": "19:00",
+ "pilar": "Errores (serie «Esto te sube la cuenta de luz»)",
+ "tema": "Esto te sube la cuenta de luz: hoy 30 °C y el domingo 32 °C… 3 errores con tu aire que se pagan (el 3 casi nadie lo sabe)",
+ "audio_ig": "Hot Cocoa Swing Peaceful Reveries",
+ "tiktok_title": "30 °C en Santiago: 3 errores con el aire que te suben la cuenta de la luz",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Cuál haces tú? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con los m² de tu pieza y tu comuna, y vemos la capacidad justa.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "Esto te sube la cuenta de luz", "titulo": "30 °C hoy: 3 errores que se pagan", "sub": "El 3 casi nadie lo sabe.",
+   "voz": "¿Treinta grados hoy? Ojo, esto te sube la cuenta.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Error 1", "titulo": "Sol de tarde sin cortina", "sub": "La pieza se calienta antes de prenderlo.",
+   "voz": "Uno: el sol de la tarde entrando sin cortina.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "Error 2", "titulo": "Prendido en la pieza vacía", "sub": "Usa Timer o la app, según modelo.",
+   "voz": "Dos: dejarlo prendido todo el día, sin nadie adentro.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "Error 3", "titulo": "Un equipo chico para tu pieza", "sub": "Trabaja al máximo todo el rato.",
+   "voz": "Y tres, ojo… un equipo chico trabaja forzado siempre.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Así lo instalamos", "titulo": "Capacidad y ubicación justas", "sub": "6 meses de garantía de instalación.",
+   "voz": "Bien elegido y bien instalado… trabaja tranquilo.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál haces tú?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál haces tú? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Cuenta de la luz y aire acondicionado ☀️ Hoy 30 °C y el domingo 32 °C en Santiago. 3 errores que se pagan: 1) el sol de la tarde entrando sin cortina; 2) dejarlo prendido todo el día en la pieza vacía (usa Timer o la app); 3) el que casi nadie sabe: un equipo chico para tu pieza trabaja forzado todo el rato. ¿Cuál haces tú? Comenta el número. Mándaselo a quien reclama por la cuenta. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #cuentadeluz #inverter #calor",
+  "facebook": "¿Te llegó alta la cuenta de la luz con el aire? ☀️ Según Meteored, hoy sábado Santiago anda por los 30 °C (31 °C en Pudahuel y 32 °C en Lampa) y el domingo llegaría a 32 °C en el centro y Maipú, hasta 33 °C en Colina. Antes de culpar al equipo, revisa estos 3 errores: 1) el sol de la tarde entrando sin cortina: la pieza se calienta y después el aire tiene que remar; 2) dejarlo prendido todo el día en la pieza vacía: prográmalo con Timer o préndelo desde la app WiFi antes de llegar (según modelo y control); 3) el que casi nadie sabe: un equipo chico para los m² de tu pieza trabaja al máximo todo el rato. Por eso en Climatízate Pro vemos la capacidad y la ubicación antes de instalar tu equipo Inverter frío/calor (Midea Airvolution, entre otros), con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. Míralo antes en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál haces tú? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado y cuenta de la luz en Santiago: 3 errores con 30 °C que se pagan (el 3 casi nadie lo sabe). Sol de tarde, pieza vacía y un equipo chico para tus m². Aire acondicionado Inverter, Midea Airvolution entre otros, con instalación ordenada y garantía. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #cuentadeluz #instalación #MideaAirvolution"
+ }
+}
