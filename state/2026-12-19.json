@@ -189,6 +189,10 @@
   {
    "hora": "2026-12-19T19:05:00-03:00",
    "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La 1 (11:00) y la 2 (15:00) siguen en borrador sin aprobar (si se aprueban se reprograman a ahora+10 min). La 3 (20:30) sigue pendiente."
+  },
+  {
+   "hora": "2026-12-19T20:05:00-03:00",
+   "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La 1 (11:00) y la 2 (15:00) siguen en borrador sin aprobar (si se aprueban se reprograman a ahora+10 min). La 3 (20:30) sigue pendiente; si se aprueba con menos de 5 min o después de su hora, se reprograma a ahora+10 min."
   }
  ]
 }
