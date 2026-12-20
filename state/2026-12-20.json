@@ -30,7 +30,8 @@
   "export-download.canva.com bloqueado por proxy: miniaturas 15:00 desde thumbnails de Canva",
   "11:05 add_repo no disponible de nuevo; clone funcionó",
   "12:05 add_repo no disponible; clone funcionó",
-  "13:05 add_repo no disponible; clone funcionó"
+  "13:05 add_repo no disponible; clone funcionó",
+  "14:05 add_repo no disponible; clone funcionó"
  ],
  "publicaciones": [
   {
@@ -169,6 +170,10 @@
   },
   {
    "hora": "2026-12-20T13:05-03:00",
+   "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios; las 3 siguen en borrador. La hora de la n1 (11:00) ya pasó; si se aprueba se programará a ahora+10 min."
+  },
+  {
+   "hora": "2026-12-20T14:05-03:00",
    "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios; las 3 siguen en borrador. La hora de la n1 (11:00) ya pasó; si se aprueba se programará a ahora+10 min."
   }
  ]
