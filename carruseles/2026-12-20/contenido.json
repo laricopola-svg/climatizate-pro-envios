@@ -1,0 +1,89 @@
+{
+ "tema": "¿Trabajas en casa con 32 °C? Checklist de 7 cosas para que tu home office no sea un horno (la 7 casi nadie la revisa)",
+ "fecha": "2026-12-20",
+ "id": "2026-12-20",
+ "pilar": "Checklist (home office con calor)",
+ "primer_comentario": "📲 ¿Cuántas cumple tu home office? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con los m², una foto de tu muro y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "Checklist · Home office con calor",
+   "titulo": "¿Trabajas en casa con 32 °C? <span class=c>7 cosas para que no sea un horno</span>",
+   "texto": "Para la última semana de pega antes de Navidad. La 7 casi nadie la revisa. Guárdalo."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Antes de prender el computador",
+   "titulo": "Prepara tu <span class=c>rincón de trabajo</span>",
+   "items": [
+    {"icono": "☀", "t": "1. Cortinas cerradas desde temprano", "d": "Si el sol no entra, la pieza parte más fresca."},
+    {"icono": "🚪", "t": "2. Puerta cerrada", "d": "Enfrías tu pieza, no el pasillo."},
+    {"icono": "🎯", "t": "3. Que no te sople en la nuca", "d": "Aletas hacia arriba o el escritorio fuera del chorro."},
+    {"icono": "🌡", "t": "4. Temperatura moderada", "d": "A 16 °C no enfría más rápido: gasta más y te resfrías."}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Lo que casi nadie hace",
+   "titulo": "El calor que <span class=f>tú mismo generas</span>",
+   "items": [
+    {"icono": "💻", "t": "5. Apaga lo que no usas", "d": "Pantallas, impresora y cargadores también calientan la pieza."},
+    {"icono": "⏱", "t": "6. Que parta antes de tu reunión", "d": "Timer o app WiFi, según modelo, y llegas a la pieza fresca."},
+    {"icono": "📐", "t": "7. ¿La capacidad pensó en tu oficina?", "d": "Pieza chica + computador + sol de tarde pide más. La que casi nadie revisa.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Pégalo junto al escritorio",
+   "titulo": "¿Qué hago <span class=f>si…</span>?",
+   "filas": [
+    ["Llego y es un horno", "Turbo un ratito y luego moderado"],
+    ["Me sopla en la nuca", "Aletas arriba o mover el escritorio"],
+    ["Tengo reunión", "Silence o Sleep, según modelo"],
+    ["Solo enfría cerca", "Revisar capacidad y ubicación"]
+   ],
+   "nota": "Funciones según modelo y control."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "El clásico del home office",
+   "titulo": "¿Ventilador en el escritorio o <span class=f>aire bien instalado</span>?",
+   "a": {"t": "Ventilador", "xs": ["Mueve aire tibio", "Ruido en las reuniones", "Papeles volando"]},
+   "b": {"t": "Aire bien instalado", "xs": ["Enfría parejo la pieza", "Trabaja suave", "No te sopla directo"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": "92% 30%",
+   "ajuste": "auto",
+   "kicker": "Instalación real",
+   "titulo": "Arriba y despejado, sin soplarte encima",
+   "texto": "Bien ubicado reparte parejo a toda la pieza y no tiene que ir al máximo.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Así lo instalamos",
+   "titulo": "Pensado para <span class=c>donde trabajas</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Capacidad y ubicación justas", "d": "Según tus m², el sol y dónde está tu escritorio."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, canaleta, terminaciones limpias y tu espacio limpio."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Cuántas cumple tu home office?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos los m², una foto de tu muro y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado para home office en Santiago 💻☀️ Hoy domingo hasta 32 °C y mañana vuelves a trabajar en casa. Checklist: 1) cortinas cerradas temprano; 2) puerta cerrada; 3) que no te sople en la nuca; 4) temperatura moderada; 5) apaga pantallas y equipos que no usas; 6) Timer o app WiFi para que parta antes de tu reunión (según modelo); 7) la que casi nadie revisa: ¿la capacidad pensó en tu oficina? ¿Cuántas cumples? Comenta el número. Guárdalo y mándaselo a tu compañero de pega que trabaja desde la casa. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #homeoffice #inverter #verano",
+  "facebook": "¿Trabajas desde la casa y la pieza se pone un horno en la tarde? 💻☀️ Según Meteored, hoy domingo Santiago puede llegar a 32 °C, justo antes de la última semana de pega antes de Navidad. Este checklist te ayuda: 1) cierra las cortinas desde temprano; 2) trabaja con la puerta cerrada para enfriar solo tu pieza; 3) que el aire no te sople en la nuca (aletas hacia arriba o el escritorio fuera del chorro); 4) temperatura moderada, a 16 °C no enfría más rápido; 5) apaga pantallas, impresora y cargadores que no usas, también calientan; 6) programa el equipo con Timer o app WiFi para que parta antes de tu primera reunión (según modelo); 7) la que casi nadie revisa: una pieza chica con computador y sol de tarde puede pedir más capacidad, eso se confirma al evaluar tu espacio. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, pensando en dónde está tu escritorio, con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. Sube una foto de tu muro al simulador de climatizatepro.cl y mira cómo queda. ¿En qué comuna trabajas desde la casa? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado para home office en Santiago con 32 °C: checklist de 7 cosas para que tu pieza de trabajo no sea un horno (la 7 casi nadie la revisa). Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #homeoffice #instalación #MideaAirvolution",
+  "linkedin": "Con máximas de hasta 32 °C previstas en Santiago y la última semana laboral antes de Navidad, muchos equipos trabajan desde casa en espacios que no fueron pensados como oficina. Algunas prácticas simples mejoran el confort y la concentración: controlar la radiación solar desde temprano, trabajar con la puerta cerrada, evitar que el flujo de aire caiga directo sobre el puesto de trabajo, mantener una temperatura moderada, apagar equipos que generan calor y programar el encendido antes de la jornada (Timer o app WiFi, según modelo). La capacidad del equipo debe considerar los m², la orientación y la carga térmica de computadores y pantallas. En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}

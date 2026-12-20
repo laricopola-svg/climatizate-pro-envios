@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-20",
+ "fecha": "2026-12-20",
+ "hora": "19:00",
+ "pilar": "Instalación real (serie «Así quedó en Santiago»)",
+ "tema": "Así quedó en Santiago: domingo de 32 °C… 3 detalles de un aire bien instalado que se ven de cerca (el 3 casi nadie lo ve)",
+ "audio_ig": "December Magic Peaceful Reveries",
+ "tiktok_title": "Domingo de 32 °C en Santiago: 3 detalles de un aire bien instalado",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación y recorrido según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Cuántos cumple el tuyo? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Así quedó en Santiago", "titulo": "Hoy 32 °C: míralo de cerca", "sub": "3 detalles. El 3 casi nadie lo ve.",
+   "voz": "¿Domingo de treinta y dos grados? Mira estos tres detalles.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "1 · Derechito", "titulo": "Nivelado y arriba", "sub": "Reparte parejo y no gotea.",
+   "voz": "Uno: derechito y arriba, así reparte parejo.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "2 · El muro", "titulo": "Nada a la vista", "sub": "Recorrido corto y ordenado.",
+   "voz": "Dos: el recorrido corto, sin un cable colgando.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "3 · Al otro lado", "titulo": "La de afuera, firme y con aire", "sub": "Con espacio para botar el calor.",
+   "voz": "Y tres, ojo… al otro lado del muro, la de afuera respira.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "Así lo dejamos", "titulo": "Limpio y con garantía", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Tu espacio limpiecito, y seis meses de garantía.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuántos cumple el tuyo?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuántos cumple el tuyo? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Instalación de aire acondicionado en Santiago ☀️ Hoy domingo hasta 32 °C. Así quedó un aire bien instalado, visto de cerca: 1) derechito y arriba, repartiendo parejo; 2) recorrido corto, sin un cable colgando; 3) el que casi nadie ve: al otro lado del muro, la unidad de afuera firme y con espacio para respirar. ¿Cuántos cumple el tuyo? Comenta el número. Mándaselo a quien está por instalar antes de Navidad. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #inverter #verano",
+  "facebook": "¿Domingo de calor en tu comuna? ☀️ Según Meteored, hoy Santiago puede llegar a 32 °C y la próxima semana es Navidad. Te mostramos de cerca un aire que instalamos, con los 3 detalles que miramos siempre: 1) el equipo derechito y arriba, para que reparta parejo y no gotee; 2) el recorrido corto y ordenado, sin cables ni tubos colgando por el muro (si se ve, va con canaleta); 3) el que casi nadie mira: al otro lado del muro, la unidad de afuera firme, nivelada y con espacio para botar el calor. Al terminar, tu espacio queda limpio y con 6 meses de garantía de instalación. Equipos Inverter frío/calor, Midea Airvolution entre otros, que climatizan todo el año. Antes de decidir, sube una foto de tu muro al simulador de climatizatepro.cl y mira cómo queda. ¿En qué comuna estás y cuántos cumple el tuyo? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Instalación de aire acondicionado en Santiago con 32 °C: 3 detalles de un aire bien instalado vistos de cerca (nivelado, recorrido ordenado y unidad exterior con espacio). Aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #verano"
+ }
+}
