@@ -1,0 +1,143 @@
+{
+ "fecha": "2026-12-20",
+ "dia": "domingo (par: Cane Corso 11:00 y 20:30, Bully 15:00; 11:00 = campaña camada Bully)",
+ "threadId": "1a292d702dcf12cc",
+ "messageId": "1a292d702dcf12cc",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-20 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "9/15 (Dom 20: merle vs sólido hecho como Reel 'limpiar el lente' en vez de carrusel, por rotación: 19-dic 11:00 fue carrusel)",
+  "siguiente": "Lun 21: Reel semana 2 antes/después"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel video real (19-dic carrusel)",
+  "15:00": "carrusel IA Canva 3 láminas (19-dic imagen única IA)",
+  "20:30": "carrusel foto real (19-dic Reel)"
+ },
+ "tendencias_usadas": [
+  "Trend 'wait, let me wipe the lens' (que.es 01-dic, TikTok dic-2026) -> 11:00",
+  "Semana de regalos/papel de regalo + mito vs realidad -> 15:00",
+  "Ola de calor Chile + inicio del verano 21-dic + expertos: no rapar (CNN Chile, G5 Noticias 17-dic) -> 20:30",
+  "Audio IG: 'You Make My Dreams', 'white xmas', 'oh yeah?' solo original_sound; se usó Christmastime In The City (Neko Fuzz) 1141888927293516 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 20-dic: sin fotos/videos nuevos desde el 14-dic (solo nuestro frame). Se usó de nuevo el MP4 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC con clips distintos (0.3, 2.4, 0.5, 9.0, 13.6 s). Pedido otra vez en el correo.",
+ "errores": [
+  "add_repo no disponible; clone/push funcionaron",
+  "Canva generate-image falló 2 veces el 20-dic (respuesta sin jobId): pieza 15:00 con ilustración reutilizada MAHZqeEaBw0 (última vez 4-dic, 16 días), recortada para sacar el zapallo de Halloween",
+  "Vercel AI Gateway no usado (sin equipos)",
+  "export-download.canva.com bloqueado por proxy: miniaturas 15:00 desde thumbnails de Canva"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 9: 'Espera… déjame limpiar el lente' reveal Team MERLE vs Team SÓLIDO (merle = herencia Ragnar, sólido parejo; merle × sólido ~mitad merle) + Dato: merle es patrón no raza, nunca merle × merle (sordera/vista), pide ver padres y registro; CTA MERLE o SÓLIDO, concurso nombres, síguenos semana 2",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "Reel 20,7 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "video real",
+   "voz": false,
+   "fuente": "Drive 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC vía repo + marca/fichas/ragnar_dakota.jpg",
+   "isAiGenerated": false,
+   "audio": "IG: Christmastime In The City (feat. Sharkie J) – Neko Fuzz 1141888927293516 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-20-1100-limpia-el-lente-merle-solido",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-20-1100-limpia-el-lente-merle-solido/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-13367181560784514055.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 476804159,
+     "uuid": "-2256445170999605095",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 476804400,
+     "uuid": "-3192798491042626400",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 35 'Tira y afloja, pero con reglas': 4 pasos (su juguete de cuerda, no cintas/papel/mano; tú empiezas y terminas con 'suelta' + premio; se acelera -> pausa 10 s; cachorros suave a ras de suelo) + mito/realidad (no lo vuelve agresivo, enseña autocontrol) + Dato gruñe en serio/cuida juguetes -> educador; se tragó cinta -> veterinario; CTA LIMPIO o TRAMPA, síguenos cap. 36",
+   "raza": "American Bully (sin nombre)",
+   "formato": "carrusel 3 láminas (Canva)",
+   "estilo": "IA cartoon 3D (reutilizada) + foto real",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZqeEaBw0 (Bully merle gorro navideño) + foto real Canva MAHcY7XPne0 (Bully blanco sentado)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHeQTfMmyI (copia de DAHdC3y6WM8) https://www.canva.com/d/FxynzS30jxX4vyC",
+   "carpeta": "publicaciones/2026-12-20-1500-tira-y-afloja-guardianes (miniaturas; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-14147569412160755457.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-16088549434461248837.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-11753048216118422145.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 476801818,
+     "uuid": "-8804973605737642087",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Humor/autoridad Cane Corso 'POV: hace 33° y alguien quiere rapar al Cane Corso': mito 1 sin pelo se refresca (manto aislante), mito 2 rapar = piel al sol/insolación, sí funciona sombra/2 bebederos/paseos antes 10 y después 19/baldosa o toalla húmeda, guante de goma semanal + Dato negros y grises absorben más calor, señales -> veterinario YA; CTA te dijeron rápalo, síguenos inicio verano",
+   "raza": "Cane Corso (sin nombre)",
+   "formato": "carrusel 7 láminas (5 fotos + 2 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco/cane-corso cc_009, cc_004, cc_008, cc_011",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-20-2030-rapar-cane-corso",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-20-2030-rapar-cane-corso/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-20-2030-rapar-cane-corso/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-20-2030-rapar-cane-corso/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-20-2030-rapar-cane-corso/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-20-2030-rapar-cane-corso/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-20-2030-rapar-cane-corso/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-20-2030-rapar-cane-corso/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 476804408,
+     "uuid": "8608000046814611072",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
