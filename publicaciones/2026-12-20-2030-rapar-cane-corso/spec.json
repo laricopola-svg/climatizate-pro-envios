@@ -1,0 +1,66 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Mito vs realidad · Cane Corso",
+   "title": "POV: hace 33° y alguien dice \"rapemos al Cane Corso\"",
+   "title_size": 64,
+   "subtitle": "Spoiler: su pelo es su protector solar",
+   "cta": "Desliza →",
+   "big": "33°"
+  },
+  {
+   "type": "point",
+   "photo": "banco/cane-corso/cc_009.jpg",
+   "fx": 0.5,
+   "fy": 0.2,
+   "label": "Mito 1",
+   "headline": "\"Sin pelo se refresca\"",
+   "body": "Falso. Su manto corto y denso funciona como aislante: frena el sol directo y mantiene una capa de aire sobre la piel. Rapado, queda expuesto."
+  },
+  {
+   "type": "point",
+   "photo": "banco/cane-corso/cc_004.jpg",
+   "fx": 0.6,
+   "fy": 0.3,
+   "label": "Mito 2",
+   "headline": "Rapar = piel directo al sol",
+   "body": "La piel expuesta se quema, se irrita y sube el riesgo de insolación. En razas de pelo largo se recorta, nunca se rapa. Al Cane Corso, ni eso: no lo necesita."
+  },
+  {
+   "type": "point",
+   "photo": "banco/cane-corso/cc_008.jpg",
+   "fx": 0.85,
+   "fy": 0.3,
+   "label": "Lo que SÍ funciona",
+   "headline": "Sombra, agua y horario",
+   "body": "Sombra real todo el día, 2 bebederos, paseos antes de las 10 y después de las 19, y una baldosa fresca o toalla húmeda para echarse."
+  },
+  {
+   "type": "point",
+   "photo": "banco/cane-corso/cc_011.jpg",
+   "fx": 0.5,
+   "fy": 0.25,
+   "label": "Cepillo, no máquina",
+   "headline": "Guante de goma 1 vez por semana",
+   "body": "Saca el pelo muerto de la muda de verano y deja respirar la piel. Bañarlo de más tampoco lo refresca: le quita su protección natural."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "Negros y grises absorben más calor",
+   "body": "¿Jadeo fuerte, babeo espeso, encías muy rojas o se tambalea? A la sombra, agua fresca (no helada) y al veterinario YA. Con el calor no se juega."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Alguna vez te dijeron \"rápalo para el verano\"?",
+   "highlight": "Cuéntanos en comentarios",
+   "bullets": [
+    "Guárdalo para la próxima ola de calor",
+    "Compártelo con quien quiere rapar a su perro",
+    "Síguenos: mañana empieza el verano"
+   ]
+  }
+ ]
+}
