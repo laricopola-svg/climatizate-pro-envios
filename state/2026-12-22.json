@@ -1,0 +1,166 @@
+{
+ "fecha": "2026-12-22",
+ "gmail_threadId": "1a29ac4e64ff92b8",
+ "correo_aprobacion": "1a29ac4e64ff92b8",
+ "enviado": "2026-12-21T19:42:05-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 14–21/12 (Metricool; Instagram sigue sin datos por Reel salvo el tata 15/12: 26 vistas, 16 alcance, skip 72 %). TIKTOK mejores: 'tía regalona' 505 (17/12 19:30, fotos), 'directoras de jardín' B2B 306 (19/12 10:00, fotos), 'colonias de verano' B2B 294 (16/12 10:00, video), 'mamá ahora abuela' 285. Peores: 'pymes al sol' 94, 'Viejito Pascuero talla M' 153, 'casados' 154, 'regalo del 23' 156, 'no me regales nada' 158. FACEBOOK mejores: casados 212, salones de belleza 208, dibujo para la tía 207 (domingo 10:00), calcetines papá 201, hermanos-mamá 192 (15:00). Peores: Viejito Pascuero 3, regalo del 23 4, kit de bienvenida 8, colonias 1. El TikTok de fotos del 20/12 15:00 falló en Metricool (photo_pull_failed). 21/12: no hubo propuesta (no existe state/2026-12-21.json). PATRÓN: (1) persona concreta + historia (tía, mamá, hermana) gana en TikTok y FB; (2) B2B funciona con nicho educativo/temporada (jardines, colonias), no con temas genéricos (kit de bienvenida, pymes al sol); (3) humor de frases y trends genéricos (Viejito talla M, regalo del 23) fallan; (4) FB premia 19:30 y temas familiares. APLICADO al 22/12: 10:00 hermana + modelos + solución honesta para el que va atrasado (maqueta en la tarjeta), TikTok fotos; 15:00 B2B de nicho con temporada (gimnasios en enero), TikTok video; 19:30 historia familiar 'mamá nunca sale en las fotos' en el horario fuerte de FB, TikTok fotos.",
+ "canva_ia": "sin cupo / error: el 21-12 ~19:45 generate-image (entrenadora en gimnasio con polera y botella con logo inventado) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco/maquetas propias.",
+ "investigacion": "Kantar Chile (g5noticias, 18-12): 82 % de los hogares restringió gastos, 37 % con dificultad para llegar a fin de mes. CNC (The Clinic, 14-12): presupuesto promedio de Navidad $117.300 (-5,4 %). Gimnasios: enero es temporada alta de matrículas por propósitos de Año Nuevo. Audios: SocialPilot Reels (Hot Cocoa Swing y December Magic – Peaceful Reveries en alza; clásicos con sello probablemente restringidos para cuentas de empresa); SocialPilot TikTok dic. (Housewife, Can I Ride, Numbers, Jingle Bell Rock Brazil).",
+ "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días y maquetas propias.",
+ "respuestas_procesadas": [],
+ "cambios": [],
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel 'elige 1, 2 o 3' con modelos (prenda puesta) + idea práctica (maqueta en la tarjeta), con voz en off",
+   "tema": "Para la que va atrasada con el regalo de su hermana: elige hoy su polerón, pide la maqueta y métela en la tarjeta del 24 — 1) su nombre con mariposas 2) colibrí en acuarela 3) conjunto polerón+buzo; comenta 1, 2 o 3",
+   "carpeta": "2026-12-22-1000-regalo-atrasado-maqueta",
+   "spec": "specs/p22_1.json",
+   "voz_en_off": "¿Vas tarde con el regalo de tu hermana? ¡Tranqui! Elige su polerón hoy, pídenos la maqueta y métela en su tarjeta. ¿Cuál le regalarías: uno, dos o tres?",
+   "por_que": "Persona concreta (la hermana) + modelos con la prenda puesta, lo que más rindió en TikTok y Facebook esta semana. Resuelve el problema real del 22-12 (ir tarde con el regalo) sin prometer fechas: la sorpresa es la maqueta y el polerón se estrena después. Calza con una Navidad apretada (Kantar: 82 % de los hogares restringió gastos).",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1000-regalo-atrasado-maqueta/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Vas tarde con el regalo de tu hermana? 😅🎁 Tranqui, todavía tienes una salida linda 👇\n\nElige hoy su polerón, pídenos la maqueta por WhatsApp y métela impresa en su tarjeta 💌 La sorpresa es el 24… y el polerón lo estrena después ✨\n\n1️⃣ Su nombre con mariposas, y más mariposas por las mangas 🦋\n2️⃣ Un colibrí en acuarela en el pecho y en las mangas 🌸\n3️⃣ Conjunto de polerón + buzo para regalonear, con la frase o el dibujo que elijas 🖤\n\n¿1, 2 o 3? Comenta 👇 y etiqueta a tu hermana (o no, si es sorpresa 🤫)\n\nEstampado DTF. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #poleronpersonalizado #regalospersonalizados #santiagochile",
+    "facebook": "¿Vas tarde con el regalo de tu hermana? 😅🎁 Tranqui, todavía tienes una salida linda 👇\n\nElige hoy su polerón, pídenos la maqueta por WhatsApp y métela impresa en su tarjeta 💌 La sorpresa es el 24… y el polerón lo estrena después ✨\n\n1️⃣ Su nombre con mariposas, y más mariposas por las mangas 🦋\n2️⃣ Un colibrí en acuarela en el pecho y en las mangas 🌸\n3️⃣ Conjunto de polerón + buzo para regalonear, con la frase o el dibujo que elijas 🖤\n\n¿1, 2 o 3? Comenta 👇 y etiqueta a tu hermana (o no, si es sorpresa 🤫)\n\nEstampado DTF. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #poleronpersonalizado #regalospersonalizados #santiagochile",
+    "tiktok": "¿Vas tarde con el regalo de tu hermana? 😅🎁 Tranqui, todavía tienes una salida linda 👇\n\nElige hoy su polerón, pídenos la maqueta por WhatsApp y métela impresa en su tarjeta 💌 La sorpresa es el 24… y el polerón lo estrena después ✨\n\n1️⃣ Su nombre con mariposas, y más mariposas por las mangas 🦋\n2️⃣ Un colibrí en acuarela en el pecho y en las mangas 🌸\n3️⃣ Conjunto de polerón + buzo para regalonear, con la frase o el dibujo que elijas 🖤\n\n¿1, 2 o 3? Comenta 👇 y etiqueta a tu hermana (o no, si es sorpresa 🤫)\n\nEstampado DTF. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #poleronpersonalizado #regalospersonalizados #santiagochile"
+   },
+   "audio_ig": "Christmas Vibes AndrisMusic",
+   "audio_candidatos": [
+    "Christmas Vibes AndrisMusic",
+    "Holiday Bells Scott Dugdale",
+    "Letters To The North Pole TrackTribe",
+    "Winter Frost Electrum Electra",
+    "December Magic Peaceful Reveries"
+   ],
+   "audio_respaldo": "christmas",
+   "audio_motivo": "Pista navideña instrumental y alegre de la biblioteca comercial; 'Christmas Vibes' no se usa a las 10:00 desde el 19-12 (fue a esa hora, pero en TikTok rindió 306). No repetimos 'Letters To The North Pole' del 20-12 como primera.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real (fotos del banco/catálogo, mejoradas con IA)",
+   "avisos": "El polerón de mariposas lleva el nombre 'Vicky': si es de una clienta real, confirma que autoriza mostrarlo.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "empresas",
+   "formato": "reel B2B de nicho (gimnasios y estudios) 1-2-3 con maquetas de logo inventado + catálogo de colores, con voz en off",
+   "tema": "Gimnasios, estudios de pilates, crossfit y entrenadores: en enero llegan los alumnos nuevos — poleras dryfit en el color de la marca para los profes + polerones con logo para la recepción + botellas, termos y vasos UV DTF; comenta tu rubro",
+   "carpeta": "2026-12-22-1500-gimnasios-enero-logo",
+   "spec": "specs/p22_2.json",
+   "voz_en_off": "¿Tienes gimnasio o estudio de pilates? En enero llegan los alumnos nuevos. Que tu marca entrene con ellos: poleras dryfit, polerones y botellas con tu logo. ¡Comenta tu rubro!",
+   "por_que": "El B2B solo funciona con un nicho concreto (jardines 306 y colonias 294 en TikTok); enero es la temporada fuerte de matrículas en gimnasios por los propósitos de Año Nuevo y la 'operación verano'. Nicho nuevo, no usado en 14 días.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/4x5_04.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/9x16_04.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1500-gimnasios-enero-logo/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tienes gimnasio, estudio de pilates o eres entrenador? 💪 En enero llegan los alumnos nuevos… que tu marca entrene con ellos 👇\n\n1️⃣ Poleras dryfit en el color de tu marca, con tu logo en el pecho y la espalda para tu equipo de profes (estampado DTF)\n2️⃣ Polerones con tu logo para la recepción o para vender en el mesón\n3️⃣ Y tu logo en botellas, termos y vasos con UV DTF, para regalar en la matrícula 🥤\n\n¿Gimnasio, pilates, crossfit, baile o entrenador personal? Comenta tu rubro 👇\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n(Maqueta referencial con un logo inventado)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #gimnasio #merchandising #santiagochile",
+    "facebook": "¿Tienes gimnasio, estudio de pilates o eres entrenador? 💪 En enero llegan los alumnos nuevos… que tu marca entrene con ellos 👇\n\n1️⃣ Poleras dryfit en el color de tu marca, con tu logo en el pecho y la espalda para tu equipo de profes (estampado DTF)\n2️⃣ Polerones con tu logo para la recepción o para vender en el mesón\n3️⃣ Y tu logo en botellas, termos y vasos con UV DTF, para regalar en la matrícula 🥤\n\n¿Gimnasio, pilates, crossfit, baile o entrenador personal? Comenta tu rubro 👇\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n(Maqueta referencial con un logo inventado)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #gimnasio #merchandising #santiagochile",
+    "tiktok": "¿Tienes gimnasio, estudio de pilates o eres entrenador? 💪 En enero llegan los alumnos nuevos… que tu marca entrene con ellos 👇\n\n1️⃣ Poleras dryfit en el color de tu marca, con tu logo en el pecho y la espalda para tu equipo de profes (estampado DTF)\n2️⃣ Polerones con tu logo para la recepción o para vender en el mesón\n3️⃣ Y tu logo en botellas, termos y vasos con UV DTF, para regalar en la matrícula 🥤\n\n¿Gimnasio, pilates, crossfit, baile o entrenador personal? Comenta tu rubro 👇\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n(Maqueta referencial con un logo inventado)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #gimnasio #merchandising #santiagochile"
+   },
+   "audio_ig": "Numbers TEMPOREX",
+   "audio_candidatos": [
+    "Numbers TEMPOREX",
+    "Level Up Giulio Cercato",
+    "Can I Ride SIDEPIECE",
+    "Hello Sunshine Trout Recording",
+    "Happy Days Giulio Cercato"
+   ],
+   "audio_respaldo": "upbeat",
+   "audio_motivo": "Ritmo energético de entrenamiento; 'Numbers' (TEMPOREX) aparece entre los sonidos en tendencia de TikTok de diciembre (SocialPilot) y ya resolvió en la biblioteca comercial el 17-12.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "maquetas propias con logo inventado 'PULSO' + catálogo de colores (sin rostros)",
+   "avisos": "'PULSO' es un logo inventado para la maqueta (no es un cliente). Sin personas en esta pieza.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel POV con historia + maqueta 'aquí van sus fotos' con modelo (prenda puesta), con voz en off",
+   "tema": "POV: tu mamá siempre saca las fotos y nunca sale en ninguna — polera M-O-M con sus fotos favoritas (con sus hijos, nietos o amigas); comenta qué foto le pondrías",
+   "carpeta": "2026-12-22-1930-mama-sale-en-las-fotos",
+   "spec": "specs/p22_3.json",
+   "voz_en_off": "Tu mamá siempre saca las fotos… y nunca sale en ninguna. Este año, que las lleve puestas: sus fotos favoritas en su polera. ¿Qué foto le pondrías tú?",
+   "por_que": "Historia emocional y universal en el horario fuerte de Facebook (19:30 premia temas familiares: casados 212, calcetines papá 201, hermanos-mamá 192). Ángulo nuevo (fotos propias) distinto de los diseños de nombres/manitos de días anteriores; invita a comentar con una pregunta fácil.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1930-mama-sale-en-las-fotos/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1930-mama-sale-en-las-fotos/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1930-mama-sale-en-las-fotos/4x5_03.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1930-mama-sale-en-las-fotos/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1930-mama-sale-en-las-fotos/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1930-mama-sale-en-las-fotos/9x16_03.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1930-mama-sale-en-las-fotos/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/bacac80bcb11324838324153f2210b884b9bca78/publicaciones/2026-12-22-1930-mama-sale-en-las-fotos/portada.jpg"
+   },
+   "captions": {
+    "instagram": "POV: tu mamá siempre saca las fotos… y nunca sale en ninguna 📸🥹\n\nEste año, que las lleve puestas 👇\n\n💗 M-O-M con sus fotos favoritas\n👨‍👩‍👧 Con sus hijos, con sus nietos o con sus amigas: tú eliges las fotos\n👕 En polera o polerón, en el color que elijas (estampado DTF a todo color)\n\n¿Qué foto le pondrías tú? Cuéntanos 👇 y etiqueta a la que siempre está detrás de la cámara\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n(Maqueta referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regaloparamama #poleraconfoto #regalospersonalizados #santiagochile",
+    "facebook": "POV: tu mamá siempre saca las fotos… y nunca sale en ninguna 📸🥹\n\nEste año, que las lleve puestas 👇\n\n💗 M-O-M con sus fotos favoritas\n👨‍👩‍👧 Con sus hijos, con sus nietos o con sus amigas: tú eliges las fotos\n👕 En polera o polerón, en el color que elijas (estampado DTF a todo color)\n\n¿Qué foto le pondrías tú? Cuéntanos 👇 y etiqueta a la que siempre está detrás de la cámara\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n(Maqueta referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regaloparamama #poleraconfoto #regalospersonalizados #santiagochile",
+    "tiktok": "POV: tu mamá siempre saca las fotos… y nunca sale en ninguna 📸🥹\n\nEste año, que las lleve puestas 👇\n\n💗 M-O-M con sus fotos favoritas\n👨‍👩‍👧 Con sus hijos, con sus nietos o con sus amigas: tú eliges las fotos\n👕 En polera o polerón, en el color que elijas (estampado DTF a todo color)\n\n¿Qué foto le pondrías tú? Cuéntanos 👇 y etiqueta a la que siempre está detrás de la cámara\n\nTe mostramos la maqueta antes de producir. Pide con tiempo.\n(Maqueta referencial)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regaloparamama #poleraconfoto #regalospersonalizados #santiagochile"
+   },
+   "audio_ig": "Hot Cocoa Swing Peaceful Reveries",
+   "audio_candidatos": [
+    "Hot Cocoa Swing Peaceful Reveries",
+    "Christmas Market Eoneun",
+    "Belles cloud cover",
+    "Who You Share it with Layup",
+    "Christmas Cipta Santika"
+   ],
+   "audio_respaldo": "dreamy",
+   "audio_motivo": "'Hot Cocoa Swing' (Peaceful Reveries) sigue en alza en Reels esta semana (SocialPilot) y es instrumental cálido; no se usó a las 19:30 en los últimos días.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "foto de catálogo real mejorada con IA; las fotos estampadas se reemplazaron por recuadros 'su foto aquí' (maqueta referencial)",
+   "avisos": "La foto original traía fotos con el rostro de una niña: las tapamos con recuadros 'su foto aquí' para no mostrar a una menor. La modelo sale sin rostro.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  }
+ ]
+}
