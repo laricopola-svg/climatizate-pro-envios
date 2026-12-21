@@ -1,1 +1,48 @@
-{"slides": [{"tipo": "portada", "foto": "/home/claude/svmedia/banco/dibujo_tia_diana.jpg", "pos": [0.5, 0.35], "chip": "POV", "titulo": "Tu sobrino dibujó esto… y lo convertimos en polerón", "resaltar": ["polerón"], "sub": "Un regalo que no existe en ninguna tienda"}, {"tipo": "foto", "foto": "/home/claude/svmedia/banco/dibujo_top.jpg", "pos": [0.5, 0.5], "chip": "El dibujo, tal cual", "titulo": "Cada trazo y cada color, igual que en el papel", "resaltar": ["igual"], "sub": "Sol, arcoíris, corazones y sus nombres."}, {"tipo": "foto", "foto": "/home/claude/svmedia/banco/dibujo_bottom.jpg", "pos": [0.5, 0.5], "chip": "El detalle", "titulo": "\"Te amo tía Diana\"", "resaltar": ["tía Diana"], "sub": "Con su letra, tal como lo escribió."}, {"tipo": "foto", "foto": "/home/claude/svmedia/banco/dibujo_tia_diana.jpg", "ajuste": "completa", "chip": "Resultado", "titulo": "Listo para regalar esta Navidad", "resaltar": ["Navidad"], "sub": "Estampado DTF sobre polerón blanco."}, {"tipo": "cta", "titulo": "Mándanos el dibujo por WhatsApp", "resaltar": ["WhatsApp"], "sub": "Foto nítida del dibujo + prenda + talla. Te mostramos la maqueta antes de estampar. Pide con tiempo para Navidad."}]}
+{
+"slides": [
+{
+"tipo": "portada",
+"foto": "/home/claude/svmedia/banco/mockups/polo_negro_pulso.jpg",
+"pos": [
+0.5,
+0.45
+],
+"chip": "Gimnasios y estudios",
+"titulo": "¿Tienes gimnasio? En enero llegan los alumnos nuevos",
+"resaltar": [
+"alumnos nuevos"
+],
+"sub": "Que tu marca entrene con ellos"
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/cat_dryfit_nino.jpg",
+"ajuste": "completa",
+"chip": "1 · Dryfit",
+"titulo": "Poleras dryfit en el color de tu marca",
+"resaltar": [
+"dryfit"
+],
+"sub": "Para tu equipo de profes, con tu logo en pecho y espalda."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/mockups/polo_gris_pulso.jpg",
+"ajuste": "completa",
+"chip": "2 · Polerón",
+"titulo": "Polerones con tu logo para la recepción",
+"resaltar": [
+"tu logo"
+],
+"sub": "Maqueta referencial con un logo inventado."
+},
+{
+"tipo": "cta",
+"titulo": "¿Gimnasio, pilates, crossfit o entrenador? Comenta tu rubro",
+"resaltar": [
+"Comenta tu rubro"
+],
+"sub": "Y tu logo también en botellas, termos y vasos con UV DTF. Te mostramos la maqueta antes."
+}
+]
+}

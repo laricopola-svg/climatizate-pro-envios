@@ -1,1 +1,34 @@
-{"slides": [{"tipo": "foto", "foto": "/home/claude/svmedia/banco/zeus_crop.jpg", "ajuste": "completa", "chip": "Polerón con tu mascota", "titulo": "¿Cómo se llama la tuya?", "resaltar": ["la tuya?"], "sub": "Comenta su nombre y te contamos cómo quedaría."}]}
+{
+"slides": [
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/mom_fotos_plantilla.jpg",
+"ajuste": "completa",
+"chip": "POV",
+"titulo": "Tu mamá siempre saca las fotos… y nunca sale en ninguna",
+"resaltar": [
+"nunca sale"
+],
+"sub": "Este año, que las lleve puestas: M-O-M con sus fotos favoritas."
+},
+{
+"tipo": "foto",
+"foto": "/home/claude/svmedia/banco/mom_fotos_plantilla_detalle.jpg",
+"ajuste": "completa",
+"chip": "Tú eliges",
+"titulo": "Aquí van sus fotos: con sus hijos, sus nietos o sus amigas",
+"resaltar": [
+"sus fotos"
+],
+"sub": "Estampado DTF a todo color, en polera o polerón. Maqueta referencial."
+},
+{
+"tipo": "cta",
+"titulo": "¿Qué foto le pondrías? Cuéntanos",
+"resaltar": [
+"Qué foto"
+],
+"sub": "Te mostramos la maqueta antes de producir. Pide con tiempo."
+}
+]
+}
