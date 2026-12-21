@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-21",
+ "fecha": "2026-12-21",
+ "hora": "19:00",
+ "pilar": "Mitos (serie «¿Mito o verdad?»)",
+ "tema": "¿Mito o verdad? Hoy 30 °C y aún sin aire: 3 mitos que te frenan de instalar (el 3 casi nadie lo sabe)",
+ "audio_ig": "Hot Cocoa Swing Peaceful Reveries",
+ "tiktok_title": "¿Sin aire con 30 °C? 3 mitos que te frenan de instalar en Santiago",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Canaleta y adicionales según tu muro: te lo decimos antes de perforar.",
+ "primer_comentario": "📲 ¿Cuál creías tú? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "¿Mito o verdad?", "titulo": "Hoy 30 °C: 3 mitos que te frenan", "sub": "El 3 casi nadie lo sabe.",
+   "voz": "¿Treinta grados y sin aire? Tres mitos que te frenan.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "Mito 1", "titulo": "«Te dejan la casa hecha un desastre»", "sub": "Mito: tu espacio queda limpio.",
+   "voz": "Uno: que te dejan la casa sucia… mito.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "Mito 2", "titulo": "«Se ve feo en el muro»", "sub": "Mito: recorrido corto y ordenado.",
+   "voz": "Dos: que se ve feo. Bien ordenado, ni se nota.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Mito 3", "titulo": "«Cotizar es un cacho»", "sub": "Míralo en tu muro con el simulador.",
+   "voz": "Y tres, ojo… cotizar no es cacho: usa el simulador.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "Así lo dejamos", "titulo": "Limpio, ordenado y con garantía", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Y quedas con seis meses de garantía de instalación.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál creías tú?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál creías tú? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Instalar aire acondicionado en Santiago ☀️ ¿Hoy 30 °C y todavía sin aire? ¿Mito o verdad? 1) «te dejan la casa hecha un desastre»: mito, tu espacio queda limpio; 2) «se ve feo en el muro»: mito, con recorrido corto y ordenado ni se nota; 3) el que casi nadie sabe: cotizar no es cacho, lo ves en tu muro con el simulador de climatizatepro.cl. ¿Cuál creías tú? Comenta el número. Mándaselo a quien sigue aguantando el calor. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #inverter #verano",
+  "facebook": "¿Sigues sin aire y hoy pega el calor en tu comuna? ☀️ Según Meteored, este lunes y martes Santiago anda cerca de los 30 °C. Si no has instalado por alguno de estos mitos, te contamos la verdad: 1) «te dejan la casa hecha un desastre»: mito, al terminar tu espacio queda limpio; 2) «se ve feo en el muro»: mito, con un recorrido corto y ordenado, y canaleta cuando se ve, queda prolijo; 3) el que casi nadie sabe: cotizar no es un cacho, subes una foto de tu muro al simulador de climatizatepro.cl y ves cómo queda. La instalación básica incluye lo que trae la caja (aprox. 2 m de tubería de cobre y 2 m de cordones). Si tu muro pide algo más, te lo decimos antes de perforar: canaleta blanca 100×50 de 2 m $35.000; soporte muro o piso $35.000; punto eléctrico a más de 1,5 m $12.000 por metro adicional (bomba de condensado o extensión de tuberías se evalúan). Equipos Inverter frío/calor, Midea Airvolution entre otros, con 6 meses de garantía de instalación. ¿En qué comuna estás y cuál creías tú? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Instalar aire acondicionado en Santiago con 30 °C: 3 mitos que te frenan (casa sucia, se ve feo, cotizar es un cacho). Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, ordenada y con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #MideaAirvolution #verano"
+ }
+}
