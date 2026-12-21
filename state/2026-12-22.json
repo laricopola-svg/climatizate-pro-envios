@@ -4,13 +4,15 @@
  "correo_aprobacion": "1a29ac4e64ff92b8",
  "enviado": "2026-12-21T19:42:05-03:00",
  "modo": "automatico",
- "ultima_revision": null,
+ "ultima_revision": "2026-12-21T20:06:00-03:00",
  "aprendizaje": "Semana 14–21/12 (Metricool; Instagram sigue sin datos por Reel salvo el tata 15/12: 26 vistas, 16 alcance, skip 72 %). TIKTOK mejores: 'tía regalona' 505 (17/12 19:30, fotos), 'directoras de jardín' B2B 306 (19/12 10:00, fotos), 'colonias de verano' B2B 294 (16/12 10:00, video), 'mamá ahora abuela' 285. Peores: 'pymes al sol' 94, 'Viejito Pascuero talla M' 153, 'casados' 154, 'regalo del 23' 156, 'no me regales nada' 158. FACEBOOK mejores: casados 212, salones de belleza 208, dibujo para la tía 207 (domingo 10:00), calcetines papá 201, hermanos-mamá 192 (15:00). Peores: Viejito Pascuero 3, regalo del 23 4, kit de bienvenida 8, colonias 1. El TikTok de fotos del 20/12 15:00 falló en Metricool (photo_pull_failed). 21/12: no hubo propuesta (no existe state/2026-12-21.json). PATRÓN: (1) persona concreta + historia (tía, mamá, hermana) gana en TikTok y FB; (2) B2B funciona con nicho educativo/temporada (jardines, colonias), no con temas genéricos (kit de bienvenida, pymes al sol); (3) humor de frases y trends genéricos (Viejito talla M, regalo del 23) fallan; (4) FB premia 19:30 y temas familiares. APLICADO al 22/12: 10:00 hermana + modelos + solución honesta para el que va atrasado (maqueta en la tarjeta), TikTok fotos; 15:00 B2B de nicho con temporada (gimnasios en enero), TikTok video; 19:30 historia familiar 'mamá nunca sale en las fotos' en el horario fuerte de FB, TikTok fotos.",
  "canva_ia": "sin cupo / error: el 21-12 ~19:45 generate-image (entrenadora en gimnasio con polera y botella con logo inventado) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco/maquetas propias.",
  "investigacion": "Kantar Chile (g5noticias, 18-12): 82 % de los hogares restringió gastos, 37 % con dificultad para llegar a fin de mes. CNC (The Clinic, 14-12): presupuesto promedio de Navidad $117.300 (-5,4 %). Gimnasios: enero es temporada alta de matrículas por propósitos de Año Nuevo. Audios: SocialPilot Reels (Hot Cocoa Swing y December Magic – Peaceful Reveries en alza; clásicos con sello probablemente restringidos para cuentas de empresa); SocialPilot TikTok dic. (Housewife, Can I Ride, Numbers, Jingle Bell Rock Brazil).",
  "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días y maquetas propias.",
  "respuestas_procesadas": [],
- "cambios": [],
+ "cambios": [
+  "21-12 20:06: sin respuestas de Sara en el hilo. Voz verificada en los 3 reels (mean_volume ≈ -18,5 dB) y contacto OK. Programadas las 3 publicaciones del 22-12 (IG Reel + FB Reel + TikTok) en Metricool/SaraVibes 8188736; correo 'Publicación programada' enviado."
+ ],
  "publicaciones": [
   {
    "numero": 1,
@@ -61,8 +63,28 @@
    "ia": false,
    "fuente": "real (fotos del banco/catálogo, mejoradas con IA)",
    "avisos": "El polerón de mariposas lleva el nombre 'Vicky': si es de una clienta real, confirma que autoriza mostrarlo.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 479482883,
+     "uuid": "-4258681383596767751",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4258681383596767751"
+    },
+    {
+     "id": 479483260,
+     "uuid": "802267261093433008",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=802267261093433008"
+    },
+    {
+     "id": 479483286,
+     "uuid": "-6404564045559411151",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6404564045559411151"
+    }
+   ],
+   "audio_ig_usado": "Holiday Bells – Scott Dugdale (music, 193842924859531, 18%/100%); 'Christmas Vibes AndrisMusic' no está en la biblioteca (ya comprobado; por título devolvió solo otras pistas)"
   },
   {
    "numero": 2,
@@ -111,8 +133,28 @@
    "ia": false,
    "fuente": "maquetas propias con logo inventado 'PULSO' + catálogo de colores (sin rostros)",
    "avisos": "'PULSO' es un logo inventado para la maqueta (no es un cliente). Sin personas en esta pieza.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 479483748,
+     "uuid": "5799254109858709515",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5799254109858709515"
+    },
+    {
+     "id": 479484048,
+     "uuid": "-4603196760288050606",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4603196760288050606"
+    },
+    {
+     "id": 479484069,
+     "uuid": "-5149486729589995451",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5149486729589995451"
+    }
+   ],
+   "audio_ig_usado": "Level Up – Giulio Cercato (music, 849342490718599, 18%/100%); 'Numbers TEMPOREX' resolvió solo como original_sound (no permitido), se cambió con updateScheduledPost"
   },
   {
    "numero": 3,
@@ -159,8 +201,28 @@
    "ia": false,
    "fuente": "foto de catálogo real mejorada con IA; las fotos estampadas se reemplazaron por recuadros 'su foto aquí' (maqueta referencial)",
    "avisos": "La foto original traía fotos con el rostro de una niña: las tapamos con recuadros 'su foto aquí' para no mostrar a una menor. La modelo sale sin rostro.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "id": 479484567,
+     "uuid": "5257850804577061217",
+     "red": "instagram",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5257850804577061217"
+    },
+    {
+     "id": 479484588,
+     "uuid": "-1040070483448741066",
+     "red": "facebook",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1040070483448741066"
+    },
+    {
+     "id": 479484843,
+     "uuid": "-1207018393716175224",
+     "red": "tiktok",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1207018393716175224"
+    }
+   ],
+   "audio_ig_usado": "Belles – cloud cover (music, 1749076469617346, 18%/100%); 'Hot Cocoa Swing' solo existe como original_sound y 'Christmas Market' no resolvió (comprobado en revisiones anteriores)"
   }
  ]
 }
