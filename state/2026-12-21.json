@@ -1,0 +1,142 @@
+{
+ "fecha": "2026-12-21",
+ "dia": "lunes (impar: Bully 11:00 y 20:30, Cane Corso 15:00; 11:00 = campaña camada)",
+ "threadId": "1a297faad629febe",
+ "messageId": "1a297faad629febe",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-21 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "10/15 (Lun 21: 'semana 2 antes/después' hecho como carrusel en vez de Reel, por rotación: 20-dic 11:00 fue Reel)",
+  "siguiente": "Mar 22: Carrusel 'lista de espera en 4 pasos' (rotación 11:00: hoy carrusel -> mañana NO carrusel: hacerlo Reel o imagen única)"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (20-dic Reel)",
+  "15:00": "imagen única IA Canva (20-dic carrusel)",
+  "20:30": "Reel fichas (20-dic carrusel)"
+ },
+ "tendencias_usadas": [
+  "Solsticio/inicio del verano 21-dic (24horas, Meteored) -> 15:00 y 20:30",
+  "Formato antes/después + ranking de la manada",
+  "Calor extremo en Navidad pronosticado (Meteored) -> paridera fresca 11:00",
+  "Audio IG: 'The Lazy Song' no está en el catálogo; se usó 'Lazy Day' Giulio Cercato 918463339224298 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 21-dic: sin fotos/videos nuevos desde el 14-dic. Se usaron 4 fotogramas nuevos (5.5, 11.2, 15.0, 16.6 s) del MP4 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC. Pedido otra vez en el correo.",
+ "errores": [
+  "add_repo no disponible; clone/push funcionaron",
+  "Canva generate-image falló 2 veces el 21-dic (respuesta sin jobId): pieza 15:00 con ilustración reutilizada MAHckX6hl5Y (última vez 2-dic, 19 días)",
+  "Vercel AI Gateway sin equipos: no usable",
+  "export-download.canva.com bloqueado por proxy: miniatura 15:00 desde thumbnail de Canva",
+  "Gmail htmlBody por referencia: el archivo debe estar en la carpeta de trabajo"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 10: '2 semanas: antes vs. después' (día 1 modo papa sin ver ni oír; ojos días 10-14 azulados; oídos y primeros pasos semana 3; peso diario, duplican cerca de los 10 días, se estanca -> veterinario; Dato inicio del verano: paridera fresca y agua para Dakota, mamá decaída/fiebre/sin comer -> veterinario); CTA OJOS/OÍDOS/PESO, concurso nombres, síguenos lista de espera",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "carrusel 7 láminas (4 fotogramas + 3 de diseño, portada de diseño)",
+   "estilo": "foto real (fotogramas de video real)",
+   "voz": false,
+   "fuente": "Drive 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC (t5.5, t11.2, t15.0, t16.6)",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-21-1100-semana-2-camada",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-21-1100-semana-2-camada/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-21-1100-semana-2-camada/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-21-1100-semana-2-camada/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-21-1100-semana-2-camada/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-21-1100-semana-2-camada/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-21-1100-semana-2-camada/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-21-1100-semana-2-camada/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 478189308,
+     "uuid": "-4114373080304303397",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 36 'Verano oficial: Queen ya reservó el ventilador': casa a prueba de cables en 4 pasos (ventilador firme con rejilla lejos del hocico/cola; cables y alargadores detrás de muebles o canaleta; luces del árbol enchufe en alto y apagadas si no estás; cachorro mordedor -> corral/supervisión + mordedores) + Dato mordió un cable -> desenchufar antes de tocar y veterinario; CTA VENTILADOR o YO, síguenos cap. 37",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA ilustración (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHckX6hl5Y (manada frente al ventilador, Queen gris; usada 2-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHeWYEt8fs (copia de DAHeKY6atpA) https://www.canva.com/d/GgPTctdoITPKMBb",
+   "carpeta": "publicaciones/2026-12-21-1500-cables-ventilador-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-1026167837034333597.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 478189324,
+     "uuid": "-6046684181214965870",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Humor manada 'Hoy es el día MÁS LARGO del año' (solsticio): Kopito 8 meses travesuras, Bella selfies, Dakota turno con 12, Krypto posó 20 min y durmió, Ragnar durmió las 14 horas + Dato adulto duerme 12-14 h, con calor más; duerme más que nunca/no come/decaído -> veterinario; CTA cuántas horas duerme el tuyo, síguenos",
+   "raza": "American Bully (manada)",
+   "formato": "Reel 20,5 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas + banco)",
+   "voz": false,
+   "fuente": "repo marca/fichas (ragnar_poster, kopito_poster, bella_poster, dakota_poster, krypto_vs_bella, ragnar_dakota) + banco/american-bully/bully_067.jpg",
+   "isAiGenerated": false,
+   "audio": "IG: Lazy Day – Giulio Cercato 918463339224298 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-21-2030-dia-mas-largo-manada",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-21-2030-dia-mas-largo-manada/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-13640013429195775742.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 478188754,
+     "uuid": "-6853283360217019641",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 478188901,
+     "uuid": "-1409544343426481339",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
