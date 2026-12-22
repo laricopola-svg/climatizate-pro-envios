@@ -1,0 +1,142 @@
+{
+ "fecha": "2026-12-22",
+ "dia": "martes (par: Cane Corso 20:30, Bully 15:00; 11:00 = campaña camada Bully)",
+ "threadId": "1a29d234600b7ec7",
+ "messageId": "1a29d234600b7ec7",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-22 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "11/15 (Mar 22: 'lista de espera en 4 pasos' hecho como Reel por rotación: 21-dic 11:00 fue carrusel)",
+  "siguiente": "Mié 23: pieza camada NO Reel en 11:00 (rotación): sugerido carrusel o imagen única 'cuenta regresiva: mañana revelamos los 12 nombres'; Jue 24: revelación de nombres"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel video real (21-dic carrusel)",
+  "15:00": "carrusel IA Canva 3 láminas (21-dic imagen única IA)",
+  "20:30": "carrusel foto real (21-dic Reel)"
+ },
+ "tendencias_usadas": [
+  "Formato 'en 4 pasos' + pregunta con número en el gancho -> 11:00",
+  "Humor cotidiano 'tap dance' de uñas, serie Guardianes -> 15:00",
+  "POV / expectativa vs realidad + vacaciones; Meteored: Santiago podría llegar a 37 °C en Navidad; playas de Valparaíso sin perros con multas (encancha.cl); playa para perros en Santo Domingo (CNN Chile/T13) -> 20:30",
+  "Audio IG: Home For The Holidays (Bryan Todd) 862607939632718 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 22-dic: nuevos del 21-dic son de la tanda semanal (R1 1iOiDK..., R3 1HVclll..., R5 1yzzmI..., fotos 1aKXD8..., 1daMZa..., 11M793...); no se reutilizaron videos semanales. Usados: MP4 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC (clips 1.0/4.0/7.0/12.3/14.2) y foto 11M793UK3ihCK-IAAomutGSUvM5msMX54 (Dakota con cachorros). Pedido material nuevo en el correo.",
+ "errores": [
+  "add_repo no disponible; clone/push funcionaron",
+  "Canva generate-image falló 22-dic (respuesta sin jobId): portada 15:00 con IA reutilizada MAHZqbGXSAY (última vez 8-dic, 14 días), recortada sin zapallos",
+  "Gmail: máx. 10 adjuntos por referencia y el archivo debe estar en /home/claude/climatizate-pro-envios (no /home/claude/work); 20:30 con 4 de 7 miniaturas",
+  "Emoji 🏖 no se renderiza en 'big' de make_post.py (sale caja): usar números/texto"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 11: '¿Quieres uno de los 12? Lista de espera en 4 pasos' (escríbenos/cuéntanos de tu casa; conoce a los papás con registro ABKC; fotos y videos semanales; entrega desde 8 semanas con carnet veterinario) + Dato se elige por temperamento, no por foto; CTA YO, concurso nombres revela el 24, síguenos",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "Reel 20,7 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "video real",
+   "voz": false,
+   "fuente": "Drive 1yQYv2x7e-5ZMpBb3krJcDD8TgyfaGdyC + Drive 11M793UK3ihCK-IAAomutGSUvM5msMX54",
+   "isAiGenerated": false,
+   "audio": "IG: Home For The Holidays (Reels Sound - Before & After) – Bryan Todd 862607939632718 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-22-1100-lista-de-espera-camada",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-22-1100-lista-de-espera-camada/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-11947268164599945555.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 480104752,
+     "uuid": "-916235052323420559",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 480105126,
+     "uuid": "-702436547231988027",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 37 'Kopito hace tap dance… y son sus uñas': uñas en 4 pasos (escucha el piso clac-clac; toca patas a diario 1 pata 1 premio; corta solo la punta lejos de la vena, uñas negras de a poquito; una uña por día/lima) + Dato sangra -> gasa, sigue o cojea -> veterinario; CTA CLAC, síguenos cap. 38",
+   "raza": "American Bully (Kopito)",
+   "formato": "carrusel 3 láminas (Canva)",
+   "estilo": "IA cartoon 3D (reutilizada) + foto real",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZqbGXSAY (Kopito navideña) + fotos reales Canva MAHZw7sim-8, MAHcY5wMKq0",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHecaxN_f4 (copia de DAHdC3y6WM8) https://www.canva.com/d/2o23n9UEgEqIxnV",
+   "carpeta": "publicaciones/2026-12-22-1500-unas-tap-dance-guardianes (miniaturas; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-11961376258501746543.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-2245809892907843983.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-11539894217753306634.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 480102994,
+     "uuid": "-7769629564654172227",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Humor/autoridad Cane Corso 'POV: llevas a tu Cane Corso a la playa' (expectativa Baywatch vs realidad hoyo a la sombra; Queen se imaginó corriendo; ¿la playa permite perros? multas/ordenanza; temprano o atardecer + test arena 7 s; agua dulce, quitasol, correa, agua de mar no; enjuagar sal/arena, secar orejas) + Dato golpe de calor -> sombra, agua fresca, veterinario; CTA PLAYA o SILLÓN",
+   "raza": "Cane Corso (Queen lámina 2)",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco/cane-corso cc_006, cc_002, cc_007, cc_003",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-22-2030-playa-cane-corso",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-22-2030-playa-cane-corso/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-22-2030-playa-cane-corso/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-22-2030-playa-cane-corso/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-22-2030-playa-cane-corso/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-22-2030-playa-cane-corso/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-22-2030-playa-cane-corso/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-22-2030-playa-cane-corso/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 480105151,
+     "uuid": "26410735776384726",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ]
+}
