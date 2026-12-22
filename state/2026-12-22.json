@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a29ac4e64ff92b8",
   "enviado": "2026-12-21T19:42:05-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-22T15:03:00-03:00",
+  "ultima_revision": "2026-12-22T16:04:00-03:00",
   "aprendizaje": "Semana 14–21/12 (Metricool; Instagram sigue sin datos por Reel salvo el tata 15/12: 26 vistas, 16 alcance, skip 72 %). TIKTOK mejores: 'tía regalona' 505 (17/12 19:30, fotos), 'directoras de jardín' B2B 306 (19/12 10:00, fotos), 'colonias de verano' B2B 294 (16/12 10:00, video), 'mamá ahora abuela' 285. Peores: 'pymes al sol' 94, 'Viejito Pascuero talla M' 153, 'casados' 154, 'regalo del 23' 156, 'no me regales nada' 158. FACEBOOK mejores: casados 212, salones de belleza 208, dibujo para la tía 207 (domingo 10:00), calcetines papá 201, hermanos-mamá 192 (15:00). Peores: Viejito Pascuero 3, regalo del 23 4, kit de bienvenida 8, colonias 1. El TikTok de fotos del 20/12 15:00 falló en Metricool (photo_pull_failed). 21/12: no hubo propuesta (no existe state/2026-12-21.json). PATRÓN: (1) persona concreta + historia (tía, mamá, hermana) gana en TikTok y FB; (2) B2B funciona con nicho educativo/temporada (jardines, colonias), no con temas genéricos (kit de bienvenida, pymes al sol); (3) humor de frases y trends genéricos (Viejito talla M, regalo del 23) fallan; (4) FB premia 19:30 y temas familiares. APLICADO al 22/12: 10:00 hermana + modelos + solución honesta para el que va atrasado (maqueta en la tarjeta), TikTok fotos; 15:00 B2B de nicho con temporada (gimnasios en enero), TikTok video; 19:30 historia familiar 'mamá nunca sale en las fotos' en el horario fuerte de FB, TikTok fotos.",
   "canva_ia": "sin cupo / error: el 21-12 ~19:45 generate-image (entrenadora en gimnasio con polera y botella con logo inventado) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco/maquetas propias.",
   "investigacion": "Kantar Chile (g5noticias, 18-12): 82 % de los hogares restringió gastos, 37 % con dificultad para llegar a fin de mes. CNC (The Clinic, 14-12): presupuesto promedio de Navidad $117.300 (-5,4 %). Gimnasios: enero es temporada alta de matrículas por propósitos de Año Nuevo. Audios: SocialPilot Reels (Hot Cocoa Swing y December Magic – Peaceful Reveries en alza; clásicos con sello probablemente restringidos para cuentas de empresa); SocialPilot TikTok dic. (Housewife, Can I Ride, Numbers, Jingle Bell Rock Brazil).",
@@ -19,7 +19,8 @@
     "22-12 12:13: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas. Nada que cambiar.",
     "13:13 revisión: sin respuestas nuevas de Sara; 3 publicaciones siguen programadas, sin cambios.",
     "14:13 revisión: sin respuestas nuevas de Sara; 3 publicaciones siguen programadas, sin cambios.",
-    "15:03 revisión: sin respuestas nuevas de Sara; 3 publicaciones siguen programadas, sin cambios."
+    "15:03 revisión: sin respuestas nuevas de Sara; 3 publicaciones siguen programadas, sin cambios.",
+    "16:04 revisión: sin respuestas nuevas de Sara; 3 publicaciones siguen programadas, sin cambios."
   ],
   "publicaciones": [
     {
