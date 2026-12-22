@@ -1,0 +1,170 @@
+{
+  "fecha": "2026-12-23",
+  "gmail_threadId": "1a29ff1d816fed2e",
+  "correo_aprobacion": "1a29ff1d816fed2e",
+  "enviado": "2026-12-22T19:49:22-03:00",
+  "modo": "automatico",
+  "ultima_revision": null,
+  "aprendizaje": "Semana 15–20/12 (Metricool; los posts del 22/12 aún sin datos; Instagram sigue sin datos por Reel salvo el tata 15/12: 26 vistas, 16 alcance, skip 72 %). TIKTOK mejores: 'tía regalona' 510 (17/12 19:30, fotos), 'regálale su profesión' 393 (20/12 19:30, video), 'dibujo para la tía' 372 (20/12 10:00, video), 'directoras de jardín' B2B 312 (19/12 10:00, fotos), 'colonias de verano' B2B 299. Peores: 'pymes al sol' 94, 'Viejito Pascuero talla M' 153, 'casados' 154, 'regalo del 23' 156, 'no me regales nada' 158. FACEBOOK mejores: casados 212, salones de belleza 208, dibujo para la tía 207, calcetines papá 201, hermanos-mamá 197. Peores: colonias 1, Viejito 3, regalo del 23 4, kit de bienvenida 8, tata 15. TikTok video vs fotos: parejo (video promedio ≈250, fotos ≈240). PATRÓN: (1) persona concreta + historia emocional (tía, profesión, dibujo) gana en TikTok; (2) B2B solo funciona con nicho + temporada; (3) humor genérico y trends de fecha ('regalo del 23', 'Viejito talla M') fallan. APLICADO al 23/12: 10:00 B2B de nicho con temporada (turismo costero en peak de Año Nuevo/verano), TikTok video; 15:00 parte 2 del ganador de profesiones con formato 'me pidieron esto en los comentarios', TikTok fotos; 19:30 humor con persona concreta (pareja en su primer viaje) para abrir el contenido de verano después de Navidad, TikTok video. Se evitó a propósito otra pieza de 'último minuto' para el 23.",
+  "canva_ia": "sin cupo / error: el 22-12 ~19:45 generate-image (recepcionista de cabañas con polo y botella con logo inventado) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco + mockups propios.",
+  "investigacion": "Despegar vía g5noticias (12-12): búsquedas de viajes para Año Nuevo +11 %; destinos nacionales favoritos Puerto Montt, Iquique y Viña del Mar. BioBioChile (17-12): el 24 el comercio cierra a las 20:00 y el 25 es feriado irrenunciable. CNC (The Clinic, 14-12): presupuesto de Navidad -5,4 %. Audios: SocialPilot Reels dic. (Hot Cocoa Swing y December Magic, Human Nature – Michael Jackson, Summer Love – Justin Timberlake en alza; los villancicos con sello probablemente restringidos para cuentas de empresa); SocialPilot TikTok (1–10 dic.: Housewife, Can I Ride, Numbers, Coming Up Roses, Jingle Bell Rock Brazil).",
+  "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días y mockups propios con logo inventado.",
+  "respuestas_procesadas": [],
+  "cambios": [],
+  "publicaciones": [
+    {
+      "numero": 1,
+      "hora": "10:00",
+      "publico": "empresas",
+      "formato": "reel POV B2B de nicho con temporada (turismo costero) 1-2-3 con maquetas de logo inventado, con voz en off",
+      "tema": "Cabañas, hostales y tours en la costa/sur: temporada alta de Año Nuevo y verano — 1) polerones con logo 2) equipo de tours con la misma imagen 3) jockeys, piqué, botellas y tazas UV DTF; pregunta '¿en qué playa o lago trabajas?'",
+      "carpeta": "2026-12-23-1000-turismo-costa-logo",
+      "spec": "specs/p23_1.json",
+      "por_que": "B2B rinde cuando es nicho con temporada (directoras de jardín 312 y colonias 299 en TikTok) y falla cuando es genérico (pymes al sol 94, kit de bienvenida 8 en FB). El turismo vive su peak justo ahora: según Despegar (g5noticias, 12-12) suben 11 % las búsquedas de viajes para Año Nuevo, con Puerto Montt, Iquique y Viña entre los destinos nacionales favoritos. Gancho que nombra a quién le habla en el primer segundo.",
+      "captions": {
+        "instagram": "¿Tienes cabañas, un hostal o haces tours en la costa o en el sur? 🌊☀️ Se viene la temporada alta de Año Nuevo y verano: que tus clientes reconozcan a tu equipo apenas llegan 👇\n\n1️⃣ Polerones con tu logo para las noches frías de la costa\n2️⃣ Todo el equipo de tours con la misma imagen: pecho, espalda o mangas (estampado DTF)\n3️⃣ Y tu marca en todo: jockeys, poleras piqué, botellas y tazas (UV DTF)\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿En qué playa o lago trabajas? Comenta 👇\n\n(Maquetas referenciales con un logo inventado: \"Ola Sur\" no es un cliente real)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #turismochile #estampadodtf #santiagochile",
+        "facebook": "¿Tienes cabañas, un hostal o haces tours en la costa o en el sur? 🌊☀️ Se viene la temporada alta de Año Nuevo y verano: que tus clientes reconozcan a tu equipo apenas llegan 👇\n\n1️⃣ Polerones con tu logo para las noches frías de la costa\n2️⃣ Todo el equipo de tours con la misma imagen: pecho, espalda o mangas (estampado DTF)\n3️⃣ Y tu marca en todo: jockeys, poleras piqué, botellas y tazas (UV DTF)\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿En qué playa o lago trabajas? Comenta 👇\n\n(Maquetas referenciales con un logo inventado: \"Ola Sur\" no es un cliente real)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #turismochile #estampadodtf #santiagochile",
+        "tiktok": "¿Tienes cabañas, un hostal o haces tours en la costa o en el sur? 🌊☀️ Se viene la temporada alta de Año Nuevo y verano: que tus clientes reconozcan a tu equipo apenas llegan 👇\n\n1️⃣ Polerones con tu logo para las noches frías de la costa\n2️⃣ Todo el equipo de tours con la misma imagen: pecho, espalda o mangas (estampado DTF)\n3️⃣ Y tu marca en todo: jockeys, poleras piqué, botellas y tazas (UV DTF)\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿En qué playa o lago trabajas? Comenta 👇\n\n(Maquetas referenciales con un logo inventado: \"Ola Sur\" no es un cliente real)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #turismochile #estampadodtf #santiagochile"
+      },
+      "audio_ig": "Human Nature Michael Jackson",
+      "audio_candidatos": [
+        "Human Nature Michael Jackson",
+        "Coming Up Roses Harry Styles",
+        "Can I Ride SIDEPIECE",
+        "Level Up Giulio Cercato",
+        "Happy Days Giulio Cercato"
+      ],
+      "audio_respaldo": "summer / upbeat / happy (instrumental)",
+      "audio_motivo": "Ánimo veraniego y luminoso para negocios de playa; 'Human Nature' sube en Reels (SocialPilot, dic. 2026). Si no está en la biblioteca comercial, usar una pista instrumental 'summer'/'upbeat' bajo la voz.",
+      "tiktok_formato": "video",
+      "ia": false,
+      "fuente": "mejorada con IA (mockups propios sobre fotos de prenda lisa del banco, logo inventado 'Ola Sur')",
+      "avisos": "Sin rostros ni marcas de clientes. 'Ola Sur' es un logo inventado y así se indica en el texto.",
+      "voz_en_off": "¿Tienes cabañas, hostal o tours en la costa? ¡Se viene la temporada alta! Que reconozcan a tu equipo: tu logo en polerones, poleras, jockeys y botellas. Cotiza por WhatsApp.",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1000-turismo-costa-logo/portada.jpg"
+      },
+      "con_voz": true,
+      "instagram_como_reel": true,
+      "estado": "pendiente_programar",
+      "metricool": []
+    },
+    {
+      "numero": 2,
+      "hora": "15:00",
+      "publico": "personas",
+      "formato": "reel 'me pidieron esto en los comentarios' (parte 2) + prueba de prenda con modelos (frente → espalda), con voz en off",
+      "tema": "Parte 2 del ganador 'regálale su profesión' (393 vistas TikTok): profe diferencial (espalda con colores y manitos) y profe de educación física (nombre en la espalda); comenta la profesión de tu persona",
+      "carpeta": "2026-12-23-1500-profesiones-parte-2",
+      "spec": "specs/p23_2.json",
+      "por_que": "Segunda parte del 2.º mejor TikTok de la semana (profesiones, 393). El formato 'me pidieron esto en los comentarios' es de los que más se viralizan en el rubro y genera comentarios (cada profesión comentada es material para la parte 3). Modelos con la prenda puesta en la portada. No depende de Navidad, así que sigue funcionando el 23.",
+      "captions": {
+        "instagram": "Me pidieron más profesiones en los comentarios… ¡aquí van! 🙌💗\n\n🧩 Profe diferencial: su profesión en la espalda, con colores y manitos, y más dibujitos por las mangas\n⚽ Profe de educación física: su nombre en la espalda, con lo que más le gusta\n\nEn polerón o polera, en el color que elijas (estampado DTF). Te mostramos la maqueta antes de producir.\n\n¿Cuál es la profesión de tu persona? Coméntala 👇 y te mostramos cómo quedaría (puede salir en la parte 3 😉)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #profesiones #santiagochile",
+        "facebook": "Me pidieron más profesiones en los comentarios… ¡aquí van! 🙌💗\n\n🧩 Profe diferencial: su profesión en la espalda, con colores y manitos, y más dibujitos por las mangas\n⚽ Profe de educación física: su nombre en la espalda, con lo que más le gusta\n\nEn polerón o polera, en el color que elijas (estampado DTF). Te mostramos la maqueta antes de producir.\n\n¿Cuál es la profesión de tu persona? Coméntala 👇 y te mostramos cómo quedaría (puede salir en la parte 3 😉)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #profesiones #santiagochile",
+        "tiktok": "Me pidieron más profesiones en los comentarios… ¡aquí van! 🙌💗\n\n🧩 Profe diferencial: su profesión en la espalda, con colores y manitos, y más dibujitos por las mangas\n⚽ Profe de educación física: su nombre en la espalda, con lo que más le gusta\n\nEn polerón o polera, en el color que elijas (estampado DTF). Te mostramos la maqueta antes de producir.\n\n¿Cuál es la profesión de tu persona? Coméntala 👇 y te mostramos cómo quedaría (puede salir en la parte 3 😉)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #profesiones #santiagochile"
+      },
+      "audio_ig": "Coming Up Roses Harry Styles",
+      "audio_candidatos": [
+        "Coming Up Roses Harry Styles",
+        "Belles cloud cover",
+        "Who You Share it with Layup",
+        "Christmas Market Eoneun",
+        "Happy Days Giulio Cercato"
+      ],
+      "audio_respaldo": "happy / acoustic / cute (instrumental)",
+      "audio_motivo": "Tono alegre y tierno de 'regalo con cariño'; 'Coming Up Roses' figura en tendencia en TikTok (SocialPilot, dic. 2026). Si no está en la biblioteca comercial, pista instrumental alegre bajo la voz.",
+      "tiktok_formato": "fotos",
+      "ia": false,
+      "fuente": "real del catálogo/banco, mejorada con IA",
+      "avisos": "Aparecen modelos (fotos de catálogo del banco, ya publicadas antes) y el nombre 'Profe Leo' en el diseño: confirma que tienes autorización para mostrarlo.",
+      "voz_en_off": "¡Me pidieron más profesiones en los comentarios! Profe diferencial, con colores en las mangas. Profe de educación física, con su nombre en la espalda. ¿Y la de tu persona? Coméntala y te mostramos cómo quedaría.",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1500-profesiones-parte-2/portada.jpg"
+      },
+      "con_voz": true,
+      "instagram_como_reel": true,
+      "estado": "pendiente_programar",
+      "metricool": []
+    },
+    {
+      "numero": 3,
+      "hora": "19:30",
+      "publico": "personas",
+      "formato": "reel POV con humor + 'elige 1, 2 o 3' con pareja (prenda puesta), con voz en off",
+      "tema": "POV: sus primeras vacaciones juntos este verano — 1) a juego con un latido 2) 'Perdón por lo que dije cuando tenía hambre' para el que se pone mañoso en la carretera 3) 'Pausa dramática.'; comenta y etiqueta a tu compañero de viaje",
+      "carpeta": "2026-12-23-1930-vacaciones-pareja",
+      "spec": "specs/p23_3.json",
+      "por_que": "Primer paso hacia el contenido de verano/Año Nuevo, que pasa al frente después del 24 (Despegar: +11 % en búsquedas de viajes para Año Nuevo). Persona concreta (tu pareja) + humor reconocible (el viaje en auto) + 'etiqueta a', en el horario fuerte de Facebook. Pareja con la prenda puesta en la portada.",
+      "captions": {
+        "instagram": "POV: sus primeras vacaciones juntos este verano ☀️🚗💗 Elige la polera del viaje 👇\n\n1️⃣ A juego, con un latido, para la foto en la playa o en el lago\n2️⃣ \"Perdón por lo que dije cuando tenía hambre\": para el que se pone mañoso en la carretera 😂\n3️⃣ \"Pausa dramática.\": para quien se demora una hora en arreglarse 💅\n\nTu frase, en la polera que elijas (estampado DTF). Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿1, 2 o 3? Comenta y etiqueta a tu compañero o compañera de viaje 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #parejas #vacaciones #santiagochile",
+        "facebook": "POV: sus primeras vacaciones juntos este verano ☀️🚗💗 Elige la polera del viaje 👇\n\n1️⃣ A juego, con un latido, para la foto en la playa o en el lago\n2️⃣ \"Perdón por lo que dije cuando tenía hambre\": para el que se pone mañoso en la carretera 😂\n3️⃣ \"Pausa dramática.\": para quien se demora una hora en arreglarse 💅\n\nTu frase, en la polera que elijas (estampado DTF). Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿1, 2 o 3? Comenta y etiqueta a tu compañero o compañera de viaje 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #parejas #vacaciones #santiagochile",
+        "tiktok": "POV: sus primeras vacaciones juntos este verano ☀️🚗💗 Elige la polera del viaje 👇\n\n1️⃣ A juego, con un latido, para la foto en la playa o en el lago\n2️⃣ \"Perdón por lo que dije cuando tenía hambre\": para el que se pone mañoso en la carretera 😂\n3️⃣ \"Pausa dramática.\": para quien se demora una hora en arreglarse 💅\n\nTu frase, en la polera que elijas (estampado DTF). Te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿1, 2 o 3? Comenta y etiqueta a tu compañero o compañera de viaje 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #parejas #vacaciones #santiagochile"
+      },
+      "audio_ig": "Romantic (Reels Sound - Photo Dump) Sugartapes",
+      "audio_candidatos": [
+        "Romantic (Reels Sound - Photo Dump) Sugartapes",
+        "Summer Love Justin Timberlake",
+        "Human Nature Michael Jackson",
+        "Who You Share it with Layup",
+        "Happy Days Giulio Cercato"
+      ],
+      "audio_respaldo": "romantic summer / happy (instrumental)",
+      "audio_motivo": "Pareja + verano: pista romántica liviana tipo photo dump; 'Summer Love' sube en Reels (SocialPilot). Respaldo: instrumental 'romantic summer'.",
+      "tiktok_formato": "video",
+      "ia": false,
+      "fuente": "real del banco (foto de pareja y frases), mejorada con IA",
+      "avisos": "Aparecen rostros de una pareja (foto del banco, ya publicada el 09-12): confirma que tienes autorización.",
+      "voz_en_off": "¿Primeras vacaciones con tu pololo o polola? Lleven poleras a juego con un latido. Y para el que se pone mañoso con hambre en la carretera, ¡esta! ¿Uno, dos o tres? Comenta y etiquétalo.",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/106a4a816775a057090276676ddf4d730d023aa8/publicaciones/2026-12-23-1930-vacaciones-pareja/portada.jpg"
+      },
+      "con_voz": true,
+      "instagram_como_reel": true,
+      "estado": "pendiente_programar",
+      "metricool": []
+    }
+  ]
+}
