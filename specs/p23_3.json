@@ -1,0 +1,7 @@
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/pareja_latido.jpg","pos":[0.5,0.35],"chip":"Vacaciones de verano","titulo":"POV: sus primeras vacaciones juntos","resaltar":["vacaciones"],"sub":"Elige la polera del viaje: 1, 2 o 3"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/pareja_latido.jpg","ajuste":"completa","chip":"Opción 1","titulo":"A juego, con un latido","resaltar":["latido"],"sub":"Para la foto en la playa o en el lago."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/frase_hambre.jpg","ajuste":"completa","chip":"Opción 2","titulo":"Para el que se pone mañoso con hambre en la carretera","resaltar":["con hambre"],"sub":"\"Perdón por lo que dije cuando tenía hambre.\""},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/pausa_dramatica_verano.jpg","ajuste":"completa","chip":"Opción 3","titulo":"Para quien se demora una hora en arreglarse","resaltar":["una hora"],"sub":"\"Pausa dramática.\""},
+{"tipo":"cta","titulo":"¿1, 2 o 3? Comenta y etiqueta a tu compañero de viaje","resaltar":["1, 2 o 3"],"sub":"Tu frase, en la polera que elijas. Pide con tiempo."}
+]}
