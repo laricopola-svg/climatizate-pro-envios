@@ -1,0 +1,88 @@
+{
+ "tema": "¿Último piso o techo al sol? 6 claves para que tu aire rinda cuando la pieza se calienta desde arriba (la 6 casi nadie la considera)",
+ "fecha": "2026-12-22",
+ "id": "2026-12-22",
+ "pilar": "Educativo (último piso y techo al sol)",
+ "primer_comentario": "📲 ¿Vives en último piso o bajo techo al sol? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con los m², una foto de tu muro y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "Guía fácil · Último piso",
+   "titulo": "¿Tu pieza se calienta <span class=c>desde el techo</span>?",
+   "texto": "Seis claves para que tu aire rinda en último piso o bajo techo al sol. La 6 casi nadie la considera. Guárdalo."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Por qué te pasa",
+   "titulo": "El calor <span class=c>viene de arriba</span>",
+   "items": [
+    {"icono": "☀", "t": "1. El techo recibe sol todo el día", "d": "En último piso o casa de un piso, la pieza se carga de calor hasta la noche.", "calor": true},
+    {"icono": "⬆", "t": "2. El aire caliente sube y se queda", "d": "Por eso arriba se siente un horno aunque abajo esté mejor."},
+    {"icono": "🪟", "t": "3. Sol de tarde por la ventana", "d": "Si además le pega el poniente, se suman los dos calores."}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Qué cambia en tu aire",
+   "titulo": "Lo que <span class=f>hay que pensar antes</span>",
+   "items": [
+    {"icono": "🎯", "t": "4. La capacidad, pensando en el techo", "d": "No basta con los m²: el techo al sol pide más. Se confirma al evaluar tu espacio."},
+    {"icono": "⌖", "t": "5. Ubicado donde reparte", "d": "Arriba y despejado, hacia donde más se calienta, sin soplarte encima."},
+    {"icono": "🌳", "t": "6. La de afuera, con espacio", "d": "En azotea o balcón al sol, necesita aire para botar el calor. La que casi nadie considera.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Guárdalo para el verano",
+   "titulo": "¿Qué hago <span class=f>si…</span>?",
+   "filas": [
+    ["La pieza es un horno a las 5", "Cortinas + Timer antes"],
+    ["Llego y no baja", "Turbo un rato, luego moderado"],
+    ["Solo enfría cerca", "Revisar capacidad y ubicación"],
+    ["Aún no tengo aire", "m² + foto del muro + comuna"]
+   ],
+   "nota": "Funciones según modelo y control."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "El error del último piso",
+   "titulo": "¿Elegirlo solo por m² o <span class=f>por tu espacio real</span>?",
+   "a": {"t": "Solo por m²", "xs": ["Queda justo o chico", "Trabaja forzado en la tarde", "Gasta más"]},
+   "b": {"t": "Por tu espacio real", "xs": ["m², techo, sol y ventanas", "Ubicado donde reparte", "Enfría parejo"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": "92% 30%",
+   "ajuste": "auto",
+   "kicker": "Instalación real",
+   "titulo": "Arriba y despejado, reparte a todo el espacio",
+   "texto": "En piezas que se calientan desde arriba, la ubicación pesa tanto como la capacidad.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Así lo instalamos",
+   "titulo": "Pensado para <span class=c>tu techo y tu sol</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Capacidad y ubicación justas", "d": "Según tus m², el techo, el sol y dónde va la de afuera."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, canaleta, terminaciones limpias y tu espacio limpio."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Vives en último piso?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos los m², una foto de tu muro y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado en último piso en Santiago ☀️ ¿Tu pieza se calienta desde el techo? 6 claves: el techo carga sol todo el día, el calor sube y se queda, el sol de tarde suma; por eso la capacidad se piensa con el techo, el equipo va donde reparte y la que casi nadie considera: la de afuera necesita espacio para botar el calor. ¿Cuántas te pasan? Comenta el número. Guárdalo y mándaselo a quien vive en último piso. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #ultimopiso #inverter #verano",
+  "facebook": "¿Vives en último piso o en una casa donde el techo se calienta todo el día? ☀️ Hoy martes Santiago vuelve a andar cerca de los 30 °C (Meteored) y en esas piezas el calor se queda hasta la noche. Te dejamos 6 claves: 1) el techo recibe sol todo el día y la pieza se carga de calor; 2) el aire caliente sube y se queda arriba; 3) si además le pega el sol de tarde por la ventana, se suman los dos calores; 4) por eso la capacidad no se elige solo por m²: el techo al sol pide más, y eso lo confirmamos al evaluar tu espacio; 5) el equipo va arriba y despejado, hacia donde más se calienta, sin soplarte encima; 6) la que casi nadie considera: la unidad de afuera, en azotea o balcón al sol, necesita espacio para botar el calor. Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. Antes de decidir, sube una foto de tu muro al simulador de climatizatepro.cl. ¿En qué comuna y en qué piso vives? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado en último piso en Santiago: 6 claves para que tu aire rinda cuando la pieza se calienta desde el techo (la 6 casi nadie la considera). Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con capacidad y ubicación justas y garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #ultimopiso #MideaAirvolution",
+  "linkedin": "Oficinas en último piso, locales con techo liviano o consultas bajo losa expuesta al sol suelen tener más carga térmica de la que indica la superficie. En estos casos conviene dimensionar la climatización considerando la radiación sobre el techo y las ventanas, ubicar el equipo donde distribuya el aire hacia la zona más cálida y asegurar que la unidad exterior tenga ventilación suficiente, sobre todo en azoteas. Una capacidad bien elegida y una buena ubicación evitan que el equipo trabaje forzado en las horas de mayor calor. En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
