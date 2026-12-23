@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-23",
+ "fecha": "2026-12-23",
+ "hora": "19:00",
+ "pilar": "Tips Midea (serie «Tu Midea puede más»)",
+ "tema": "Tu Midea puede más #15: Nochebuena, los niños se duermen y la cena sigue… 3 funciones para que duerman frescos sin que pares la cena (la 3 casi nadie la usa)",
+ "audio_ig": "December Magic Peaceful Reveries",
+ "tiktok_title": "Nochebuena con los niños durmiendo: 3 funciones de tu Midea Airvolution",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Cuál vas a usar mañana? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Tu Midea puede más #15", "titulo": "Los niños duermen, la cena sigue", "sub": "3 funciones. La 3 casi nadie la usa.",
+   "voz": "¿Nochebuena y los niños ya duermen? Tu Midea, así.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "1 · Sleep", "titulo": "Sleep en su pieza", "sub": "Ajusta la temperatura de a poco.",
+   "voz": "Uno: Sleep en su pieza… se va ajustando solito.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "2 · Silence", "titulo": "Silence: ni lo escuchan", "sub": "Según modelo y control.",
+   "voz": "Dos: Silence, y duermen sin ruido.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "3 · App WiFi", "titulo": "Revísalo desde la mesa", "sub": "Sin pararte de la cena.",
+   "voz": "Y tres, ojo… desde la mesa lo revisas en la app.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Así lo dejamos", "titulo": "Arriba, sin soplarles encima", "sub": "Garantía de instalación 6 meses.",
+   "voz": "Bien instalado, no les sopla encima… y con garantía.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál vas a usar?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál vas a usar? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution en Nochebuena 🎄 ¿Los niños se duermen y la cena sigue? 1) Sleep en su pieza, que va ajustando la temperatura solito; 2) Silence, para que duerman sin ruido; 3) la que casi nadie usa: la app WiFi, para revisarlo desde la mesa sin pararte. Funciones según modelo y control. ¿Cuál vas a usar? Comenta el número. Mándaselo a quien recibe la cena mañana. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #inverter #navidad",
+  "facebook": "¿Mañana los niños se duermen temprano y la cena sigue hasta tarde? 🎄 Para la noche del 24 en Santiago se esperan entre 18 y 19 °C después de una máxima de 28–29 °C (Meganoticias), y en una pieza cerrada igual se acumula el calor. Así puedes usar tu Midea Airvolution: 1) Sleep en su pieza, que va ajustando la temperatura de a poco durante la noche; 2) Silence, para que duerman sin ruido; 3) la que casi nadie usa: la app WiFi, para revisarlo o cambiarlo desde la mesa sin pararte de la cena. Funciones según modelo y control. Y ojo: un equipo bien ubicado no les sopla encima. Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación; mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna es la cena? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution en Nochebuena: 3 funciones para que los niños duerman frescos mientras sigue la cena (Sleep, Silence y app WiFi). La 3 casi nadie la usa. Aire acondicionado Inverter en Santiago con instalación ordenada y garantía. Funciones según modelo y control. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #navidad #instalación"
+ }
+}

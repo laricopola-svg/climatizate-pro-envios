@@ -1,0 +1,89 @@
+{
+ "tema": "¿Tienes dos cotizaciones de aire? Checklist de 7 cosas que comparar antes de elegir (la 7 casi nadie la compara)",
+ "fecha": "2026-12-23",
+ "id": "2026-12-23",
+ "pilar": "Checklist (comparar cotizaciones)",
+ "primer_comentario": "📲 ¿Cuántas trae tu cotización? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro por dentro y por fuera, los m² y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "Checklist · Antes de elegir",
+   "titulo": "¿Tienes dos cotizaciones? <span class=c>Compáralas así</span>",
+   "texto": "Siete cosas que revisar antes de decidir quién instala tu aire. La 7 casi nadie la compara. Guárdalo."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Lo que incluye",
+   "titulo": "Mira qué trae <span class=c>cada precio</span>",
+   "items": [
+    {"icono": "📦", "t": "1. ¿Qué trae la instalación básica?", "d": "Lo normal es lo que trae la caja: aprox. 2 m de cobre y 2 m de cordones."},
+    {"icono": "▭", "t": "2. ¿La canaleta va incluida?", "d": "Si el recorrido se ve, la canaleta hace la diferencia en tu muro."},
+    {"icono": "🧱", "t": "3. ¿Y el soporte de la de afuera?", "d": "Muro o piso: pregunta si está en el precio o se suma."},
+    {"icono": "🔌", "t": "4. ¿Hay enchufe cerca?", "d": "Si el punto queda lejos, se suma por metro. Que te lo digan antes."}
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Lo que casi nadie compara",
+   "titulo": "Lo que <span class=f>no sale en el precio</span>",
+   "items": [
+    {"icono": "🌳", "t": "5. ¿Dónde va la de afuera y el agua?", "d": "Firme, con espacio y sin mojar a nadie. Pregunta cómo lo resuelven."},
+    {"icono": "✨", "t": "6. ¿Te dejan el espacio limpio?", "d": "Polvo, restos y cajas: que se vayan con el técnico."},
+    {"icono": "🛡", "t": "7. ¿La instalación tiene garantía?", "d": "Y por cuánto tiempo. La que casi nadie compara.", "calor": true}
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Así cotizamos nosotros",
+   "titulo": "Nuestros adicionales, <span class=f>claros</span>",
+   "filas": [
+    ["Instalación básica", "Incluida: aprox. 2 m cobre + 2 m cordones"],
+    ["Canaleta blanca 100×50 (2 m)", "$35.000"],
+    ["Soporte muro o piso", "$35.000"],
+    ["Punto eléctrico a más de 1,5 m", "$12.000 por metro adicional"]
+   ],
+   "nota": "Bomba de condensado y extensión de tuberías se evalúan."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "El error al comparar",
+   "titulo": "¿La más barata o <span class=f>la más clara</span>?",
+   "a": {"t": "Solo el precio", "xs": ["No dice qué incluye", "Sorpresas el día de la instalación", "Sin garantía de instalación"]},
+   "b": {"t": "Todo claro", "xs": ["Qué trae y qué se suma", "Te avisan antes de perforar", "6 meses de garantía"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": "50% 0%",
+   "ajuste": "completa",
+   "kicker": "Instalación real",
+   "titulo": "Compara cómo queda, no solo el precio",
+   "texto": "Adentro arriba y alineado; afuera firme, con espacio y el recorrido ordenado.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Así lo instalamos",
+   "titulo": "Sin letra chica, <span class=c>sin sorpresas</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "📋", "t": "Te decimos todo antes de perforar", "d": "Qué incluye la básica y qué se suma según tu muro."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, canaleta, terminaciones limpias y tu espacio limpio."}
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Estás comparando?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y compara",
+   "texto": "Mándanos una foto de tu muro por dentro y por fuera, los m² y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Cotizar instalación de aire acondicionado en Santiago 📋 ¿Tienes dos cotizaciones? Compara: 1) qué trae la básica; 2) si la canaleta va incluida; 3) el soporte de la de afuera; 4) si el enchufe está cerca; 5) dónde va la de afuera y el agua; 6) si te dejan el espacio limpio; 7) la que casi nadie compara: ¿la instalación tiene garantía? ¿Cuántas trae la tuya? Comenta el número. Guárdalo y mándaselo a quien está cotizando. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #inverter #cotizar",
+  "facebook": "¿Estás comparando cotizaciones de aire acondicionado antes de las fiestas o del calor del fin de semana? 📋 (Meganoticias anticipa 33–34 °C en el centro de Santiago para el sábado 26 y domingo 27.) Antes de elegir, revisa estas 7 cosas: 1) qué trae la instalación básica (lo normal es lo que trae la caja: aprox. 2 m de tubería de cobre y 2 m de cordones); 2) si la canaleta va incluida cuando el recorrido se ve; 3) si el soporte de la unidad de afuera está en el precio; 4) si el enchufe está cerca o hay que sumar metros de punto eléctrico; 5) dónde va la de afuera y por dónde sale el agua; 6) si te dejan el espacio limpio; 7) la que casi nadie compara: si la instalación tiene garantía y por cuánto. Nosotros lo dejamos claro antes de perforar: la instalación básica viene incluida con el equipo; canaleta blanca 100×50 de 2 m $35.000; soporte muro o piso $35.000; punto eléctrico a más de 1,5 m $12.000 por metro adicional; bomba de condensado y extensión de tuberías se evalúan. Equipos Inverter frío/calor, Midea Airvolution entre otros, con 6 meses de garantía de instalación y tu espacio limpio. Sube una foto de tu muro al simulador de climatizatepro.cl y mira cómo queda. ¿En qué comuna estás y cuántas trae tu cotización? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Cotizar instalación de aire acondicionado en Santiago: checklist de 7 cosas que comparar entre dos cotizaciones (qué trae la básica, canaleta, soporte, enchufe, unidad exterior, limpieza y garantía de instalación). Aire acondicionado Inverter frío/calor, Midea Airvolution entre otros. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #cotizar #MideaAirvolution",
+  "linkedin": "Al comparar presupuestos de climatización para una oficina, consulta o local, el precio total suele esconder diferencias importantes: qué incluye la instalación básica, si se consideran canaleta y soportes, la distancia al punto eléctrico, la ubicación de la unidad exterior y la evacuación del condensado, la limpieza al terminar y la garantía de la instalación. Pedir estos puntos por escrito evita costos imprevistos y retrasos el día de la obra. En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con adicionales informados antes de perforar, terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
