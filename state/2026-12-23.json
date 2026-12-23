@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a29ff1d816fed2e",
   "enviado": "2026-12-22T19:49:22-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-23T18:03:00-03:00",
+  "ultima_revision": "2026-12-23T19:03:00-03:00",
   "aprendizaje": "Semana 15–20/12 (Metricool; los posts del 22/12 aún sin datos; Instagram sigue sin datos por Reel salvo el tata 15/12: 26 vistas, 16 alcance, skip 72 %). TIKTOK mejores: 'tía regalona' 510 (17/12 19:30, fotos), 'regálale su profesión' 393 (20/12 19:30, video), 'dibujo para la tía' 372 (20/12 10:00, video), 'directoras de jardín' B2B 312 (19/12 10:00, fotos), 'colonias de verano' B2B 299. Peores: 'pymes al sol' 94, 'Viejito Pascuero talla M' 153, 'casados' 154, 'regalo del 23' 156, 'no me regales nada' 158. FACEBOOK mejores: casados 212, salones de belleza 208, dibujo para la tía 207, calcetines papá 201, hermanos-mamá 197. Peores: colonias 1, Viejito 3, regalo del 23 4, kit de bienvenida 8, tata 15. TikTok video vs fotos: parejo (video promedio ≈250, fotos ≈240). PATRÓN: (1) persona concreta + historia emocional (tía, profesión, dibujo) gana en TikTok; (2) B2B solo funciona con nicho + temporada; (3) humor genérico y trends de fecha ('regalo del 23', 'Viejito talla M') fallan. APLICADO al 23/12: 10:00 B2B de nicho con temporada (turismo costero en peak de Año Nuevo/verano), TikTok video; 15:00 parte 2 del ganador de profesiones con formato 'me pidieron esto en los comentarios', TikTok fotos; 19:30 humor con persona concreta (pareja en su primer viaje) para abrir el contenido de verano después de Navidad, TikTok video. Se evitó a propósito otra pieza de 'último minuto' para el 23.",
   "canva_ia": "sin cupo / error: el 22-12 ~19:45 generate-image (recepcionista de cabañas con polo y botella con logo inventado) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco + mockups propios.",
   "investigacion": "Despegar vía g5noticias (12-12): búsquedas de viajes para Año Nuevo +11 %; destinos nacionales favoritos Puerto Montt, Iquique y Viña del Mar. BioBioChile (17-12): el 24 el comercio cierra a las 20:00 y el 25 es feriado irrenunciable. CNC (The Clinic, 14-12): presupuesto de Navidad -5,4 %. Audios: SocialPilot Reels dic. (Hot Cocoa Swing y December Magic, Human Nature – Michael Jackson, Summer Love – Justin Timberlake en alza; los villancicos con sello probablemente restringidos para cuentas de empresa); SocialPilot TikTok (1–10 dic.: Housewife, Can I Ride, Numbers, Coming Up Roses, Jingle Bell Rock Brazil).",
@@ -23,7 +23,8 @@
     "23-12 15:03: sin respuestas de Sara en el hilo; Metricool: 10:00 PUBLISHED en las 3 redes, 15:00 en PUBLISHING, 19:30 sigue programada (PENDING). Nada que cambiar.",
     "16:02 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
     "23-12 17:03: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
-    "23-12 18:03: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin cambios."
+    "23-12 18:03: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin cambios.",
+    "23-12 19:03: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin cambios."
   ],
   "publicaciones": [
     {
