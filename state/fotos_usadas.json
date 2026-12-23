@@ -464,6 +464,11 @@
    "fecha": "2026-12-21",
    "carpeta": "publicaciones/2026-12-21-2030-dia-mas-largo-manada",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-23",
+   "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
+   "portada": true
   }
  ],
  "marca/fichas/dakota_poster.jpg": [
@@ -500,6 +505,11 @@
   {
    "fecha": "2026-12-21",
    "carpeta": "publicaciones/2026-12-21-2030-dia-mas-largo-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-23",
+   "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
    "portada": false
   }
  ],
@@ -552,6 +562,11 @@
   {
    "fecha": "2026-12-21",
    "carpeta": "publicaciones/2026-12-21-2030-dia-mas-largo-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-23",
+   "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
    "portada": false
   }
  ],
@@ -610,6 +625,11 @@
    "fecha": "2026-12-21",
    "carpeta": "publicaciones/2026-12-21-2030-dia-mas-largo-manada",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-23",
+   "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
+   "portada": false
   }
  ],
  "marca/fichas/krypto_vs_bella.jpg": [
@@ -656,6 +676,11 @@
   {
    "fecha": "2026-12-21",
    "carpeta": "publicaciones/2026-12-21-2030-dia-mas-largo-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-23",
+   "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
    "portada": false
   }
  ],
@@ -1262,6 +1287,11 @@
   {
    "fecha": "2026-12-17",
    "carpeta": "publicaciones/2026-12-17-2030-my-moon-bella-krypto",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-23",
+   "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
    "portada": false
   }
  ],
@@ -2068,7 +2098,16 @@
     "carpeta": "publicaciones/2026-12-19-1100-carta-de-los-12",
     "portada": false
    }
-  ]
+  ],
+  "1aKXD8uwjzwwGrioth4rj7e7HTQOn7kSR": {
+   "titulo": "TeamFS_sem22dic_cachorros_merle.jpg",
+   "usos": [
+    {
+     "fecha": "2026-12-23",
+     "carpeta": "publicaciones/2026-12-23-1100-cuenta-regresiva-nombres"
+    }
+   ]
+  }
  },
  "banco/american-bully/bully_050.jpg": [
   {
@@ -2101,6 +2140,11 @@
   {
    "fecha": "2026-12-01",
    "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-23",
+   "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
    "portada": false
   }
  ],
@@ -3264,6 +3308,13 @@
    "fecha": "2026-12-22",
    "hora": "1500",
    "carpeta": "publicaciones/2026-12-22-1500-unas-tap-dance-guardianes",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-23-1100-cuenta-regresiva-nombres/src_drive_1aKXD8_cachorros_merle.jpg": [
+  {
+   "fecha": "2026-12-23",
+   "carpeta": "publicaciones/2026-12-23-1100-cuenta-regresiva-nombres",
    "portada": false
   }
  ]

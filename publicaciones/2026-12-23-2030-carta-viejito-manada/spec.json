@@ -1,0 +1,66 @@
+{
+"clips": [
+{
+"photo": "marca/fichas/ragnar_poster.jpg",
+"fit": "contain",
+"text": "Le pedimos a la manada su carta al Viejito",
+"sub": "Spoiler: nadie pidió un suéter",
+"size": 88,
+"dur": 2.6
+},
+{
+"photo": "marca/fichas/ragnar_xl_ficha.jpg",
+"fit": "contain",
+"text": "Ragnar",
+"sub": "La bolsa de comida. Entera. Sin compartir",
+"size": 92,
+"dur": 2.6
+},
+{
+"photo": "marca/fichas/bella_poster.jpg",
+"fit": "contain",
+"text": "Bella",
+"sub": "Un ring light para las fotos de Navidad",
+"size": 92,
+"dur": 2.6
+},
+{
+"photo": "marca/fichas/krypto_vs_bella.jpg",
+"fit": "contain",
+"text": "Krypto",
+"sub": "Un trofeo… para posar al lado del trofeo",
+"size": 92,
+"dur": 2.6
+},
+{
+"photo": "marca/fichas/dakota_poster.jpg",
+"fit": "contain",
+"text": "Dakota",
+"sub": "Una hora de siesta sin 12 cachorros encima",
+"size": 92,
+"dur": 2.6
+},
+{
+"photo": "marca/fichas/kopito_poster.jpg",
+"fit": "contain",
+"text": "Kopito (8 meses)",
+"sub": "El sillón. Ya lo considera suyo",
+"size": 88,
+"dur": 2.6
+},
+{
+"photo": "banco/american-bully/bully_059.jpg",
+"fit": "contain",
+"fy": 0.3,
+"text": "Dato TeamFS",
+"sub": "Juguete más grande que su boca y con supervisión. ¿Se tragó un pedazo? Veterinario al tiro",
+"size": 84,
+"dur": 4.8
+}
+],
+"end": {
+"title": "¿Qué pidió el tuyo? Comenta y síguenos",
+"sub": "American Bully ABKC · Cane Corso KCC",
+"dur": 2.6
+}
+}
