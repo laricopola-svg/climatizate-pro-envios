@@ -1,0 +1,149 @@
+{
+ "fecha": "2026-12-23",
+ "dia": "miércoles (impar: Bully 11:00 y 20:30, Cane Corso 15:00; 11:00 = campaña camada)",
+ "threadId": "1a2a2484c3b716d6",
+ "messageId": "1a2a2484c3b716d6",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-23 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "12/15 (Mié 23: cuenta regresiva 'mañana conocen sus nombres' en carrusel por rotación)",
+  "siguiente": "Jue 24: revelación de los 12 nombres (pedido al dueño la lista ganadora); 11:00 no carrusel -> Reel o imagen única"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real Drive + diseño (22-dic Reel)",
+  "15:00": "imagen única IA Canva (22-dic carrusel IA)",
+  "20:30": "Reel fichas (22-dic carrusel)"
+ },
+ "tendencias_usadas": [
+  "Cuenta regresiva / reveal víspera de Nochebuena -> 11:00",
+  "Año Nuevo en 8 días: perros perdidos por fuegos (24horas/CNN Chile, claves para fiestas) -> placa/microchip 15:00",
+  "Trend TikTok 'what dogs really want for Christmas' (AOL/TikTok) -> 20:30",
+  "Audio IG: All I Want for Christmas Is You – Mariah Carey 779220141805623 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 23-dic: sin archivos nuevos desde el 21-dic. Usada por primera vez la foto 1aKXD8uwjzwwGrioth4rj7e7HTQOn7kSR (cachorros merle). Sin usar aún: 1daMZaoKTbVYm2bjAV09l8FjbPf30sEeR (bully choco, screenshot). Reels semanales R1/R3/R5 no tocados. Pedido material nuevo en el correo.",
+ "errores": [
+  "add_repo no disponible; clone/push funcionaron",
+  "Canva generate-image falló 2 veces el 23-dic (respuesta sin jobId): pieza 15:00 con IA reutilizada MAHZSTprTIk (última vez 9-dic, 14 días)",
+  "export-download.canva.com bloqueado por el proxy del sandbox: miniatura 15:00 tomada del thumbnail de read-design",
+  "Reel 20:30: bully_040 descartada (cara tapada/recortada), se usó bully_059 en modo contain"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 12: 'Mañana conocen sus nombres' cuenta regresiva (12 papas con nombre pendiente; los 12 nombres con más likes = nombres de cuna; última llamada a votar; Dato nombre de cuna lo puede cambiar la familia, viaja con registro ABKC/carnet/historia de papás, entrega desde 8 semanas); CTA apuesta qué nombre gana, síguenos revelación 24",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "carrusel 6 láminas (1 foto + 5 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "Drive 1aKXD8uwjzwwGrioth4rj7e7HTQOn7kSR",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-23-1100-cuenta-regresiva-nombres",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-23-1100-cuenta-regresiva-nombres/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-23-1100-cuenta-regresiva-nombres/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-23-1100-cuenta-regresiva-nombres/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-23-1100-cuenta-regresiva-nombres/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-23-1100-cuenta-regresiva-nombres/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-23-1100-cuenta-regresiva-nombres/slide_06.jpg"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-8270471798122140307.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-4387144812089957396.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-14050298356365019205.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-8797176310008472920.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-6369035138931843426.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-11637351752480348128.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 482039893,
+     "uuid": "1713716375021571049",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 38 'Antes del 31: el guardián ya revisó su placa': que no se pierda en Año Nuevo en 4 pasos (placa con teléfono; microchip inscrito en Registro Nacional con datos al día; rejas/portón/ventanas; 00:00 adentro y acompañado) + Dato foto reciente, tiembla/se esconde -> veterinario antes; CTA PLACA, síguenos cap. 39",
+   "raza": "Cane Corso (sin nombre)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA ilustración (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZSTprTIk (dos Cane Corso en casa; usada 29-nov, 6-dic y 9-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHeiQLg_ak (copia de DAHeWYEt8fs) https://www.canva.com/d/7BKoQhuNyMvbes3",
+   "carpeta": "publicaciones/2026-12-23-1500-placa-anio-nuevo-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-12057310647807283198.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 482039913,
+     "uuid": "8859492066165277812",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Humor manada 'Le pedimos a la manada su carta al Viejito' (Ragnar bolsa de comida entera, Bella ring light, Krypto trofeo para posar al lado del trofeo, Dakota siesta sin 12 cachorros, Kopito 8 meses el sillón) + Dato regalo seguro: juguete más grande que su boca, firme, supervisión; se tragó un pedazo -> veterinario; CTA qué pidió el tuyo, síguenos nombres de los 12",
+   "raza": "American Bully (Ragnar, Bella, Krypto, Dakota, Kopito)",
+   "formato": "Reel 20,6 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas + banco)",
+   "voz": false,
+   "fuente": "repo marca/fichas (ragnar_poster, ragnar_xl_ficha, bella_poster, krypto_vs_bella, dakota_poster, kopito_poster) + banco/american-bully/bully_059.jpg",
+   "isAiGenerated": false,
+   "audio": "IG: All I Want for Christmas Is You – Mariah Carey 779220141805623 (music), audio 100/video 0; FB sin música; TikTok elige sonido en la app",
+   "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-23-2030-carta-viejito-manada/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-9336770450003093443.mp4",
+    "https://static.metricool.com/planner/202612/7551690-file-5477303056283767055.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 482040282,
+     "uuid": "-7097185313490714104",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 482040303,
+     "uuid": "2267547356901559403",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}

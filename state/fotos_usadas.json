@@ -2099,15 +2099,15 @@
     "portada": false
    }
   ],
-  "1aKXD8uwjzwwGrioth4rj7e7HTQOn7kSR": {
-   "titulo": "TeamFS_sem22dic_cachorros_merle.jpg",
-   "usos": [
-    {
-     "fecha": "2026-12-23",
-     "carpeta": "publicaciones/2026-12-23-1100-cuenta-regresiva-nombres"
-    }
-   ]
-  }
+  "1aKXD8uwjzwwGrioth4rj7e7HTQOn7kSR": [
+   {
+    "fecha": "2026-12-23",
+    "titulo": "TeamFS_sem22dic_cachorros_merle.jpg",
+    "hora": "1100",
+    "carpeta": "publicaciones/2026-12-23-1100-cuenta-regresiva-nombres",
+    "portada": false
+   }
+  ]
  },
  "banco/american-bully/bully_050.jpg": [
   {
