@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a29ff1d816fed2e",
   "enviado": "2026-12-22T19:49:22-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-23T19:03:00-03:00",
+  "ultima_revision": "2026-12-23T20:07:00-03:00",
   "aprendizaje": "Semana 15–20/12 (Metricool; los posts del 22/12 aún sin datos; Instagram sigue sin datos por Reel salvo el tata 15/12: 26 vistas, 16 alcance, skip 72 %). TIKTOK mejores: 'tía regalona' 510 (17/12 19:30, fotos), 'regálale su profesión' 393 (20/12 19:30, video), 'dibujo para la tía' 372 (20/12 10:00, video), 'directoras de jardín' B2B 312 (19/12 10:00, fotos), 'colonias de verano' B2B 299. Peores: 'pymes al sol' 94, 'Viejito Pascuero talla M' 153, 'casados' 154, 'regalo del 23' 156, 'no me regales nada' 158. FACEBOOK mejores: casados 212, salones de belleza 208, dibujo para la tía 207, calcetines papá 201, hermanos-mamá 197. Peores: colonias 1, Viejito 3, regalo del 23 4, kit de bienvenida 8, tata 15. TikTok video vs fotos: parejo (video promedio ≈250, fotos ≈240). PATRÓN: (1) persona concreta + historia emocional (tía, profesión, dibujo) gana en TikTok; (2) B2B solo funciona con nicho + temporada; (3) humor genérico y trends de fecha ('regalo del 23', 'Viejito talla M') fallan. APLICADO al 23/12: 10:00 B2B de nicho con temporada (turismo costero en peak de Año Nuevo/verano), TikTok video; 15:00 parte 2 del ganador de profesiones con formato 'me pidieron esto en los comentarios', TikTok fotos; 19:30 humor con persona concreta (pareja en su primer viaje) para abrir el contenido de verano después de Navidad, TikTok video. Se evitó a propósito otra pieza de 'último minuto' para el 23.",
   "canva_ia": "sin cupo / error: el 22-12 ~19:45 generate-image (recepcionista de cabañas con polo y botella con logo inventado) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco + mockups propios.",
   "investigacion": "Despegar vía g5noticias (12-12): búsquedas de viajes para Año Nuevo +11 %; destinos nacionales favoritos Puerto Montt, Iquique y Viña del Mar. BioBioChile (17-12): el 24 el comercio cierra a las 20:00 y el 25 es feriado irrenunciable. CNC (The Clinic, 14-12): presupuesto de Navidad -5,4 %. Audios: SocialPilot Reels dic. (Hot Cocoa Swing y December Magic, Human Nature – Michael Jackson, Summer Love – Justin Timberlake en alza; los villancicos con sello probablemente restringidos para cuentas de empresa); SocialPilot TikTok (1–10 dic.: Housewife, Can I Ride, Numbers, Coming Up Roses, Jingle Bell Rock Brazil).",
@@ -24,7 +24,8 @@
     "16:02 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
     "23-12 17:03: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas; sin cambios.",
     "23-12 18:03: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin cambios.",
-    "23-12 19:03: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin cambios."
+    "23-12 19:03: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin cambios.",
+    "2026-12-23T20:07:00-03:00: las 9 publicaciones del 23-12 figuran PUBLISHED en Metricool; URLs públicas guardadas."
   ],
   "publicaciones": [
     {
@@ -76,25 +77,28 @@
       },
       "con_voz": true,
       "instagram_como_reel": true,
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "id": 481426472,
           "uuid": "8824942317404835520",
           "red": "instagram",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8824942317404835520"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8824942317404835520",
+          "url_publica": "https://www.instagram.com/reel/DhSsLwzsWiL/"
         },
         {
           "id": 481426984,
           "uuid": "1036353515478928834",
           "red": "facebook",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1036353515478928834"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1036353515478928834",
+          "url_publica": "https://facebook.com/reel/1873890663939333"
         },
         {
           "id": 481427015,
           "uuid": "-6632356851989985945",
           "red": "tiktok",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6632356851989985945"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6632356851989985945",
+          "url_publica": "https://www.tiktok.com/@sara.vibespersonaliza/video/7722485218959330580"
         }
       ],
       "audio_ig_usado": "Level Up – Giulio Cercato (music, 849342490718599, 18%/100%); 'Human Nature' (título y +Michael Jackson), 'Coming Up Roses Harry Styles' y 'Can I Ride SIDEPIECE' solo existen como original_sound (no permitido)",
@@ -147,25 +151,28 @@
       },
       "con_voz": true,
       "instagram_como_reel": true,
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "id": 481427385,
           "uuid": "1478957343323669929",
           "red": "instagram",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1478957343323669929"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1478957343323669929",
+          "url_publica": "https://www.instagram.com/reel/DhTPTnjSqcy/"
         },
         {
           "id": 481427791,
           "uuid": "1631507806689641373",
           "red": "facebook",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1631507806689641373"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1631507806689641373",
+          "url_publica": "https://facebook.com/reel/1189572723762889"
         },
         {
           "id": 481427817,
           "uuid": "2238289323733762911",
           "red": "tiktok",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2238289323733762911"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2238289323733762911",
+          "url_publica": "https://www.tiktok.com/@sara.vibespersonaliza/video/7722562653624732946"
         }
       ],
       "audio_ig_usado": "Belles – cloud cover (music, 1749076469617346, 18%/100%); 'Coming Up Roses Harry Styles' solo existe como original_sound (comprobado en esta revisión)",
@@ -220,25 +227,28 @@
       },
       "con_voz": true,
       "instagram_como_reel": true,
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "id": 481428501,
           "uuid": "7295535787399988121",
           "red": "instagram",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=7295535787399988121"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=7295535787399988121",
+          "url_publica": "https://www.instagram.com/reel/DhTtIyCA2vc/"
         },
         {
           "id": 481428846,
           "uuid": "3382706545859249958",
           "red": "facebook",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3382706545859249958"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3382706545859249958",
+          "url_publica": "https://facebook.com/reel/2622904241470629"
         },
         {
           "id": 481428867,
           "uuid": "3771984008883948618",
           "red": "tiktok",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3771984008883948618"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3771984008883948618",
+          "url_publica": "https://www.tiktok.com/@sara.vibespersonaliza/video/7722630519908748562"
         }
       ],
       "audio_ig_usado": "Romantic (Reels Sound - Photo Dump) – Sugartapes (music, 1581803845934560, 18%/100%); el 1.er candidato, resuelto con 'Romantic Sugartapes'",
