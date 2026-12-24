@@ -51,6 +51,11 @@
    "fecha": "2026-12-02",
    "carpeta": "publicaciones/2026-12-02-1100-ojos-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-24",
+   "carpeta": "publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso",
+   "portada": false
   }
  ],
  "banco/cane-corso/cc_011.jpg": [
@@ -1009,6 +1014,11 @@
    "fecha": "2026-12-06",
    "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-24",
+   "carpeta": "publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso",
+   "portada": false
   }
  ],
  "banco/cane-corso/cc_001.jpg": [
@@ -1030,6 +1040,11 @@
   {
    "fecha": "2026-12-06",
    "carpeta": "publicaciones/2026-12-06-1100-caca-habla-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-24",
+   "carpeta": "publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso",
    "portada": false
   }
  ],
@@ -3316,6 +3331,53 @@
    "fecha": "2026-12-23",
    "carpeta": "publicaciones/2026-12-23-1100-cuenta-regresiva-nombres",
    "portada": false
+  }
+ ],
+ "canva:MAHckbPO8_E": [
+  {
+   "fecha": "2026-12-24",
+   "hora": "1500",
+   "carpeta": "publicaciones/2026-12-24-1500-piscina-navidad-guardianes",
+   "portada": true
+  }
+ ],
+ "publicaciones/2026-12-24-1100-nochebuena-de-los-12/src_merle.jpg": [
+  {
+   "fecha": "2026-12-24",
+   "hora": "1100",
+   "carpeta": "publicaciones/2026-12-24-1100-nochebuena-de-los-12",
+   "portada": true
+  }
+ ],
+ "publicaciones/2026-12-24-1100-nochebuena-de-los-12/src_dakota_camada.jpg": [
+  {
+   "fecha": "2026-12-24",
+   "hora": "1100",
+   "carpeta": "publicaciones/2026-12-24-1100-nochebuena-de-los-12",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-24-1100-nochebuena-de-los-12/src_dakota_2.jpg": [
+  {
+   "fecha": "2026-12-24",
+   "hora": "1100",
+   "carpeta": "publicaciones/2026-12-24-1100-nochebuena-de-los-12",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-12-24-1100-nochebuena-de-los-12/src_frame.jpg": [
+  {
+   "fecha": "2026-12-24",
+   "hora": "1100",
+   "carpeta": "publicaciones/2026-12-24-1100-nochebuena-de-los-12",
+   "portada": false
+  }
+ ],
+ "1HVclllYZKQTJCLZYaQ0V5EKxv0zO8Zno": [
+  {
+   "fecha": "2026-12-24",
+   "titulo": "TeamFS_sem22dic_R3_pov_nochebuena.mp4",
+   "nota": "descargado y revisado, NO usado (tema pan de pascua repetido 19-dic)"
   }
  ]
 }
