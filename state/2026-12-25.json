@@ -1,0 +1,173 @@
+{
+ "fecha": "2026-12-25",
+ "gmail_threadId": "1a2aa395b5329281",
+ "correo_aprobacion": "1a2aa395b5329281",
+ "enviado": "2026-12-24T19:43:43-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 17–24/12 (Metricool; posts del 24/12 aún sin datos; Instagram solo trae datos por Reel de 'perrhijo' 17/12: 24 vistas, 19 alcance, skip 76,5 %). TIKTOK mejores: 'regálale su profesión' 595 (20/12 19:30, video), 'tía regalona' 516 (17/12 19:30, fotos), 'mamá ahora abuela' 466 (19/12 19:30, fotos), 'dibujo para la tía' 405 (20/12 10:00, video), 'directoras de jardín' B2B 385 (19/12 10:00, fotos), 'profesiones parte 2' 364 (23/12 15:00, fotos), gimnasios B2B 359. Peores: 'hermana atrasada' 42 (22/12), cabañas/tours B2B 97 (23/12), 'vacaciones en pareja' 116 (23/12, aún sumando), 'Viejito talla M' 153, 'regalo del 23' 157, 'no me regales nada' 159. FACEBOOK mejores: salones 208, dibujo tía 207, hermanos-mamá 199, mamá fotos 192, abuela 130; peores: cabañas 0, Viejito 4, kit bienvenida 8, gimnasios 9. PATRÓN: (1) persona concreta + emoción (profesión, tía, mamá/abuela) gana en TikTok y FB, en video y en fotos por igual (A/B sin diferencia clara); (2) 'último minuto' y autorregalo genérico fallan; (3) B2B solo rinde con nicho + temporada y si el nicho se conecta con los temas top (jardines/educadoras). APLICADO al 25/12: 10:00 humor del momento exacto (mañana del 25) con pregunta 1-4; 15:00 mirada a Año Nuevo/verano con modelo y humor de pareja; 19:30 B2B jardines/colegios (el B2B ganador) con temporada marzo y pedido real.",
+ "canva_ia": "sin cupo / error: el 24-12 ~19:50 generate-image (familia con polera 'ABUELA 2027' en terraza navideña) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
+ "investigacion": "25-12 es feriado irrenunciable para el comercio en Chile (desde las 21:00 del 24 hasta las 06:00 del 26; CNN Chile, BioBioChile, El Mostrador). Audios: SocialPilot Reels (act. 14-12): Hot Cocoa Swing y December Magic (Peaceful Reveries, instrumentales), Human Nature – Michael Jackson y Summer Love – Justin Timberlake en alza; formatos 'December really said…' y recaps del año. SocialPilot TikTok (15–25-12): boom clap (sped-up), Everything On Fire – Maia Toakley, Christmas – Cipta Santika (instrumental), Deck the Halls x Blow the Whistle; formatos Vlogmas y recaps. Kompozy (19-12): recaps de año y cuenta regresiva de Año Nuevo como formatos de cierre de diciembre. Regalos corporativos/kit de enero: temas recurrentes en blogs del rubro (sin métricas).",
+ "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días (salvo mariposa2, ver aviso).",
+ "personas_nota": "Solo 1 de 3 piezas con persona (modelo de espalda en la 2): Canva sin imágenes IA y el Drive sin fotos nuevas con personas.",
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel POV humor 'mañana del 25' + 'elige 1, 2, 3 o 4' con frases (sin persona), con voz en off",
+   "tema": "25 de diciembre: '¿Amaneciste con sueño, recalentado y cero paciencia?' — 1) auspicio de mi café 2) no me desalineen los chakras 3) Drama 4) achorada pero adorable",
+   "carpeta": "2026-12-25-1000-manana-del-25-frases",
+   "spec": "specs/p25_1.json",
+   "por_que": "Momento exacto del día (la mañana después de la cena del 24): humor identificable, la gente comenta su número y etiqueta a la familia. No es 'último minuto' (eso falló 3 de 3); es autorregalo/humor, que rinde en comentarios.",
+   "voz_en_off": "¿Amaneciste este veinticinco con sueño, recalentado y cero paciencia? ¡Esta polera es para ti! ¿Cuál eres hoy: uno, dos, tres o cuatro? Coméntalo, y si tienes tu propia frase, te la estampamos.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/4x5_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/4x5_06.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/9x16_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/9x16_06.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1000-manana-del-25-frases/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Amaneciste este 25 con sueño, recalentado y cero paciencia? 😴🎄 Esta polera es para ti 👇\n\n1️⃣ «El día de hoy llega gracias al auspicio de mi café» ☕ → para la que no habla antes del primer café\n2️⃣ «No me desalineen los chakras» 🧘‍♀️ → para la que sobrevivió a la sobremesa familiar\n3️⃣ «Drama» 🦙 → para la que hoy no se mueve del sillón\n4️⃣ «Achorada pero adorable» 🖤 → para la más sincera de la familia\n\nEn polera o polerón, en el color que elijas (estampado DTF). ¿Tienes tu propia frase? Te la estampamos y te mostramos la maqueta antes de producir ✨\n\n¿Cuál eres hoy: 1, 2, 3 o 4? Coméntalo 👇 y etiqueta a quien amaneció igual 😂\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #frasesconhumor #navidad #santiagochile",
+    "facebook": "¿Amaneciste este 25 con sueño, recalentado y cero paciencia? 😴🎄 Esta polera es para ti 👇\n\n1️⃣ «El día de hoy llega gracias al auspicio de mi café» ☕ → para la que no habla antes del primer café\n2️⃣ «No me desalineen los chakras» 🧘‍♀️ → para la que sobrevivió a la sobremesa familiar\n3️⃣ «Drama» 🦙 → para la que hoy no se mueve del sillón\n4️⃣ «Achorada pero adorable» 🖤 → para la más sincera de la familia\n\nEn polera o polerón, en el color que elijas (estampado DTF). ¿Tienes tu propia frase? Te la estampamos y te mostramos la maqueta antes de producir ✨\n\n¿Cuál eres hoy: 1, 2, 3 o 4? Coméntalo 👇 y etiqueta a quien amaneció igual 😂\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #frasesconhumor #navidad #santiagochile",
+    "tiktok": "¿Amaneciste este 25 con sueño, recalentado y cero paciencia? 😴🎄 Esta polera es para ti 👇\n\n1️⃣ «El día de hoy llega gracias al auspicio de mi café» ☕ → para la que no habla antes del primer café\n2️⃣ «No me desalineen los chakras» 🧘‍♀️ → para la que sobrevivió a la sobremesa familiar\n3️⃣ «Drama» 🦙 → para la que hoy no se mueve del sillón\n4️⃣ «Achorada pero adorable» 🖤 → para la más sincera de la familia\n\nEn polera o polerón, en el color que elijas (estampado DTF). ¿Tienes tu propia frase? Te la estampamos y te mostramos la maqueta antes de producir ✨\n\n¿Cuál eres hoy: 1, 2, 3 o 4? Coméntalo 👇 y etiqueta a quien amaneció igual 😂\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #frasesconhumor #navidad #santiagochile"
+   },
+   "audio_ig": "Hot Cocoa Swing Peaceful Reveries",
+   "audio_candidatos": [
+    "Hot Cocoa Swing Peaceful Reveries",
+    "Christmas Cipta Santika",
+    "Happy Days Giulio Cercato",
+    "Run Rudolph Run Chuck Berry",
+    "Jingle Bell Rock Brazil"
+   ],
+   "audio_respaldo": "happy / funny / christmas (instrumental)",
+   "audio_motivo": "Mañana de Navidad relajada y con humor: swing navideño suave bajo la voz.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real del banco (fotos de producto de Sara Vibes), mejorada con IA",
+   "avisos": "Sin personas, nombres ni marcas de clientes.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "personas",
+   "formato": "reel POV 'Año Nuevo en la costa' + 'elige 1, 2 o 3' con modelo de espalda (prenda puesta), con voz en off",
+   "tema": "¿Te vas a la costa para Año Nuevo? De noche hace frío — 1) polerón mariposas (modelo) 2) PLAYAcetamol 3) Fruto prohibido: casado",
+   "carpeta": "2026-12-25-1500-ano-nuevo-costa-poleron",
+   "spec": "specs/p25_2.json",
+   "por_que": "Mira a lo que viene (viaje de Año Nuevo/verano) con un dato real y chileno (la costa de noche es helada), persona en la portada y humor de pareja; pregunta 1-2-3 fácil de comentar.",
+   "voz_en_off": "¿Te vas a la costa para Año Nuevo? Ojo, que en la noche hace frío. Elige tu polerón: mariposas, el playacetamol o fruto prohibido. ¿Cuál te llevas? ¡Coméntalo!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1500-ano-nuevo-costa-poleron/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Te vas a la costa para Año Nuevo? 🌊🎆 Ojo, que en la playa de noche hace frío… elige el polerón que te llevas 👇\n\n1️⃣ La romántica: mariposas y flores en la espalda, a todo color 🦋\n2️⃣ La que llega directo a la playa: «Me siento mal, necesito un PLAYAcetamol» 🐱🍹\n3️⃣ Para el marido en la playa: «Fruto prohibido: casado. Mantenga su distancia» 😂\n\nPolerón en el color que elijas (estampado DTF), o con tu propio diseño o frase. Pide con tiempo y te mostramos la maqueta antes de producir ✨\n\n¿Cuál te llevas a la costa: 1, 2 o 3? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #añonuevo #verano2027 #santiagochile",
+    "facebook": "¿Te vas a la costa para Año Nuevo? 🌊🎆 Ojo, que en la playa de noche hace frío… elige el polerón que te llevas 👇\n\n1️⃣ La romántica: mariposas y flores en la espalda, a todo color 🦋\n2️⃣ La que llega directo a la playa: «Me siento mal, necesito un PLAYAcetamol» 🐱🍹\n3️⃣ Para el marido en la playa: «Fruto prohibido: casado. Mantenga su distancia» 😂\n\nPolerón en el color que elijas (estampado DTF), o con tu propio diseño o frase. Pide con tiempo y te mostramos la maqueta antes de producir ✨\n\n¿Cuál te llevas a la costa: 1, 2 o 3? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #añonuevo #verano2027 #santiagochile",
+    "tiktok": "¿Te vas a la costa para Año Nuevo? 🌊🎆 Ojo, que en la playa de noche hace frío… elige el polerón que te llevas 👇\n\n1️⃣ La romántica: mariposas y flores en la espalda, a todo color 🦋\n2️⃣ La que llega directo a la playa: «Me siento mal, necesito un PLAYAcetamol» 🐱🍹\n3️⃣ Para el marido en la playa: «Fruto prohibido: casado. Mantenga su distancia» 😂\n\nPolerón en el color que elijas (estampado DTF), o con tu propio diseño o frase. Pide con tiempo y te mostramos la maqueta antes de producir ✨\n\n¿Cuál te llevas a la costa: 1, 2 o 3? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #añonuevo #verano2027 #santiagochile"
+   },
+   "audio_ig": "Summer Love Justin Timberlake",
+   "audio_candidatos": [
+    "Summer Love Justin Timberlake",
+    "Human Nature Michael Jackson",
+    "Hello Sunshine Trout Recording",
+    "Everything On Fire Maia Toakley",
+    "Level Up Giulio Cercato"
+   ],
+   "audio_respaldo": "summer / beach / chill (instrumental)",
+   "audio_motivo": "Verano y playa: pista veraniega relajada, en alza en Reels, bajo la voz.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real del banco (pedidos/fotos de Sara Vibes), mejorada con IA",
+   "avisos": "Aparece una modelo de espalda (sin rostro) con el polerón de mariposas (Mariposa 2.jpeg): confirma que puedes usarla. Reuso: ese diseño salió el 16-12 (otro recorte); no hay fotos nuevas con personas.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "empresas",
+   "formato": "reel B2B de nicho con temporada (vuelta a clases) 1-2-3: pedido real + maqueta 'TU LOGO' + colores, con voz en off",
+   "tema": "Directoras de jardines y colegios: en marzo vuelve el equipo — diseña en enero su polerón con el logo del jardín y el nombre de cada tía",
+   "carpeta": "2026-12-25-1930-jardines-poleron-marzo",
+   "spec": "specs/p25_3.json",
+   "por_que": "'Directoras de jardín' fue el mejor B2B de la semana en TikTok (385 vistas) y 'profesiones/tía' son los temas top. Nicho + temporada (marzo) + pedido real; la maqueta 'TU LOGO' evita inventar marcas.",
+   "voz_en_off": "¿Diriges un jardín o un colegio? En marzo vuelve tu equipo. Diseña en enero su polerón, con tu logo y el nombre de cada tía. Mándanos tu logo por WhatsApp y te mostramos la maqueta.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/b1637162fe6db885e6e48fb5c410db91f0b11924/publicaciones/2026-12-25-1930-jardines-poleron-marzo/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Diriges un jardín infantil o un colegio? 🍎📚 En marzo vuelve tu equipo… y enero es el mes para diseñar su polerón sin apuro 👇\n\n1️⃣ El logo de tu jardín o colegio en el pecho\n2️⃣ El nombre de cada tía en la espalda, con su ilustración (pedido real: «Miss Pauli»)\n3️⃣ En el color de tu institución: polerones, poleras piqué y delantales (estampado DTF)\n\nTambién personalizamos tazas, botellas y cuadernos para el equipo con UV DTF.\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Cotiza sin compromiso.\n(La maqueta con \"TU LOGO\" es referencial.)\n\n¿Cuántas son en tu equipo? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #jardininfantil #educadoras #santiagochile",
+    "facebook": "¿Diriges un jardín infantil o un colegio? 🍎📚 En marzo vuelve tu equipo… y enero es el mes para diseñar su polerón sin apuro 👇\n\n1️⃣ El logo de tu jardín o colegio en el pecho\n2️⃣ El nombre de cada tía en la espalda, con su ilustración (pedido real: «Miss Pauli»)\n3️⃣ En el color de tu institución: polerones, poleras piqué y delantales (estampado DTF)\n\nTambién personalizamos tazas, botellas y cuadernos para el equipo con UV DTF.\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Cotiza sin compromiso.\n(La maqueta con \"TU LOGO\" es referencial.)\n\n¿Cuántas son en tu equipo? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #jardininfantil #educadoras #santiagochile",
+    "tiktok": "¿Diriges un jardín infantil o un colegio? 🍎📚 En marzo vuelve tu equipo… y enero es el mes para diseñar su polerón sin apuro 👇\n\n1️⃣ El logo de tu jardín o colegio en el pecho\n2️⃣ El nombre de cada tía en la espalda, con su ilustración (pedido real: «Miss Pauli»)\n3️⃣ En el color de tu institución: polerones, poleras piqué y delantales (estampado DTF)\n\nTambién personalizamos tazas, botellas y cuadernos para el equipo con UV DTF.\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Cotiza sin compromiso.\n(La maqueta con \"TU LOGO\" es referencial.)\n\n¿Cuántas son en tu equipo? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #jardininfantil #educadoras #santiagochile"
+   },
+   "audio_ig": "Numbers TEMPOREX",
+   "audio_candidatos": [
+    "Numbers TEMPOREX",
+    "Level Up Giulio Cercato",
+    "Hello Sunshine Trout Recording",
+    "December Magic Peaceful Reveries",
+    "Happy Days Giulio Cercato"
+   ],
+   "audio_respaldo": "upbeat / positive / corporate (instrumental)",
+   "audio_motivo": "Tono positivo y profesional para dueñas/directoras, instrumental animado bajo la voz.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real del banco (pedido 'Miss Pauli' y catálogo) + maqueta propia 'TU LOGO' (referencial), mejorada con IA",
+   "avisos": "Aparece el nombre 'Miss Pauli' (pedido de una clienta): confirma que puedes mostrarlo. Sin rostros.",
+   "estado": "pendiente_programar",
+   "metricool": []
+  }
+ ]
+}
