@@ -4,7 +4,7 @@
  "correo_aprobacion": "1a2aa395b5329281",
  "enviado": "2026-12-24T19:43:43-03:00",
  "modo": "automatico",
- "ultima_revision": null,
+ "ultima_revision": "2026-12-24T20:07:00-03:00",
  "aprendizaje": "Semana 17–24/12 (Metricool; posts del 24/12 aún sin datos; Instagram solo trae datos por Reel de 'perrhijo' 17/12: 24 vistas, 19 alcance, skip 76,5 %). TIKTOK mejores: 'regálale su profesión' 595 (20/12 19:30, video), 'tía regalona' 516 (17/12 19:30, fotos), 'mamá ahora abuela' 466 (19/12 19:30, fotos), 'dibujo para la tía' 405 (20/12 10:00, video), 'directoras de jardín' B2B 385 (19/12 10:00, fotos), 'profesiones parte 2' 364 (23/12 15:00, fotos), gimnasios B2B 359. Peores: 'hermana atrasada' 42 (22/12), cabañas/tours B2B 97 (23/12), 'vacaciones en pareja' 116 (23/12, aún sumando), 'Viejito talla M' 153, 'regalo del 23' 157, 'no me regales nada' 159. FACEBOOK mejores: salones 208, dibujo tía 207, hermanos-mamá 199, mamá fotos 192, abuela 130; peores: cabañas 0, Viejito 4, kit bienvenida 8, gimnasios 9. PATRÓN: (1) persona concreta + emoción (profesión, tía, mamá/abuela) gana en TikTok y FB, en video y en fotos por igual (A/B sin diferencia clara); (2) 'último minuto' y autorregalo genérico fallan; (3) B2B solo rinde con nicho + temporada y si el nicho se conecta con los temas top (jardines/educadoras). APLICADO al 25/12: 10:00 humor del momento exacto (mañana del 25) con pregunta 1-4; 15:00 mirada a Año Nuevo/verano con modelo y humor de pareja; 19:30 B2B jardines/colegios (el B2B ganador) con temporada marzo y pedido real.",
  "canva_ia": "sin cupo / error: el 24-12 ~19:50 generate-image (familia con polera 'ABUELA 2027' en terraza navideña) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
  "investigacion": "25-12 es feriado irrenunciable para el comercio en Chile (desde las 21:00 del 24 hasta las 06:00 del 26; CNN Chile, BioBioChile, El Mostrador). Audios: SocialPilot Reels (act. 14-12): Hot Cocoa Swing y December Magic (Peaceful Reveries, instrumentales), Human Nature – Michael Jackson y Summer Love – Justin Timberlake en alza; formatos 'December really said…' y recaps del año. SocialPilot TikTok (15–25-12): boom clap (sped-up), Everything On Fire – Maia Toakley, Christmas – Cipta Santika (instrumental), Deck the Halls x Blow the Whistle; formatos Vlogmas y recaps. Kompozy (19-12): recaps de año y cuenta regresiva de Año Nuevo como formatos de cierre de diciembre. Regalos corporativos/kit de enero: temas recurrentes en blogs del rubro (sin métricas).",
@@ -62,8 +62,28 @@
    "ia": false,
    "fuente": "real del banco (fotos de producto de Sara Vibes), mejorada con IA",
    "avisos": "Sin personas, nombres ni marcas de clientes.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 484917985,
+     "uuid": "-787139374662006983",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-787139374662006983"
+    },
+    {
+     "red": "facebook",
+     "id": 484918246,
+     "uuid": "731869499406763166",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=731869499406763166"
+    },
+    {
+     "red": "tiktok",
+     "id": 484918275,
+     "uuid": "5104287345061023736",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5104287345061023736"
+    }
+   ],
+   "audio_ig_usado": "Swinging (Instrumental) – Sleeping Lion (858203952327966, music)"
   },
   {
    "numero": 2,
@@ -114,8 +134,28 @@
    "ia": false,
    "fuente": "real del banco (pedidos/fotos de Sara Vibes), mejorada con IA",
    "avisos": "Aparece una modelo de espalda (sin rostro) con el polerón de mariposas (Mariposa 2.jpeg): confirma que puedes usarla. Reuso: ese diseño salió el 16-12 (otro recorte); no hay fotos nuevas con personas.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 484918616,
+     "uuid": "-4356235506474072650",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4356235506474072650"
+    },
+    {
+     "red": "facebook",
+     "id": 484918914,
+     "uuid": "2024824812506140040",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2024824812506140040"
+    },
+    {
+     "red": "tiktok",
+     "id": 484918937,
+     "uuid": "23802276018604668",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=23802276018604668"
+    }
+   ],
+   "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819, music)"
   },
   {
    "numero": 3,
@@ -166,8 +206,32 @@
    "ia": false,
    "fuente": "real del banco (pedido 'Miss Pauli' y catálogo) + maqueta propia 'TU LOGO' (referencial), mejorada con IA",
    "avisos": "Aparece el nombre 'Miss Pauli' (pedido de una clienta): confirma que puedes mostrarlo. Sin rostros.",
-   "estado": "pendiente_programar",
-   "metricool": []
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 484919491,
+     "uuid": "6734622248356824142",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6734622248356824142"
+    },
+    {
+     "red": "facebook",
+     "id": 484919507,
+     "uuid": "3236844406167391225",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3236844406167391225"
+    },
+    {
+     "red": "tiktok",
+     "id": 484919518,
+     "uuid": "2257795429111057499",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2257795429111057499"
+    }
+   ],
+   "audio_ig_usado": "Level Up – Giulio Cercato (849342490718599, music)"
   }
+ ],
+ "respuestas_procesadas": [],
+ "cambios": [
+  "24-12 20:07: sin respuestas de Sara; redes verificadas (FB 1481232665072582, IG y TikTok sara.vibespersonaliza); voz OK en los 3 reel.mp4 (≈-18,5 dB); contacto OK. Programadas 9 publicaciones del 25-12. Audio IG: 'Hot Cocoa Swing', 'Christmas Cipta Santika' y 'Summer Love Justin Timberlake' no están en la biblioteca; se usaron Swinging (Instrumental)–Sleeping Lion, Hello Sunshine–Trout Recording y Level Up–Giulio Cercato (todas 'music'; 'Numbers TEMPOREX' se saltó por resolver a original_sound el 23-12). Correo 'Publicación programada' enviado (msg 1a2aa4e72dd8a0c0)."
  ]
 }

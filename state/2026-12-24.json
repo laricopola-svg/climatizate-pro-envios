@@ -1,247 +1,248 @@
 {
-  "fecha": "2026-12-24",
-  "gmail_threadId": "1a2a51239591bd35",
-  "correo_aprobacion": "1a2a51239591bd35",
-  "enviado": "2026-12-23T19:42:44-03:00",
-  "modo": "automatico",
-  "ultima_revision": "2026-12-24T19:06:00-03:00",
-  "aprendizaje": "Semana 16–22/12 (Metricool; los posts del 23/12 aún sin datos; Instagram sin datos por Reel salvo 'colonias' 16/12: 16 vistas, 12 alcance, skip 82 %). TIKTOK mejores: 'regálale su profesión' 593 (20/12 19:30, video), 'tía regalona' 514 (17/12 19:30, fotos), 'dibujo para la tía' 403 (20/12 10:00, video), 'directoras de jardín' B2B 383 (19/12 10:00, fotos). Peores: 'hermana atrasada / maqueta en la tarjeta' 38 (22/12 10:00, fotos), 'Viejito Pascuero talla M' 153, 'regalo del 23' 156, 'no me regales nada' 158. 22/12: gimnasios B2B 295 (video), 'mamá que saca las fotos' 187 (fotos). FACEBOOK mejores: salones de belleza 208, dibujo para la tía 207, calcetines papá 201, hermanos-mamá 197, mamá fotos 176; peores: colonias 1, Viejito 3, regalo del 23 4, gimnasios 7, kit de bienvenida 8. PATRÓN: (1) persona concreta + emoción (profesión, tía) sigue ganando; (2) las piezas de 'último minuto' fallan siempre (3 de 3 en el fondo); (3) B2B rinde en TikTok solo con nicho + temporada, y en FB solo salones. APLICADO al 24/12 (Nochebuena): nada de 'último minuto'; 10:00 'la que organiza la Navidad' (persona concreta, idea para guardar), 15:00 B2B de nicho nuevo con temporada (talleres mecánicos antes de las vacaciones, pedido real), 19:30 homenaje a la tía del jardín (profesión + tía, los 2 temas top) con modelo.",
-  "canva_ia": "sin cupo / error: el 23-12 ~19:45 generate-image (familia en living navideño con poleras a juego) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco.",
-  "investigacion": "BioBioChile/El Mostrador/T13 (17–22-12): horarios especiales del comercio el 24 y feriado el 25 (no se pudo leer la hora exacta). CAVEM vía g5noticias (10-12): llamado a hacer la mantención del auto con anticipación antes de las vacaciones ('Más vale una buena mantención que una reparación'). Audios: SocialPilot Reels (14-12): Hot Cocoa Swing y December Magic (Peaceful Reveries, instrumentales de biblioteca), Human Nature – Michael Jackson y Summer Love – Justin Timberlake en alza; villancicos con sello probablemente restringidos para cuentas de empresa. SocialPilot TikTok (15–25-12): boom clap (sped-up), DOD, Everything On Fire, VOGUE, Christmas – Cipta Santika (instrumental), Deck the Halls x Blow the Whistle.",
-  "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días.",
-  "personas_nota": "Solo 1 de 3 piezas con persona (modelo en la 3): Canva sin imágenes IA y el Drive sin fotos nuevas con personas.",
-  "respuestas_procesadas": [],
-  "cambios": [
-    "2026-12-23T20:07:00-03:00: sin respuestas de Sara en el hilo; redes verificadas (FB 1481232665072582, IG y TikTok sara.vibespersonaliza); voz OK en los 3 reel.mp4 (≈-18,8 dB). Programadas 9 publicaciones del 24-12. Audio IG: 'Christmas Market Eoneun' y 'Numbers TEMPOREX' se resolvieron como original_sound de terceros (anali.zel, psxwr4ith) y se corrigieron con updateScheduledPost a pistas 'music'; 'Can I Ride' y 'December Magic' sin versión music. Correo 'Publicación programada' enviado (msg 1a2a52812e2bc339).",
-    "23-12 21:03: sin respuestas de Sara en el hilo; las 9 publicaciones del 24-12 siguen programadas en Metricool (PENDING). Nada que cambiar.",
-    "24-12 07:03: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 08:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 10:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 11:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 12:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 13:05: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 14:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 15:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 16:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 17:03: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 18:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
-    "24-12 19:06: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar."
-  ],
-  "publicaciones": [
+ "fecha": "2026-12-24",
+ "gmail_threadId": "1a2a51239591bd35",
+ "correo_aprobacion": "1a2a51239591bd35",
+ "enviado": "2026-12-23T19:42:44-03:00",
+ "modo": "automatico",
+ "ultima_revision": "2026-12-24T20:07:00-03:00",
+ "aprendizaje": "Semana 16–22/12 (Metricool; los posts del 23/12 aún sin datos; Instagram sin datos por Reel salvo 'colonias' 16/12: 16 vistas, 12 alcance, skip 82 %). TIKTOK mejores: 'regálale su profesión' 593 (20/12 19:30, video), 'tía regalona' 514 (17/12 19:30, fotos), 'dibujo para la tía' 403 (20/12 10:00, video), 'directoras de jardín' B2B 383 (19/12 10:00, fotos). Peores: 'hermana atrasada / maqueta en la tarjeta' 38 (22/12 10:00, fotos), 'Viejito Pascuero talla M' 153, 'regalo del 23' 156, 'no me regales nada' 158. 22/12: gimnasios B2B 295 (video), 'mamá que saca las fotos' 187 (fotos). FACEBOOK mejores: salones de belleza 208, dibujo para la tía 207, calcetines papá 201, hermanos-mamá 197, mamá fotos 176; peores: colonias 1, Viejito 3, regalo del 23 4, gimnasios 7, kit de bienvenida 8. PATRÓN: (1) persona concreta + emoción (profesión, tía) sigue ganando; (2) las piezas de 'último minuto' fallan siempre (3 de 3 en el fondo); (3) B2B rinde en TikTok solo con nicho + temporada, y en FB solo salones. APLICADO al 24/12 (Nochebuena): nada de 'último minuto'; 10:00 'la que organiza la Navidad' (persona concreta, idea para guardar), 15:00 B2B de nicho nuevo con temporada (talleres mecánicos antes de las vacaciones, pedido real), 19:30 homenaje a la tía del jardín (profesión + tía, los 2 temas top) con modelo.",
+ "canva_ia": "sin cupo / error: el 23-12 ~19:45 generate-image (familia en living navideño con poleras a juego) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py) y fotos del banco.",
+ "investigacion": "BioBioChile/El Mostrador/T13 (17–22-12): horarios especiales del comercio el 24 y feriado el 25 (no se pudo leer la hora exacta). CAVEM vía g5noticias (10-12): llamado a hacer la mantención del auto con anticipación antes de las vacaciones ('Más vale una buena mantención que una reparación'). Audios: SocialPilot Reels (14-12): Hot Cocoa Swing y December Magic (Peaceful Reveries, instrumentales de biblioteca), Human Nature – Michael Jackson y Summer Love – Justin Timberlake en alza; villancicos con sello probablemente restringidos para cuentas de empresa. SocialPilot TikTok (15–25-12): boom clap (sped-up), DOD, Everything On Fire, VOGUE, Christmas – Cipta Santika (instrumental), Deck the Halls x Blow the Whistle.",
+ "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días.",
+ "personas_nota": "Solo 1 de 3 piezas con persona (modelo en la 3): Canva sin imágenes IA y el Drive sin fotos nuevas con personas.",
+ "respuestas_procesadas": [],
+ "cambios": [
+  "2026-12-23T20:07:00-03:00: sin respuestas de Sara en el hilo; redes verificadas (FB 1481232665072582, IG y TikTok sara.vibespersonaliza); voz OK en los 3 reel.mp4 (≈-18,8 dB). Programadas 9 publicaciones del 24-12. Audio IG: 'Christmas Market Eoneun' y 'Numbers TEMPOREX' se resolvieron como original_sound de terceros (anali.zel, psxwr4ith) y se corrigieron con updateScheduledPost a pistas 'music'; 'Can I Ride' y 'December Magic' sin versión music. Correo 'Publicación programada' enviado (msg 1a2a52812e2bc339).",
+  "23-12 21:03: sin respuestas de Sara en el hilo; las 9 publicaciones del 24-12 siguen programadas en Metricool (PENDING). Nada que cambiar.",
+  "24-12 07:03: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 08:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 10:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 11:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 12:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 13:05: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 14:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 15:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 16:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 17:03: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 18:04: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 19:06: sin respuestas de Sara en el hilo; las 3 publicaciones del 24-12 siguen \"programada\". Nada que cambiar.",
+  "24-12 20:07: sin respuestas de Sara en el hilo; 8 de 9 publicaciones del 24-12 ya figuran PUBLISHED en Metricool; TikTok 19:30 (483338232) en AWAITING_CONFIRMATION. Se marcarán \"publicada\" en la revisión de las 21:00."
+ ],
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel POV con historia + reveal de detalle (nombres → iniciales → botas), sin persona, con voz en off",
+   "tema": "Nochebuena: '¿Eres la que organiza la Navidad de toda la familia? Hoy te toca disfrutar' — poleras familiares a juego con nombre o inicial y gorrito + botas del árbol con el nombre de cada uno; para la foto de Año Nuevo o la próxima Navidad; comenta cuántos son en tu familia",
+   "carpeta": "2026-12-24-1000-familia-a-juego",
+   "spec": "specs/p24_1.json",
+   "por_que": "Gana lo que nombra a una persona concreta con emoción (tía 514, profesión 593 en TikTok): aquí es 'la que organiza la Navidad', que todas las familias tienen y se etiqueta sola. No es pieza de 'último minuto' (esas fallaron: 'hermana atrasada' 38, 'regalo del 23' 156); se presenta como idea para guardar (Año Nuevo / próxima Navidad) y la pregunta '¿cuántos son?' es fácil de comentar.",
+   "voz_en_off": "¿Eres la que organiza la Navidad de toda la familia? ¡Hoy te toca disfrutar! Y para la próxima foto: poleras a juego con el nombre de cada uno. ¿Cuántos son en tu familia?",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Eres la que organiza la Navidad de toda la familia? 🎄💚 Hoy te toca disfrutar a ti.\n\nY si este año quedaste con ganas de la foto familiar a juego… guarda esta idea 👇\n1️⃣ Una polera para cada uno con su nombre y gorrito, en rojo, verde o blanco\n2️⃣ O la inicial de cada uno, con gorrito y luces\n3️⃣ Y hasta las botas del árbol con el nombre de cada uno 🧦\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Para Año Nuevo o la próxima Navidad, pide con tiempo.\n\n¿Cuántos son en tu familia para la foto? Comenta 👇 y etiqueta a la que organiza todo 💗\n\n¡Feliz Nochebuena de parte de Sara Vibes! ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #polerapersonalizada #familiaajuego #santiagochile",
+    "facebook": "¿Eres la que organiza la Navidad de toda la familia? 🎄💚 Hoy te toca disfrutar a ti.\n\nY si este año quedaste con ganas de la foto familiar a juego… guarda esta idea 👇\n1️⃣ Una polera para cada uno con su nombre y gorrito, en rojo, verde o blanco\n2️⃣ O la inicial de cada uno, con gorrito y luces\n3️⃣ Y hasta las botas del árbol con el nombre de cada uno 🧦\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Para Año Nuevo o la próxima Navidad, pide con tiempo.\n\n¿Cuántos son en tu familia para la foto? Comenta 👇 y etiqueta a la que organiza todo 💗\n\n¡Feliz Nochebuena de parte de Sara Vibes! ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #polerapersonalizada #familiaajuego #santiagochile",
+    "tiktok": "¿Eres la que organiza la Navidad de toda la familia? 🎄💚 Hoy te toca disfrutar a ti.\n\nY si este año quedaste con ganas de la foto familiar a juego… guarda esta idea 👇\n1️⃣ Una polera para cada uno con su nombre y gorrito, en rojo, verde o blanco\n2️⃣ O la inicial de cada uno, con gorrito y luces\n3️⃣ Y hasta las botas del árbol con el nombre de cada uno 🧦\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Para Año Nuevo o la próxima Navidad, pide con tiempo.\n\n¿Cuántos son en tu familia para la foto? Comenta 👇 y etiqueta a la que organiza todo 💗\n\n¡Feliz Nochebuena de parte de Sara Vibes! ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #polerapersonalizada #familiaajuego #santiagochile"
+   },
+   "audio_ig": "Holiday Bells Scott Dugdale",
+   "audio_candidatos": [
+    "Holiday Bells Scott Dugdale",
+    "Christmas Market Eoneun",
+    "Letters To The North Pole TrackTribe",
+    "December Magic Peaceful Reveries",
+    "Christmas Cipta Santika"
+   ],
+   "audio_respaldo": "christmas / cozy / warm (instrumental)",
+   "audio_motivo": "Nochebuena en familia: campanas navideñas instrumentales y cálidas, bajo la voz. Los villancicos con sello (Brenda Lee, Bublé) están en tendencia pero probablemente restringidos para cuentas de empresa (SocialPilot, dic. 2026).",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real del catálogo/banco, mejorada con IA",
+   "avisos": "Fotos de catálogo del banco con nombres de ejemplo (Daniel, Emma, Saydee, Lindsay…); sin rostros. Confirma que son diseños tuyos o de muestra que puedes mostrar.",
+   "estado": "programada",
+   "metricool": [
     {
-      "numero": 1,
-      "hora": "10:00",
-      "publico": "personas",
-      "formato": "reel POV con historia + reveal de detalle (nombres → iniciales → botas), sin persona, con voz en off",
-      "tema": "Nochebuena: '¿Eres la que organiza la Navidad de toda la familia? Hoy te toca disfrutar' — poleras familiares a juego con nombre o inicial y gorrito + botas del árbol con el nombre de cada uno; para la foto de Año Nuevo o la próxima Navidad; comenta cuántos son en tu familia",
-      "carpeta": "2026-12-24-1000-familia-a-juego",
-      "spec": "specs/p24_1.json",
-      "por_que": "Gana lo que nombra a una persona concreta con emoción (tía 514, profesión 593 en TikTok): aquí es 'la que organiza la Navidad', que todas las familias tienen y se etiqueta sola. No es pieza de 'último minuto' (esas fallaron: 'hermana atrasada' 38, 'regalo del 23' 156); se presenta como idea para guardar (Año Nuevo / próxima Navidad) y la pregunta '¿cuántos son?' es fácil de comentar.",
-      "voz_en_off": "¿Eres la que organiza la Navidad de toda la familia? ¡Hoy te toca disfrutar! Y para la próxima foto: poleras a juego con el nombre de cada uno. ¿Cuántos son en tu familia?",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/4x5_05.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/9x16_05.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1000-familia-a-juego/portada.jpg"
-      },
-      "captions": {
-        "instagram": "¿Eres la que organiza la Navidad de toda la familia? 🎄💚 Hoy te toca disfrutar a ti.\n\nY si este año quedaste con ganas de la foto familiar a juego… guarda esta idea 👇\n1️⃣ Una polera para cada uno con su nombre y gorrito, en rojo, verde o blanco\n2️⃣ O la inicial de cada uno, con gorrito y luces\n3️⃣ Y hasta las botas del árbol con el nombre de cada uno 🧦\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Para Año Nuevo o la próxima Navidad, pide con tiempo.\n\n¿Cuántos son en tu familia para la foto? Comenta 👇 y etiqueta a la que organiza todo 💗\n\n¡Feliz Nochebuena de parte de Sara Vibes! ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #polerapersonalizada #familiaajuego #santiagochile",
-        "facebook": "¿Eres la que organiza la Navidad de toda la familia? 🎄💚 Hoy te toca disfrutar a ti.\n\nY si este año quedaste con ganas de la foto familiar a juego… guarda esta idea 👇\n1️⃣ Una polera para cada uno con su nombre y gorrito, en rojo, verde o blanco\n2️⃣ O la inicial de cada uno, con gorrito y luces\n3️⃣ Y hasta las botas del árbol con el nombre de cada uno 🧦\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Para Año Nuevo o la próxima Navidad, pide con tiempo.\n\n¿Cuántos son en tu familia para la foto? Comenta 👇 y etiqueta a la que organiza todo 💗\n\n¡Feliz Nochebuena de parte de Sara Vibes! ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #polerapersonalizada #familiaajuego #santiagochile",
-        "tiktok": "¿Eres la que organiza la Navidad de toda la familia? 🎄💚 Hoy te toca disfrutar a ti.\n\nY si este año quedaste con ganas de la foto familiar a juego… guarda esta idea 👇\n1️⃣ Una polera para cada uno con su nombre y gorrito, en rojo, verde o blanco\n2️⃣ O la inicial de cada uno, con gorrito y luces\n3️⃣ Y hasta las botas del árbol con el nombre de cada uno 🧦\n\nEstampado DTF a todo color. Te mostramos la maqueta antes de producir. Para Año Nuevo o la próxima Navidad, pide con tiempo.\n\n¿Cuántos son en tu familia para la foto? Comenta 👇 y etiqueta a la que organiza todo 💗\n\n¡Feliz Nochebuena de parte de Sara Vibes! ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalosdenavidad #polerapersonalizada #familiaajuego #santiagochile"
-      },
-      "audio_ig": "Holiday Bells Scott Dugdale",
-      "audio_candidatos": [
-        "Holiday Bells Scott Dugdale",
-        "Christmas Market Eoneun",
-        "Letters To The North Pole TrackTribe",
-        "December Magic Peaceful Reveries",
-        "Christmas Cipta Santika"
-      ],
-      "audio_respaldo": "christmas / cozy / warm (instrumental)",
-      "audio_motivo": "Nochebuena en familia: campanas navideñas instrumentales y cálidas, bajo la voz. Los villancicos con sello (Brenda Lee, Bublé) están en tendencia pero probablemente restringidos para cuentas de empresa (SocialPilot, dic. 2026).",
-      "con_voz": true,
-      "tiktok_formato": "fotos",
-      "instagram_como_reel": true,
-      "ia": false,
-      "fuente": "real del catálogo/banco, mejorada con IA",
-      "avisos": "Fotos de catálogo del banco con nombres de ejemplo (Daniel, Emma, Saydee, Lindsay…); sin rostros. Confirma que son diseños tuyos o de muestra que puedes mostrar.",
-      "estado": "programada",
-      "metricool": [
-        {
-          "red": "instagram",
-          "id": 483335357,
-          "uuid": "-858763240636071655",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-858763240636071655"
-        },
-        {
-          "red": "facebook",
-          "id": 483338101,
-          "uuid": "-6764820099547378519",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6764820099547378519"
-        },
-        {
-          "red": "tiktok",
-          "id": 483338146,
-          "uuid": "8549592103211910254",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8549592103211910254"
-        }
-      ],
-      "audio_ig_usado": "Holiday Bells – Scott Dugdale (193842924859531, music)"
+     "red": "instagram",
+     "id": 483335357,
+     "uuid": "-858763240636071655",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-858763240636071655"
     },
     {
-      "numero": 2,
-      "hora": "15:00",
-      "publico": "empresas",
-      "formato": "reel B2B de nicho con temporada: pedido real (pecho → espalda → polo → colores) + checklist 1-2-3, sin persona, con voz en off",
-      "tema": "Talleres mecánicos (autos, motos, bicis): en enero todos llevan el auto a mantención antes de salir de vacaciones — polos piqué con el logo en el pecho y en grande en la espalda (pedido real Taller F.G.S.), manga larga en el color del taller + jockeys, tazas y termos UV DTF; comenta si tu taller es de autos, motos o bicis",
-      "carpeta": "2026-12-24-1500-talleres-mecanicos",
-      "spec": "specs/p24_2.json",
-      "por_que": "B2B solo rinde con nicho + temporada (directoras de jardín 383, gimnasios 295 en TikTok; 'kit de bienvenida' genérico 8 en FB). Nicho nuevo, nunca usado, con un pedido real que se ve brillante y profesional; la temporada es concreta: los talleres llaman a hacer la mantención con anticipación antes de las vacaciones (CAVEM, 10-12).",
-      "voz_en_off": "¿Tienes un taller mecánico? En enero todos llevan el auto a mantención antes de viajar. Que te reconozcan: polos con tu logo en el pecho y en la espalda. ¡Mándanos tu logo!",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_05.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_05.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/portada.jpg"
-      },
-      "captions": {
-        "instagram": "¿Tienes un taller mecánico? 🔧🚗 En enero todos llevan el auto a mantención antes de salir de vacaciones… que tus clientes reconozcan a tu equipo al tiro 👇\n\n1️⃣ Tu logo en grande en la espalda, brillante y a todo color (estampado DTF)\n2️⃣ Y en el pecho de cada polo piqué de tu equipo\n3️⃣ También en manga larga, en el color de tu taller, y tu logo en jockeys, tazas y termos con UV DTF\n\n(Pedido real: Taller F.G.S.)\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Cotiza sin compromiso.\n\n¿Tu taller es de autos, motos o bicis? Comenta 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #poleraspique #tallermecanico #santiagochile",
-        "facebook": "¿Tienes un taller mecánico? 🔧🚗 En enero todos llevan el auto a mantención antes de salir de vacaciones… que tus clientes reconozcan a tu equipo al tiro 👇\n\n1️⃣ Tu logo en grande en la espalda, brillante y a todo color (estampado DTF)\n2️⃣ Y en el pecho de cada polo piqué de tu equipo\n3️⃣ También en manga larga, en el color de tu taller, y tu logo en jockeys, tazas y termos con UV DTF\n\n(Pedido real: Taller F.G.S.)\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Cotiza sin compromiso.\n\n¿Tu taller es de autos, motos o bicis? Comenta 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #poleraspique #tallermecanico #santiagochile",
-        "tiktok": "¿Tienes un taller mecánico? 🔧🚗 En enero todos llevan el auto a mantención antes de salir de vacaciones… que tus clientes reconozcan a tu equipo al tiro 👇\n\n1️⃣ Tu logo en grande en la espalda, brillante y a todo color (estampado DTF)\n2️⃣ Y en el pecho de cada polo piqué de tu equipo\n3️⃣ También en manga larga, en el color de tu taller, y tu logo en jockeys, tazas y termos con UV DTF\n\n(Pedido real: Taller F.G.S.)\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Cotiza sin compromiso.\n\n¿Tu taller es de autos, motos o bicis? Comenta 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #poleraspique #tallermecanico #santiagochile"
-      },
-      "audio_ig": "Can I Ride SIDEPIECE",
-      "audio_candidatos": [
-        "Can I Ride SIDEPIECE",
-        "Numbers TEMPOREX",
-        "Hello Sunshine Trout Recording",
-        "Human Nature Michael Jackson",
-        "Summer Love Justin Timberlake"
-      ],
-      "audio_respaldo": "upbeat / energetic / rock (instrumental)",
-      "audio_motivo": "Ritmo con energía de taller y carretera; 'Human Nature' y 'Summer Love' en alza en Reels (SocialPilot, dic. 2026). Si no están en la biblioteca comercial, pista upbeat instrumental bajo la voz.",
-      "con_voz": true,
-      "tiktok_formato": "video",
-      "instagram_como_reel": true,
-      "ia": false,
-      "fuente": "real (pedido Taller F.G.S.) + catálogo de colores, mejorada con IA",
-      "avisos": "Aparece el logo y el nombre de un cliente real (Taller F.G.S.): confirma que tienes su autorización. Se recortó la foto para que NO se vea el teléfono del taller impreso en la espalda.",
-      "estado": "programada",
-      "metricool": [
-        {
-          "red": "instagram",
-          "id": 483337089,
-          "uuid": "-2178744169991616487",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2178744169991616487"
-        },
-        {
-          "red": "facebook",
-          "id": 483338167,
-          "uuid": "8914644825366218434",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8914644825366218434"
-        },
-        {
-          "red": "tiktok",
-          "id": 483338185,
-          "uuid": "8909918261949908456",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8909918261949908456"
-        }
-      ],
-      "audio_ig_usado": "Get The Funk Out – Danny Peter Wolf (1438659484801027, music)"
+     "red": "facebook",
+     "id": 483338101,
+     "uuid": "-6764820099547378519",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6764820099547378519"
     },
     {
-      "numero": 3,
-      "hora": "19:30",
-      "publico": "personas",
-      "formato": "reel prueba de prenda con modelo (frente → espalda → mangas) + homenaje de Nochebuena + 'comenta el nombre', con voz en off",
-      "tema": "Nochebuena: un brindis por la tía del jardín que cuidó a tu hijo todo el año — polerón 'Educadora' con ilustración adelante, 'Orgullosamente educadora' en la espalda y dibujitos en las mangas; comenta cómo se llama la tía de tu hijo",
-      "carpeta": "2026-12-24-1930-nochebuena-tia-jardin",
-      "spec": "specs/p24_3.json",
-      "por_que": "Profesiones es el tema n.º 1 de la semana (593 vistas TikTok) y 'tía' el n.º 2 (514). Modelo con la prenda puesta en la portada (personas), mensaje emocional sin venta dura para la noche del 24, y una pregunta que llena los comentarios con nombres reales de tías (material para la parte siguiente).",
-      "voz_en_off": "Esta Nochebuena, un brindis por la tía del jardín que cuidó a tu hijo todo el año. Su polerón: Educadora adelante, su frase en la espalda. ¿Cómo se llama la tía de tu hijo? Coméntalo.",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/4x5_04.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/9x16_04.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/portada.jpg"
-      },
-      "captions": {
-        "instagram": "Esta Nochebuena, un brindis por la tía del jardín 🥂💗 La que cuidó a tu hijo todo el año, le enseñó a compartir y lo recibió con un abrazo cada mañana.\n\nSu polerón 👇\n🎨 Adelante: «Educadora» con su ilustración\n💬 En la espalda: «El trabajo de un niño es equivocarse y aprender… Orgullosamente educadora»\n🧸 Y dibujitos por las mangas\n\nEn el color que elijas (estampado DTF). Te mostramos la maqueta antes de producir.\n\n¿Cómo se llama la tía de tu hijo? Coméntalo 👇 y mándale cariño esta Navidad ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #educadora #poleronpersonalizado #regalospersonalizados #santiagochile",
-        "facebook": "Esta Nochebuena, un brindis por la tía del jardín 🥂💗 La que cuidó a tu hijo todo el año, le enseñó a compartir y lo recibió con un abrazo cada mañana.\n\nSu polerón 👇\n🎨 Adelante: «Educadora» con su ilustración\n💬 En la espalda: «El trabajo de un niño es equivocarse y aprender… Orgullosamente educadora»\n🧸 Y dibujitos por las mangas\n\nEn el color que elijas (estampado DTF). Te mostramos la maqueta antes de producir.\n\n¿Cómo se llama la tía de tu hijo? Coméntalo 👇 y mándale cariño esta Navidad ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #educadora #poleronpersonalizado #regalospersonalizados #santiagochile",
-        "tiktok": "Esta Nochebuena, un brindis por la tía del jardín 🥂💗 La que cuidó a tu hijo todo el año, le enseñó a compartir y lo recibió con un abrazo cada mañana.\n\nSu polerón 👇\n🎨 Adelante: «Educadora» con su ilustración\n💬 En la espalda: «El trabajo de un niño es equivocarse y aprender… Orgullosamente educadora»\n🧸 Y dibujitos por las mangas\n\nEn el color que elijas (estampado DTF). Te mostramos la maqueta antes de producir.\n\n¿Cómo se llama la tía de tu hijo? Coméntalo 👇 y mándale cariño esta Navidad ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #educadora #poleronpersonalizado #regalospersonalizados #santiagochile"
-      },
-      "audio_ig": "Christmas Market Eoneun",
-      "audio_candidatos": [
-        "Christmas Market Eoneun",
-        "December Magic Peaceful Reveries",
-        "Holiday Bells Scott Dugdale",
-        "Last Christmas (Instrumental) Wham!",
-        "Belles cloud cover"
-      ],
-      "audio_respaldo": "christmas / tender / dreamy (instrumental)",
-      "audio_motivo": "Noche de Navidad, tono tierno y agradecido: instrumental navideño suave bajo la voz.",
-      "con_voz": true,
-      "tiktok_formato": "fotos",
-      "instagram_como_reel": true,
-      "ia": false,
-      "fuente": "real del catálogo/banco (mockup con modelo), mejorada con IA",
-      "avisos": "Aparece una modelo (foto de catálogo/mockup del banco). Confirma que puedes usarla. Sin niños reales ni nombres de clientes.",
-      "estado": "programada",
-      "metricool": [
-        {
-          "red": "instagram",
-          "id": 483337060,
-          "uuid": "-2796234317800714756",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2796234317800714756"
-        },
-        {
-          "red": "facebook",
-          "id": 483338199,
-          "uuid": "-7223310946111765621",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7223310946111765621"
-        },
-        {
-          "red": "tiktok",
-          "id": 483338232,
-          "uuid": "3140041370751681085",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3140041370751681085"
-        }
-      ],
-      "audio_ig_usado": "A December To Remember – Brian Withycombe (348119120612602, music)"
+     "red": "tiktok",
+     "id": 483338146,
+     "uuid": "8549592103211910254",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8549592103211910254"
     }
-  ],
-  "correo_programada": "1a2a52812e2bc339"
+   ],
+   "audio_ig_usado": "Holiday Bells – Scott Dugdale (193842924859531, music)"
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "empresas",
+   "formato": "reel B2B de nicho con temporada: pedido real (pecho → espalda → polo → colores) + checklist 1-2-3, sin persona, con voz en off",
+   "tema": "Talleres mecánicos (autos, motos, bicis): en enero todos llevan el auto a mantención antes de salir de vacaciones — polos piqué con el logo en el pecho y en grande en la espalda (pedido real Taller F.G.S.), manga larga en el color del taller + jockeys, tazas y termos UV DTF; comenta si tu taller es de autos, motos o bicis",
+   "carpeta": "2026-12-24-1500-talleres-mecanicos",
+   "spec": "specs/p24_2.json",
+   "por_que": "B2B solo rinde con nicho + temporada (directoras de jardín 383, gimnasios 295 en TikTok; 'kit de bienvenida' genérico 8 en FB). Nicho nuevo, nunca usado, con un pedido real que se ve brillante y profesional; la temporada es concreta: los talleres llaman a hacer la mantención con anticipación antes de las vacaciones (CAVEM, 10-12).",
+   "voz_en_off": "¿Tienes un taller mecánico? En enero todos llevan el auto a mantención antes de viajar. Que te reconozcan: polos con tu logo en el pecho y en la espalda. ¡Mándanos tu logo!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1500-talleres-mecanicos/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tienes un taller mecánico? 🔧🚗 En enero todos llevan el auto a mantención antes de salir de vacaciones… que tus clientes reconozcan a tu equipo al tiro 👇\n\n1️⃣ Tu logo en grande en la espalda, brillante y a todo color (estampado DTF)\n2️⃣ Y en el pecho de cada polo piqué de tu equipo\n3️⃣ También en manga larga, en el color de tu taller, y tu logo en jockeys, tazas y termos con UV DTF\n\n(Pedido real: Taller F.G.S.)\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Cotiza sin compromiso.\n\n¿Tu taller es de autos, motos o bicis? Comenta 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #poleraspique #tallermecanico #santiagochile",
+    "facebook": "¿Tienes un taller mecánico? 🔧🚗 En enero todos llevan el auto a mantención antes de salir de vacaciones… que tus clientes reconozcan a tu equipo al tiro 👇\n\n1️⃣ Tu logo en grande en la espalda, brillante y a todo color (estampado DTF)\n2️⃣ Y en el pecho de cada polo piqué de tu equipo\n3️⃣ También en manga larga, en el color de tu taller, y tu logo en jockeys, tazas y termos con UV DTF\n\n(Pedido real: Taller F.G.S.)\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Cotiza sin compromiso.\n\n¿Tu taller es de autos, motos o bicis? Comenta 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #poleraspique #tallermecanico #santiagochile",
+    "tiktok": "¿Tienes un taller mecánico? 🔧🚗 En enero todos llevan el auto a mantención antes de salir de vacaciones… que tus clientes reconozcan a tu equipo al tiro 👇\n\n1️⃣ Tu logo en grande en la espalda, brillante y a todo color (estampado DTF)\n2️⃣ Y en el pecho de cada polo piqué de tu equipo\n3️⃣ También en manga larga, en el color de tu taller, y tu logo en jockeys, tazas y termos con UV DTF\n\n(Pedido real: Taller F.G.S.)\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Cotiza sin compromiso.\n\n¿Tu taller es de autos, motos o bicis? Comenta 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #poleraspique #tallermecanico #santiagochile"
+   },
+   "audio_ig": "Can I Ride SIDEPIECE",
+   "audio_candidatos": [
+    "Can I Ride SIDEPIECE",
+    "Numbers TEMPOREX",
+    "Hello Sunshine Trout Recording",
+    "Human Nature Michael Jackson",
+    "Summer Love Justin Timberlake"
+   ],
+   "audio_respaldo": "upbeat / energetic / rock (instrumental)",
+   "audio_motivo": "Ritmo con energía de taller y carretera; 'Human Nature' y 'Summer Love' en alza en Reels (SocialPilot, dic. 2026). Si no están en la biblioteca comercial, pista upbeat instrumental bajo la voz.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real (pedido Taller F.G.S.) + catálogo de colores, mejorada con IA",
+   "avisos": "Aparece el logo y el nombre de un cliente real (Taller F.G.S.): confirma que tienes su autorización. Se recortó la foto para que NO se vea el teléfono del taller impreso en la espalda.",
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 483337089,
+     "uuid": "-2178744169991616487",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2178744169991616487"
+    },
+    {
+     "red": "facebook",
+     "id": 483338167,
+     "uuid": "8914644825366218434",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8914644825366218434"
+    },
+    {
+     "red": "tiktok",
+     "id": 483338185,
+     "uuid": "8909918261949908456",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8909918261949908456"
+    }
+   ],
+   "audio_ig_usado": "Get The Funk Out – Danny Peter Wolf (1438659484801027, music)"
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel prueba de prenda con modelo (frente → espalda → mangas) + homenaje de Nochebuena + 'comenta el nombre', con voz en off",
+   "tema": "Nochebuena: un brindis por la tía del jardín que cuidó a tu hijo todo el año — polerón 'Educadora' con ilustración adelante, 'Orgullosamente educadora' en la espalda y dibujitos en las mangas; comenta cómo se llama la tía de tu hijo",
+   "carpeta": "2026-12-24-1930-nochebuena-tia-jardin",
+   "spec": "specs/p24_3.json",
+   "por_que": "Profesiones es el tema n.º 1 de la semana (593 vistas TikTok) y 'tía' el n.º 2 (514). Modelo con la prenda puesta en la portada (personas), mensaje emocional sin venta dura para la noche del 24, y una pregunta que llena los comentarios con nombres reales de tías (material para la parte siguiente).",
+   "voz_en_off": "Esta Nochebuena, un brindis por la tía del jardín que cuidó a tu hijo todo el año. Su polerón: Educadora adelante, su frase en la espalda. ¿Cómo se llama la tía de tu hijo? Coméntalo.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/4x5_04.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/9x16_04.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d5f84a447fc6469ec19b81492784b53a767d3c01/publicaciones/2026-12-24-1930-nochebuena-tia-jardin/portada.jpg"
+   },
+   "captions": {
+    "instagram": "Esta Nochebuena, un brindis por la tía del jardín 🥂💗 La que cuidó a tu hijo todo el año, le enseñó a compartir y lo recibió con un abrazo cada mañana.\n\nSu polerón 👇\n🎨 Adelante: «Educadora» con su ilustración\n💬 En la espalda: «El trabajo de un niño es equivocarse y aprender… Orgullosamente educadora»\n🧸 Y dibujitos por las mangas\n\nEn el color que elijas (estampado DTF). Te mostramos la maqueta antes de producir.\n\n¿Cómo se llama la tía de tu hijo? Coméntalo 👇 y mándale cariño esta Navidad ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #educadora #poleronpersonalizado #regalospersonalizados #santiagochile",
+    "facebook": "Esta Nochebuena, un brindis por la tía del jardín 🥂💗 La que cuidó a tu hijo todo el año, le enseñó a compartir y lo recibió con un abrazo cada mañana.\n\nSu polerón 👇\n🎨 Adelante: «Educadora» con su ilustración\n💬 En la espalda: «El trabajo de un niño es equivocarse y aprender… Orgullosamente educadora»\n🧸 Y dibujitos por las mangas\n\nEn el color que elijas (estampado DTF). Te mostramos la maqueta antes de producir.\n\n¿Cómo se llama la tía de tu hijo? Coméntalo 👇 y mándale cariño esta Navidad ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #educadora #poleronpersonalizado #regalospersonalizados #santiagochile",
+    "tiktok": "Esta Nochebuena, un brindis por la tía del jardín 🥂💗 La que cuidó a tu hijo todo el año, le enseñó a compartir y lo recibió con un abrazo cada mañana.\n\nSu polerón 👇\n🎨 Adelante: «Educadora» con su ilustración\n💬 En la espalda: «El trabajo de un niño es equivocarse y aprender… Orgullosamente educadora»\n🧸 Y dibujitos por las mangas\n\nEn el color que elijas (estampado DTF). Te mostramos la maqueta antes de producir.\n\n¿Cómo se llama la tía de tu hijo? Coméntalo 👇 y mándale cariño esta Navidad ✨\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #educadora #poleronpersonalizado #regalospersonalizados #santiagochile"
+   },
+   "audio_ig": "Christmas Market Eoneun",
+   "audio_candidatos": [
+    "Christmas Market Eoneun",
+    "December Magic Peaceful Reveries",
+    "Holiday Bells Scott Dugdale",
+    "Last Christmas (Instrumental) Wham!",
+    "Belles cloud cover"
+   ],
+   "audio_respaldo": "christmas / tender / dreamy (instrumental)",
+   "audio_motivo": "Noche de Navidad, tono tierno y agradecido: instrumental navideño suave bajo la voz.",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real del catálogo/banco (mockup con modelo), mejorada con IA",
+   "avisos": "Aparece una modelo (foto de catálogo/mockup del banco). Confirma que puedes usarla. Sin niños reales ni nombres de clientes.",
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 483337060,
+     "uuid": "-2796234317800714756",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2796234317800714756"
+    },
+    {
+     "red": "facebook",
+     "id": 483338199,
+     "uuid": "-7223310946111765621",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-7223310946111765621"
+    },
+    {
+     "red": "tiktok",
+     "id": 483338232,
+     "uuid": "3140041370751681085",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3140041370751681085"
+    }
+   ],
+   "audio_ig_usado": "A December To Remember – Brian Withycombe (348119120612602, music)"
+  }
+ ],
+ "correo_programada": "1a2a52812e2bc339"
 }
