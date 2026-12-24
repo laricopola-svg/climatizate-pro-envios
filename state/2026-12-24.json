@@ -1,0 +1,143 @@
+{
+ "fecha": "2026-12-24",
+ "dia": "jueves 24 (par: Cane Corso 11:00/20:30, Bully 15:00; 11:00 = campaña camada)",
+ "threadId": "1a2a76f34a7eb0f6",
+ "messageId": "1a2a76f34a7eb0f6",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-24 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "13/15 (Jue 24: Reel 'Nochebuena: 12 regalos que no se envuelven'; revelación de nombres POSPUESTA: el dueño no envió la lista ganadora)",
+  "siguiente": "Vie 25: Reel Feliz Navidad (+ revelación de nombres si llega la lista)"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel foto real (23-dic carrusel)",
+  "15:00": "carrusel IA Canva (23-dic imagen única IA)",
+  "20:30": "carrusel foto real (23-dic Reel)"
+ },
+ "tendencias_usadas": [
+  "Nochebuena / photo dump navideño -> 11:00",
+  "Navidad chilena con calor + piscina armada -> 15:00",
+  "Radio Agricultura 22-dic y Colmevet: riesgos de regalar mascotas en Navidad -> 20:30",
+  "Audio IG: Letters To The North Pole (Reels Sound - Photo Dump) – TrackTribe 1851683862392778 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 24-dic: sin archivos nuevos desde el 21-dic. R3 'POV Nochebuena' (1HVclllYZKQTJCLZYaQ0V5EKxv0zO8Zno) descargado y revisado, no usado: repite tema comida de la cena del 19-dic. R1/R5 sin usar. bully_choco (1daMZaoK) sin usar.",
+ "errores": [
+  "add_repo no disponible; clone/push funcionaron",
+  "Canva generate-image falló 2 veces (sin jobId)",
+  "Vercel AI Gateway generate image: 401 credencial rechazada (nada cobrado)",
+  "Pieza IA 15:00 con IA reutilizada MAHckbPO8_E (último uso 10-dic)",
+  "export-download.canva.com y static.metricool.com bloqueados por el proxy: miniaturas 15:00 desde thumbnails de read-design",
+  "Audio 'Rockin Around the Christmas Tree' y 'Feliz Navidad' solo como original_sound en el catálogo: se eligió audio music licenciado"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Campaña Camada día 13: 'Nochebuena 2026: 12 regalos que no se envuelven' (17 días, Dakota turno 24/7, ojos y orejas abriéndose, su lista al Viejito, Ragnar x Dakota ABKC 5M/7H) + Dato Nochebuena con recién nacidos: ruido/visitas lejos de la paridera, manos limpias, mamá decaída -> veterinario YA; CTA nombre, ganadores 'muy pronto', síguenos",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "Reel 18,9 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo (fotos Drive camada ya descargadas: 1aKXD8/1brEu4cC, 1q08eg3R, 11M793UK, fotograma 1yQYv2x7 t15) + marca/fichas/ragnar_dakota.jpg",
+   "isAiGenerated": false,
+   "audio": "IG Letters To The North Pole (Reels Sound - Photo Dump) TrackTribe 1851683862392778, audio 100/video 0; FB sin música; TikTok sonido en la app",
+   "carpeta": "publicaciones/2026-12-24-1100-nochebuena-de-los-12",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-24-1100-nochebuena-de-los-12/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-4957627965425872102.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 483927938,
+     "uuid": "-6016031500328809773",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 483928596,
+     "uuid": "-1130432464860200253",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 39 'Piscina en Navidad: tu Bully NO nació nadador': 4 pasos (pecho ancho se hunde, chaleco salvavidas y entrar contigo, enseñar salida por escalón, adulto mirando + enjuague cloro/secar orejas) + primera vez 2-3 min + Dato tos/jadeo/decaído tras nadar -> veterinario; CTA PISCINA, síguenos cap. 40",
+   "raza": "American Bully (manada IA, sin nombrar)",
+   "formato": "carrusel 3 láminas (Canva)",
+   "estilo": "IA ilustración (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHckbPO8_E (manada sombra/piscina, último uso 10-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHeoejKA58 (copia de DAHecaxN_f4) https://www.canva.com/d/_nJlPPkPCXvcQhJ",
+   "carpeta": "publicaciones/2026-12-24-1500-piscina-navidad-guardianes (miniaturas; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-15867567523660579663.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-1155961375338087224.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-10960399781901932911.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 483928619,
+     "uuid": "2749910687676515698",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Humor/autoridad Cane Corso 'POV: te regalaron un Cane Corso sorpresa' (3 meses cabe en la caja/al año 45 kg; adulto 40-50 kg ~10 años; lo que no viene envuelto; regala la espera no la sorpresa, desde 8 semanas) + Dato Ley Cholito 21.020 microchip + Registro Nacional; CTA FAMILIA, Feliz Nochebuena",
+   "raza": "Cane Corso (sin nombre)",
+   "formato": "carrusel 6 láminas (3 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco/cane-corso cc_010, cc_005, cc_001",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-24-2030-regalo-sorpresa-cane-corso/slide_06.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 483928642,
+     "uuid": "-938321737372776792",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ]
+}
