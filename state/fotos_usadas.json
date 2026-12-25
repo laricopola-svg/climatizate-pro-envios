@@ -601,7 +601,8 @@
  "13rfQgM6j-Qs-68O8lXaHcxoF5hKAbjOe": {
   "nombre": "Día de la madre/7.jpeg (mama EST. con nombres en la manga)",
   "usada": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-26"
   ]
  },
  "_banco_2026-12-09": "banco/: pareja_latido.jpg, pareja_manda_paga.jpg, mama_est.jpg, mama_est_manga.jpg (primera vez); mockups/polo_marino_logo.jpg, polo_gris_liso.jpg, cat_algodon.jpg, cat_manga_larga.jpg (reuso)",
@@ -655,5 +656,7 @@
  "_banco_2026-12-24": "banco/: nav_iniciales_familia, nav_collage, botas_navidad (p1, primera vez en 14 días); taller.jpg → recortes nuevos taller_pechos.jpg y taller_espalda.jpg (sin el teléfono del cliente), taller2.jpg, cat_manga_larga.jpg (p2); educadora_mockup.jpg → recortes nuevos educadora_modelo_frente.jpg y educadora_modelo_espalda.jpg, educadora_detalle.jpg (p3)",
  "_descartadas_23-12": "Drive: sin archivos nuevos (Motocross.png sigue descartada por marca Honda). Canva generate-image sin jobId (1 intento, no se reintentó). jockey_logo_negro.jpg no se usó (marca de otro cliente, 410 Ristorante).",
  "_banco_2026-12-25": "banco/: frase_cafe, frase_chakras, frase_drama, frase_achorada (p1, última vez 10-12 o antes); mariposa2.jpg (p2, reuso: mismo diseño que mariposa2_alta del 16-12, única foto con persona disponible), gato_playacetamol (08-12), casado (05-12) (p2); miss_pauli + miss_pauli_crop (10-12), cat_poleron_polo_colores, mockups/polo_negro_liso y polo_gris_liso → nuevas mockups/poleron_marino_tulogo.jpg y poleron_gris_tulogo.jpg (marcador 'TU LOGO', sin marca inventada) (p3)",
- "_descartadas_24-12": "Drive: sin archivos nuevos (Motocross.png sigue descartada por marca Honda). Canva generate-image sin jobId (1 intento, no se reintentó). mochilas_alumno.jpg no se usó (nombres de niños)."
+ "_descartadas_24-12": "Drive: sin archivos nuevos (Motocross.png sigue descartada por marca Honda). Canva generate-image sin jobId (1 intento, no se reintentó). mochilas_alumno.jpg no se usó (nombres de niños).",
+ "_banco_2026-12-26": "banco/: jockey_logo_negro.jpg (410 Ristorante, última vez 11-12), mockups/polo_negro_logo.jpg (polerón 'Cerro Alto', logo inventado; última vez 28-11), cat_algodon.jpg (09-12) (p1); mama_est.jpg y mama_est_manga.jpg (Drive Día de la madre/7.jpeg, última vez 09-12) (p2); frase_conmigo_misma.jpg (06-12), frase_no_soy_yo.jpg (10-12), mariposas_azul.jpg (11-12) (p3).",
+ "_descartadas_25-12": "Drive: sin archivos nuevos (Motocross.png sigue descartada por marca Honda). Canva generate-image sin jobId (1 intento, no se reintentó)."
 }
