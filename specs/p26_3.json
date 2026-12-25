@@ -1,18 +1,7 @@
-{
-"slides": [
-{
-"tipo": "foto",
-"foto": "/home/claude/svmedia/banco/polera_gabriel.jpg",
-"pos": [
-0.5,
-0.45
-],
-"chip": "Comenta tu inicial",
-"titulo": "Tu inicial con gorro navideño y tu nombre",
-"resaltar": [
-"tu nombre"
-],
-"sub": "¿Qué letra va en la tuya? Escríbela en los comentarios. Imagen referencial."
-}
-]
-}
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/mariposas_azul.jpg","pos":[0.5,0.4],"chip":"26 de diciembre","titulo":"¿Hoy te tocó cambiar el regalo?","resaltar":["cambiar el regalo"],"sub":"La próxima, que diga algo de ti"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/frase_conmigo_misma.jpg","ajuste":"completa","chip":"1 · La que se ríe sola","titulo":"«A veces hablo conmigo misma y nos reímos las dos»","resaltar":["nos reímos"],"sub":"Polera con frase. Estampado DTF."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/frase_no_soy_yo.jpg","ajuste":"completa","chip":"2 · La directa","titulo":"«No soy yo. Eres tú.»","resaltar":["Eres tú."],"sub":"Directa y sin rodeos."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mariposas_azul.jpg","ajuste":"completa","chip":"3 · La romántica","titulo":"Mariposas azules en el pecho y las mangas","resaltar":["Mariposas azules"],"sub":"Polerón con estampado a todo color."},
+{"tipo":"cta","titulo":"¿Cuál eres tú? Comenta 1, 2 o 3","resaltar":["1, 2 o 3"],"sub":"Elige tu frase, tu color y tu talla por WhatsApp."}
+]}
