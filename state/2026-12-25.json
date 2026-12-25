@@ -1,0 +1,154 @@
+{
+ "fecha": "2026-12-25",
+ "dia": "viernes 25 (impar: Bully 11:00 y 20:30, Cane Corso 15:00; pieza camada movida a 20:30 por rotación)",
+ "threadId": "1a2ac9602b6234be",
+ "messageId": "1a2ac9602b6234be",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-25 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "14/15 (Vie 25: Reel Navidad 'Querido Santa: deja de preguntar, ya me llegaron 12' a las 20:30 con R1 del Drive; revelación de nombres POSPUESTA: sin lista ganadora del dueño)",
+  "siguiente": "Sáb 26: día 15/cierre de campaña (revelación de nombres si llega la lista; si no, semana 3 primeros pasos). Drive R5 'fuegos 5 días' calza con el 26-dic (faltan 5 días para el 31)"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (24-dic Reel)",
+  "15:00": "imagen única IA Canva (24-dic carrusel IA)",
+  "20:30": "Reel video real (24-dic carrusel)"
+ },
+ "tendencias_usadas": [
+  "25-dic mañana: 'mi perro se comió algo de la cena' + notas de G5noticias 22-dic, CNN Chile, 24horas sobre peligros de la mesa navideña -> 11:00",
+  "Foto navideña con mascotas (incl. prompts IA para fotos de mascotas, TV Azteca) -> 15:00",
+  "Formato diálogo 'Querido Santa…' con remate de texto -> 20:30",
+  "Ola de calor Navidad zona central (34°) -> datos de sombra/agua",
+  "Audio IG: Christmastime In The City (feat. Sharkie J) – Neko Fuzz 1141888927293516 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 25-dic: sin archivos nuevos desde el 21-dic. Usados: R1 1iOiDK_zdCrk4CA3WKet4X-_h7PFwnj60 (Reel 20:30, editado 15->18 días y cierre Feliz Navidad) y foto 1daMZaoKTbVYm2bjAV09l8FjbPf30sEeR (bully_choco, portada 11:00, sin nombrar). Sin usar: R5 1yzzmIiYcYcSFheFNljsJUtHaOZNbdeXZ (fuegos 5 días). R3 descartado (repite comida). Pedido material nuevo y lista de nombres en el correo.",
+ "errores": [
+  "add_repo no disponible; clone/push funcionaron",
+  "Canva generate-image falló (respuesta sin jobId): pieza 15:00 con IA reutilizada MAHZwRowPco (último uso 11-dic, 14 días)",
+  "export-download.canva.com bloqueado por el proxy: miniatura 15:00 desde thumbnail de read-design; imagen final en Metricool",
+  "Audio IG 'All I Want for Christmas Is You' sin versión music en el catálogo; 'Jingle Bell Rock' solo original_sound: se eligió audio music licenciado",
+  "fotos.py: bully_033 y bully_063 rechazadas como portada (<30 días); portada = foto Drive bully_choco"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Educativo Bully '¿Tu Bully «ayudó» a limpiar después de la cena?': 25-dic qué hacer si comió algo de la cena/regalos en 4 pasos (averiguar qué comió y guardar envoltorio; NO inducir vómito por cuenta propia; alerta -> veterinario YA: vómitos repetidos/arcadas, guata hinchada, decaimiento, temblores, no hace caca, jadeo con 34°; comida de siempre, agua y sombra) + Dato mesa despejada/basurero con tapa; CTA NAVIDAD",
+   "raza": "American Bully (sin nombrar)",
+   "formato": "carrusel 7 láminas (5 fotos + 2 de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_049, 007, 063, 030 + Drive 1daMZaoKTbVYm2bjAV09l8FjbPf30sEeR (portada)",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-25-1100-limpieza-post-cena-bully",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-25-1100-limpieza-post-cena-bully/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-25-1100-limpieza-post-cena-bully/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-25-1100-limpieza-post-cena-bully/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-25-1100-limpieza-post-cena-bully/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-25-1100-limpieza-post-cena-bully/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-25-1100-limpieza-post-cena-bully/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-25-1100-limpieza-post-cena-bully/slide_07.jpg"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-2178321432810337755.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-17903159037051332428.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-11634415525749993430.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-17515842237457350320.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-5881125753979415907.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-12450679284224920893.jpeg",
+    "https://static.metricool.com/planner/202612/7551690-file-11080148401714555732.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 485350941,
+     "uuid": "1916588047381384435",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 40 'Queen, lista para la foto de Navidad': foto familiar con tu moloso en 4 pasos (paseo y juego antes; premio en la mano de quien fotografía; con 30° sombra/temprano/atardecer y agua; gorro o disfraz solo si lo acepta, 3 min, sin elásticos) + Dato jadeo fuerte o decaído tras foto al sol -> sombra, agua y veterinario; CTA FOTO, síguenos cap. 41",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZwRowPco (Queen en la pelu, calcada de cc_006; último uso 11-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHeuRzjNro (copia de DAHdad68df4) https://www.canva.com/d/fHCSqKgmDEFnW9R",
+   "carpeta": "publicaciones/2026-12-25-1500-foto-navidad-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-5544592785496013591.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 485350950,
+     "uuid": "6129274574760001990",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Campaña Camada día 14 / humor: Reel 'Querido Santa: ¿qué quieres para Navidad? Por favor, deja de preguntar… ya me llegaron 12' (Ragnar x Dakota ABKC, 18 días, primera Navidad) + Dato semana 3 primeros pasos: piso que no resbale, paridera tibia, controles veterinarios; criador serio muestra padres/registros/crianza; CTA nombre navideño, síguenos, lista de espera DM",
+   "raza": "American Bully (camada Ragnar x Dakota)",
+   "formato": "Reel 17,9 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "video real",
+   "voz": false,
+   "fuente": "Drive 1iOiDK_zdCrk4CA3WKet4X-_h7PFwnj60 (R1 santa deja de preguntar), editado con ffmpeg (15->18 días, cierre Feliz Navidad)",
+   "isAiGenerated": false,
+   "audio": "IG Christmastime In The City (feat. Sharkie J) – Neko Fuzz 1141888927293516 (music), audio 100/video 0; FB sin música; TikTok sonido en la app (sugerido All I Want for Christmas Is You)",
+   "carpeta": "publicaciones/2026-12-25-2030-santa-deja-de-preguntar",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-25-2030-santa-deja-de-preguntar/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-521383628243335457.mp4",
+    "https://static.metricool.com/planner/202612/7551690-file-9807979997949975070.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 485351226,
+     "uuid": "2479355111721812114",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 485351242,
+     "uuid": "-2315618808556007598",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": [],
+ "ultima_revision": null
+}
