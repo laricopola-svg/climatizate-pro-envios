@@ -149,6 +149,11 @@
    "estado": "borrador"
   }
  ],
- "revisiones": [],
- "ultima_revision": null
+ "revisiones": [
+  {
+   "hora": "2026-12-25T07:05-03:00",
+   "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios; las 3 siguen en borrador."
+  }
+ ],
+ "ultima_revision": "2026-12-25T07:05-03:00"
 }
