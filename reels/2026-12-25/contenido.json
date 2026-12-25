@@ -1,0 +1,101 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-25",
+ "fecha": "2026-12-25",
+ "hora": "19:00",
+ "pilar": "Errores (serie «Esto te sube la cuenta de luz»)",
+ "tema": "Esto te sube la cuenta de luz: ¿se viene la primera ola de calor? 3 errores caros del finde (el 3 es culpa de la Navidad)",
+ "audio_ig": "December Magic Peaceful Reveries",
+ "tiktok_title": "¿Ola de calor el finde? 3 errores que te suben la cuenta de la luz (el 3 es por la Navidad)",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación de la unidad exterior según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Cuál haces tú? Comenta el número o escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg",
+   "pos": [
+    0.35,
+    0.25
+   ],
+   "ajuste": "auto",
+   "chip": "Esto te sube la cuenta de luz",
+   "titulo": "¿Ola de calor? 3 errores caros",
+   "sub": "El 3 es culpa de la Navidad.",
+   "voz": "¿Se viene la ola de calor? Ojo… tres errores caros.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg",
+   "pos": [
+    0.6,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "Error 1",
+   "titulo": "¿Lo prendes cuando ya es un horno?",
+   "sub": "Adelántate con el Timer.",
+   "voz": "Uno: prenderlo cuando la casa ya es un horno.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": [
+    0.7,
+    0.35
+   ],
+   "ajuste": "auto",
+   "chip": "Error 2",
+   "titulo": "¿Ventilas a las 4 de la tarde?",
+   "sub": "Ventila temprano o de noche.",
+   "voz": "Dos: ventilar en la tarde… entra puro calor.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": [
+    0.5,
+    0.0
+   ],
+   "ajuste": "completa",
+   "chip": "Error 3",
+   "titulo": "¿Cajas de Navidad tapando la de afuera?",
+   "sub": "Si no respira, trabaja forzada.",
+   "voz": "Y tres, ojo… cajas de Navidad tapando la de afuera.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": [
+    0.55,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "Así lo dejamos",
+   "titulo": "Ordenado y con garantía",
+   "sub": "6 meses de garantía de instalación.",
+   "voz": "Bien instalado y despejado… gastas menos.",
+   "zoom": "in"
+  },
+  {
+   "foto": null,
+   "pos": [
+    0.5,
+    0.5
+   ],
+   "ajuste": "auto",
+   "chip": "¿Cuál haces tú?",
+   "titulo": "Comenta el número",
+   "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál haces tú? Comenta el número… o escríbenos AIRE.",
+   "zoom": "out"
+  }
+ ],
+ "captions": {
+  "instagram": "Cuenta de la luz y aire acondicionado en Santiago ☀️ ¿Se viene la primera ola de calor? 3 errores caros del finde: 1) prenderlo cuando la casa ya es un horno (adelántate con el Timer); 2) ventilar abriendo las ventanas a las 4 de la tarde; 3) el que es culpa de la Navidad: cajas y bolsas tapando la unidad de afuera. ¿Cuál haces tú? Comenta el número. Mándaselo a quien tiene el balcón lleno de cajas. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #oladecalor #inverter #verano",
+  "facebook": "¿Tu balcón quedó lleno de cajas después de Navidad? 🎁☀️ Ojo, que se viene calor: Meteored anticipa hasta 34 °C el domingo 27 en Santiago y una posible primera ola de calor del verano (TVN/24horas da 31 °C el sábado, 32 °C el domingo y 33 °C el lunes). Estos 3 errores te suben la cuenta de la luz: 1) prenderlo cuando la casa ya es un horno: adelántate con el Timer o la app, según modelo; 2) ventilar abriendo las ventanas a las 4 de la tarde: entra puro calor, mejor temprano o de noche; 3) el que es culpa de la Navidad: cajas, bolsas o el árbol desarmado tapando la unidad de afuera; si no respira, trabaja forzada. Nosotros dejamos la de afuera firme, con espacio y fuera del paso, el recorrido ordenado, tu espacio limpio y 6 meses de garantía de instalación. Equipos Inverter frío/calor, Midea Airvolution entre otros, que climatizan todo el año. Mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál haces tú? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado en Santiago con ola de calor: 3 errores que te suben la cuenta de la luz (prenderlo tarde, ventilar a las 4 de la tarde y cajas de Navidad tapando la unidad exterior). Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #oladecalor #instalación #MideaAirvolution"
+ }
+}
