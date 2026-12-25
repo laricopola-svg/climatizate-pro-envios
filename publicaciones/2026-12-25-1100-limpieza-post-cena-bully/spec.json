@@ -1,0 +1,59 @@
+{
+"slides": [
+{
+"type": "cover",
+"photo": "publicaciones/2026-12-25-1100-limpieza-post-cena-bully/src_drive_1daMZa_bully_choco.jpg",
+"kicker": "25 de diciembre · American Bully",
+"title": "¿Tu Bully «ayudó» a limpiar después de la cena?",
+"title_size": 66,
+"subtitle": "Lo que tienes que mirar HOY, antes de que sea tarde.",
+"cta": "Desliza →",
+"fy": 0.35
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_049.jpg",
+"label": "Paso 1",
+"headline": "No adivines: averigua qué comió",
+"body": "Huesos cocidos, pan de pascua (pasas), chocolate, cintas o papel de regalo. Guarda el envoltorio o anota la cantidad: al veterinario le sirve."
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_007.jpg",
+"label": "Paso 2",
+"headline": "NO le provoques el vómito por tu cuenta",
+"body": "Sal, agua oxigenada o dedos pueden empeorarlo. Si hay que hacerlo, lo decide y lo hace el veterinario."
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_063.jpg",
+"label": "Paso 3 · Alerta",
+"headline": "Veterinario YA si ves esto",
+"body": "Vómitos repetidos o arcadas sin sacar nada, guata hinchada o dura, decaimiento, temblores, o no hace caca. Con 34° también: jadeo que no para."
+},
+{
+"type": "point",
+"photo": "banco/american-bully/bully_030.jpg",
+"label": "Paso 4",
+"headline": "Hoy: su comida de siempre y agua fresca",
+"body": "Nada de «restos del 24» para compensar. Sombra, agua y paseo corto temprano o al atardecer."
+},
+{
+"type": "point",
+"label": "Dato TeamFS",
+"big": "!",
+"headline": "Un Bully se come primero y pregunta después",
+"body": "Lo que pase por la mesa, lejos del borde; basurero con tapa y papeles de regalo directo a la bolsa. La prevención es más barata que la urgencia."
+},
+{
+"type": "cta",
+"headline": "¿El tuyo se portó bien en la cena?",
+"highlight": "Comenta NAVIDAD si no robó nada",
+"bullets": [
+"Guarda esto para la cena del 31",
+"Comparte con quien tiene un Bully goloso",
+"Síguenos: humor y datos de molosos todos los días"
+]
+}
+]
+}

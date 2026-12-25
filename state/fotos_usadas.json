@@ -1403,6 +1403,11 @@
    "fecha": "2026-12-01",
    "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-25",
+   "carpeta": "publicaciones/2026-12-25-1100-limpieza-post-cena-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_061.jpg": [
@@ -1670,6 +1675,11 @@
   {
    "fecha": "2026-12-01",
    "carpeta": "publicaciones/2026-12-01-2030-adolescencia-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-25",
+   "carpeta": "publicaciones/2026-12-25-1100-limpieza-post-cena-bully",
    "portada": false
   }
  ],
@@ -2278,6 +2288,11 @@
    "fecha": "2026-12-02",
    "carpeta": "publicaciones/2026-12-02-1500-premio-suave-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-25",
+   "carpeta": "publicaciones/2026-12-25-1100-limpieza-post-cena-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_058.jpg": [
@@ -2367,6 +2382,11 @@
   {
    "fecha": "2026-12-02",
    "carpeta": "publicaciones/2026-12-02-1500-premio-suave-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-25",
+   "carpeta": "publicaciones/2026-12-25-1100-limpieza-post-cena-bully",
    "portada": false
   }
  ],
@@ -3378,6 +3398,29 @@
    "fecha": "2026-12-24",
    "titulo": "TeamFS_sem22dic_R3_pov_nochebuena.mp4",
    "nota": "descargado y revisado, NO usado (tema pan de pascua repetido 19-dic)"
+  }
+ ],
+ "publicaciones/2026-12-25-1100-limpieza-post-cena-bully/src_drive_1daMZa_bully_choco.jpg": [
+  {
+   "fecha": "2026-12-25",
+   "carpeta": "publicaciones/2026-12-25-1100-limpieza-post-cena-bully",
+   "portada": true
+  }
+ ],
+ "drive:1daMZaoKTbVYm2bjAV09l8FjbPf30sEeR": [
+  {
+   "fecha": "2026-12-25",
+   "carpeta": "publicaciones/2026-12-25-1100-limpieza-post-cena-bully",
+   "portada": true,
+   "nota": "TeamFS_sem22dic_bully_choco.jpg (portada, sin nombrar)"
+  }
+ ],
+ "drive:1iOiDK_zdCrk4CA3WKet4X-_h7PFwnj60": [
+  {
+   "fecha": "2026-12-25",
+   "carpeta": "publicaciones/2026-12-25-2030-santa-deja-de-preguntar",
+   "portada": false,
+   "nota": "R1 santa deja de preguntar: Reel completo, texto 15->18 días y cierre Feliz Navidad"
   }
  ]
 }
