@@ -1,0 +1,149 @@
+{
+ "fecha": "2026-12-26",
+ "dia": "sábado 26 (par: Cane Corso 11:00 y 20:30, Bully 15:00)",
+ "threadId": "1a2b1bad7c54921c",
+ "messageId": "1a2b1bad7c54921c",
+ "correo": {
+  "para": "fcosotog7@gmail.com",
+  "asunto": "[TeamFS] Propuesta 2026-12-26 – responde OK para publicar"
+ },
+ "campana_camada": {
+  "dia": "15 pausada: sin lista de nombres del dueño; no hubo pieza de camada hoy (sin material nuevo de cachorros)",
+  "siguiente": "Dom 27: reveal de nombres si llega la lista; si no, pedir video/fotos nuevas de los 12 (19-20 días)"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel video real (25-dic carrusel)",
+  "15:00": "carrusel foto real (25-dic imagen única IA)",
+  "20:30": "carrusel IA (25-dic Reel)"
+ },
+ "tendencias_usadas": [
+  "Fuegos artificiales Año Nuevo y mascotas (Colmevet/CNN Chile, CHV, 24horas, Pauta 17-dic) -> 11:00 con Drive R5 'faltan 5 días'",
+  "Trend TikTok 'Brr basket' (que.es, dic-2026) invertido a 'canasta fresca' por el verano -> 15:00",
+  "Resúmenes de fin de año / lo mejor de 2026 -> 20:30",
+  "Audio IG trending 'Easy' (Commodores) no disponible como music: se usó 'Easy' – Giulio Cercato 1005838691067398"
+ ],
+ "drive": "Drive TeamFS revisado 26-dic: sin archivos nuevos desde el 21-dic. Usado R5 1yzzmIiYcYcSFheFNljsJUtHaOZNbdeXZ (fuegos 5 días, Reel 11:00, sin edición). Material de la semana del 22-dic ya agotado salvo R3 (descartado) y fotos usadas. Pedido material nuevo en el correo.",
+ "errores": [
+  "add_repo no disponible como herramienta; clone/push funcionaron",
+  "Canva generate-image falló 2 veces (respuesta sin jobId); Vercel AI Gateway sin equipos según runs anteriores: 20:30 armado localmente (tools/make_post.py + composición con miniaturas de capítulos IA ya publicados)",
+  "Audio IG 'Easy' de Commodores solo como original_sound: se eligió versión music de Giulio Cercato",
+  "fotos.py: bully_062 y bully_033 rechazadas como portada (<30 días): portada de diseño",
+  "Todas las fotos de Cane Corso del banco usadas en los últimos 14 días"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Educativo Cane Corso 'Faltan 5 días: fuegos artificiales, ¿tu Cane Corso está listo?' (refugio desde hoy en pieza interior; paseo largo la tarde del 31; placa con teléfono y rejas revisadas; tú tranquilo = él tranquilo) + Dato pánico fuerte el año pasado -> veterinario esta semana, nunca remedios por cuenta propia; CTA team ni se inmuta / debajo de la cama",
+   "raza": "Cane Corso (sin nombrar)",
+   "formato": "Reel 18,1 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "video real",
+   "voz": false,
+   "fuente": "Drive 1yzzmIiYcYcSFheFNljsJUtHaOZNbdeXZ (TeamFS_sem22dic_R5_fuegos_5_dias.mp4), sin edición",
+   "isAiGenerated": false,
+   "audio": "IG Easy – Giulio Cercato 1005838691067398 (music), audio 100/video 0; FB sin música; TikTok sonido en la app (sugerido Easy – Commodores)",
+   "carpeta": "publicaciones/2026-12-26-1100-fuegos-5-dias-cane-corso",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-1100-fuegos-5-dias-cane-corso/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-13174031379258628811.mp4",
+    "https://static.metricool.com/planner/202612/7551690-file-1813411329912103952.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 486544053,
+     "uuid": "-6739951413359653435",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 486544434,
+     "uuid": "6618262985320449657",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Instructivo Bully '¿Brr basket? Acá hace 30°: la canasta FRESCA de tu Bully' (bebedero extra a la sombra; hielo casero seguro sin helado humano/chocolate/uvas/xilitol; rincón fresco + test piso 7 s; juego con agua y paseos antes de 10/después de 19) + Dato señales golpe de calor -> veterinario YA; CTA BRR",
+   "raza": "American Bully (banco, sin nombrar)",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_024, 062, 056, 068",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-26-1500-canasta-fresca-bully",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-1500-canasta-fresca-bully/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-1500-canasta-fresca-bully/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-1500-canasta-fresca-bully/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-1500-canasta-fresca-bully/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-1500-canasta-fresca-bully/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-1500-canasta-fresca-bully/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-1500-canasta-fresca-bully/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 486544446,
+     "uuid": "215543216565208206",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS 'Lo mejor de la temporada 2026' (resumen: cap. 29 bigote/hotel canino, cap. 31 ni 5 minutitos en el auto, cap. 36 ventilador, cap. 39 Bully nadador/chaleco) + Dato control veterinario anual antes de 2027; CTA votar 29/31/36/39, síguenos temporada 2027",
+   "raza": "Cane Corso (Queen) + American Bully (manada IA)",
+   "formato": "carrusel 7 láminas (5 composiciones IA + 2 de diseño)",
+   "estilo": "IA cómic/ilustración (recopilación de capítulos)",
+   "voz": false,
+   "fuente": "IA: miniaturas de capítulos ya publicados (2026-12-14, 12-16, 12-21, 12-24 + 12-11, 12-25 en portada), composición local /home/claude/work/scripts/recap.py",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-26-2030-resumen-2026-guardianes",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-2030-resumen-2026-guardianes/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-2030-resumen-2026-guardianes/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-2030-resumen-2026-guardianes/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-2030-resumen-2026-guardianes/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-2030-resumen-2026-guardianes/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-2030-resumen-2026-guardianes/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-26-2030-resumen-2026-guardianes/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 486544461,
+     "uuid": "-7281852625717015793",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "isAigc": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
