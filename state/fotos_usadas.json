@@ -1598,6 +1598,11 @@
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-26",
+   "carpeta": "publicaciones/2026-12-26-1500-canasta-fresca-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_039.jpg": [
@@ -2232,6 +2237,11 @@
    "fecha": "2026-12-02",
    "carpeta": "publicaciones/2026-12-02-1500-premio-suave-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-26",
+   "carpeta": "publicaciones/2026-12-26-1500-canasta-fresca-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_055.jpg": [
@@ -2422,6 +2432,11 @@
    "fecha": "2026-12-02",
    "carpeta": "publicaciones/2026-12-02-1500-premio-suave-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-26",
+   "carpeta": "publicaciones/2026-12-26-1500-canasta-fresca-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_022.jpg": [
@@ -2476,6 +2491,11 @@
   {
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-1100-kit-emergencia-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-26",
+   "carpeta": "publicaciones/2026-12-26-1500-canasta-fresca-bully",
    "portada": false
   }
  ],
@@ -3421,6 +3441,14 @@
    "carpeta": "publicaciones/2026-12-25-2030-santa-deja-de-preguntar",
    "portada": false,
    "nota": "R1 santa deja de preguntar: Reel completo, texto 15->18 días y cierre Feliz Navidad"
+  }
+ ],
+ "drive:1yzzmIiYcYcSFheFNljsJUtHaOZNbdeXZ": [
+  {
+   "fecha": "2026-12-26",
+   "carpeta": "publicaciones/2026-12-26-1100-fuegos-5-dias-cane-corso",
+   "portada": true,
+   "nombre": "TeamFS_sem22dic_R5_fuegos_5_dias.mp4"
   }
  ]
 }

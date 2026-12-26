@@ -1,0 +1,59 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Verano en Chile · American Bully",
+   "title": "¿«Brr basket»? Acá hace 30°: arma la canasta FRESCA de tu Bully",
+   "title_size": 64,
+   "subtitle": "En TikTok regalan mantas y chocolate caliente. Tu Bully pide sombra y agua.",
+   "cta": "Desliza →"
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_024.jpg",
+   "label": "Paso 1",
+   "headline": "Un bebedero extra, siempre a la sombra",
+   "body": "Con calor toma más de lo que crees. Pon 2 bebederos en sombra y cambia el agua 2 veces al día."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_062.jpg",
+   "label": "Paso 2",
+   "headline": "Hielo casero, versión segura",
+   "body": "Cubos de agua sola o con trocitos de zanahoria. Nada de helado de humanos, chocolate, uvas ni nada con xilitol. Es premio, no comida.",
+   "fy": 0.3
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_056.jpg",
+   "label": "Paso 3",
+   "headline": "Un rincón fresco para echarse",
+   "body": "Toalla húmeda, baldosa a la sombra o cama elevada. Si el piso te quema la mano en 7 segundos, le quema las patas."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_068.jpg",
+   "label": "Paso 4",
+   "headline": "Juego con agua + paseos con horario",
+   "body": "Manguera suave o piscina chica a la sombra, siempre contigo. Paseos antes de las 10 y después de las 19. Al mediodía: siesta.",
+   "fy": 0.35
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "Mucho músculo y hocico más corto: se calienta rápido",
+   "body": "Jadeo que no para, lengua muy roja o morada, babeo espeso, tambaleo o vómitos: sombra, agua fresca (no helada) y veterinario YA."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Qué le pondrías a su canasta?",
+   "highlight": "Comenta BRR si tu Bully vive pegado al ventilador",
+   "bullets": [
+    "Guarda esto para la ola de calor",
+    "Comparte con quien tiene un Bully acalorado",
+    "Síguenos: humor y datos de molosos todos los días"
+   ]
+  }
+ ]
+}
