@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a2af5ff9bfc1fbc",
   "enviado": "2026-12-25T19:43:58-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-26T15:03:00-03:00",
+  "ultima_revision": "2026-12-26T16:03:00-03:00",
   "aprendizaje": "Semana 18–25/12 (Metricool; posts del 25/12 aún sin datos; Instagram solo devuelve datos por Reel del 18/12 'Viejito talla M': 28 vistas, 16 alcance, skip 93,8 %). TIKTOK mejores: 'regálale su profesión' 595 (20/12 19:30, video), 'profesiones parte 2' 470 (23/12 15:00, fotos), 'mamá ahora abuela' 466 (19/12 19:30, fotos), gimnasios B2B 436 (22/12 15:00, video), 'dibujo para la tía' 405. Peores: 'hermana atrasada' 42 (22/12), 'tía del jardín Nochebuena' 104 y 'organiza la Navidad' 156 (24/12, aún sumando), cabañas/tours B2B 113, taller mecánico B2B 144. FACEBOOK mejores: salones B2B 208, dibujo tía 207, hermanos-mamá 199, mamá fotos 192, taller 167, tía jardín 165; peores: vacaciones en pareja 0, cabañas 1, Viejito 4, organiza Navidad 5, gimnasios 9. PATRÓN: (1) persona concreta + emoción (profesión, mamá/abuela, tía) sigue ganando en TikTok y FB; (2) temas genéricos de fecha (Nochebuena, último minuto) y parejas rinden poco; (3) B2B rinde con nicho + temporada (gimnasios, salones, talleres en FB) y cae con turismo; (4) A/B video vs fotos en TikTok sigue sin diferencia clara (top 5: 3 fotos, 2 video). APLICADO al 26/12: 10:00 B2B nicho gastronomía + verano con pedido real; 15:00 persona concreta + emoción (primer Año Nuevo como mamá) con pregunta fácil; 19:30 humor del día exacto (cambio de regalos) + identidad '¿cuál eres tú?' con modelo.",
   "canva_ia": "sin cupo / error: el 25-12 ~19:45 generate-image (mujer en terraza de Santiago con polera con frase y bolsa de regalo) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
   "investigacion": "26-12: día de cambios de regalos (CNN Chile, 24 Horas, Sernac sobre ticket de cambio y garantía legal). Año Nuevo 2027: notas del 23-12 sobre colores para recibir el año (Radio Agricultura, Pauta) y comunas con fuegos/drones (CNN Chile). Audios: SocialPilot Reels (dic. 2026): Hot Cocoa Swing y December Magic (Peaceful Reveries, instrumentales), Human Nature, Summer Love; formatos 'ChatGPT Wrapped'/recaps y 'December really said…'. SocialPilot TikTok (15–25-12): boom clap (sped-up), Everything On Fire, Christmas – Cipta Santika (instrumental), Deck the Halls x Blow the Whistle. Kompozy (19-12): recaps y cuenta regresiva de Año Nuevo; New Engen (4-12): recaps 2026, 'What Was I Made For? (Epilogue)' instrumental para 'accomplishment cakes'.",
@@ -264,6 +264,7 @@
     {
       "fecha": "2026-12-26T15:03:00-03:00",
       "detalle": "Revisión 15:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    }
+    },
+    "16:03 revisión: sin respuestas nuevas de Sara; 3 publicaciones siguen programadas, nada que cambiar."
   ]
 }
