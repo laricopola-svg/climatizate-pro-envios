@@ -1,8 +1,8 @@
 {"slides":[
-{"tipo":"portada","foto":"/home/claude/svmedia/banco/colibri.jpg","pos":[0.5,0.35],"chip":"Dear Santa","titulo":"Querido Viejito Pascuero: este año quiero...","resaltar":["Viejito Pascuero"],"sub":"mi lista de deseos personalizada"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/colibri.jpg","pos":[0.5,0.45],"chip":"Deseo 1","titulo":"Algo que nadie más tenga","resaltar":["nadie más"],"sub":"Un diseño a todo color, hecho solo para mí."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/bendecida.jpg","pos":[0.5,0.55],"chip":"Deseo 2","titulo":"Que diga lo que siento","resaltar":["lo que siento"],"sub":"Mi palabra, mi frase o mi nombre, con mariposas hasta en las mangas."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/conjunto.jpg","pos":[0.5,0.5],"chip":"Deseo 3","titulo":"Un conjunto para andar cómoda en la casa","resaltar":["conjunto"],"sub":"Polerón y buzo a juego, con el mismo diseño."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/nav_nombres_gorro.jpg","ajuste":"completa","chip":"Deseo 4","titulo":"Que toda la familia ande igual","resaltar":["toda la familia"],"sub":"Una polera navideña con el nombre de cada uno."},
-{"tipo":"cta","titulo":"Deseo 5: que llegue a tiempo","resaltar":["a tiempo"],"sub":"Pide con tiempo. Cotiza por WhatsApp y te mostramos la maqueta antes de estampar."}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/tia.jpg","pos":[0.5,0.35],"chip":"Se acaba el 2026","titulo":"¿Cómo fue tu 2026? Resúmelo en una polera","resaltar":["tu 2026"],"sub":"Elige la tuya y comenta 1, 2, 3 o 4"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/nada_me_asusta_cuerpo.jpg","ajuste":"completa","chip":"1 · La valiente","titulo":"«Nada me asusta, tengo 3 hijos»","resaltar":["Nada me asusta"],"sub":"El número lo eliges tú"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/pollito_buena_onda.jpg","ajuste":"completa","chip":"2 · La que se cansó","titulo":"«Me cansé de ser buena onda»","resaltar":["buena onda"],"sub":"Para la que dijo que sí a todo este año."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/paciencia.jpg","ajuste":"completa","chip":"3 · Batería baja","titulo":"«Bajo nivel de paciencia»","resaltar":["paciencia"],"sub":"Diciembre te dejó en rojo, ¿cierto?"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/tia.jpg","ajuste":"completa","chip":"4 · La regalona","titulo":"«Así es como se ve la mejor tía del mundo»","resaltar":["mejor tía"],"sub":"Porque este año lo fuiste."},
+{"tipo":"cta","titulo":"¿Cuál fue tu 2026? Comenta 1, 2, 3 o 4","resaltar":["1, 2, 3 o 4"],"sub":"Elige frase, color y talla por WhatsApp."}
 ]}

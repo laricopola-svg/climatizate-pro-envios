@@ -1,7 +1,7 @@
 {"slides":[
-{"tipo":"portada","foto":"/home/claude/svmedia/banco/frase_hambre.jpg","pos":[0.5,0.5],"chip":"Etiqueta","titulo":"Black Friday: etiqueta a quien necesita esta polera","resaltar":["etiqueta"],"sub":"Desliza y elige la tuya"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/frase_cafe.jpg","pos":[0.5,0.55],"chip":"1","titulo":"La que no funciona sin café","resaltar":["sin café"],"sub":"El día de hoy llega gracias al auspicio de mi café."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/frase_hambre.jpg","pos":[0.5,0.55],"chip":"2","titulo":"La que se pone pesada con hambre","resaltar":["con hambre"],"sub":"Perdón por lo que dije cuando tenía hambre."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/frase_drama.jpg","pos":[0.5,0.55],"chip":"3","titulo":"La reina del drama","resaltar":["drama"],"sub":"La llama que se tira al suelo por todo. ¿Te suena?"},
-{"tipo":"cta","titulo":"¿Cuál eres tú: 1, 2 o 3?","resaltar":["1, 2 o 3"],"sub":"Comenta tu número y etiqueta a tu 2. Tu frase en tu polera: cotiza por WhatsApp."}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/asistente_frente_modelo.jpg","pos":[0.5,0.2],"chip":"Para la tía del jardín","titulo":"¿Eres asistente de párvulos? Esto es para ti","resaltar":["asistente de párvulos"],"sub":"En marzo llega un curso nuevo"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/asistente_espalda.jpg","ajuste":"completa","chip":"En la espalda","titulo":"Tu profesión, grande y a todo color","resaltar":["a todo color"],"sub":"Estampado DTF en polerón canguro."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/asistente_detalles_grid.jpg","ajuste":"completa","chip":"Pecho y mangas","titulo":"Tu nombre, soles y abejitas","resaltar":["Tu nombre"],"sub":"Cada detalle se elige. Te mostramos la maqueta antes."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/asistente_frente_modelo.jpg","ajuste":"completa","chip":"Así queda puesto","titulo":"Lista para recibir a los niños","resaltar":["Lista"],"sub":"Elige el color de tu polerón."},
+{"tipo":"cta","titulo":"¿Qué nombre pondrías en el tuyo? Coméntalo","resaltar":["Qué nombre"],"sub":"Pídelo por WhatsApp con tu nombre y tu color."}
 ]}
