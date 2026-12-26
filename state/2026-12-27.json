@@ -1,0 +1,172 @@
+{
+  "fecha": "2026-12-27",
+  "gmail_threadId": "1a2b487221396a9e",
+  "correo_aprobacion": "1a2b487221396a9e",
+  "enviado": "2026-12-26T20:05:00-03:00",
+  "modo": "automatico",
+  "ultima_revision": null,
+  "aprendizaje": "Semana 19–26/12 (Metricool; posts del 26/12 aún sin datos; Instagram solo devuelve datos por Reel del 19/12 'directoras de jardín': 47 vistas, 32 alcance, 5 interacciones, skip 75 %). TIKTOK mejores: 'mamá ahora abuela' 726 (19/12 19:30, fotos; 1 en TKPO10), 'regálale su profesión' 595 (20/12 19:30, video), 'profesiones parte 2 / me pidieron en los comentarios' 471 (23/12 15:00, fotos), 'organiza la Navidad' 464 (24/12 10:00, fotos; subió de 156), gimnasios B2B 436 (22/12 15:00, video). Peores: '25 con sueño y recalentado' 33 (25/12 10:00, video), 'hermana atrasada' 43, cabañas/tours B2B 115, jardines marzo B2B 137 y tía del jardín Nochebuena 144 (aún sumando). FACEBOOK mejores: dibujo tía 207, hermanos 199, '25 con sueño' 195, mamá fotos 193, tía jardín 189, jardines marzo B2B 183; peores: vacaciones en pareja 0, cabañas 1, pareja 'no me regales nada' 4, organiza Navidad 6, gimnasios 9. PATRÓN: (1) persona concreta + emoción (mamá/abuela, profesión, tía) gana en TikTok; (2) parejas fallan en las 2 redes (0–4 en FB) → se dejan fuera; (3) el humor de fecha rinde en FB pero no en TikTok; (4) video vs fotos en TikTok sigue parejo (top 5: 3 fotos, 2 video); (5) B2B de nicho rinde en FB más que en TikTok. APLICADO al 27/12 (domingo, 3 personas): 10:00 dato útil del momento (mascotas y fuegos artificiales) + pedido real de mascota; 15:00 recap de fin de año con identidad 'elige 1-4' y modelo; 19:30 una profesión concreta (asistente de párvulos) con modelo y reveal de detalle, continuando el ganador 'profesiones'.",
+  "canva_ia": "sin cupo / error: el 26-12 ~19:50 generate-image (mujer en living con su perro con bandana 'LUNA') volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
+  "investigacion": "27-12 (domingo): semana previa a Año Nuevo. Colmevet (Pauta, 17-12): 7 recomendaciones para mascotas en fiestas, incl. 'verificar el microchip, la placa con teléfono y la inscripción en el Registro Nacional de Mascotas' y espacio protegido por los fuegos artificiales; Chilevisión/24 Horas/CNN Chile con notas similares. Chile.travel (23-10) Año Nuevo 2027 en destinos urbanos y costeros; show Torre Entel (La Tercera). Tendencias: New Engen (4-12) Año Nuevo: 2026 Recap Montages, Accomplishment Cakes ('What Was I Made For? (Epilogue)' instrumental), Boom Clap Confetti Pop, resoluciones en carrusel ('Seabird' Innovations), 'Busy Woman' Sabrina Carpenter, 12 uvas. SocialPilot Reels (14-12): December Magic y Hot Cocoa Swing (Peaceful Reveries, instrumentales), Human Nature, Summer Love; 'ChatGPT Wrapped', 'December really said…'. SocialPilot TikTok (15-25-12): boom clap (sped-up), Christmas – Cipta Santika (instrumental), Deck the Halls x Blow the Whistle. Virlo: '2026 recap movie credits' (CapCut) archivado. Competencia local: sin métricas públicas nuevas.",
+  "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco; varias se repiten dentro de 14 días porque el banco con personas está agotado (ver avisos).",
+  "personas_nota": "Personas: P2 (modelo con polerón 'mejor tía', portada y opción 4) y P3 (modelo con polerón asistente de párvulos). P1 sin persona (mascota, pedido real) porque Canva IA falló.",
+  "publicaciones": [
+    {
+      "numero": 1,
+      "hora": "10:00",
+      "publico": "personas",
+      "formato": "reel POV con dato útil del momento (fuegos artificiales de Año Nuevo) + reveal de pedido real (polerón con la carita del perro), con voz en off",
+      "tema": "Antes del 31: '¿Tu perrito le tiene terror a los fuegos artificiales?' — dato del Colegio Médico Veterinario (revisa su placa con tu teléfono y su chip) + 'después regalonéalo': polerón con la carita y el nombre de tu perro (pedido real Zeus); comenta cómo se llama tu perrhijo",
+      "carpeta": "2026-12-27-1000-mascotas-ano-nuevo",
+      "spec": "specs/p27_1.json",
+      "por_que": "Dato útil y real de esta semana (Colmevet, 17-12) que se guarda y se comparte + emoción de los 'perrhijos'; la pregunta '¿cómo se llama tu perrhijo?' es fácil de comentar. Persona concreta (dueño de mascota asustada) como gancho, que es lo que más rinde.",
+      "voz_en_off": "¿Tu perrito le tiene terror a los fuegos artificiales? Antes del treinta y uno, revisa su placa con tu teléfono y su chip. ¡Y después, regalonéalo! Su carita en tu polerón. Escríbenos por WhatsApp.",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/4x5_04.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/9x16_04.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1000-mascotas-ano-nuevo/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Tu perrito le tiene terror a los fuegos artificiales? 🐶🎆\n\nAntes del 31, un dato que recomienda el Colegio Médico Veterinario: revisa que tenga su placa con tu teléfono y su chip al día, y prepárale un rincón tranquilo en la casa 🏠\n\nY después del susto… regalonéalo 💗 Su carita y su nombre en tu polerón, con estampado DTF. Nos mandas su foto y te mostramos la maqueta antes de producir.\n\n¿Cómo se llama tu perrhijo? Coméntalo 👇 y guarda este post para el 31\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #perrhijo #añonuevo #poleronpersonalizado #santiagochile",
+        "facebook": "¿Tu perrito le tiene terror a los fuegos artificiales? 🐶🎆\n\nAntes del 31, un dato que recomienda el Colegio Médico Veterinario: revisa que tenga su placa con tu teléfono y su chip al día, y prepárale un rincón tranquilo en la casa 🏠\n\nY después del susto… regalonéalo 💗 Su carita y su nombre en tu polerón, con estampado DTF. Nos mandas su foto y te mostramos la maqueta antes de producir.\n\n¿Cómo se llama tu perrhijo? Coméntalo 👇 y guarda este post para el 31\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #perrhijo #añonuevo #poleronpersonalizado #santiagochile",
+        "tiktok": "¿Tu perrito le tiene terror a los fuegos artificiales? 🐶🎆\n\nAntes del 31, un dato que recomienda el Colegio Médico Veterinario: revisa que tenga su placa con tu teléfono y su chip al día, y prepárale un rincón tranquilo en la casa 🏠\n\nY después del susto… regalonéalo 💗 Su carita y su nombre en tu polerón, con estampado DTF. Nos mandas su foto y te mostramos la maqueta antes de producir.\n\n¿Cómo se llama tu perrhijo? Coméntalo 👇 y guarda este post para el 31\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #perrhijo #añonuevo #poleronpersonalizado #santiagochile"
+      },
+      "audio_ig": "December Magic Peaceful Reveries",
+      "audio_candidatos": [
+        "December Magic Peaceful Reveries",
+        "Seabird Innovations",
+        "Hot Cocoa Swing Peaceful Reveries",
+        "Letters To The North Pole TrackTribe",
+        "Christmas Market Eoneun"
+      ],
+      "audio_respaldo": "calm / acoustic",
+      "audio_motivo": "Tema tierno y de cuidado: instrumental suave en tendencia (December Magic, SocialPilot Reels dic. 2026) bajo la voz.",
+      "con_voz": true,
+      "tiktok_formato": "video",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "real (pedido real polerón Zeus, fotos del banco), mejoradas con IA (ruido, nitidez, luz)",
+      "aviso": "Zeus es la mascota de un cliente y su nombre sale en el polerón (ya se publicó el 17-12). Si el cliente no quiere que se repita, responde NO 1. Sin personas en esta pieza (Canva IA sin cupo).",
+      "estado": "pendiente_programar",
+      "metricool": []
+    },
+    {
+      "numero": 2,
+      "hora": "15:00",
+      "publico": "personas",
+      "formato": "reel trend de fin de año 'tu 2026 en una polera' (recap) + 'elige 1, 2, 3 o 4' con frases con humor y modelo, con voz en off",
+      "tema": "'¿Cómo fue tu 2026? Resúmelo en una polera' — 1) «Nada me asusta, tengo 3 hijos» 2) «Me cansé de ser buena onda» 3) «Bajo nivel de paciencia» 4) «Así es como se ve la mejor tía del mundo» (modelo); comenta 1, 2, 3 o 4",
+      "carpeta": "2026-12-27-1500-tu-2026-en-una-polera",
+      "spec": "specs/p27_2.json",
+      "por_que": "Los recaps del año son el formato de esta semana (New Engen: '2026 Recap Montages'; SocialPilot: 'ChatGPT Wrapped'). Identidad + humor ('¿cuál fue tu 2026?') invita a comentar con un número y a etiquetar; modelo en portada y cierre.",
+      "voz_en_off": "¿Cómo fue tu dos mil veintiséis? ¡Resúmelo en una polera! ¿Nada te asusta, te cansaste de ser buena onda, cero paciencia o fuiste la mejor tía del mundo? ¡Comenta uno, dos, tres o cuatro!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/4x5_05.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/4x5_06.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/9x16_05.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/9x16_06.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1500-tu-2026-en-una-polera/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Cómo fue tu 2026? 😅 Resúmelo en una polera 👇\n\n1️⃣ La valiente: «Nada me asusta, tengo 3 hijos» (el número lo eliges tú)\n2️⃣ La que se cansó: «Me cansé de ser buena onda»\n3️⃣ Batería baja: «Bajo nivel de paciencia» 🔋\n4️⃣ La regalona: «Así es como se ve la mejor tía del mundo» 💗\n\nEliges la frase, el color y la talla, en polera o polerón con estampado DTF. Te mostramos la maqueta antes de producir.\n\n¿Cuál fue tu 2026? Comenta 1, 2, 3 o 4 y etiqueta a quien le queda 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #frasesdivertidas #añonuevo2027 #santiagochile",
+        "facebook": "¿Cómo fue tu 2026? 😅 Resúmelo en una polera 👇\n\n1️⃣ La valiente: «Nada me asusta, tengo 3 hijos» (el número lo eliges tú)\n2️⃣ La que se cansó: «Me cansé de ser buena onda»\n3️⃣ Batería baja: «Bajo nivel de paciencia» 🔋\n4️⃣ La regalona: «Así es como se ve la mejor tía del mundo» 💗\n\nEliges la frase, el color y la talla, en polera o polerón con estampado DTF. Te mostramos la maqueta antes de producir.\n\n¿Cuál fue tu 2026? Comenta 1, 2, 3 o 4 y etiqueta a quien le queda 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #frasesdivertidas #añonuevo2027 #santiagochile",
+        "tiktok": "¿Cómo fue tu 2026? 😅 Resúmelo en una polera 👇\n\n1️⃣ La valiente: «Nada me asusta, tengo 3 hijos» (el número lo eliges tú)\n2️⃣ La que se cansó: «Me cansé de ser buena onda»\n3️⃣ Batería baja: «Bajo nivel de paciencia» 🔋\n4️⃣ La regalona: «Así es como se ve la mejor tía del mundo» 💗\n\nEliges la frase, el color y la talla, en polera o polerón con estampado DTF. Te mostramos la maqueta antes de producir.\n\n¿Cuál fue tu 2026? Comenta 1, 2, 3 o 4 y etiqueta a quien le queda 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #frasesdivertidas #añonuevo2027 #santiagochile"
+      },
+      "audio_ig": "Boom Clap Charli XCX",
+      "audio_candidatos": [
+        "Boom Clap Charli XCX",
+        "Seabird Innovations",
+        "Busy Woman Sabrina Carpenter",
+        "Christmas Cipta Santika",
+        "Hello Sunshine Trout Recording"
+      ],
+      "audio_respaldo": "happy / upbeat",
+      "audio_motivo": "Recap de fin de año: 'Boom Clap' es el audio del trend de Año Nuevo (New Engen, SocialPilot TikTok); si no está en la biblioteca comercial, pista alegre instrumental.",
+      "con_voz": true,
+      "tiktok_formato": "fotos",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "real (fotos del banco: frases y polerón 'mejor tía'), mejoradas con IA (ruido, nitidez, luz)",
+      "aviso": "La modelo del polerón 'mejor tía' es de la foto del catálogo (rostro parcial, ya usada el 17-12). Si no se puede usar, responde NO 2.",
+      "estado": "pendiente_programar",
+      "metricool": []
+    },
+    {
+      "numero": 3,
+      "hora": "19:30",
+      "publico": "personas",
+      "formato": "reel reveal de detalle (frente con modelo → espalda → pecho y mangas → puesto) + 'comenta qué nombre pondrías', con voz en off",
+      "tema": "Para la tía del jardín: '¿Eres asistente de párvulos? En marzo llega un curso nuevo' — polerón azul con 'Asistente de párvulos' en la espalda, nombre en el pecho y soles/abejitas en las mangas; comenta qué nombre pondrías",
+      "carpeta": "2026-12-27-1930-asistente-parvulos-marzo",
+      "spec": "specs/p27_3.json",
+      "por_que": "'Regálale su profesión' y 'profesiones parte 2' están en el top de TikTok (595 y 471 vistas) y la tía del jardín rinde en Facebook (189). Una sola profesión, con modelo y detalle, habla directo a quien la ve.",
+      "voz_en_off": "Si eres asistente de párvulos y en marzo recibes un curso nuevo, ¡esto es para ti! Tu polerón con tu nombre, soles y abejitas en las mangas. Pídelo por WhatsApp y te mostramos la maqueta.",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/ee146c9fadb76eed50f095a99bb479c40d114f87/publicaciones/2026-12-27-1930-asistente-parvulos-marzo/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Eres asistente de párvulos? 🍎 En marzo llega un curso nuevo… y tú puedes recibirlo con tu polerón 💙\n\n✨ En la espalda: tu profesión, grande y a todo color\n✨ En el pecho: tu nombre\n✨ En las mangas: soles y abejitas 🐝☀️\n\nCada detalle se elige (color, nombre, dibujos). Estampado DTF en polerón canguro. Te mostramos la maqueta antes de producir.\n\n¿Qué nombre pondrías en el tuyo? Coméntalo 👇 y etiqueta a tu compañera del jardín\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #asistentedeparvulos #tiadeljardin #poleronpersonalizado #santiagochile",
+        "facebook": "¿Eres asistente de párvulos? 🍎 En marzo llega un curso nuevo… y tú puedes recibirlo con tu polerón 💙\n\n✨ En la espalda: tu profesión, grande y a todo color\n✨ En el pecho: tu nombre\n✨ En las mangas: soles y abejitas 🐝☀️\n\nCada detalle se elige (color, nombre, dibujos). Estampado DTF en polerón canguro. Te mostramos la maqueta antes de producir.\n\n¿Qué nombre pondrías en el tuyo? Coméntalo 👇 y etiqueta a tu compañera del jardín\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #asistentedeparvulos #tiadeljardin #poleronpersonalizado #santiagochile",
+        "tiktok": "¿Eres asistente de párvulos? 🍎 En marzo llega un curso nuevo… y tú puedes recibirlo con tu polerón 💙\n\n✨ En la espalda: tu profesión, grande y a todo color\n✨ En el pecho: tu nombre\n✨ En las mangas: soles y abejitas 🐝☀️\n\nCada detalle se elige (color, nombre, dibujos). Estampado DTF en polerón canguro. Te mostramos la maqueta antes de producir.\n\n¿Qué nombre pondrías en el tuyo? Coméntalo 👇 y etiqueta a tu compañera del jardín\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #asistentedeparvulos #tiadeljardin #poleronpersonalizado #santiagochile"
+      },
+      "audio_ig": "Human Nature Michael Jackson",
+      "audio_candidatos": [
+        "Human Nature Michael Jackson",
+        "Hello Sunshine Trout Recording",
+        "Summer Love Justin Timberlake",
+        "Can I Ride SIDEPIECE",
+        "Coming Up Roses Harry Styles"
+      ],
+      "audio_respaldo": "happy / cheerful",
+      "audio_motivo": "Tono alegre y luminoso para el reveal: 'Human Nature' en subida (SocialPilot Reels dic. 2026); respaldo instrumental alegre.",
+      "con_voz": true,
+      "tiktok_formato": "video",
+      "instagram_como_reel": true,
+      "ia": false,
+      "fuente": "foto de diseño de ejemplo del Drive (asistente de párvulos, recortes nuevos del banco), mejorada con IA local",
+      "aviso": "La modelo y el nombre 'Miss Katy' vienen del diseño de ejemplo del Drive (ya usado el 13-12 y el 21-12). Si 'Miss Katy' es una clienta real o la foto no se puede usar, responde NO 3.",
+      "estado": "pendiente_programar",
+      "metricool": []
+    }
+  ],
+  "correo_nota": "Enviado desde Gmail con 9 miniaturas inline (cid; Gmail quita <img> con URL externa y el envío por referencia admite máx. 10 adjuntos); el resto de láminas como links RAW."
+}
