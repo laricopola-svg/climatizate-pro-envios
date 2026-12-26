@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-26",
+ "fecha": "2026-12-26",
+ "hora": "19:00",
+ "pilar": "Instalación real (serie «Así quedó en Santiago»)",
+ "tema": "Así quedó en Santiago: hoy 32 °C y el domingo hasta 34 °C… la prueba del calorón: 3 señales de que tu aire quedó bien instalado (la 3 se ve afuera)",
+ "audio_ig": "Summer Love Justin Timberlake",
+ "tiktok_title": "Hoy 32 °C: la prueba del calorón. 3 señales de que tu aire quedó bien instalado",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación y recorrido según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Cuántas cumple el tuyo? Comenta el número o escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Así quedó en Santiago", "titulo": "Hoy 32 °C: la prueba del calorón", "sub": "3 señales. La 3 se ve afuera.",
+   "voz": "¿Treinta y dos grados hoy? La prueba del calorón.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "Señal 1", "titulo": "¿Enfría parejo, o solo cerquita?", "sub": "Arriba y bien ubicado, reparte a toda la pieza.",
+   "voz": "Uno: enfría parejo toda la pieza, no solo cerquita.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "Señal 2", "titulo": "¿Cero gotas en el muro?", "sub": "El agua sale por donde debe.",
+   "voz": "Dos: ni una gota adentro, ni manchas en el muro.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Señal 3", "titulo": "¿La de afuera firme y despejada?", "sub": "La que casi nadie mira.",
+   "voz": "Y tres, ojo… afuera, firme, sin vibrar y respirando.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "Así lo dejamos", "titulo": "6 meses de garantía de instalación", "sub": "Recorrido ordenado y tu espacio limpio.",
+   "voz": "Y si algo falla, tienes seis meses de garantía.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuántas cumple el tuyo?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuántas cumple el tuyo? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Instalación de aire acondicionado en Santiago ☀️ Hoy 32 °C y el domingo hasta 34 °C: la prueba del calorón. 3 señales de que tu aire quedó bien instalado: 1) enfría parejo toda la pieza, no solo cerquita; 2) ni una gota adentro ni manchas en el muro; 3) la que se ve afuera: la unidad firme, sin vibrar y con espacio para respirar. ¿Cuántas cumple el tuyo? Comenta el número. Mándaselo a quien instaló hace poco. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalacion #oladecalor #inverter",
+  "facebook": "¿Tu aire pasa la prueba del calorón? ☀️ Hoy sábado la DMC y Meteored dan cerca de 32 °C en Santiago y para el domingo 27 Meteored anticipa 33–34 °C en algunas comunas (con una posible primera ola de calor). Con este calor se nota si un aire quedó bien instalado. Revisa estas 3 señales: 1) enfría parejo toda la pieza, no solo cuando estás cerquita (eso depende de dónde y a qué altura lo pusieron); 2) ni una gota por dentro ni manchas de humedad en el muro: el agua tiene que salir por donde corresponde; 3) la que casi nadie mira: afuera, la unidad firme, sin vibrar y con espacio para botar el calor. Si el tuyo no cumple alguna, escríbenos y lo vemos. Nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. ¿Aún no tienes? Mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuántas cumple el tuyo? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Instalación de aire acondicionado en Santiago: hoy 32 °C, la prueba del calorón. 3 señales de que tu aire quedó bien instalado (enfría parejo, cero gotas en el muro y la unidad exterior firme y despejada). Aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #oladecalor #MideaAirvolution"
+ }
+}

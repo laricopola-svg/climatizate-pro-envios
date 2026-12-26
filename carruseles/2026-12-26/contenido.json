@@ -1,0 +1,64 @@
+{
+ "tema": "¿Qué es una ola de calor y cómo preparas tu casa? 6 claves para que tu aire rinda de sábado a martes (la 6 casi nadie la hace)",
+ "fecha": "2026-12-26",
+ "id": "2026-12-26",
+ "pilar": "Educativo (qué es una ola de calor y cómo preparar la casa)",
+ "primer_comentario": "📲 ¿Cuántas haces? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "slides": [
+  {"tipo": "portada", "kicker": "Guía fácil · Ola de calor",
+   "titulo": "¿Qué es una <span class=c>ola de calor</span>? Y cómo preparas tu casa",
+   "texto": "Desde hoy, hasta 32–34 °C en Santiago. 6 claves para que tu aire rinda. La 6 casi nadie la hace. Guárdalo."},
+  {"tipo": "tabla", "kicker": "Primero, qué es",
+   "titulo": "Cuándo es <span class=f>ola de calor</span> oficial",
+   "filas": [
+    ["Dónde se mide", "Estación Quinta Normal"],
+    ["Cuánto", "Sobre el umbral del día (≈32,6 °C)"],
+    ["Por cuánto tiempo", "3 días seguidos o más"],
+    ["Este finde", "Sábado 32 °C · domingo 33–34 °C"]
+   ],
+   "nota": "Fuente: Meteored (23-dic-2026) y DMC. El pronóstico puede cambiar."},
+  {"tipo": "lista", "kicker": "Que el calor no entre",
+   "titulo": "La casa, <span class=c>cerrada al sol</span>",
+   "items": [
+    {"icono": "🪟", "t": "1. Cortinas cerradas desde temprano", "d": "Sobre todo las que dan al poniente: el sol de tarde es el que más calienta."},
+    {"icono": "🌙", "t": "2. Ventila temprano o de noche", "d": "Abrir a las 4 de la tarde mete puro calor.", "calor": true},
+    {"icono": "🚪", "t": "3. Climatiza solo donde estás", "d": "Puerta cerrada: el aire enfría una pieza, no toda la casa."}
+   ]
+  },
+  {"tipo": "lista", "kicker": "Que tu aire no trabaje forzado",
+   "titulo": "Listo <span class=f>antes del peak</span>",
+   "items": [
+    {"icono": "⏱", "t": "4. Préndelo antes de que sea un horno", "d": "Con Timer o app, según modelo. Bajar un horno cuesta más."},
+    {"icono": "🌡", "t": "5. Temperatura moderada, no 16 °C", "d": "No enfría más rápido: solo gasta más.", "calor": true},
+    {"icono": "🧽", "t": "6. Filtros limpios antes del domingo", "d": "Con el equipo apagado y según el manual. La que casi nadie hace."}
+   ]
+  },
+  {"tipo": "versus", "kicker": "En plena ola de calor",
+   "titulo": "¿Ventilador toda la noche o <span class=f>casa preparada</span>?",
+   "a": {"t": "Sin preparar", "xs": ["Sol entrando toda la tarde", "Aire a 16 °C al llegar", "Filtros con polvo"]},
+   "b": {"t": "Preparada", "xs": ["Cortinas y puertas cerradas", "Prendido antes del peak", "Filtros limpios"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."},
+  {"tipo": "foto", "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": "92% 30%", "ajuste": "auto",
+   "kicker": "Instalación real", "titulo": "Arriba y despejado, reparte parejo",
+   "texto": "Un equipo bien ubicado enfría toda la pieza sin ir al máximo, incluso con 34 °C afuera.",
+   "etiqueta": "Instalación real · Santiago"},
+  {"tipo": "lista", "kicker": "Así lo instalamos",
+   "titulo": "Para que aguante <span class=c>el calorón</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Capacidad y ubicación justas", "d": "Según tus m², el sol de la tarde y dónde va la de afuera."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, canaleta, terminaciones limpias y tu espacio limpio."}
+   ]
+  },
+  {"tipo": "cta", "kicker": "¿Cuántas haces?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos una foto de tu muro, los m² y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"}
+ ],
+ "captions": {
+  "instagram": "Ola de calor en Santiago ☀️ ¿Qué es y cómo preparas tu casa? Es oficial cuando Quinta Normal pasa el umbral del día 3 días seguidos. Tus 6 claves: 1) cortinas cerradas desde temprano; 2) ventila temprano o de noche; 3) climatiza solo donde estás; 4) préndelo antes del peak; 5) temperatura moderada, no 16 °C; 6) la que casi nadie hace: filtros limpios antes del domingo. ¿Cuántas haces? Comenta el número. Guárdalo y mándaselo a quien no aguanta el calor. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #oladecalor #verano #inverter",
+  "facebook": "¿Se viene la primera ola de calor del verano? ☀️ Meteored explica que para que sea oficial, la máxima en Quinta Normal tiene que superar el umbral del día (≈32,6 °C estos días) por 3 días seguidos o más, y para hoy sábado da unos 32 °C y para el domingo 27 entre 33 y 34 °C en algunas comunas. Así preparas tu casa para que el aire rinda: 1) cortinas cerradas desde temprano, sobre todo las del poniente; 2) ventila temprano o de noche, no a las 4 de la tarde; 3) climatiza solo la pieza donde estás, con la puerta cerrada; 4) préndelo antes de que la casa sea un horno (Timer o app, según modelo); 5) temperatura moderada: a 16 °C no enfría más rápido, solo gasta más; 6) la que casi nadie hace: filtros limpios antes del peak, con el equipo apagado y según el manual. Y si tu equipo no da abasto o aún no tienes, lo vemos: instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con capacidad y ubicación pensadas para tu sol, recorrido ordenado, canaleta, tu espacio limpio y 6 meses de garantía de instalación. Mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuántas haces? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Ola de calor en Santiago: qué es (3 días seguidos sobre el umbral en Quinta Normal) y 6 claves para preparar tu casa y que tu aire acondicionado rinda (cortinas, ventilar de noche, puerta cerrada, prenderlo antes, nada de 16 °C y filtros limpios). Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #oladecalor #instalación #verano",
+  "linkedin": "Con la posible primera ola de calor del verano en Santiago (Meteored anticipa 32 °C este sábado y 33–34 °C el domingo en algunas comunas), oficinas, consultas y locales pueden cuidar el confort de equipos y clientes con medidas simples: cerrar cortinas en fachadas con sol de tarde desde temprano, ventilar en horas frescas, mantener puertas cerradas en los espacios climatizados, programar el encendido antes de las horas de mayor calor, evitar temperaturas extremas en el control y revisar que los filtros estén limpios antes del peak. Un equipo con la capacidad correcta y bien ubicado no necesita trabajar al máximo. En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
