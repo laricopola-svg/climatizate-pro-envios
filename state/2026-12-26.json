@@ -1,282 +1,292 @@
 {
-  "fecha": "2026-12-26",
-  "gmail_threadId": "1a2af5ff9bfc1fbc",
-  "correo_aprobacion": "1a2af5ff9bfc1fbc",
-  "enviado": "2026-12-25T19:43:58-03:00",
-  "modo": "automatico",
-  "ultima_revision": "2026-12-26T19:03:00-03:00",
-  "aprendizaje": "Semana 18–25/12 (Metricool; posts del 25/12 aún sin datos; Instagram solo devuelve datos por Reel del 18/12 'Viejito talla M': 28 vistas, 16 alcance, skip 93,8 %). TIKTOK mejores: 'regálale su profesión' 595 (20/12 19:30, video), 'profesiones parte 2' 470 (23/12 15:00, fotos), 'mamá ahora abuela' 466 (19/12 19:30, fotos), gimnasios B2B 436 (22/12 15:00, video), 'dibujo para la tía' 405. Peores: 'hermana atrasada' 42 (22/12), 'tía del jardín Nochebuena' 104 y 'organiza la Navidad' 156 (24/12, aún sumando), cabañas/tours B2B 113, taller mecánico B2B 144. FACEBOOK mejores: salones B2B 208, dibujo tía 207, hermanos-mamá 199, mamá fotos 192, taller 167, tía jardín 165; peores: vacaciones en pareja 0, cabañas 1, Viejito 4, organiza Navidad 5, gimnasios 9. PATRÓN: (1) persona concreta + emoción (profesión, mamá/abuela, tía) sigue ganando en TikTok y FB; (2) temas genéricos de fecha (Nochebuena, último minuto) y parejas rinden poco; (3) B2B rinde con nicho + temporada (gimnasios, salones, talleres en FB) y cae con turismo; (4) A/B video vs fotos en TikTok sigue sin diferencia clara (top 5: 3 fotos, 2 video). APLICADO al 26/12: 10:00 B2B nicho gastronomía + verano con pedido real; 15:00 persona concreta + emoción (primer Año Nuevo como mamá) con pregunta fácil; 19:30 humor del día exacto (cambio de regalos) + identidad '¿cuál eres tú?' con modelo.",
-  "canva_ia": "sin cupo / error: el 25-12 ~19:45 generate-image (mujer en terraza de Santiago con polera con frase y bolsa de regalo) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
-  "investigacion": "26-12: día de cambios de regalos (CNN Chile, 24 Horas, Sernac sobre ticket de cambio y garantía legal). Año Nuevo 2027: notas del 23-12 sobre colores para recibir el año (Radio Agricultura, Pauta) y comunas con fuegos/drones (CNN Chile). Audios: SocialPilot Reels (dic. 2026): Hot Cocoa Swing y December Magic (Peaceful Reveries, instrumentales), Human Nature, Summer Love; formatos 'ChatGPT Wrapped'/recaps y 'December really said…'. SocialPilot TikTok (15–25-12): boom clap (sped-up), Everything On Fire, Christmas – Cipta Santika (instrumental), Deck the Halls x Blow the Whistle. Kompozy (19-12): recaps y cuenta regresiva de Año Nuevo; New Engen (4-12): recaps 2026, 'What Was I Made For? (Epilogue)' instrumental para 'accomplishment cakes'.",
-  "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días.",
-  "personas_nota": "Personas: P2 (mano con el polerón) y P3 (modelo con polerón de mariposas). P1 B2B sin persona (pedido real + maqueta).",
-  "publicaciones": [
+ "fecha": "2026-12-26",
+ "gmail_threadId": "1a2af5ff9bfc1fbc",
+ "correo_aprobacion": "1a2af5ff9bfc1fbc",
+ "enviado": "2026-12-25T19:43:58-03:00",
+ "modo": "automatico",
+ "ultima_revision": "2026-12-26T20:06:00-03:00",
+ "aprendizaje": "Semana 18–25/12 (Metricool; posts del 25/12 aún sin datos; Instagram solo devuelve datos por Reel del 18/12 'Viejito talla M': 28 vistas, 16 alcance, skip 93,8 %). TIKTOK mejores: 'regálale su profesión' 595 (20/12 19:30, video), 'profesiones parte 2' 470 (23/12 15:00, fotos), 'mamá ahora abuela' 466 (19/12 19:30, fotos), gimnasios B2B 436 (22/12 15:00, video), 'dibujo para la tía' 405. Peores: 'hermana atrasada' 42 (22/12), 'tía del jardín Nochebuena' 104 y 'organiza la Navidad' 156 (24/12, aún sumando), cabañas/tours B2B 113, taller mecánico B2B 144. FACEBOOK mejores: salones B2B 208, dibujo tía 207, hermanos-mamá 199, mamá fotos 192, taller 167, tía jardín 165; peores: vacaciones en pareja 0, cabañas 1, Viejito 4, organiza Navidad 5, gimnasios 9. PATRÓN: (1) persona concreta + emoción (profesión, mamá/abuela, tía) sigue ganando en TikTok y FB; (2) temas genéricos de fecha (Nochebuena, último minuto) y parejas rinden poco; (3) B2B rinde con nicho + temporada (gimnasios, salones, talleres en FB) y cae con turismo; (4) A/B video vs fotos en TikTok sigue sin diferencia clara (top 5: 3 fotos, 2 video). APLICADO al 26/12: 10:00 B2B nicho gastronomía + verano con pedido real; 15:00 persona concreta + emoción (primer Año Nuevo como mamá) con pregunta fácil; 19:30 humor del día exacto (cambio de regalos) + identidad '¿cuál eres tú?' con modelo.",
+ "canva_ia": "sin cupo / error: el 25-12 ~19:45 generate-image (mujer en terraza de Santiago con polera con frase y bolsa de regalo) volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
+ "investigacion": "26-12: día de cambios de regalos (CNN Chile, 24 Horas, Sernac sobre ticket de cambio y garantía legal). Año Nuevo 2027: notas del 23-12 sobre colores para recibir el año (Radio Agricultura, Pauta) y comunas con fuegos/drones (CNN Chile). Audios: SocialPilot Reels (dic. 2026): Hot Cocoa Swing y December Magic (Peaceful Reveries, instrumentales), Human Nature, Summer Love; formatos 'ChatGPT Wrapped'/recaps y 'December really said…'. SocialPilot TikTok (15–25-12): boom clap (sped-up), Everything On Fire, Christmas – Cipta Santika (instrumental), Deck the Halls x Blow the Whistle. Kompozy (19-12): recaps y cuenta regresiva de Año Nuevo; New Engen (4-12): recaps 2026, 'What Was I Made For? (Epilogue)' instrumental para 'accomplishment cakes'.",
+ "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco sin uso en 14 días.",
+ "personas_nota": "Personas: P2 (mano con el polerón) y P3 (modelo con polerón de mariposas). P1 B2B sin persona (pedido real + maqueta).",
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "empresas",
+   "formato": "reel B2B de nicho con temporada (verano): pedido real + maqueta con logo inventado + colores, checklist 1-2-3, con voz en off",
+   "tema": "Restoranes, cafeterías, heladerías y food trucks en temporada de verano: el equipo con la misma imagen — jockeys con logo (pedido real 410 Ristorante), polerones/poleras piqué o algodón con logo, en el color de la marca + vasos, termos y tazas UV DTF; comenta qué tipo de local tienes",
+   "carpeta": "2026-12-26-1000-locales-verano-equipo",
+   "spec": "specs/p26_1.json",
+   "por_que": "El B2B solo rinde con nicho + temporada (gimnasios 436 vistas en TikTok, salones 208 en FB). Verano = más clientes en locales de comida; pedido real de jockeys + maqueta con logo inventado (sin marcas de terceros).",
+   "voz_en_off": "¿Tienes un restorán, una cafetería o una heladería? En verano llega más gente. ¡Que tu equipo se vea pro! Jockeys, poleras y delantales con tu logo. Escríbenos por WhatsApp y te mostramos la maqueta.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tienes un restorán, una cafetería, una heladería o un food truck? ☀️🍦 En verano llega más gente… y la primera impresión es tu equipo 👇\n\n1️⃣ Jockeys con tu logo (pedido real)\n2️⃣ Polerones y poleras piqué o algodón con tu logo en el pecho\n3️⃣ En el color de tu marca (estampado DTF)\n\nTambién personalizamos delantales, vasos, termos y tazas con UV DTF para tu local.\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Pide con tiempo.\n(La maqueta con logo «Cerro Alto» es referencial.)\n\n¿Qué tipo de local tienes? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #emprendimientochileno #santiagochile #estampadodtf",
+    "facebook": "¿Tienes un restorán, una cafetería, una heladería o un food truck? ☀️🍦 En verano llega más gente… y la primera impresión es tu equipo 👇\n\n1️⃣ Jockeys con tu logo (pedido real)\n2️⃣ Polerones y poleras piqué o algodón con tu logo en el pecho\n3️⃣ En el color de tu marca (estampado DTF)\n\nTambién personalizamos delantales, vasos, termos y tazas con UV DTF para tu local.\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Pide con tiempo.\n(La maqueta con logo «Cerro Alto» es referencial.)\n\n¿Qué tipo de local tienes? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #emprendimientochileno #santiagochile #estampadodtf",
+    "tiktok": "¿Tienes un restorán, una cafetería, una heladería o un food truck? ☀️🍦 En verano llega más gente… y la primera impresión es tu equipo 👇\n\n1️⃣ Jockeys con tu logo (pedido real)\n2️⃣ Polerones y poleras piqué o algodón con tu logo en el pecho\n3️⃣ En el color de tu marca (estampado DTF)\n\nTambién personalizamos delantales, vasos, termos y tazas con UV DTF para tu local.\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Pide con tiempo.\n(La maqueta con logo «Cerro Alto» es referencial.)\n\n¿Qué tipo de local tienes? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #emprendimientochileno #santiagochile #estampadodtf"
+   },
+   "audio_ig": "Hello Sunshine Trout Recording",
+   "audio_candidatos": [
+    "Hello Sunshine Trout Recording",
+    "Can I Ride SIDEPIECE",
+    "Numbers TEMPOREX",
+    "Summer Love Justin Timberlake",
+    "Boom Clap Charli XCX"
+   ],
+   "audio_respaldo": "upbeat / summer",
+   "audio_motivo": "Verano y locales llenos: pista alegre e instrumental bajo la voz (Hello Sunshine resolvió en la biblioteca comercial el 18-12).",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real (jockey 410 Ristorante, catálogo de colores) + maqueta propia con logo inventado; fotos mejoradas con IA (ruido, nitidez, luz)",
+   "aviso": "El jockey muestra el logo de un cliente real (410 Ristorante, ya publicado el 11-12). Confirma que sigue autorizado; si no, responde NO 1.",
+   "estado": "publicada",
+   "metricool": [
     {
-      "numero": 1,
-      "hora": "10:00",
-      "publico": "empresas",
-      "formato": "reel B2B de nicho con temporada (verano): pedido real + maqueta con logo inventado + colores, checklist 1-2-3, con voz en off",
-      "tema": "Restoranes, cafeterías, heladerías y food trucks en temporada de verano: el equipo con la misma imagen — jockeys con logo (pedido real 410 Ristorante), polerones/poleras piqué o algodón con logo, en el color de la marca + vasos, termos y tazas UV DTF; comenta qué tipo de local tienes",
-      "carpeta": "2026-12-26-1000-locales-verano-equipo",
-      "spec": "specs/p26_1.json",
-      "por_que": "El B2B solo rinde con nicho + temporada (gimnasios 436 vistas en TikTok, salones 208 en FB). Verano = más clientes en locales de comida; pedido real de jockeys + maqueta con logo inventado (sin marcas de terceros).",
-      "voz_en_off": "¿Tienes un restorán, una cafetería o una heladería? En verano llega más gente. ¡Que tu equipo se vea pro! Jockeys, poleras y delantales con tu logo. Escríbenos por WhatsApp y te mostramos la maqueta.",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/4x5_05.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/9x16_05.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1000-locales-verano-equipo/portada.jpg"
-      },
-      "captions": {
-        "instagram": "¿Tienes un restorán, una cafetería, una heladería o un food truck? ☀️🍦 En verano llega más gente… y la primera impresión es tu equipo 👇\n\n1️⃣ Jockeys con tu logo (pedido real)\n2️⃣ Polerones y poleras piqué o algodón con tu logo en el pecho\n3️⃣ En el color de tu marca (estampado DTF)\n\nTambién personalizamos delantales, vasos, termos y tazas con UV DTF para tu local.\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Pide con tiempo.\n(La maqueta con logo «Cerro Alto» es referencial.)\n\n¿Qué tipo de local tienes? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #emprendimientochileno #santiagochile #estampadodtf",
-        "facebook": "¿Tienes un restorán, una cafetería, una heladería o un food truck? ☀️🍦 En verano llega más gente… y la primera impresión es tu equipo 👇\n\n1️⃣ Jockeys con tu logo (pedido real)\n2️⃣ Polerones y poleras piqué o algodón con tu logo en el pecho\n3️⃣ En el color de tu marca (estampado DTF)\n\nTambién personalizamos delantales, vasos, termos y tazas con UV DTF para tu local.\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Pide con tiempo.\n(La maqueta con logo «Cerro Alto» es referencial.)\n\n¿Qué tipo de local tienes? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #emprendimientochileno #santiagochile #estampadodtf",
-        "tiktok": "¿Tienes un restorán, una cafetería, una heladería o un food truck? ☀️🍦 En verano llega más gente… y la primera impresión es tu equipo 👇\n\n1️⃣ Jockeys con tu logo (pedido real)\n2️⃣ Polerones y poleras piqué o algodón con tu logo en el pecho\n3️⃣ En el color de tu marca (estampado DTF)\n\nTambién personalizamos delantales, vasos, termos y tazas con UV DTF para tu local.\n\nMándanos tu logo por WhatsApp y te mostramos la maqueta antes de producir. Pide con tiempo.\n(La maqueta con logo «Cerro Alto» es referencial.)\n\n¿Qué tipo de local tienes? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #emprendimientochileno #santiagochile #estampadodtf"
-      },
-      "audio_ig": "Hello Sunshine Trout Recording",
-      "audio_candidatos": [
-        "Hello Sunshine Trout Recording",
-        "Can I Ride SIDEPIECE",
-        "Numbers TEMPOREX",
-        "Summer Love Justin Timberlake",
-        "Boom Clap Charli XCX"
-      ],
-      "audio_respaldo": "upbeat / summer",
-      "audio_motivo": "Verano y locales llenos: pista alegre e instrumental bajo la voz (Hello Sunshine resolvió en la biblioteca comercial el 18-12).",
-      "con_voz": true,
-      "tiktok_formato": "fotos",
-      "instagram_como_reel": true,
-      "ia": false,
-      "fuente": "real (jockey 410 Ristorante, catálogo de colores) + maqueta propia con logo inventado; fotos mejoradas con IA (ruido, nitidez, luz)",
-      "aviso": "El jockey muestra el logo de un cliente real (410 Ristorante, ya publicado el 11-12). Confirma que sigue autorizado; si no, responde NO 1.",
-      "estado": "programada",
-      "metricool": [
-        {
-          "red": "instagram",
-          "id": 486119333,
-          "uuid": "4801076768903744442",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=4801076768903744442"
-        },
-        {
-          "red": "facebook",
-          "id": 486119582,
-          "uuid": "-1504097085047749879",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1504097085047749879"
-        },
-        {
-          "red": "tiktok",
-          "id": 486119601,
-          "uuid": "1835728142982399770",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1835728142982399770"
-        }
-      ],
-      "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819)"
+     "red": "instagram",
+     "id": 486119333,
+     "uuid": "4801076768903744442",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=4801076768903744442",
+     "publicUrl": "https://www.instagram.com/reel/DhaazUzv49H/"
     },
     {
-      "numero": 2,
-      "hora": "15:00",
-      "publico": "personas",
-      "formato": "reel reveal de detalle (pecho → manga con nombres) + 'comenta tu año', con mano/persona, con voz en off",
-      "tema": "Año Nuevo 2027: '¿Este año te convertiste en mamá?' — polerón 'mama EST. + año' con el nombre de los hijos en la manga; comenta en qué año fuiste mamá",
-      "carpeta": "2026-12-26-1500-mama-est-2027",
-      "spec": "specs/p26_2.json",
-      "por_que": "Persona concreta + emoción es lo que gana (mamá→abuela 466 vistas TikTok, mamá fotos 353 TikTok/192 FB). Ángulo nuevo del momento: el primer Año Nuevo como mamá. La pregunta '¿qué año?' es fácil de comentar.",
-      "voz_en_off": "¿Este año te convertiste en mamá? Tu primer Año Nuevo como mamá se celebra. Polerón mamá, con el año en que todo cambió y su nombre en la manga. ¿Qué año fue el tuyo? ¡Coméntalo!",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/4x5_04.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/9x16_04.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/portada.jpg"
-      },
-      "captions": {
-        "instagram": "¿Este 2026 te convertiste en mamá? 🥹💗 Tu primer Año Nuevo como mamá se celebra…\n\nPolerón «mama» con el año en que todo cambió adelante y el nombre de tus hijos en la manga ✨ Con el año que tú elijas (en la foto dice 2024).\n\nEstampado DTF, en el color de polerón que quieras. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\nTambién sirve de regalo para tu hermana, tu amiga o tu señora que estrenó guagua 👶\n\n¿En qué año te convertiste en mamá? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #mamaprimeriza #santiagochile",
-        "facebook": "¿Este 2026 te convertiste en mamá? 🥹💗 Tu primer Año Nuevo como mamá se celebra…\n\nPolerón «mama» con el año en que todo cambió adelante y el nombre de tus hijos en la manga ✨ Con el año que tú elijas (en la foto dice 2024).\n\nEstampado DTF, en el color de polerón que quieras. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\nTambién sirve de regalo para tu hermana, tu amiga o tu señora que estrenó guagua 👶\n\n¿En qué año te convertiste en mamá? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #mamaprimeriza #santiagochile",
-        "tiktok": "¿Este 2026 te convertiste en mamá? 🥹💗 Tu primer Año Nuevo como mamá se celebra…\n\nPolerón «mama» con el año en que todo cambió adelante y el nombre de tus hijos en la manga ✨ Con el año que tú elijas (en la foto dice 2024).\n\nEstampado DTF, en el color de polerón que quieras. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\nTambién sirve de regalo para tu hermana, tu amiga o tu señora que estrenó guagua 👶\n\n¿En qué año te convertiste en mamá? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #mamaprimeriza #santiagochile"
-      },
-      "audio_ig": "What Was I Made For? (Epilogue) Mark Ronson",
-      "audio_candidatos": [
-        "What Was I Made For? (Epilogue) Mark Ronson",
-        "December Magic Peaceful Reveries",
-        "Rose Petal Love (Instrumental) Shuba",
-        "Christmas Market Eoneun",
-        "Holiday Bells Scott Dugdale"
-      ],
-      "audio_respaldo": "emotional / dreamy",
-      "audio_motivo": "Tema emotivo de maternidad: piano/instrumental suave que deje oír la voz.",
-      "con_voz": true,
-      "tiktok_formato": "video",
-      "instagram_como_reel": true,
-      "ia": false,
-      "fuente": "real (Drive: Día de la madre/7.jpeg, mama EST. con nombres en la manga), mejorada con IA (ruido, nitidez, luz)",
-      "aviso": "La manga muestra nombres (Kyle, Amalia, Brittany) de la foto original. Si son de una clienta real, confirma la autorización; si no, responde NO 2.",
-      "estado": "programada",
-      "metricool": [
-        {
-          "red": "instagram",
-          "id": 486120402,
-          "uuid": "-1357939664559849268",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1357939664559849268"
-        },
-        {
-          "red": "facebook",
-          "id": 486120612,
-          "uuid": "-392686804882273230",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-392686804882273230"
-        },
-        {
-          "red": "tiktok",
-          "id": 486120633,
-          "uuid": "183559255689219085",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=183559255689219085"
-        }
-      ],
-      "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
+     "red": "facebook",
+     "id": 486119582,
+     "uuid": "-1504097085047749879",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1504097085047749879",
+     "publicUrl": "https://facebook.com/reel/1009239191962945"
     },
     {
-      "numero": 3,
-      "hora": "19:30",
-      "publico": "personas",
-      "formato": "reel POV con humor del día (26-12, cambio de regalos) + 'elige 1, 2 o 3' con modelo (prenda puesta), con voz en off",
-      "tema": "26 de diciembre, día de cambiar regalos: '¿Hoy te tocó cambiar el regalo? La próxima, que diga algo de ti' — 1) 'A veces hablo conmigo misma y nos reímos las dos' 2) 'No soy yo. Eres tú.' 3) la romántica: polerón con mariposas azules; comenta 1, 2 o 3",
-      "carpeta": "2026-12-26-1930-cambio-regalo-frases",
-      "spec": "specs/p26_3.json",
-      "por_que": "Humor del momento exacto (hoy en Chile todos hablan del ticket de cambio) + identidad ('¿cuál eres tú?') genera comentarios y etiquetas. Modelo en portada y cierre; frases originales sin repetir en 14 días.",
-      "voz_en_off": "¿Hoy te tocó cambiar el regalo? Tranqui, nos pasa a todas. La próxima, que diga algo de ti: ¿la que se ríe sola, la directa o la romántica? ¡Comenta uno, dos o tres!",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_05.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_05.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/portada.jpg"
-      },
-      "captions": {
-        "instagram": "¿Hoy te tocó cambiar el regalo? 😅🎁 Tranqui, nos pasa a todas… La próxima, que diga algo de ti 👇\n\n1️⃣ La que se ríe sola: «A veces hablo conmigo misma y nos reímos las dos»\n2️⃣ La directa: «No soy yo. Eres tú.»\n3️⃣ La romántica: polerón con mariposas azules en el pecho y las mangas 🦋\n\nEliges la frase, el color y la talla. Estampado DTF en poleras y polerones. Te mostramos la maqueta antes de producir.\n\n¿Cuál eres tú? Comenta 1, 2 o 3 y etiqueta a tu amiga 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #ropapersonalizada #regalospersonalizados #santiagochile",
-        "facebook": "¿Hoy te tocó cambiar el regalo? 😅🎁 Tranqui, nos pasa a todas… La próxima, que diga algo de ti 👇\n\n1️⃣ La que se ríe sola: «A veces hablo conmigo misma y nos reímos las dos»\n2️⃣ La directa: «No soy yo. Eres tú.»\n3️⃣ La romántica: polerón con mariposas azules en el pecho y las mangas 🦋\n\nEliges la frase, el color y la talla. Estampado DTF en poleras y polerones. Te mostramos la maqueta antes de producir.\n\n¿Cuál eres tú? Comenta 1, 2 o 3 y etiqueta a tu amiga 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #ropapersonalizada #regalospersonalizados #santiagochile",
-        "tiktok": "¿Hoy te tocó cambiar el regalo? 😅🎁 Tranqui, nos pasa a todas… La próxima, que diga algo de ti 👇\n\n1️⃣ La que se ríe sola: «A veces hablo conmigo misma y nos reímos las dos»\n2️⃣ La directa: «No soy yo. Eres tú.»\n3️⃣ La romántica: polerón con mariposas azules en el pecho y las mangas 🦋\n\nEliges la frase, el color y la talla. Estampado DTF en poleras y polerones. Te mostramos la maqueta antes de producir.\n\n¿Cuál eres tú? Comenta 1, 2 o 3 y etiqueta a tu amiga 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #ropapersonalizada #regalospersonalizados #santiagochile"
-      },
-      "audio_ig": "Christmas Cipta Santika",
-      "audio_candidatos": [
-        "Christmas Cipta Santika",
-        "Romantic (Reels Sound - Photo Dump) Sugartapes",
-        "Jingle Bell Rock Brazil",
-        "Deck the Halls x Blow the Whistle Dj Izzy Duzzit",
-        "Hot Cocoa Swing Peaceful Reveries"
-      ],
-      "audio_respaldo": "happy / upbeat",
-      "audio_motivo": "Humor ligero post-Navidad: instrumental alegre navideño en tendencia (Christmas – Cipta Santika, SocialPilot TikTok 15–25-12).",
-      "con_voz": true,
-      "tiktok_formato": "fotos",
-      "instagram_como_reel": true,
-      "ia": false,
-      "fuente": "real (fotos del banco: frases y polerón mariposas azules), mejoradas con IA (ruido, nitidez, luz)",
-      "aviso": "La modelo del polerón de mariposas es de la foto del catálogo (rostro parcial). Confirma que se puede usar; si no, responde NO 3.",
-      "estado": "programada",
-      "metricool": [
-        {
-          "red": "instagram",
-          "id": 486121530,
-          "uuid": "-4613214377840720376",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4613214377840720376"
-        },
-        {
-          "red": "facebook",
-          "id": 486121898,
-          "uuid": "8210412367727773375",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8210412367727773375"
-        },
-        {
-          "red": "tiktok",
-          "id": 486121921,
-          "uuid": "3137998274176240030",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3137998274176240030"
-        }
-      ],
-      "audio_ig_usado": "Jingle Bells Swing – Giulio Cercato (171835059332496)"
+     "red": "tiktok",
+     "id": 486119601,
+     "uuid": "1835728142982399770",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=1835728142982399770",
+     "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7723597929906310408"
     }
-  ],
-  "respuestas_procesadas": [],
-  "cambios": [
-    "25-12 20:02: sin respuestas de Sara; redes verificadas (FB 1481232665072582, IG y TikTok sara.vibespersonaliza); voz OK en los 3 reel.mp4 (-18,2 a -18,8 dB); contacto OK. Programadas 9 publicaciones del 26-12. Audio IG: P1 Hello Sunshine (id numérico); P2 'What Was I Made For? (Epilogue)' y 'December Magic' no están → Rose Petal Love (Instrumental); P3 'Christmas Cipta Santika', 'Romantic (Reels Sound - Photo Dump)', 'Jingle Bell Rock Brazil' y 'Deck the Halls x Blow the Whistle' no están → Jingle Bells Swing – Giulio Cercato (music). Correo 'Publicación programada' enviado (msg 1a2af75879a9b4c9).",
+   ],
+   "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819)"
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "personas",
+   "formato": "reel reveal de detalle (pecho → manga con nombres) + 'comenta tu año', con mano/persona, con voz en off",
+   "tema": "Año Nuevo 2027: '¿Este año te convertiste en mamá?' — polerón 'mama EST. + año' con el nombre de los hijos en la manga; comenta en qué año fuiste mamá",
+   "carpeta": "2026-12-26-1500-mama-est-2027",
+   "spec": "specs/p26_2.json",
+   "por_que": "Persona concreta + emoción es lo que gana (mamá→abuela 466 vistas TikTok, mamá fotos 353 TikTok/192 FB). Ángulo nuevo del momento: el primer Año Nuevo como mamá. La pregunta '¿qué año?' es fácil de comentar.",
+   "voz_en_off": "¿Este año te convertiste en mamá? Tu primer Año Nuevo como mamá se celebra. Polerón mamá, con el año en que todo cambió y su nombre en la manga. ¿Qué año fue el tuyo? ¡Coméntalo!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/4x5_04.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/9x16_04.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1500-mama-est-2027/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Este 2026 te convertiste en mamá? 🥹💗 Tu primer Año Nuevo como mamá se celebra…\n\nPolerón «mama» con el año en que todo cambió adelante y el nombre de tus hijos en la manga ✨ Con el año que tú elijas (en la foto dice 2024).\n\nEstampado DTF, en el color de polerón que quieras. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\nTambién sirve de regalo para tu hermana, tu amiga o tu señora que estrenó guagua 👶\n\n¿En qué año te convertiste en mamá? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #mamaprimeriza #santiagochile",
+    "facebook": "¿Este 2026 te convertiste en mamá? 🥹💗 Tu primer Año Nuevo como mamá se celebra…\n\nPolerón «mama» con el año en que todo cambió adelante y el nombre de tus hijos en la manga ✨ Con el año que tú elijas (en la foto dice 2024).\n\nEstampado DTF, en el color de polerón que quieras. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\nTambién sirve de regalo para tu hermana, tu amiga o tu señora que estrenó guagua 👶\n\n¿En qué año te convertiste en mamá? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #mamaprimeriza #santiagochile",
+    "tiktok": "¿Este 2026 te convertiste en mamá? 🥹💗 Tu primer Año Nuevo como mamá se celebra…\n\nPolerón «mama» con el año en que todo cambió adelante y el nombre de tus hijos en la manga ✨ Con el año que tú elijas (en la foto dice 2024).\n\nEstampado DTF, en el color de polerón que quieras. Te mostramos la maqueta antes de producir. Pide con tiempo.\n\nTambién sirve de regalo para tu hermana, tu amiga o tu señora que estrenó guagua 👶\n\n¿En qué año te convertiste en mamá? Coméntalo 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #mamaprimeriza #santiagochile"
+   },
+   "audio_ig": "What Was I Made For? (Epilogue) Mark Ronson",
+   "audio_candidatos": [
+    "What Was I Made For? (Epilogue) Mark Ronson",
+    "December Magic Peaceful Reveries",
+    "Rose Petal Love (Instrumental) Shuba",
+    "Christmas Market Eoneun",
+    "Holiday Bells Scott Dugdale"
+   ],
+   "audio_respaldo": "emotional / dreamy",
+   "audio_motivo": "Tema emotivo de maternidad: piano/instrumental suave que deje oír la voz.",
+   "con_voz": true,
+   "tiktok_formato": "video",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real (Drive: Día de la madre/7.jpeg, mama EST. con nombres en la manga), mejorada con IA (ruido, nitidez, luz)",
+   "aviso": "La manga muestra nombres (Kyle, Amalia, Brittany) de la foto original. Si son de una clienta real, confirma la autorización; si no, responde NO 2.",
+   "estado": "publicada",
+   "metricool": [
     {
-      "fecha": "2026-12-25T21:03:00-03:00",
-      "detalle": "Revisión 21:00: sin respuestas de Sara; las 3 publicaciones del 26-12 siguen programadas (PENDING) en Metricool."
+     "red": "instagram",
+     "id": 486120402,
+     "uuid": "-1357939664559849268",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1357939664559849268",
+     "publicUrl": "https://www.instagram.com/reel/Dha9ePxhYpZ/"
     },
     {
-      "fecha": "2026-12-26T07:03:00-03:00",
-      "detalle": "Revisión 07:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+     "red": "facebook",
+     "id": 486120612,
+     "uuid": "-392686804882273230",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-392686804882273230",
+     "publicUrl": "https://facebook.com/reel/3961416530681001"
     },
     {
-      "fecha": "2026-12-26T08:03:00-03:00",
-      "detalle": "Revisión 08:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    },
-    {
-      "fecha": "2026-12-26T10:03:00-03:00",
-      "detalle": "Revisión 10:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    },
-    {
-      "fecha": "2026-12-26T11:03:00-03:00",
-      "detalle": "Revisión 11:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    },
-    {
-      "fecha": "2026-12-26T12:03:00-03:00",
-      "detalle": "Revisión 12:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    },
-    {
-      "fecha": "2026-12-26T13:03:00-03:00",
-      "detalle": "Revisión 13:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    },
-    {
-      "fecha": "2026-12-26T14:03:00-03:00",
-      "detalle": "Revisión 14:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    },
-    {
-      "fecha": "2026-12-26T15:03:00-03:00",
-      "detalle": "Revisión 15:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    },
-    "16:03 revisión: sin respuestas nuevas de Sara; 3 publicaciones siguen programadas, nada que cambiar.",
-    {
-      "fecha": "2026-12-26T17:03:00-03:00",
-      "detalle": "Revisión 17:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    },
-    {
-      "fecha": "2026-12-26T18:03:00-03:00",
-      "detalle": "Revisión 18:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
-    },
-    {
-      "fecha": "2026-12-26T19:03:00-03:00",
-      "detalle": "Revisión 19:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+     "red": "tiktok",
+     "id": 486120633,
+     "uuid": "183559255689219085",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=183559255689219085",
+     "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7723676013305105670"
     }
-  ]
+   ],
+   "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel POV con humor del día (26-12, cambio de regalos) + 'elige 1, 2 o 3' con modelo (prenda puesta), con voz en off",
+   "tema": "26 de diciembre, día de cambiar regalos: '¿Hoy te tocó cambiar el regalo? La próxima, que diga algo de ti' — 1) 'A veces hablo conmigo misma y nos reímos las dos' 2) 'No soy yo. Eres tú.' 3) la romántica: polerón con mariposas azules; comenta 1, 2 o 3",
+   "carpeta": "2026-12-26-1930-cambio-regalo-frases",
+   "spec": "specs/p26_3.json",
+   "por_que": "Humor del momento exacto (hoy en Chile todos hablan del ticket de cambio) + identidad ('¿cuál eres tú?') genera comentarios y etiquetas. Modelo en portada y cierre; frases originales sin repetir en 14 días.",
+   "voz_en_off": "¿Hoy te tocó cambiar el regalo? Tranqui, nos pasa a todas. La próxima, que diga algo de ti: ¿la que se ríe sola, la directa o la romántica? ¡Comenta uno, dos o tres!",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/843a4686e2c7749d2639727fda53acc074c7f5b6/publicaciones/2026-12-26-1930-cambio-regalo-frases/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Hoy te tocó cambiar el regalo? 😅🎁 Tranqui, nos pasa a todas… La próxima, que diga algo de ti 👇\n\n1️⃣ La que se ríe sola: «A veces hablo conmigo misma y nos reímos las dos»\n2️⃣ La directa: «No soy yo. Eres tú.»\n3️⃣ La romántica: polerón con mariposas azules en el pecho y las mangas 🦋\n\nEliges la frase, el color y la talla. Estampado DTF en poleras y polerones. Te mostramos la maqueta antes de producir.\n\n¿Cuál eres tú? Comenta 1, 2 o 3 y etiqueta a tu amiga 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #ropapersonalizada #regalospersonalizados #santiagochile",
+    "facebook": "¿Hoy te tocó cambiar el regalo? 😅🎁 Tranqui, nos pasa a todas… La próxima, que diga algo de ti 👇\n\n1️⃣ La que se ríe sola: «A veces hablo conmigo misma y nos reímos las dos»\n2️⃣ La directa: «No soy yo. Eres tú.»\n3️⃣ La romántica: polerón con mariposas azules en el pecho y las mangas 🦋\n\nEliges la frase, el color y la talla. Estampado DTF en poleras y polerones. Te mostramos la maqueta antes de producir.\n\n¿Cuál eres tú? Comenta 1, 2 o 3 y etiqueta a tu amiga 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #ropapersonalizada #regalospersonalizados #santiagochile",
+    "tiktok": "¿Hoy te tocó cambiar el regalo? 😅🎁 Tranqui, nos pasa a todas… La próxima, que diga algo de ti 👇\n\n1️⃣ La que se ríe sola: «A veces hablo conmigo misma y nos reímos las dos»\n2️⃣ La directa: «No soy yo. Eres tú.»\n3️⃣ La romántica: polerón con mariposas azules en el pecho y las mangas 🦋\n\nEliges la frase, el color y la talla. Estampado DTF en poleras y polerones. Te mostramos la maqueta antes de producir.\n\n¿Cuál eres tú? Comenta 1, 2 o 3 y etiqueta a tu amiga 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #polerapersonalizada #ropapersonalizada #regalospersonalizados #santiagochile"
+   },
+   "audio_ig": "Christmas Cipta Santika",
+   "audio_candidatos": [
+    "Christmas Cipta Santika",
+    "Romantic (Reels Sound - Photo Dump) Sugartapes",
+    "Jingle Bell Rock Brazil",
+    "Deck the Halls x Blow the Whistle Dj Izzy Duzzit",
+    "Hot Cocoa Swing Peaceful Reveries"
+   ],
+   "audio_respaldo": "happy / upbeat",
+   "audio_motivo": "Humor ligero post-Navidad: instrumental alegre navideño en tendencia (Christmas – Cipta Santika, SocialPilot TikTok 15–25-12).",
+   "con_voz": true,
+   "tiktok_formato": "fotos",
+   "instagram_como_reel": true,
+   "ia": false,
+   "fuente": "real (fotos del banco: frases y polerón mariposas azules), mejoradas con IA (ruido, nitidez, luz)",
+   "aviso": "La modelo del polerón de mariposas es de la foto del catálogo (rostro parcial). Confirma que se puede usar; si no, responde NO 3.",
+   "estado": "publicada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 486121530,
+     "uuid": "-4613214377840720376",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4613214377840720376",
+     "publicUrl": "https://www.instagram.com/reel/DhbbiXONELp/"
+    },
+    {
+     "red": "facebook",
+     "id": 486121898,
+     "uuid": "8210412367727773375",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=8210412367727773375",
+     "publicUrl": "https://facebook.com/reel/2386833705436820"
+    },
+    {
+     "red": "tiktok",
+     "id": 486121921,
+     "uuid": "3137998274176240030",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3137998274176240030",
+     "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7723743977207270663"
+    }
+   ],
+   "audio_ig_usado": "Jingle Bells Swing – Giulio Cercato (171835059332496)"
+  }
+ ],
+ "respuestas_procesadas": [],
+ "cambios": [
+  "25-12 20:02: sin respuestas de Sara; redes verificadas (FB 1481232665072582, IG y TikTok sara.vibespersonaliza); voz OK en los 3 reel.mp4 (-18,2 a -18,8 dB); contacto OK. Programadas 9 publicaciones del 26-12. Audio IG: P1 Hello Sunshine (id numérico); P2 'What Was I Made For? (Epilogue)' y 'December Magic' no están → Rose Petal Love (Instrumental); P3 'Christmas Cipta Santika', 'Romantic (Reels Sound - Photo Dump)', 'Jingle Bell Rock Brazil' y 'Deck the Halls x Blow the Whistle' no están → Jingle Bells Swing – Giulio Cercato (music). Correo 'Publicación programada' enviado (msg 1a2af75879a9b4c9).",
+  {
+   "fecha": "2026-12-25T21:03:00-03:00",
+   "detalle": "Revisión 21:00: sin respuestas de Sara; las 3 publicaciones del 26-12 siguen programadas (PENDING) en Metricool."
+  },
+  {
+   "fecha": "2026-12-26T07:03:00-03:00",
+   "detalle": "Revisión 07:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-26T08:03:00-03:00",
+   "detalle": "Revisión 08:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-26T10:03:00-03:00",
+   "detalle": "Revisión 10:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-26T11:03:00-03:00",
+   "detalle": "Revisión 11:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-26T12:03:00-03:00",
+   "detalle": "Revisión 12:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-26T13:03:00-03:00",
+   "detalle": "Revisión 13:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-26T14:03:00-03:00",
+   "detalle": "Revisión 14:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-26T15:03:00-03:00",
+   "detalle": "Revisión 15:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  "16:03 revisión: sin respuestas nuevas de Sara; 3 publicaciones siguen programadas, nada que cambiar.",
+  {
+   "fecha": "2026-12-26T17:03:00-03:00",
+   "detalle": "Revisión 17:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-26T18:03:00-03:00",
+   "detalle": "Revisión 18:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-26T19:03:00-03:00",
+   "detalle": "Revisión 19:00: sin respuestas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar."
+  },
+  "2026-12-26T20:06:00-03:00: las 9 publicaciones del 26-12 figuran PUBLISHED en Metricool; URLs públicas guardadas."
+ ]
 }
