@@ -1,171 +1,238 @@
 {
-  "fecha": "2026-12-28",
-  "gmail_threadId": "1a2b9aa4e8f15c74",
-  "correo_aprobacion": "1a2b9aa4e8f15c74",
-  "enviado": "2026-12-27T19:41:00-03:00",
-  "modo": "automatico",
-  "ultima_revision": null,
-  "aprendizaje": "Semana 20–27/12 (Metricool; posts del 27/12 sin datos aún; Instagram solo devuelve datos por Reel del 20/12 'dibujo para la tía': 30 vistas, 20 alcance, 1 interacción, skip 55 %). TIKTOK mejores: 'regálale su profesión' 595 (20/12 19:30, video), 'profesiones parte 2 / me pidieron en los comentarios' 472 (23/12 15:00, fotos), 'organiza la Navidad' 470 (24/12 10:00, fotos), gimnasios B2B 436 (22/12 15:00, video), dibujo tía 405, taller mecánico B2B 378 (24/12 15:00, video), costa Año Nuevo 357 (fotos), 'mamá saca las fotos' 353. Peores: '25 con sueño' 33, hermana atrasada 43, mamá EST 109 y cambio de regalos 143 (26/12, aún sumando), cabañas B2B 115. FACEBOOK mejores: mamá EST 227, cambio de regalos 213, dibujo tía 207, hermanos 199, '25 con sueño' 195, mamá fotos 193; peores: vacaciones en pareja 0, cabañas 1, organiza Navidad 6, gimnasios 9, hermana 29. PATRÓN: (1) series de profesiones = el formato más constante en TikTok; (2) B2B de oficios concretos (taller, gimnasio) rinde en TikTok y el taller también en FB; turismo no; (3) mamá/emoción gana en FB; (4) humor de fecha sigue bien en FB y mal en TikTok; (5) video vs fotos en TikTok sigue parejo (top 8: 4 y 4). APLICADO al 28/12: 10:00 'profesiones parte 3' con promesa de parte 4 (TikTok fotos); 15:00 B2B oficio con temporada (constructoras, dato real ManpowerGroup; TikTok video); 19:30 emoción de Año Nuevo con modelo + comentario 'en una palabra' (TikTok fotos). Parejas siguen fuera.",
-  "canva_ia": "sin cupo / error: el 27-12 ~19:35 generate-image (recepcionista de veterinaria con polo y termo con logo inventado 'PATITAS SUR') volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
-  "investigacion": "27-12: semana de Año Nuevo (jueves 31). Meteored/Pauta/Agricultura (12–13-12): pronóstico de lluvias sobre lo normal entre Coquimbo y Los Lagos para Año Nuevo; g5noticias (12-12) destinos favoritos para recibir 2027. Pauta (10-12): encuesta ManpowerGroup, construcción e inmobiliario con 34 % de expectativa neta de contratación para el 1er trimestre 2027 (hotelería 25 %, servicios profesionales 20 %; Chile 12 %). Música: SocialPilot TikTok (15–25-12) boom clap sped-up (Charli XCX), Christmas (Cipta Santika, instrumental), Deck the Halls x Blow the Whistle, Everything On Fire (Maia Toakley); SocialPilot Reels (2–10-12) Deck The Halls (Jazz), white xmas, Easy (Commodores), Yellow (Coldplay), Three Hand Jack (Brian Withycombe); New Engen Año Nuevo (4-12): 2026 recap, Accomplishment Cakes ('What Was I Made For? (Epilogue)'), resoluciones en carrusel ('Seabird' Innovations), 'Busy Woman' Sabrina Carpenter, 12 uvas. Competencia local: solo catálogos en Mercado Libre, sin métricas públicas.",
-  "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco con recortes nuevos (psicologa_espalda, fono_espalda, bendecida_pecho, bendecida_manga).",
-  "personas_nota": "Personas: P1 (modelo con polerón 'Profe Leo', lámina 4) y P3 (modelo con polerón 'Bendecida', portada y lámina 4). P2 (empresas) sin persona: maquetas y pedido real.",
-  "publicaciones": [
+ "fecha": "2026-12-28",
+ "gmail_threadId": "1a2b9aa4e8f15c74",
+ "correo_aprobacion": "1a2b9aa4e8f15c74",
+ "enviado": "2026-12-27T19:41:00-03:00",
+ "modo": "automatico",
+ "ultima_revision": "2026-12-27T20:06:00-03:00",
+ "aprendizaje": "Semana 20–27/12 (Metricool; posts del 27/12 sin datos aún; Instagram solo devuelve datos por Reel del 20/12 'dibujo para la tía': 30 vistas, 20 alcance, 1 interacción, skip 55 %). TIKTOK mejores: 'regálale su profesión' 595 (20/12 19:30, video), 'profesiones parte 2 / me pidieron en los comentarios' 472 (23/12 15:00, fotos), 'organiza la Navidad' 470 (24/12 10:00, fotos), gimnasios B2B 436 (22/12 15:00, video), dibujo tía 405, taller mecánico B2B 378 (24/12 15:00, video), costa Año Nuevo 357 (fotos), 'mamá saca las fotos' 353. Peores: '25 con sueño' 33, hermana atrasada 43, mamá EST 109 y cambio de regalos 143 (26/12, aún sumando), cabañas B2B 115. FACEBOOK mejores: mamá EST 227, cambio de regalos 213, dibujo tía 207, hermanos 199, '25 con sueño' 195, mamá fotos 193; peores: vacaciones en pareja 0, cabañas 1, organiza Navidad 6, gimnasios 9, hermana 29. PATRÓN: (1) series de profesiones = el formato más constante en TikTok; (2) B2B de oficios concretos (taller, gimnasio) rinde en TikTok y el taller también en FB; turismo no; (3) mamá/emoción gana en FB; (4) humor de fecha sigue bien en FB y mal en TikTok; (5) video vs fotos en TikTok sigue parejo (top 8: 4 y 4). APLICADO al 28/12: 10:00 'profesiones parte 3' con promesa de parte 4 (TikTok fotos); 15:00 B2B oficio con temporada (constructoras, dato real ManpowerGroup; TikTok video); 19:30 emoción de Año Nuevo con modelo + comentario 'en una palabra' (TikTok fotos). Parejas siguen fuera.",
+ "canva_ia": "sin cupo / error: el 27-12 ~19:35 generate-image (recepcionista de veterinaria con polo y termo con logo inventado 'PATITAS SUR') volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
+ "investigacion": "27-12: semana de Año Nuevo (jueves 31). Meteored/Pauta/Agricultura (12–13-12): pronóstico de lluvias sobre lo normal entre Coquimbo y Los Lagos para Año Nuevo; g5noticias (12-12) destinos favoritos para recibir 2027. Pauta (10-12): encuesta ManpowerGroup, construcción e inmobiliario con 34 % de expectativa neta de contratación para el 1er trimestre 2027 (hotelería 25 %, servicios profesionales 20 %; Chile 12 %). Música: SocialPilot TikTok (15–25-12) boom clap sped-up (Charli XCX), Christmas (Cipta Santika, instrumental), Deck the Halls x Blow the Whistle, Everything On Fire (Maia Toakley); SocialPilot Reels (2–10-12) Deck The Halls (Jazz), white xmas, Easy (Commodores), Yellow (Coldplay), Three Hand Jack (Brian Withycombe); New Engen Año Nuevo (4-12): 2026 recap, Accomplishment Cakes ('What Was I Made For? (Epilogue)'), resoluciones en carrusel ('Seabird' Innovations), 'Busy Woman' Sabrina Carpenter, 12 uvas. Competencia local: solo catálogos en Mercado Libre, sin métricas públicas.",
+ "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Se usaron fotos del banco con recortes nuevos (psicologa_espalda, fono_espalda, bendecida_pecho, bendecida_manga).",
+ "personas_nota": "Personas: P1 (modelo con polerón 'Profe Leo', lámina 4) y P3 (modelo con polerón 'Bendecida', portada y lámina 4). P2 (empresas) sin persona: maquetas y pedido real.",
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel 'me pidieron esto en los comentarios' (parte 3) + reveal de espaldas, con voz en off",
+   "tema": "Parte 3 del ganador 'regálale su profesión': psicóloga, fonoaudióloga y profe de educación física (Profe Leo, con modelo); 'comenta tu profesión y la hacemos en la parte 4'",
+   "carpeta": "2026-12-28-1000-profesiones-parte3",
+   "spec": "specs/p28_1.json",
+   "por_que": "'Profesiones' es lo que más rinde en TikTok (595 y 472 vistas, partes 1 y 2). Una serie con parte 3 y la promesa de una parte 4 hace que la gente comente su profesión para verse en el próximo video.",
+   "voz_en_off": "¿Eres psicóloga, fonoaudióloga o profe de educación física? ¡Me pidieron más profesiones! Tu profesión en la espalda y dibujitos en las mangas. Comenta la tuya y escríbenos por WhatsApp.",
+   "captions": {
+    "instagram": "Me pidieron más profesiones en los comentarios… ¡parte 3! 🙌💗\n\n🧠 Psicóloga: su árbol, su frase y dibujitos en las mangas\n🗣️ Fonoaudióloga: colores, íconos y «comunicación que transforma vidas»\n⚽ Profe de educación física: su nombre en la espalda con lo que más le gusta\n\nCada detalle se elige (color, nombre, frase, dibujos). Estampado DTF en polerón canguro. Te mostramos la maqueta antes de producir.\n\n¿Cuál es tu profesión? Coméntala 👇 y la hacemos en la parte 4\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #estampadodtf #santiagochile",
+    "facebook": "Me pidieron más profesiones en los comentarios… ¡parte 3! 🙌💗\n\n🧠 Psicóloga: su árbol, su frase y dibujitos en las mangas\n🗣️ Fonoaudióloga: colores, íconos y «comunicación que transforma vidas»\n⚽ Profe de educación física: su nombre en la espalda con lo que más le gusta\n\nCada detalle se elige (color, nombre, frase, dibujos). Estampado DTF en polerón canguro. Te mostramos la maqueta antes de producir.\n\n¿Cuál es tu profesión? Coméntala 👇 y la hacemos en la parte 4\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #estampadodtf #santiagochile",
+    "tiktok": "Me pidieron más profesiones en los comentarios… ¡parte 3! 🙌💗\n\n🧠 Psicóloga: su árbol, su frase y dibujitos en las mangas\n🗣️ Fonoaudióloga: colores, íconos y «comunicación que transforma vidas»\n⚽ Profe de educación física: su nombre en la espalda con lo que más le gusta\n\nCada detalle se elige (color, nombre, frase, dibujos). Estampado DTF en polerón canguro. Te mostramos la maqueta antes de producir.\n\n¿Cuál es tu profesión? Coméntala 👇 y la hacemos en la parte 4\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #estampadodtf #santiagochile"
+   },
+   "audio_ig": "Coming Up Roses Harry Styles",
+   "audio_candidatos": [
+    "Coming Up Roses Harry Styles",
+    "Hello Sunshine Trout Recording",
+    "Summer Love Justin Timberlake",
+    "What Was I Made For? (Epilogue) Mark Ronson",
+    "Human Nature Michael Jackson"
+   ],
+   "audio_respaldo": "happy / upbeat",
+   "audio_motivo": "Pista alegre y luminosa para la serie de profesiones; 'Coming Up Roses' acompañó la parte 2 (471 vistas TikTok) y da continuidad de serie. Respaldo instrumental alegre bajo la voz.",
+   "tiktok_formato": "fotos",
+   "ia": false,
+   "fuente": "diseños de ejemplo del Drive (Psicóloga, Fonoaudióloga, Profe Leo), recortes nuevos, mejorados con IA local",
+   "aviso": "La modelo/rostro: el diseño 'Profe Leo' trae un modelo y el nombre 'Leo'. Si es un cliente real o no hay autorización, responde NO 1.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/portada.jpg"
+   },
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "programada",
+   "metricool": [
     {
-      "numero": 1,
-      "hora": "10:00",
-      "publico": "personas",
-      "formato": "reel 'me pidieron esto en los comentarios' (parte 3) + reveal de espaldas, con voz en off",
-      "tema": "Parte 3 del ganador 'regálale su profesión': psicóloga, fonoaudióloga y profe de educación física (Profe Leo, con modelo); 'comenta tu profesión y la hacemos en la parte 4'",
-      "carpeta": "2026-12-28-1000-profesiones-parte3",
-      "spec": "specs/p28_1.json",
-      "por_que": "'Profesiones' es lo que más rinde en TikTok (595 y 472 vistas, partes 1 y 2). Una serie con parte 3 y la promesa de una parte 4 hace que la gente comente su profesión para verse en el próximo video.",
-      "voz_en_off": "¿Eres psicóloga, fonoaudióloga o profe de educación física? ¡Me pidieron más profesiones! Tu profesión en la espalda y dibujitos en las mangas. Comenta la tuya y escríbenos por WhatsApp.",
-      "captions": {
-        "instagram": "Me pidieron más profesiones en los comentarios… ¡parte 3! 🙌💗\n\n🧠 Psicóloga: su árbol, su frase y dibujitos en las mangas\n🗣️ Fonoaudióloga: colores, íconos y «comunicación que transforma vidas»\n⚽ Profe de educación física: su nombre en la espalda con lo que más le gusta\n\nCada detalle se elige (color, nombre, frase, dibujos). Estampado DTF en polerón canguro. Te mostramos la maqueta antes de producir.\n\n¿Cuál es tu profesión? Coméntala 👇 y la hacemos en la parte 4\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #estampadodtf #santiagochile",
-        "facebook": "Me pidieron más profesiones en los comentarios… ¡parte 3! 🙌💗\n\n🧠 Psicóloga: su árbol, su frase y dibujitos en las mangas\n🗣️ Fonoaudióloga: colores, íconos y «comunicación que transforma vidas»\n⚽ Profe de educación física: su nombre en la espalda con lo que más le gusta\n\nCada detalle se elige (color, nombre, frase, dibujos). Estampado DTF en polerón canguro. Te mostramos la maqueta antes de producir.\n\n¿Cuál es tu profesión? Coméntala 👇 y la hacemos en la parte 4\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #estampadodtf #santiagochile",
-        "tiktok": "Me pidieron más profesiones en los comentarios… ¡parte 3! 🙌💗\n\n🧠 Psicóloga: su árbol, su frase y dibujitos en las mangas\n🗣️ Fonoaudióloga: colores, íconos y «comunicación que transforma vidas»\n⚽ Profe de educación física: su nombre en la espalda con lo que más le gusta\n\nCada detalle se elige (color, nombre, frase, dibujos). Estampado DTF en polerón canguro. Te mostramos la maqueta antes de producir.\n\n¿Cuál es tu profesión? Coméntala 👇 y la hacemos en la parte 4\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #regalospersonalizados #estampadodtf #santiagochile"
-      },
-      "audio_ig": "Coming Up Roses Harry Styles",
-      "audio_candidatos": [
-        "Coming Up Roses Harry Styles",
-        "Hello Sunshine Trout Recording",
-        "Summer Love Justin Timberlake",
-        "What Was I Made For? (Epilogue) Mark Ronson",
-        "Human Nature Michael Jackson"
-      ],
-      "audio_respaldo": "happy / upbeat",
-      "audio_motivo": "Pista alegre y luminosa para la serie de profesiones; 'Coming Up Roses' acompañó la parte 2 (471 vistas TikTok) y da continuidad de serie. Respaldo instrumental alegre bajo la voz.",
-      "tiktok_formato": "fotos",
-      "ia": false,
-      "fuente": "diseños de ejemplo del Drive (Psicóloga, Fonoaudióloga, Profe Leo), recortes nuevos, mejorados con IA local",
-      "aviso": "La modelo/rostro: el diseño 'Profe Leo' trae un modelo y el nombre 'Leo'. Si es un cliente real o no hay autorización, responde NO 1.",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/4x5_05.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/9x16_05.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1000-profesiones-parte3/portada.jpg"
-      },
-      "con_voz": true,
-      "instagram_como_reel": true,
-      "estado": "pendiente_programar",
-      "metricool": []
+     "red": "instagram",
+     "id": 488975795,
+     "uuid": "2467981417472476846",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2467981417472476846"
     },
     {
-      "numero": 2,
-      "hora": "15:00",
-      "publico": "empresas",
-      "formato": "reel B2B de nicho con temporada (obras de enero) 1-2-3: maquetas + catálogo + pedido real, con voz en off",
-      "tema": "Constructoras, contratistas, maestros y técnicos: 'En enero arrancan las obras' — 1) polera piqué con tu logo 2) polerón con tu logo 3) jockeys con nombre o logo (+ termos y botellas UV DTF)",
-      "carpeta": "2026-12-28-1500-constructoras-enero",
-      "spec": "specs/p28_2.json",
-      "por_que": "El B2B de oficios rindió muy bien (talleres mecánicos 378 vistas en TikTok y 169 en Facebook; gimnasios 436). La construcción es el rubro con mejores expectativas de contratación para el 1er trimestre de 2027 (ManpowerGroup, Pauta 10-12): equipos nuevos que necesitan uniforme.",
-      "voz_en_off": "¿Tienes una constructora o eres contratista? En enero arrancan las obras. Tu equipo con polera piqué, polerón y jockey con tu logo. Mándanos tu logo por WhatsApp y te mostramos la maqueta.",
-      "captions": {
-        "instagram": "¿Tienes una constructora o eres contratista? 🏗️ En enero arrancan las obras… y llega gente nueva al equipo 👷\n\nSegún la encuesta de ManpowerGroup, la construcción es el rubro con mejores expectativas de contratación para el primer trimestre de 2027.\n\n1️⃣ Polera piqué con tu logo, en el color de tu empresa\n2️⃣ Polerón con tu logo para las mañanas\n3️⃣ Jockeys para el sol, con el nombre de cada uno o con tu logo\n➕ También termos y botellas con tu logo en UV DTF\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Cuántas personas tiene tu equipo? Cuéntanos 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #constructora #emprendimientochileno #santiagochile",
-        "facebook": "¿Tienes una constructora o eres contratista? 🏗️ En enero arrancan las obras… y llega gente nueva al equipo 👷\n\nSegún la encuesta de ManpowerGroup, la construcción es el rubro con mejores expectativas de contratación para el primer trimestre de 2027.\n\n1️⃣ Polera piqué con tu logo, en el color de tu empresa\n2️⃣ Polerón con tu logo para las mañanas\n3️⃣ Jockeys para el sol, con el nombre de cada uno o con tu logo\n➕ También termos y botellas con tu logo en UV DTF\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Cuántas personas tiene tu equipo? Cuéntanos 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #constructora #emprendimientochileno #santiagochile",
-        "tiktok": "¿Tienes una constructora o eres contratista? 🏗️ En enero arrancan las obras… y llega gente nueva al equipo 👷\n\nSegún la encuesta de ManpowerGroup, la construcción es el rubro con mejores expectativas de contratación para el primer trimestre de 2027.\n\n1️⃣ Polera piqué con tu logo, en el color de tu empresa\n2️⃣ Polerón con tu logo para las mañanas\n3️⃣ Jockeys para el sol, con el nombre de cada uno o con tu logo\n➕ También termos y botellas con tu logo en UV DTF\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Cuántas personas tiene tu equipo? Cuéntanos 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #constructora #emprendimientochileno #santiagochile"
-      },
-      "audio_ig": "Can I Ride SIDEPIECE",
-      "audio_candidatos": [
-        "Can I Ride SIDEPIECE",
-        "Numbers TEMPOREX",
-        "Three Hand Jack Brian Withycombe",
-        "Busy Woman Sabrina Carpenter",
-        "Hello Sunshine Trout Recording"
-      ],
-      "audio_respaldo": "upbeat / energetic",
-      "audio_motivo": "Ritmo enérgico de 'manos a la obra' bajo la voz; 'Can I Ride' acompañó al taller mecánico (378 TikTok). 'Busy Woman' viene del trend 'January Content Ideas' (New Engen, dic. 2026) si la biblioteca la tiene.",
-      "tiktok_formato": "video",
-      "ia": false,
-      "fuente": "maquetas propias con logo inventado 'Cerro Alto' (referencial), catálogo de poleras piqué y pedido real de jockeys con nombres, mejorados con IA local",
-      "aviso": "Los jockeys rojos muestran nombres de un pedido real (Santino, Salvador, Marían Belén, Gabriela, Martín; usados el 15-12). Si no hay autorización, responde NO 2. 'Cerro Alto' es un logo de ejemplo inventado.",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_05.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_05.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/portada.jpg"
-      },
-      "con_voz": true,
-      "instagram_como_reel": true,
-      "estado": "pendiente_programar",
-      "metricool": []
+     "red": "facebook",
+     "id": 488975817,
+     "uuid": "-4011638617081232786",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4011638617081232786"
     },
     {
-      "numero": 3,
-      "hora": "19:30",
-      "publico": "personas",
-      "formato": "reel POV emocional de Año Nuevo + reveal de detalle (pecho → mangas → puesto) con modelo + 'comenta en una palabra', con voz en off",
-      "tema": "'¿Este año fue difícil, pero llegaste igual?' — empieza el 2027 'Bendecida' (o tu palabra): polerón blanco con mariposa en el pecho y mariposas por las mangas; comenta en una palabra cómo quieres tu 2027",
-      "carpeta": "2026-12-28-1930-bendecida-2027",
-      "spec": "specs/p28_3.json",
-      "por_que": "La emoción con una persona concreta es lo que gana (mamá/abuela 726, mamá 227 en FB). La pregunta 'en una palabra' es la más fácil de comentar en la semana de Año Nuevo, y abre el pedido a 'tu palabra'.",
-      "voz_en_off": "Si este año fue difícil, pero llegaste igual, ¡esto es para ti! Empieza el 2027 bendecida, con mariposas en el pecho y en las mangas. Comenta en una palabra cómo quieres tu año.",
-      "captions": {
-        "instagram": "¿Este año fue difícil… pero llegaste igual? 🦋 Entonces empieza el 2027 bendecida 💗\n\n✨ En el pecho: «Bendecida» con una mariposa a todo color (o la palabra que tú elijas)\n✨ En las mangas: mariposas que suben por el brazo\n\nEstampado DTF en polerón canguro. Cada detalle se elige y te mostramos la maqueta antes de producir.\n\nEn UNA palabra: ¿cómo quieres tu 2027? Coméntala 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #añonuevo #ropapersonalizada #santiagochile",
-        "facebook": "¿Este año fue difícil… pero llegaste igual? 🦋 Entonces empieza el 2027 bendecida 💗\n\n✨ En el pecho: «Bendecida» con una mariposa a todo color (o la palabra que tú elijas)\n✨ En las mangas: mariposas que suben por el brazo\n\nEstampado DTF en polerón canguro. Cada detalle se elige y te mostramos la maqueta antes de producir.\n\nEn UNA palabra: ¿cómo quieres tu 2027? Coméntala 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #añonuevo #ropapersonalizada #santiagochile",
-        "tiktok": "¿Este año fue difícil… pero llegaste igual? 🦋 Entonces empieza el 2027 bendecida 💗\n\n✨ En el pecho: «Bendecida» con una mariposa a todo color (o la palabra que tú elijas)\n✨ En las mangas: mariposas que suben por el brazo\n\nEstampado DTF en polerón canguro. Cada detalle se elige y te mostramos la maqueta antes de producir.\n\nEn UNA palabra: ¿cómo quieres tu 2027? Coméntala 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #añonuevo #ropapersonalizada #santiagochile"
-      },
-      "audio_ig": "Rose Petal Love (Instrumental) Shuba",
-      "audio_candidatos": [
-        "Rose Petal Love (Instrumental) Shuba",
-        "What Was I Made For? (Epilogue) Mark Ronson",
-        "Seabird Innovations",
-        "December Magic Peaceful Reveries",
-        "Boom Clap Charli XCX"
-      ],
-      "audio_respaldo": "dreamy / emotional",
-      "audio_motivo": "Instrumental soñadora (audioId 608334931793444, probada con mariposas) bajo una voz emotiva; 'What Was I Made For? (Epilogue)' y 'Seabird' vienen de los trends de Año Nuevo (New Engen, dic. 2026).",
-      "tiktok_formato": "fotos",
-      "ia": false,
-      "fuente": "foto de diseño de ejemplo del Drive (Bendecida.jpeg, con modelo) + recortes nuevos de pecho y manga, mejorados con IA local",
-      "aviso": "Modelo del diseño de ejemplo del Drive (Bendecida.jpeg, usada el 19-12: se repite en menos de 14 días porque el banco con personas está agotado). Si la foto no se puede usar, responde NO 3.",
-      "media": {
-        "4x5": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_05.jpg"
-        ],
-        "9x16": [
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_01.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_02.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_03.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_04.jpg",
-          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_05.jpg"
-        ],
-        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/reel.mp4",
-        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/portada.jpg"
-      },
-      "con_voz": true,
-      "instagram_como_reel": true,
-      "estado": "pendiente_programar",
-      "metricool": []
+     "red": "tiktok",
+     "id": 488975864,
+     "uuid": "-4468611351673878175",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4468611351673878175"
     }
-  ]
+   ],
+   "audio_ig_usado": "Hello Sunshine – Trout Recording (music, 502753367042819, 18%/100%); 'Coming Up Roses Harry Styles' solo existe como original_sound (comprobado antes), se pasó al 2.º candidato",
+   "control_voz": "mean_volume -18.6/-18.7/-18.5 dB OK"
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "empresas",
+   "formato": "reel B2B de nicho con temporada (obras de enero) 1-2-3: maquetas + catálogo + pedido real, con voz en off",
+   "tema": "Constructoras, contratistas, maestros y técnicos: 'En enero arrancan las obras' — 1) polera piqué con tu logo 2) polerón con tu logo 3) jockeys con nombre o logo (+ termos y botellas UV DTF)",
+   "carpeta": "2026-12-28-1500-constructoras-enero",
+   "spec": "specs/p28_2.json",
+   "por_que": "El B2B de oficios rindió muy bien (talleres mecánicos 378 vistas en TikTok y 169 en Facebook; gimnasios 436). La construcción es el rubro con mejores expectativas de contratación para el 1er trimestre de 2027 (ManpowerGroup, Pauta 10-12): equipos nuevos que necesitan uniforme.",
+   "voz_en_off": "¿Tienes una constructora o eres contratista? En enero arrancan las obras. Tu equipo con polera piqué, polerón y jockey con tu logo. Mándanos tu logo por WhatsApp y te mostramos la maqueta.",
+   "captions": {
+    "instagram": "¿Tienes una constructora o eres contratista? 🏗️ En enero arrancan las obras… y llega gente nueva al equipo 👷\n\nSegún la encuesta de ManpowerGroup, la construcción es el rubro con mejores expectativas de contratación para el primer trimestre de 2027.\n\n1️⃣ Polera piqué con tu logo, en el color de tu empresa\n2️⃣ Polerón con tu logo para las mañanas\n3️⃣ Jockeys para el sol, con el nombre de cada uno o con tu logo\n➕ También termos y botellas con tu logo en UV DTF\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Cuántas personas tiene tu equipo? Cuéntanos 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #constructora #emprendimientochileno #santiagochile",
+    "facebook": "¿Tienes una constructora o eres contratista? 🏗️ En enero arrancan las obras… y llega gente nueva al equipo 👷\n\nSegún la encuesta de ManpowerGroup, la construcción es el rubro con mejores expectativas de contratación para el primer trimestre de 2027.\n\n1️⃣ Polera piqué con tu logo, en el color de tu empresa\n2️⃣ Polerón con tu logo para las mañanas\n3️⃣ Jockeys para el sol, con el nombre de cada uno o con tu logo\n➕ También termos y botellas con tu logo en UV DTF\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Cuántas personas tiene tu equipo? Cuéntanos 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #constructora #emprendimientochileno #santiagochile",
+    "tiktok": "¿Tienes una constructora o eres contratista? 🏗️ En enero arrancan las obras… y llega gente nueva al equipo 👷\n\nSegún la encuesta de ManpowerGroup, la construcción es el rubro con mejores expectativas de contratación para el primer trimestre de 2027.\n\n1️⃣ Polera piqué con tu logo, en el color de tu empresa\n2️⃣ Polerón con tu logo para las mañanas\n3️⃣ Jockeys para el sol, con el nombre de cada uno o con tu logo\n➕ También termos y botellas con tu logo en UV DTF\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n\n¿Cuántas personas tiene tu equipo? Cuéntanos 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #constructora #emprendimientochileno #santiagochile"
+   },
+   "audio_ig": "Can I Ride SIDEPIECE",
+   "audio_candidatos": [
+    "Can I Ride SIDEPIECE",
+    "Numbers TEMPOREX",
+    "Three Hand Jack Brian Withycombe",
+    "Busy Woman Sabrina Carpenter",
+    "Hello Sunshine Trout Recording"
+   ],
+   "audio_respaldo": "upbeat / energetic",
+   "audio_motivo": "Ritmo enérgico de 'manos a la obra' bajo la voz; 'Can I Ride' acompañó al taller mecánico (378 TikTok). 'Busy Woman' viene del trend 'January Content Ideas' (New Engen, dic. 2026) si la biblioteca la tiene.",
+   "tiktok_formato": "video",
+   "ia": false,
+   "fuente": "maquetas propias con logo inventado 'Cerro Alto' (referencial), catálogo de poleras piqué y pedido real de jockeys con nombres, mejorados con IA local",
+   "aviso": "Los jockeys rojos muestran nombres de un pedido real (Santino, Salvador, Marían Belén, Gabriela, Martín; usados el 15-12). Si no hay autorización, responde NO 2. 'Cerro Alto' es un logo de ejemplo inventado.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1500-constructoras-enero/portada.jpg"
+   },
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 488976817,
+     "uuid": "-2287060098167058773",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2287060098167058773"
+    },
+    {
+     "red": "facebook",
+     "id": 488976831,
+     "uuid": "-2272184323871453604",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2272184323871453604"
+    },
+    {
+     "red": "tiktok",
+     "id": 488976845,
+     "uuid": "3239973723241401746",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3239973723241401746"
+    }
+   ],
+   "audio_ig_usado": "Three Hand Jack – Brian Withycombe (music, 721036051671610, 18%/100%); 'Can I Ride SIDEPIECE' y 'Numbers TEMPOREX' solo existen como original_sound (comprobado antes), se pasó al 3.er candidato",
+   "control_voz": "mean_volume -18.6/-18.7/-18.5 dB OK"
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel POV emocional de Año Nuevo + reveal de detalle (pecho → mangas → puesto) con modelo + 'comenta en una palabra', con voz en off",
+   "tema": "'¿Este año fue difícil, pero llegaste igual?' — empieza el 2027 'Bendecida' (o tu palabra): polerón blanco con mariposa en el pecho y mariposas por las mangas; comenta en una palabra cómo quieres tu 2027",
+   "carpeta": "2026-12-28-1930-bendecida-2027",
+   "spec": "specs/p28_3.json",
+   "por_que": "La emoción con una persona concreta es lo que gana (mamá/abuela 726, mamá 227 en FB). La pregunta 'en una palabra' es la más fácil de comentar en la semana de Año Nuevo, y abre el pedido a 'tu palabra'.",
+   "voz_en_off": "Si este año fue difícil, pero llegaste igual, ¡esto es para ti! Empieza el 2027 bendecida, con mariposas en el pecho y en las mangas. Comenta en una palabra cómo quieres tu año.",
+   "captions": {
+    "instagram": "¿Este año fue difícil… pero llegaste igual? 🦋 Entonces empieza el 2027 bendecida 💗\n\n✨ En el pecho: «Bendecida» con una mariposa a todo color (o la palabra que tú elijas)\n✨ En las mangas: mariposas que suben por el brazo\n\nEstampado DTF en polerón canguro. Cada detalle se elige y te mostramos la maqueta antes de producir.\n\nEn UNA palabra: ¿cómo quieres tu 2027? Coméntala 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #añonuevo #ropapersonalizada #santiagochile",
+    "facebook": "¿Este año fue difícil… pero llegaste igual? 🦋 Entonces empieza el 2027 bendecida 💗\n\n✨ En el pecho: «Bendecida» con una mariposa a todo color (o la palabra que tú elijas)\n✨ En las mangas: mariposas que suben por el brazo\n\nEstampado DTF en polerón canguro. Cada detalle se elige y te mostramos la maqueta antes de producir.\n\nEn UNA palabra: ¿cómo quieres tu 2027? Coméntala 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #añonuevo #ropapersonalizada #santiagochile",
+    "tiktok": "¿Este año fue difícil… pero llegaste igual? 🦋 Entonces empieza el 2027 bendecida 💗\n\n✨ En el pecho: «Bendecida» con una mariposa a todo color (o la palabra que tú elijas)\n✨ En las mangas: mariposas que suben por el brazo\n\nEstampado DTF en polerón canguro. Cada detalle se elige y te mostramos la maqueta antes de producir.\n\nEn UNA palabra: ¿cómo quieres tu 2027? Coméntala 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #poleronpersonalizado #añonuevo #ropapersonalizada #santiagochile"
+   },
+   "audio_ig": "Rose Petal Love (Instrumental) Shuba",
+   "audio_candidatos": [
+    "Rose Petal Love (Instrumental) Shuba",
+    "What Was I Made For? (Epilogue) Mark Ronson",
+    "Seabird Innovations",
+    "December Magic Peaceful Reveries",
+    "Boom Clap Charli XCX"
+   ],
+   "audio_respaldo": "dreamy / emotional",
+   "audio_motivo": "Instrumental soñadora (audioId 608334931793444, probada con mariposas) bajo una voz emotiva; 'What Was I Made For? (Epilogue)' y 'Seabird' vienen de los trends de Año Nuevo (New Engen, dic. 2026).",
+   "tiktok_formato": "fotos",
+   "ia": false,
+   "fuente": "foto de diseño de ejemplo del Drive (Bendecida.jpeg, con modelo) + recortes nuevos de pecho y manga, mejorados con IA local",
+   "aviso": "Modelo del diseño de ejemplo del Drive (Bendecida.jpeg, usada el 19-12: se repite en menos de 14 días porque el banco con personas está agotado). Si la foto no se puede usar, responde NO 3.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/d59fe3ef11ee05af44f71200f136912bd52bcb13/publicaciones/2026-12-28-1930-bendecida-2027/portada.jpg"
+   },
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "programada",
+   "metricool": [
+    {
+     "red": "instagram",
+     "id": 488976871,
+     "uuid": "-238493445609930161",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-238493445609930161"
+    },
+    {
+     "red": "facebook",
+     "id": 488976894,
+     "uuid": "9199962689451673717",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=9199962689451673717"
+    },
+    {
+     "red": "tiktok",
+     "id": 488976916,
+     "uuid": "-5998469541716210780",
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5998469541716210780"
+    }
+   ],
+   "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (music, 608334931793444, 18%/100%)",
+   "control_voz": "mean_volume -18.6/-18.7/-18.5 dB OK"
+  }
+ ],
+ "respuestas_procesadas": [],
+ "cambios": [
+  "2026-12-27 20:06: sin respuestas de Sara; marca SaraVibes verificada (FB/IG/TikTok OK); voz OK en los 3 reels; contacto OK; 3 publicaciones programadas en IG (Reel), FB (Reel) y TikTok."
+ ]
 }
