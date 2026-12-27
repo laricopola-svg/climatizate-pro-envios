@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a2b487221396a9e",
   "enviado": "2026-12-26T20:05:00-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-27T12:04:00-03:00",
+  "ultima_revision": "2026-12-27T13:04:00-03:00",
   "aprendizaje": "Semana 19–26/12 (Metricool; posts del 26/12 aún sin datos; Instagram solo devuelve datos por Reel del 19/12 'directoras de jardín': 47 vistas, 32 alcance, 5 interacciones, skip 75 %). TIKTOK mejores: 'mamá ahora abuela' 726 (19/12 19:30, fotos; 1 en TKPO10), 'regálale su profesión' 595 (20/12 19:30, video), 'profesiones parte 2 / me pidieron en los comentarios' 471 (23/12 15:00, fotos), 'organiza la Navidad' 464 (24/12 10:00, fotos; subió de 156), gimnasios B2B 436 (22/12 15:00, video). Peores: '25 con sueño y recalentado' 33 (25/12 10:00, video), 'hermana atrasada' 43, cabañas/tours B2B 115, jardines marzo B2B 137 y tía del jardín Nochebuena 144 (aún sumando). FACEBOOK mejores: dibujo tía 207, hermanos 199, '25 con sueño' 195, mamá fotos 193, tía jardín 189, jardines marzo B2B 183; peores: vacaciones en pareja 0, cabañas 1, pareja 'no me regales nada' 4, organiza Navidad 6, gimnasios 9. PATRÓN: (1) persona concreta + emoción (mamá/abuela, profesión, tía) gana en TikTok; (2) parejas fallan en las 2 redes (0–4 en FB) → se dejan fuera; (3) el humor de fecha rinde en FB pero no en TikTok; (4) video vs fotos en TikTok sigue parejo (top 5: 3 fotos, 2 video); (5) B2B de nicho rinde en FB más que en TikTok. APLICADO al 27/12 (domingo, 3 personas): 10:00 dato útil del momento (mascotas y fuegos artificiales) + pedido real de mascota; 15:00 recap de fin de año con identidad 'elige 1-4' y modelo; 19:30 una profesión concreta (asistente de párvulos) con modelo y reveal de detalle, continuando el ganador 'profesiones'.",
   "canva_ia": "sin cupo / error: el 26-12 ~19:50 generate-image (mujer en living con su perro con bandana 'LUNA') volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
   "investigacion": "27-12 (domingo): semana previa a Año Nuevo. Colmevet (Pauta, 17-12): 7 recomendaciones para mascotas en fiestas, incl. 'verificar el microchip, la placa con teléfono y la inscripción en el Registro Nacional de Mascotas' y espacio protegido por los fuegos artificiales; Chilevisión/24 Horas/CNN Chile con notas similares. Chile.travel (23-10) Año Nuevo 2027 en destinos urbanos y costeros; show Torre Entel (La Tercera). Tendencias: New Engen (4-12) Año Nuevo: 2026 Recap Montages, Accomplishment Cakes ('What Was I Made For? (Epilogue)' instrumental), Boom Clap Confetti Pop, resoluciones en carrusel ('Seabird' Innovations), 'Busy Woman' Sabrina Carpenter, 12 uvas. SocialPilot Reels (14-12): December Magic y Hot Cocoa Swing (Peaceful Reveries, instrumentales), Human Nature, Summer Love; 'ChatGPT Wrapped', 'December really said…'. SocialPilot TikTok (15-25-12): boom clap (sped-up), Christmas – Cipta Santika (instrumental), Deck the Halls x Blow the Whistle. Virlo: '2026 recap movie credits' (CapCut) archivado. Competencia local: sin métricas públicas nuevas.",
@@ -259,6 +259,10 @@
     {
       "fecha": "2026-12-27T12:04:00-03:00",
       "detalle": "Revisión 12:00: sin respuestas de Sara en el hilo (solo 2 mensajes enviados); Metricool: las 3 de las 10:00 PUBLISHED, las 6 de 15:00 y 19:30 PENDING (draft false); nada que cambiar."
+    },
+    {
+      "fecha": "2026-12-27T13:04:00-03:00",
+      "detalle": "Revisión 13:00: sin respuestas de Sara en el hilo (solo 2 mensajes enviados); las 3 publicaciones siguen programadas; nada que cambiar."
     }
   ]
 }
