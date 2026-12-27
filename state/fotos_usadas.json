@@ -228,6 +228,11 @@
    "fecha": "2026-12-04",
    "carpeta": "publicaciones/2026-12-04-1500-juego-olfato-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-27",
+   "carpeta": "publicaciones/2026-12-27-1100-pliegues-verano-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_042.jpg": [
@@ -272,6 +277,11 @@
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-1100-kit-emergencia-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-27",
+   "carpeta": "publicaciones/2026-12-27-1100-pliegues-verano-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_038.jpg": [
@@ -293,6 +303,11 @@
   {
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-1100-kit-emergencia-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-27",
+   "carpeta": "publicaciones/2026-12-27-1100-pliegues-verano-bully",
    "portada": false
   }
  ],
@@ -2137,6 +2152,13 @@
     "carpeta": "publicaciones/2026-12-23-1100-cuenta-regresiva-nombres",
     "portada": false
    }
+  ],
+  "11M793UK3ihCK-IAAomutGSUvM5msMX54": [
+   {
+    "fecha": "2026-12-27",
+    "titulo": "TeamFS_sem22dic_dakota_cachorros.jpg",
+    "hora": "2030"
+   }
   ]
  },
  "banco/american-bully/bully_050.jpg": [
@@ -2341,6 +2363,11 @@
   {
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-1100-kit-emergencia-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-27",
+   "carpeta": "publicaciones/2026-12-27-1100-pliegues-verano-bully",
    "portada": false
   }
  ],
@@ -3449,6 +3476,14 @@
    "carpeta": "publicaciones/2026-12-26-1100-fuegos-5-dias-cane-corso",
    "portada": true,
    "nombre": "TeamFS_sem22dic_R5_fuegos_5_dias.mp4"
+  }
+ ],
+ "drive:11M793UK3ihCK-IAAomutGSUvM5msMX54": [
+  {
+   "fecha": "2026-12-27",
+   "carpeta": "publicaciones/2026-12-27-2030-diciembre-really-said",
+   "portada": false,
+   "nombre": "TeamFS_sem22dic_dakota_cachorros.jpg"
   }
  ]
 }

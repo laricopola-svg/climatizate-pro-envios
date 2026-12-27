@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Verano · American Bully",
+   "title": "Las arrugas de tu Bully en verano: lo que esconden",
+   "title_size": 70,
+   "subtitle": "Calor + babas + humedad = piel irritada. 4 datos que nadie te cuenta.",
+   "cta": "Desliza →"
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_017.jpg",
+   "fy": 0.3,
+   "label": "Dato 1",
+   "headline": "Cada pliegue es una mini sauna",
+   "body": "Entre arruga y arruga se juntan calor, sudor, babas y polvo. Con 30° la piel no respira y se irrita rápido."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_038.jpg",
+   "fy": 0.5,
+   "label": "Dato 2",
+   "headline": "Revísalos 2 veces por semana",
+   "body": "Abre el pliegue con dos dedos: piel rosada, seca y sin olor = todo bien. Si nada o babea mucho, revisa más seguido."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_011.jpg",
+   "fy": 0.5,
+   "label": "Dato 3",
+   "headline": "Limpia suave… y SECA bien",
+   "body": "Gasa húmeda con agua tibia, sin frotar fuerte. Lo clave es secar después: la humedad que queda es la que hace daño."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_060.jpg",
+   "fy": 0.35,
+   "label": "Dato 4",
+   "headline": "Nada de cremas «por si acaso»",
+   "body": "Ni talco, ni alcohol, ni cremas de la casa. Si necesita un producto, que lo indique tu veterinario."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "¿Rojo, mal olor, húmedo o se rasca la cara contra el piso?",
+   "body": "Eso ya no es mugre. Consulta a tu veterinario y no lo tapes con remedios caseros."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Tu Bully se deja limpiar la cara?",
+   "highlight": "Comenta ARRUGA si en tu casa es una negociación diaria",
+   "bullets": [
+    "Guarda esto para el verano",
+    "Comparte con quien tiene un Bully arrugado",
+    "Síguenos: humor y datos de molosos todos los días"
+   ]
+  }
+ ]
+}
