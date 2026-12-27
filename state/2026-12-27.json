@@ -1,0 +1,139 @@
+{
+ "fecha": "2026-12-27",
+ "dia": "domingo (impar: Bully 11:00 y 20:30, Cane Corso 15:00)",
+ "threadId": "1a2b6e11fd353407",
+ "messageId": "1a2b6e11fd353407",
+ "correo": "[TeamFS] Propuesta 2026-12-27 – responde OK para publicar -> fcosotog7@gmail.com",
+ "campana_camada": {
+  "dia": "16 pausada: sin lista de nombres del dueño; la camada aparece en el Reel 20:30 (Dakota con cachorros, foto Drive)",
+  "siguiente": "Lun 28: reveal de nombres si llega la lista; si no, pedir video/fotos nuevas de los 12 (~3 semanas)"
+ },
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (26-dic Reel)",
+  "15:00": "imagen única IA (26-dic carrusel foto real)",
+  "20:30": "Reel foto real (26-dic carrusel IA)"
+ },
+ "tendencias_usadas": [
+  "Calor y mascotas en Chile (CNN Chile, G5 Noticias, Radio Agricultura dic-2026) -> 11:00 pliegues del Bully en verano",
+  "Propósitos de Año Nuevo 2027 -> 15:00 Guardianes cap. 41 dientes",
+  "Formato IG 'December Really Said…' (SocialPilot dic-2026, 1,8M Reels) -> 20:30 Reel manada",
+  "Audio IG: 'December Magic' (Peaceful Reveries) no encontrado; 'Run Rudolph Run' solo original_sound; se usó 'A December To Remember' – Brian Withycombe 348119120612602 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 27-dic: sin archivos nuevos desde el 21-dic. Usado 11M793UK3ihCK-IAAomutGSUvM5msMX54 (dakota_cachorros.jpg) en Reel 20:30. Material de la semana del 22-dic agotado salvo R3 (descartado). Pedido material nuevo en el correo.",
+ "errores": [
+  "add_repo no disponible como herramienta; clone/push funcionaron",
+  "Canva generate-image falló 2 veces (respuesta sin jobId); Vercel AI Gateway sin equipos: 15:00 con imagen IA reutilizada MAHZwbedLFc (13 días desde último uso, excepción a la regla de 14)",
+  "fotos.py: bully_038 rechazada como portada (<30 días): portada de diseño",
+  "Miniaturas de Canva no descargables (export-download.canva.com bloqueado por proxy): la imagen 15:00 se envió por URL de export directamente a Metricool"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Educativo Bully 'Las arrugas de tu Bully en verano: lo que esconden' (mini sauna; revisar 2 veces/semana; limpiar suave y SECAR; nada de talco/alcohol/cremas caseras) + Dato rojo/olor/húmedo/se rasca -> veterinario; CTA ARRUGA",
+   "raza": "American Bully (banco, sin nombrar)",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_017, bully_038, bully_011, bully_060",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-27-1100-pliegues-verano-bully",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-27-1100-pliegues-verano-bully/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-27-1100-pliegues-verano-bully/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-27-1100-pliegues-verano-bully/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-27-1100-pliegues-verano-bully/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-27-1100-pliegues-verano-bully/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-27-1100-pliegues-verano-bully/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-27-1100-pliegues-verano-bully/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 487945722,
+     "uuid": "3443242551176676289",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 41 'Queen estrena look 2027… ¿y los dientes?': cepillado en 4 pasos (solo tocar + premio; pasta para perros nunca humana; círculos suaves colmillos y muelas; meta 3 veces/semana 1 min + juego) + Dato mal aliento fuerte/encía roja o sangra -> veterinario; CTA SONRISA, síguenos cap. 42",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZwbedLFc (Queen bigote/atardecer, calcada de cc_006; último uso 14-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHe6QXDaMw (copia de DAHeuRzjNro) https://www.canva.com/d/dRvYU7kWHk77fA3",
+   "carpeta": "publicaciones/2026-12-27-1500-dientes-2027-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-9760807697093527961.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 487945738,
+     "uuid": "-4677157419834716536",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Humor manada trend 'December Really Said…' (Dakota 12 cachorros turno 24/7; Bella 34° selfie igual; Krypto posó en todas; Kopito 8 meses no sabe qué es el 31; Ragnar durmió todo el mes) + Dato misma rutina entre fiestas baja el estrés antes del 31; CTA cuál de la manada es tu perro",
+   "raza": "American Bully (Ragnar, Dakota, Bella, Krypto, Kopito)",
+   "formato": "Reel 19,2 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (fichas + Drive)",
+   "voz": false,
+   "fuente": "marca/fichas + Drive 11M793UK3ihCK-IAAomutGSUvM5msMX54",
+   "isAiGenerated": false,
+   "audio": "IG A December To Remember – Brian Withycombe 348119120612602 (music), audio 100/video 0; FB sin música; TikTok sonido en la app (sugerido December really said / Run Rudolph Run)",
+   "carpeta": "publicaciones/2026-12-27-2030-diciembre-really-said",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-27-2030-diciembre-really-said/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-3382985416259563319.mp4",
+    "https://static.metricool.com/planner/202612/7551690-file-4633239935634986635.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 487945321,
+     "uuid": "-2901572372379842705",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 487945699,
+     "uuid": "-8039352936211853453",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
