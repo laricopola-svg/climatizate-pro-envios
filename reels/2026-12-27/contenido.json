@@ -1,0 +1,41 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-27",
+ "fecha": "2026-12-27",
+ "hora": "19:00",
+ "pilar": "Tips Midea (serie «Tu Midea puede más #16»)",
+ "tema": "Tu Midea puede más #16: domingo de hasta 34 °C y vuelves del paseo… 3 pasos para llegar a una casa fresca sin disparar la cuenta (el 3 casi nadie lo usa)",
+ "audio_ig": "These Words Natasha Bedingfield",
+ "tiktok_title": "Tu Midea puede más #16: hoy hasta 34 °C, 3 pasos para llegar a una casa fresca",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Cuál vas a usar hoy? Comenta el número o escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg", "pos": [0.35, 0.25], "ajuste": "auto",
+   "chip": "Tu Midea puede más #16", "titulo": "Hoy hasta 34 °C: llega a una casa fresca", "sub": "3 pasos. El 3 casi nadie lo usa.",
+   "voz": "¿Domingo de treinta y cuatro grados? Tu Midea, en tres pasos.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg", "pos": [0.55, 0.2], "ajuste": "auto",
+   "chip": "Paso 1 · App WiFi", "titulo": "Préndelo desde el camino", "sub": "Llegas y ya está bajando.",
+   "voz": "Uno: vienes del paseo… préndelo desde la app.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg", "pos": [0.7, 0.35], "ajuste": "auto",
+   "chip": "Paso 2 · Turbo", "titulo": "Turbo, solo un ratito", "sub": "Para sacar el calor acumulado.",
+   "voz": "Dos: al llegar, Turbo un ratito, no toda la tarde.", "zoom": "in"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": [0.6, 0.2], "ajuste": "auto",
+   "chip": "Paso 3 · ECO+", "titulo": "Ya fresco, pásalo a ECO+", "sub": "El que casi nadie usa.",
+   "voz": "Y tres, ojo… ya fresco, ECO+, y gasta menos.", "zoom": "out"},
+  {"foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": [0.5, 0.0], "ajuste": "completa",
+   "chip": "Así lo dejamos", "titulo": "Bien instalado, aguanta el calorón", "sub": "Ordenado, tu espacio limpio y 6 meses de garantía.",
+   "voz": "Bien instalado, aguanta el calorón sin ir al máximo.", "zoom": "in"},
+  {"foto": null, "pos": [0.5, 0.5], "ajuste": "auto",
+   "chip": "¿Cuál vas a usar hoy?", "titulo": "Comenta el número", "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál vas a usar hoy? Comenta el número… o escríbenos AIRE.", "zoom": "out"}
+ ],
+ "captions": {
+  "instagram": "Midea Airvolution con calor en Santiago ☀️ ¿Domingo de hasta 34 °C y vuelves del paseo? Tu Midea en 3 pasos: 1) préndelo desde el camino con la app WiFi; 2) al llegar, Turbo solo un ratito; 3) el que casi nadie usa: ya fresco, ECO+ y gasta menos. Funciones según modelo y control. ¿Cuál vas a usar hoy? Comenta el número. Mándaselo a quien llega a una casa horno. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #oladecalor #inverter",
+  "facebook": "¿Vuelves del paseo del domingo a una casa que es un horno? ☀️ Meteored (25-dic) da hoy hasta 33 °C en Quinta Normal y más calor en el sur de la región (Paine, Buin, Talagante), con la posibilidad de la primera ola de calor del verano esta semana y un fin de año caluroso. Así usas tu Midea Airvolution para llegar fresco sin disparar la cuenta de la luz: 1) préndelo desde el camino con la app WiFi; 2) al llegar, Turbo solo un ratito para sacar el calor acumulado; 3) el que casi nadie usa: cuando ya está fresco, pásalo a ECO+ y gasta menos. Funciones según modelo y control. Y un equipo con la capacidad justa y bien instalado no tiene que ir al máximo: nosotros instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. Mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál vas a usar hoy? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Midea Airvolution con calor en Santiago: hoy hasta 34 °C, 3 pasos para llegar a una casa fresca sin disparar la cuenta (app WiFi desde el camino, Turbo un ratito y ECO+). Funciones según modelo y control. Instalación de aire acondicionado Inverter frío/calor con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #oladecalor #instalación"
+ }
+}
