@@ -1,8 +1,7 @@
 {"slides":[
-{"tipo":"portada","foto":"/home/claude/svmedia/banco/papa_manos.jpg","pos":[0.5,0.55],"chip":"POV Navidad","titulo":"Tu papá dice que no quiere nada para Navidad…","resaltar":["nada"],"sub":"…hasta que ve los nombres de sus hijos en su polera"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_huellas.jpg","pos":[0.5,0.55],"chip":"Idea 1","titulo":"Huellitas con el nombre de cada hijo","resaltar":["cada hijo"],"sub":"Un color por cada uno."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_manos.jpg","pos":[0.5,0.6],"chip":"Idea 2","titulo":"Este papá increíble pertenece a…","resaltar":["pertenece a"],"sub":"Las manitos y los nombres de quienes lo hacen sentir así."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/padre_abuelo.jpg","pos":[0.5,0.6],"chip":"Idea 3","titulo":"Primero papá, después tata","resaltar":["tata"],"sub":"Hijos arriba, nietos abajo: para el abuelo orgulloso."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_poleron.jpg","pos":[0.5,0.5],"chip":"Idea 4","titulo":"O en polerón, para las noches frescas","resaltar":["polerón"],"sub":"Mismo cariño, más abrigado."},
-{"tipo":"cta","titulo":"¿Qué nombres irían en la polera de tu papá?","resaltar":["tu papá"],"sub":"Cotiza por WhatsApp: eliges diseño y nombres, y te mostramos la maqueta. Pide con tiempo para Navidad."}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/mockups/polo_rojo_logo.jpg","pos":[0.5,0.45],"chip":"Constructoras y contratistas","titulo":"¿En enero arrancan tus obras?","resaltar":["tus obras"],"sub":"Que a tu equipo lo reconozcan en terreno"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/cat_pique_hombre.jpg","ajuste":"completa","chip":"1 · Polera piqué con tu logo","titulo":"En el color de tu empresa","resaltar":["tu empresa"],"sub":"Logo en el pecho y en la espalda, estampado DTF."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/polo_gris_logo.jpg","ajuste":"completa","chip":"2 · Polerón para las mañanas","titulo":"Polerón con tu logo para el equipo","resaltar":["tu logo"],"sub":"Maqueta referencial con logo de ejemplo."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/jockeys_rojos.jpg","ajuste":"completa","chip":"3 · Jockeys para el sol","titulo":"Con el nombre de cada uno o con tu logo","resaltar":["cada uno"],"sub":"Pedido real. Y también termos y botellas con UV DTF."},
+{"tipo":"cta","titulo":"Mándanos tu logo y te mostramos la maqueta","resaltar":["tu logo"],"sub":"Cotiza por WhatsApp. ¿Cuántas personas tiene tu equipo?"}
 ]}
