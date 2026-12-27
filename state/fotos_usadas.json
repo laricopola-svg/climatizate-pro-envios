@@ -95,7 +95,8 @@
     "usada": [
       "2026-11-19",
       "2026-11-27",
-      "2026-12-04"
+      "2026-12-04",
+      "2026-12-28"
     ]
   },
   "1hy-GyKtR-UPWFCRZQNuIux8s0ve3Ulev": {
@@ -211,7 +212,8 @@
     "usada": [
       "2026-11-21",
       "2026-11-29",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-28"
     ]
   },
   "19nyjS2NFIIFFO9mqttOVqmFofdkJNqdC": {
@@ -219,7 +221,8 @@
     "usada": [
       "2026-11-21",
       "2026-11-29",
-      "2026-12-13"
+      "2026-12-13",
+      "2026-12-28"
     ]
   },
   "1QItGq7YX-5EAzVstBbgiOIhTNbbHW9qL": {
@@ -338,7 +341,8 @@
     "nombre": "Polera pique hombre.jpeg",
     "usada": [
       "2026-11-27",
-      "2026-11-30"
+      "2026-11-30",
+      "2026-12-28"
     ]
   },
   "1XNsGVI48ECbn7RbggpmfM5SHFBl3lh0Z": {
@@ -352,7 +356,8 @@
     "usada": [
       "2026-11-27",
       "2026-12-03",
-      "2026-12-05"
+      "2026-12-05",
+      "2026-12-28"
     ]
   },
   "14BVBdbafSFh6ogSpkKdU6gshvLUCWqUm": {
@@ -660,5 +665,7 @@
   "_banco_2026-12-26": "banco/: jockey_logo_negro.jpg (410 Ristorante, última vez 11-12), mockups/polo_negro_logo.jpg (polerón 'Cerro Alto', logo inventado; última vez 28-11), cat_algodon.jpg (09-12) (p1); mama_est.jpg y mama_est_manga.jpg (Drive Día de la madre/7.jpeg, última vez 09-12) (p2); frase_conmigo_misma.jpg (06-12), frase_no_soy_yo.jpg (10-12), mariposas_azul.jpg (11-12) (p3).",
   "_descartadas_25-12": "Drive: sin archivos nuevos (Motocross.png sigue descartada por marca Honda). Canva generate-image sin jobId (1 intento, no se reintentó).",
   "_banco_2026-12-27": "banco/: zeus.jpg, zeus_crop.jpg (17-12) + recorte nuevo zeus_cara.jpg (p1); tia.jpg (17-12), nada_me_asusta_cuerpo.jpg (01-12), pollito_buena_onda.jpg (08-12), paciencia.jpg (18-12) (p2); asistente_parvulos.jpg (Drive, 13-12; asistente_top 21-12) → recortes nuevos asistente_frente_modelo.jpg, asistente_espalda.jpg, asistente_detalles.jpg, asistente_detalles_grid.jpg (p3). Reusos dentro de 14 días porque no hay fotos nuevas con personas.",
-  "_descartadas_26-12": "Drive: sin archivos nuevos (Motocross.png sigue descartada por marca Honda). Canva generate-image sin jobId (1 intento, no se reintentó)."
+  "_descartadas_26-12": "Drive: sin archivos nuevos (Motocross.png sigue descartada por marca Honda). Canva generate-image sin jobId (1 intento, no se reintentó).",
+  "_banco_2026-12-28": "banco/: profe_leo_espalda.jpg, profe_leo.jpg, psicologa.jpg → recorte nuevo psicologa_espalda.jpg, fonoaudiologa.jpg → fono_espalda.jpg (p1; última vez 05-12 y 13-12); mockups/polo_rojo_logo.jpg y polo_gris_logo.jpg ('Cerro Alto', logo inventado; última vez 17-12), cat_pique_hombre.jpg (30-11), jockeys_rojos.jpg (15-12) (p2); bendecida.jpg (19-12, reuso <14 días) + recortes nuevos bendecida_pecho.jpg y bendecida_manga.jpg (p3).",
+  "_descartadas_28-12": "Drive: sin archivos nuevos (Motocross.png sigue descartada por marca Honda). Canva generate-image sin jobId (1 intento, no se reintentó)."
 }
