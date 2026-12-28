@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a2b9aa4e8f15c74",
   "enviado": "2026-12-27T19:41:00-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-28T07:03:00-03:00",
+  "ultima_revision": "2026-12-28T08:03:00-03:00",
   "aprendizaje": "Semana 20–27/12 (Metricool; posts del 27/12 sin datos aún; Instagram solo devuelve datos por Reel del 20/12 'dibujo para la tía': 30 vistas, 20 alcance, 1 interacción, skip 55 %). TIKTOK mejores: 'regálale su profesión' 595 (20/12 19:30, video), 'profesiones parte 2 / me pidieron en los comentarios' 472 (23/12 15:00, fotos), 'organiza la Navidad' 470 (24/12 10:00, fotos), gimnasios B2B 436 (22/12 15:00, video), dibujo tía 405, taller mecánico B2B 378 (24/12 15:00, video), costa Año Nuevo 357 (fotos), 'mamá saca las fotos' 353. Peores: '25 con sueño' 33, hermana atrasada 43, mamá EST 109 y cambio de regalos 143 (26/12, aún sumando), cabañas B2B 115. FACEBOOK mejores: mamá EST 227, cambio de regalos 213, dibujo tía 207, hermanos 199, '25 con sueño' 195, mamá fotos 193; peores: vacaciones en pareja 0, cabañas 1, organiza Navidad 6, gimnasios 9, hermana 29. PATRÓN: (1) series de profesiones = el formato más constante en TikTok; (2) B2B de oficios concretos (taller, gimnasio) rinde en TikTok y el taller también en FB; turismo no; (3) mamá/emoción gana en FB; (4) humor de fecha sigue bien en FB y mal en TikTok; (5) video vs fotos en TikTok sigue parejo (top 8: 4 y 4). APLICADO al 28/12: 10:00 'profesiones parte 3' con promesa de parte 4 (TikTok fotos); 15:00 B2B oficio con temporada (constructoras, dato real ManpowerGroup; TikTok video); 19:30 emoción de Año Nuevo con modelo + comentario 'en una palabra' (TikTok fotos). Parejas siguen fuera.",
   "canva_ia": "sin cupo / error: el 27-12 ~19:35 generate-image (recepcionista de veterinaria con polo y termo con logo inventado 'PATITAS SUR') volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
   "investigacion": "27-12: semana de Año Nuevo (jueves 31). Meteored/Pauta/Agricultura (12–13-12): pronóstico de lluvias sobre lo normal entre Coquimbo y Los Lagos para Año Nuevo; g5noticias (12-12) destinos favoritos para recibir 2027. Pauta (10-12): encuesta ManpowerGroup, construcción e inmobiliario con 34 % de expectativa neta de contratación para el 1er trimestre 2027 (hotelería 25 %, servicios profesionales 20 %; Chile 12 %). Música: SocialPilot TikTok (15–25-12) boom clap sped-up (Charli XCX), Christmas (Cipta Santika, instrumental), Deck the Halls x Blow the Whistle, Everything On Fire (Maia Toakley); SocialPilot Reels (2–10-12) Deck The Halls (Jazz), white xmas, Easy (Commodores), Yellow (Coldplay), Three Hand Jack (Brian Withycombe); New Engen Año Nuevo (4-12): 2026 recap, Accomplishment Cakes ('What Was I Made For? (Epilogue)'), resoluciones en carrusel ('Seabird' Innovations), 'Busy Woman' Sabrina Carpenter, 12 uvas. Competencia local: solo catálogos en Mercado Libre, sin métricas públicas.",
@@ -241,6 +241,10 @@
     {
       "fecha": "2026-12-28T07:03:00-03:00",
       "detalle": "Revisión 07:00: sin respuestas de Sara en el hilo; las 9 publicaciones del 28-12 siguen PENDING (draft false, autoPublish true, contacto wa.me OK) en Metricool; nada que cambiar."
+    },
+    {
+      "fecha": "2026-12-28T08:03:00-03:00",
+      "detalle": "Revisión 08:00: sin respuestas de Sara en el hilo (solo correos enviados); marca SaraVibes verificada; las 9 publicaciones del 28-12 siguen programadas; nada que cambiar."
     }
   ],
   "correo_programada": "1a2b9c0f090925fc"
