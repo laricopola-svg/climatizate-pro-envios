@@ -1,69 +1,7 @@
-{
-"slides": [
-{
-"tipo": "portada",
-"foto": "/home/claude/svmedia/banco/egresados_magali.jpg",
-"pos": [
-0.5,
-0.45
-],
-"chip": "Licenciaturas",
-"titulo": "¿Tu curso se licencia y aún no tiene polerón?",
-"resaltar": [
-"aún no"
-],
-"sub": "Mira cómo quedó uno de nuestros pedidos"
-},
-{
-"tipo": "foto",
-"foto": "/home/claude/svmedia/banco/egresados_crop.jpg",
-"pos": [
-0.5,
-0.3
-],
-"chip": "En la espalda",
-"titulo": "La generación en grande",
-"resaltar": [
-"en grande"
-],
-"sub": "El año y el diseño que elija el curso."
-},
-{
-"tipo": "foto",
-"foto": "/home/claude/svmedia/banco/egresados_crop.jpg",
-"pos": [
-0.5,
-0.85
-],
-"chip": "El detalle",
-"titulo": "El nombre de cada uno",
-"resaltar": [
-"cada uno"
-],
-"sub": "Mismo diseño, un nombre distinto en cada polerón."
-},
-{
-"tipo": "foto",
-"foto": "/home/claude/svmedia/banco/cuarto_medio_morado.jpg",
-"pos": [
-0.5,
-0.5
-],
-"chip": "Tu diseño",
-"titulo": "El color y el dibujo que los represente",
-"resaltar": [
-"los represente"
-],
-"sub": "Frente, espalda y mangas. Te mostramos la maqueta antes de producir.",
-"ajuste": "completa"
-},
-{
-"tipo": "cta",
-"titulo": "¿De qué color sería el polerón de tu curso?",
-"resaltar": [
-"tu curso"
-],
-"sub": "Coméntalo. Cotiza por WhatsApp para todo el curso. Pide con tiempo."
-}
-]
-}
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/mariposa2_alta.jpg","pos":[0.5,0.35],"chip":"Parte 2 · Tu año en una polera","titulo":"Ya resumiste tu 2026… ¿y tu 2027?","resaltar":["tu 2027"],"sub":"Elige tu propósito 1, 2 o 3"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/poleron_gris_meelijo.jpg","ajuste":"completa","chip":"1 · La que se prioriza","titulo":"«2027: me elijo a mí»","resaltar":["me elijo a mí"],"sub":"Maqueta referencial. Tú eliges color y prenda."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/poleron_negro_esteanosi.jpg","ajuste":"completa","chip":"2 · La que ahora sí","titulo":"«Este año sí.»","resaltar":["sí."],"sub":"Para el gimnasio, la pega nueva o ese viaje pendiente."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mariposa2_alta.jpg","ajuste":"completa","chip":"3 · La que vuelve a empezar","titulo":"Mariposas en la espalda: nuevo comienzo","resaltar":["nuevo comienzo"],"sub":"Pedido real con estampado DTF a todo color."},
+{"tipo":"cta","titulo":"Comenta 1, 2 o 3… o escribe tu propósito","resaltar":["1, 2 o 3"],"sub":"Lo hacemos con tu frase. Pide tu maqueta por WhatsApp."}
+]}
