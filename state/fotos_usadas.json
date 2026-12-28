@@ -255,6 +255,11 @@
    "fecha": "2026-12-04",
    "carpeta": "publicaciones/2026-12-04-1500-juego-olfato-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "publicaciones/2026-12-28-1500-espera-puerta-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_017.jpg": [
@@ -773,6 +778,11 @@
    "fecha": "2026-12-04",
    "carpeta": "publicaciones/2026-12-04-1500-juego-olfato-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "publicaciones/2026-12-28-1500-espera-puerta-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_035.jpg": [
@@ -816,6 +826,11 @@
   {
    "fecha": "2026-12-04",
    "carpeta": "publicaciones/2026-12-04-1500-juego-olfato-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "publicaciones/2026-12-28-1500-espera-puerta-bully",
    "portada": false
   }
  ],
@@ -1579,6 +1594,11 @@
    "fecha": "2026-11-27",
    "carpeta": "publicaciones/2026-11-27-1100-pavimento-patas-bully",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "publicaciones/2026-12-28-1500-espera-puerta-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_003.jpg": [
@@ -3148,6 +3168,11 @@
    "fecha": "2026-11-30",
    "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "publicaciones/2026-12-28-1100-asfalto-7-segundos-cane-corso",
+   "portada": false
   }
  ],
  "publicaciones/2026-11-07-1500-paseo-sin-tirones-cane-corso/drive_1zi2CrpUxgJjApotCtHVaaPglBycUDSr5.jpg": [
@@ -3484,6 +3509,43 @@
    "carpeta": "publicaciones/2026-12-27-2030-diciembre-really-said",
    "portada": false,
    "nombre": "TeamFS_sem22dic_dakota_cachorros.jpg"
+  }
+ ],
+ "publicaciones/2026-11-02-1100-deshidratacion-cane-corso/src_1v1Mx25CnG9br7LVBEOrtYoQP4SFVNvWq.jpg": [
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "publicaciones/2026-12-28-1100-asfalto-7-segundos-cane-corso",
+   "portada": true
+  }
+ ],
+ "publicaciones/2026-11-02-1100-deshidratacion-cane-corso/src_1xYZ7wqBPIF-AO3jIuazFJz6LxLQ0g39X.jpg": [
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "publicaciones/2026-12-28-1100-asfalto-7-segundos-cane-corso",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-11-02-1100-deshidratacion-cane-corso/src_1air127z2Y3OrlL5QXQKNEfi2EXqQIggi.jpg": [
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "publicaciones/2026-12-28-1100-asfalto-7-segundos-cane-corso",
+   "portada": false
+  }
+ ],
+ "publicaciones/2026-11-02-1100-deshidratacion-cane-corso/src_1G0ZIUmY_lA0NO4iR6zTw3VeOEOvMV3np.jpg": [
+  {
+   "fecha": "2026-12-28",
+   "carpeta": "publicaciones/2026-12-28-1100-asfalto-7-segundos-cane-corso",
+   "portada": false
+  }
+ ],
+ "canva:MAHZw1TxprE": [
+  {
+   "fecha": "2026-12-28",
+   "hora": "2030",
+   "carpeta": "publicaciones/2026-12-28-2030-queen-wrapped-2026",
+   "portada": true,
+   "nota": "IA Queen bajo la luna reutilizada (último uso 12-dic), diseño DAHfATvCo3Q"
   }
  ]
 }
