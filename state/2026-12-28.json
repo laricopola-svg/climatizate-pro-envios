@@ -1,0 +1,140 @@
+{
+ "fecha": "2026-12-28",
+ "dia": "lunes (par: Cane Corso 11:00 y 20:30, Bully 15:00)",
+ "threadId": "1a2bc080618645e9",
+ "messageId": "1a2bc080618645e9",
+ "correo": "[TeamFS] Propuesta 2026-12-28 – responde OK para publicar -> fcosotog7@gmail.com",
+ "campana_camada": {
+  "dia": "pausada: sin lista de nombres del dueño (sin correos suyos en 4 días); pedida de nuevo en el correo",
+  "siguiente": "Reveal de nombres si llega la lista; si no, pedir video/fotos nuevas de los 12 (~3 semanas)"
+ },
+ "rotacion_formatos": {
+  "11:00": "Reel foto real (27-dic carrusel)",
+  "15:00": "carrusel foto real (27-dic imagen única IA)",
+  "20:30": "imagen única IA (27-dic Reel)"
+ },
+ "tendencias_usadas": [
+  "Ola de calor y mascotas Chile (CNN Chile, G5 Noticias 9 y 17-dic-2026) -> 11:00 asfalto 7 segundos",
+  "Año Nuevo en 3 días (visitas y fuegos) -> 15:00 ESPERA en la puerta",
+  "Template IG 'ChatGPT Wrapped' / resúmenes del año (SocialPilot dic-2026) -> 20:30 Queen Wrapped 2026",
+  "Audio IG: 'Summer Love' Justin Timberlake solo original_sound para business; se usó 'Walk In The Park' – Scott Dugdale 168731060286788 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 28-dic: sin archivos nuevos desde el 21-dic (R3 descartado, resto usado). No se usó Drive hoy. Pedido material nuevo en el correo.",
+ "errores": [
+  "add_repo no disponible como herramienta; clone/push funcionaron",
+  "Canva generate-image falló 4 veces (respuesta sin jobId); Vercel AI Gateway sin equipos: pieza IA 20:30 reutiliza MAHZw1TxprE (último uso 12-dic, 16 días)",
+  "Banco Cane Corso (cc_001-011) agotado para 14 días: se usaron fotos CC de publicaciones de noviembre (src Drive antiguos, último uso <=10-dic)",
+  "Canva export y static.metricool.com bloqueados por proxy: imagen 20:30 enviada por URL de export a Metricool; miniatura local = thumbnail de edición",
+  "fotos.py: src_1YvbamAzco rechazada (fue portada 10-dic, <30 días): reemplazada por src_1G0ZIUmY"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Educativo Cane Corso 'Pon tu mano 7 segundos en el asfalto' (30° aire -> asfalto puede pasar 50°; paseo antes de 10 y después de 20; pasto y sombra; pausas y agua) + Dato jadeo fuerte/encías muy rojas/se tambalea -> sombra, agua, veterinario",
+   "raza": "Cane Corso (sin nombrar)",
+   "formato": "Reel 16,6 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo publicaciones anteriores: src_1v1Mx25, src_1VxCDMOa, src_1xYZ7, src_1air127, src_1G0ZIUmY (Drive antiguos, nov-2026)",
+   "isAiGenerated": false,
+   "audio": "IG Walk In The Park – Scott Dugdale 168731060286788 (music) audio 100/video 0; FB sin música; TikTok sonido en la app (sugerido Summer Love)",
+   "carpeta": "publicaciones/2026-12-28-1100-asfalto-7-segundos-cane-corso",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-28-1100-asfalto-7-segundos-cane-corso/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-17642496161267693013.mp4",
+    "https://static.metricool.com/planner/202612/7551690-file-6690835210190471677.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 489618460,
+     "uuid": "-1697351001867270540",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 489619001,
+     "uuid": "1711054988424070702",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Instructivo Bully 'La puerta se abre… y tu Bully ya está en la esquina': ESPERA en la puerta en 4 pasos (correa antes de abrir; sentado = se abre; más abierta más tiempo; visita falsa) + Dato noche del 31 pieza interior, placa, pánico -> veterinario; CTA ESPERA",
+   "raza": "American Bully (banco, sin nombrar)",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_033, bully_008, bully_019, bully_042",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-28-1500-espera-puerta-bully",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-28-1500-espera-puerta-bully/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-28-1500-espera-puerta-bully/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-28-1500-espera-puerta-bully/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-28-1500-espera-puerta-bully/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-28-1500-espera-puerta-bully/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-28-1500-espera-puerta-bully/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-28-1500-espera-puerta-bully/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 489619054,
+     "uuid": "-5187296210262406668",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 42 'QUEEN WRAPPED 2026' (4.700 h siesta; sonido más escuchado el refri; visitas revisadas todas; logro tía de 12) + Dato Cane Corso adulto duerme 12-14 h, si duerme mucho más y come menos -> veterinario; CTA Wrapped de tu perro",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA cómic (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZw1TxprE (Queen bajo la luna, calcada de cc_006; último uso 12-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHfATvCo3Q (copia de DAHdgXt4rCM) https://www.canva.com/d/lejKXoIP_auyIvz",
+   "carpeta": "publicaciones/2026-12-28-2030-queen-wrapped-2026 (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-15943423336537845701.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 489619080,
+     "uuid": "2986029231483405220",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
