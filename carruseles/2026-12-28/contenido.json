@@ -1,0 +1,162 @@
+{
+ "tema": "¿Qué hace cada botón de tu control Midea Airvolution? 8 botones explicados en 1 línea para la ola de calor de fin de año (el 8 casi nadie lo usa)",
+ "fecha": "2026-12-28",
+ "id": "2026-12-28",
+ "pilar": "Midea (guía del control: glosario de botones para la ola de calor)",
+ "primer_comentario": "📲 ¿Cuál no conocías? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "slides": [
+  {
+   "tipo": "portada",
+   "kicker": "Tu Midea puede más · Guía del control",
+   "titulo": "¿Qué hace cada botón? <span class=c>8 botones en 1 línea</span>",
+   "texto": "Para la semana más calurosa del año. El 8 casi nadie lo usa. Guárdalo junto al control."
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Los que más usas con calor",
+   "titulo": "Enfriar rápido <span class=f>y gastar menos</span>",
+   "items": [
+    {
+     "icono": "⚡",
+     "t": "1. Turbo",
+     "d": "Enfría a toda potencia un ratito, cuando llegas a un horno.",
+     "calor": true
+    },
+    {
+     "icono": "🍃",
+     "t": "2. ECO+",
+     "d": "Cuando ya está fresco, mantiene el ambiente gastando menos."
+    },
+    {
+     "icono": "🌙",
+     "t": "3. Sleep",
+     "d": "De noche va ajustando la temperatura solito mientras duermes."
+    },
+    {
+     "icono": "⏱",
+     "t": "4. Timer",
+     "d": "Lo programas para que se prenda o se apague solo."
+    }
+   ]
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Los que casi nadie toca",
+   "titulo": "Más cómodo <span class=c>y mejor cuidado</span>",
+   "items": [
+    {
+     "icono": "🎯",
+     "t": "5. Follow Me",
+     "d": "Mide la temperatura donde está el control. Según modelo y control."
+    },
+    {
+     "icono": "🔇",
+     "t": "6. Silence",
+     "d": "Funciona más silencioso para dormir o trabajar. Según modelo."
+    },
+    {
+     "icono": "🧼",
+     "t": "7. I-Clean",
+     "d": "Lo seca y limpia por dentro: chao olor a humedad."
+    },
+    {
+     "icono": "📶",
+     "t": "8. App WiFi",
+     "d": "Lo prendes desde el camino y ves cuánto consume. El que casi nadie usa.",
+     "calor": true
+    }
+   ]
+  },
+  {
+   "tipo": "tabla",
+   "kicker": "Ola de calor hasta el 31",
+   "titulo": "¿Qué botón <span class=f>en cada momento</span>?",
+   "filas": [
+    [
+     "Vienes en camino",
+     "App WiFi"
+    ],
+    [
+     "Llegas a un horno",
+     "Turbo, un ratito"
+    ],
+    [
+     "Ya está fresco",
+     "ECO+"
+    ],
+    [
+     "Hora de dormir",
+     "Sleep + Timer"
+    ]
+   ],
+   "nota": "Funciones según modelo y control."
+  },
+  {
+   "tipo": "versus",
+   "kicker": "El error con 33 °C",
+   "titulo": "¿Bajarle a 16 °C o <span class=f>usar Turbo</span>?",
+   "a": {
+    "t": "A 16 °C fijo",
+    "xs": [
+     "No enfría más rápido",
+     "Sopla frío y no parejo",
+     "Gasta más"
+    ]
+   },
+   "b": {
+    "t": "Turbo y luego ECO+",
+    "xs": [
+     "Baja rápido el calor",
+     "Después mantiene parejo",
+     "Gasta menos"
+    ]
+   },
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."
+  },
+  {
+   "tipo": "foto",
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": "92% 30%",
+   "ajuste": "auto",
+   "kicker": "Instalación real",
+   "titulo": "Bien instalado, cada botón rinde más",
+   "texto": "Arriba y despejado, reparte parejo y no tiene que ir al máximo con calor.",
+   "etiqueta": "Instalación real · Santiago"
+  },
+  {
+   "tipo": "lista",
+   "kicker": "Así lo instalamos",
+   "titulo": "Que tu Midea <span class=c>trabaje tranquilo</span>",
+   "items": [
+    {
+     "icono": "◎",
+     "t": "Míralo antes en el simulador",
+     "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."
+    },
+    {
+     "icono": "⌖",
+     "t": "Capacidad y ubicación justas",
+     "d": "Según tus m², el sol de la tarde y dónde va la de afuera."
+    },
+    {
+     "icono": "🛡",
+     "t": "6 meses de garantía de instalación",
+     "d": "Recorrido ordenado, canaleta, terminaciones limpias y tu espacio limpio."
+    }
+   ]
+  },
+  {
+   "tipo": "cta",
+   "kicker": "¿Cuál no conocías?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y te guiamos",
+   "texto": "Mándanos una foto de tu muro, los m² y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"
+  }
+ ],
+ "captions": {
+  "instagram": "Control Midea Airvolution explicado ☀️ ¿Qué hace cada botón? 1) Turbo: enfría rápido un ratito; 2) ECO+: mantiene gastando menos; 3) Sleep: ajusta solito de noche; 4) Timer: se prende o apaga solo; 5) Follow Me: mide donde está el control; 6) Silence: más silencioso; 7) I-Clean: lo seca por dentro; 8) el que casi nadie usa: la app WiFi. Funciones según modelo y control. ¿Cuál no conocías? Comenta el número. Guárdalo y mándaselo a quien tiene Midea. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #midea #oladecalor #inverter",
+  "facebook": "¿Tienes un Midea y usas solo el botón de encendido? 😅 Con la ola de calor de fin de año (Meteored anticipa cerca de 33 °C el miércoles 30 y hasta 35 °C el jueves 31 en el centro, según el modelo europeo), vale la pena conocer tu control. Cada botón en una línea: Turbo enfría a toda potencia un ratito; ECO+ mantiene el ambiente gastando menos cuando ya está fresco; Sleep va ajustando la temperatura de noche; Timer lo prende o lo apaga solo; Follow Me mide la temperatura donde está el control (déjalo cerca de ti y a la sombra); Silence lo hace más silencioso; I-Clean lo seca y limpia por dentro; y el que casi nadie usa: la app WiFi, para prenderlo desde el camino y ver cuánto consume. Funciones según modelo y control. Y un equipo con la capacidad justa y bien instalado no tiene que ir al máximo: instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, canaleta, terminaciones limpias, tu espacio limpio y 6 meses de garantía de instalación. Mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál no conocías? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Control Midea Airvolution explicado: qué hace cada botón (Turbo, ECO+, Sleep, Timer, Follow Me, Silence, I-Clean y app WiFi) para la ola de calor en Santiago. Funciones según modelo y control. Instalación de aire acondicionado Inverter frío/calor con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #MideaAirvolution #oladecalor #instalación",
+  "linkedin": "Con la ola de calor que se anuncia para el cierre de año en Santiago (Meteored anticipa hasta 35 °C el 31 en el centro, según el modelo europeo), conocer las funciones del equipo ayuda a oficinas, consultas y locales a cuidar el confort y el consumo: un modo de alta potencia solo al inicio, modos de ahorro como ECO+ cuando el ambiente ya está fresco, programación con Timer para no dejar equipos encendidos en espacios vacíos, modos silenciosos para reuniones o atención, autolimpieza para evitar olores y control por app WiFi para encender antes de abrir y revisar el consumo. Funciones según modelo y control. Un equipo con la capacidad correcta y bien ubicado no necesita trabajar al máximo. En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}

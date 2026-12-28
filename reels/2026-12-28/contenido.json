@@ -1,0 +1,101 @@
+{
+ "tipo": "reel",
+ "id": "2026-12-28",
+ "fecha": "2026-12-28",
+ "hora": "19:00",
+ "pilar": "Mitos (serie «¿Mito o verdad?»)",
+ "tema": "¿Mito o verdad? Hoy hasta 33 °C y se viene la ola de calor: deja de creer estos 3 mitos (el 3 está en tu balcón)",
+ "audio_ig": "You Make My Dreams (Come True) Daryl Hall & John Oates",
+ "tiktok_title": "Hoy 33 °C y ola de calor: 3 mitos del aire acondicionado que te hacen pasar calor",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Funciones según modelo y control.",
+ "primer_comentario": "📲 ¿Cuál creías tú? Comenta el número o escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg",
+   "pos": [
+    0.35,
+    0.25
+   ],
+   "ajuste": "auto",
+   "chip": "¿Mito o verdad?",
+   "titulo": "Hoy 33 °C: deja de creer esto",
+   "sub": "3 mitos. El 3 está en tu balcón.",
+   "voz": "¿Treinta y tres grados? Ojo… deja de creer esto.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": [
+    0.7,
+    0.35
+   ],
+   "ajuste": "auto",
+   "chip": "Mito 1",
+   "titulo": "¿Con ventilador basta?",
+   "sub": "Con 33 °C solo mueve aire tibio.",
+   "voz": "Uno: el ventilador no basta… mueve puro aire tibio.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg",
+   "pos": [
+    0.6,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "Mito 2",
+   "titulo": "¿Apagarlo de noche ahorra?",
+   "sub": "Mejor Sleep y Timer, según modelo.",
+   "voz": "Dos: ¿apagarlo de noche? Mejor Sleep y Timer.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": [
+    0.5,
+    0.0
+   ],
+   "ajuste": "completa",
+   "chip": "Mito 3",
+   "titulo": "¿Taparle el sol a la de afuera?",
+   "sub": "Con cartones o telas no bota el calor.",
+   "voz": "Y tres, ojo… nada de cartones tapando la de afuera.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": [
+    0.55,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "Así lo dejamos",
+   "titulo": "Con espacio para respirar",
+   "sub": "Recorrido ordenado y 6 meses de garantía de instalación.",
+   "voz": "La dejamos con espacio, ordenada… y con garantía.",
+   "zoom": "in"
+  },
+  {
+   "foto": null,
+   "pos": [
+    0.5,
+    0.5
+   ],
+   "ajuste": "auto",
+   "chip": "¿Cuál creías tú?",
+   "titulo": "Comenta el número",
+   "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál creías? Comenta el número… o escríbenos AIRE.",
+   "zoom": "out"
+  }
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado y ola de calor en Santiago ☀️ Hoy hasta 33 °C y se viene más calor hasta el 31. Deja de creer esto: 1) con ventilador basta (con 33 °C mueve puro aire tibio); 2) apagarlo de noche ahorra (mejor Sleep y Timer, según modelo); 3) el que está en tu balcón: taparle el sol a la de afuera con cartones o telas (si no respira, no bota el calor). ¿Cuál creías tú? Comenta el número. Mándaselo a quien duerme con el ventilador. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #oladecalor #inverter #verano",
+  "facebook": "¿Pasando el calor con el ventilador? ☀️ TVN/24horas da hasta 33 °C hoy lunes en Santiago y Meteored (25-dic) anticipa una semana cada vez más calurosa, con cerca de 33 °C el miércoles 30 y hasta 35 °C el jueves 31 en el centro (modelo europeo; puede cambiar). Con este calor conviene dejar de creer 3 mitos: 1) \"con ventilador basta\": con 33 °C solo mueve aire tibio; 2) \"apagarlo de noche ahorra\": despiertas sudando y lo prendes al máximo; mejor Sleep y Timer, según modelo y control; 3) el que está en tu balcón: taparle el sol a la unidad de afuera con cartones, telas o cajas. Si no respira, no bota el calor y trabaja forzada. Nosotros dejamos la de afuera firme, con espacio y fuera del paso, el recorrido ordenado, tu espacio limpio y 6 meses de garantía de instalación. Equipos Inverter frío/calor, Midea Airvolution entre otros, que climatizan todo el año. ¿Aún no tienes? Mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál creías tú? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado en Santiago con ola de calor: 3 mitos que te hacen pasar calor (el ventilador basta, apagarlo de noche ahorra y tapar la unidad exterior con cartones). Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #oladecalor #instalación #MideaAirvolution"
+ }
+}
