@@ -1,0 +1,64 @@
+{
+ "tema": "Calor en tu comuna: 35 °C en el centro y puntos de hasta 37–39 °C en la periferia… 6 claves para que tu aire rinda donde más aprieta (la 6 casi nadie la mira)",
+ "fecha": "2026-12-29",
+ "id": "2026-12-29",
+ "pilar": "Educativo (Calor en tu comuna: periferia norte y sur en la ola de calor)",
+ "primer_comentario": "📲 ¿En qué comuna estás? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro, los m² y tu comuna.",
+ "slides": [
+  {"tipo": "portada", "kicker": "Calor en tu comuna · Guía fácil",
+   "titulo": "¿35 °C en el centro y <span class=c>más aún</span> en tu comuna?",
+   "texto": "Así viene la semana y 6 claves para que tu aire rinda donde más aprieta. La 6 casi nadie la mira. Guárdalo."},
+  {"tipo": "tabla", "kicker": "Así viene la semana",
+   "titulo": "La ola de calor, <span class=f>día por día</span>",
+   "filas": [
+    ["Hoy martes 29", "~32 °C en Santiago"],
+    ["Miércoles 30", "34–35 °C"],
+    ["Jueves 31", "34–36 °C en el centro"],
+    ["Norte y sur de la RM", "Puntos de 37–39 °C (GFS)"]
+   ],
+   "nota": "Fuentes: Megatiempo y Meteored (28-dic-2026). Lampa, Colina, Tiltil, Paine, Buin y Talagante, con más potencial de extremos. El pronóstico puede cambiar."},
+  {"tipo": "lista", "kicker": "Lo que cambia en tu comuna",
+   "titulo": "Más calor, <span class=c>más trabajo</span>",
+   "items": [
+    {"icono": "🌡", "t": "1. Más grados afuera", "d": "La pieza se calienta más rápido y el equipo trabaja más para bajarla.", "calor": true},
+    {"icono": "🌙", "t": "2. Noches que no refrescan", "d": "Con calor de día y de noche, la casa no alcanza a enfriarse sola."},
+    {"icono": "☀️", "t": "3. Sol de tarde y techo al sol", "d": "En casas con patio o de un piso, es lo que más calienta."}
+   ]
+  },
+  {"tipo": "lista", "kicker": "Lo que tu aire necesita",
+   "titulo": "Pensado para <span class=f>tu zona</span>",
+   "items": [
+    {"icono": "⌖", "t": "4. Capacidad para tu espacio real", "d": "No solo los m²: el sol, el techo y tu comuna. Se confirma al evaluar."},
+    {"icono": "⏱", "t": "5. Préndelo antes del peak", "d": "Con Timer o app, según modelo. Bajar un horno cuesta más."},
+    {"icono": "🌬", "t": "6. La de afuera, con espacio", "d": "Despejada y bien ubicada para botar el calor. La que casi nadie mira."}
+   ]
+  },
+  {"tipo": "versus", "kicker": "Antes de elegir",
+   "titulo": "¿Elegido a ojo o <span class=f>pensado para tu comuna</span>?",
+   "a": {"t": "A ojo", "xs": ["Solo por los m²", "La de afuera donde caiga", "Al máximo en el peak"]},
+   "b": {"t": "Pensado", "xs": ["m², sol y techo", "La de afuera con espacio", "Enfría parejo sin forzarse"]},
+   "nota": "Equipos Inverter frío/calor: climatizan todo el año."},
+  {"tipo": "foto", "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg", "pos": "50% 0%", "ajuste": "completa",
+   "kicker": "Instalación real", "titulo": "Adentro arriba, afuera con espacio",
+   "texto": "La unidad de afuera bien ubicada aguanta mejor los días de 35 °C.",
+   "etiqueta": "Instalación real · Santiago"},
+  {"tipo": "lista", "kicker": "Así lo instalamos",
+   "titulo": "Para que aguante <span class=c>el calorón</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Capacidad y ubicación justas", "d": "Según tus m², tu sol y dónde va la de afuera."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, canaleta, terminaciones limpias y tu espacio limpio."}
+   ]
+  },
+  {"tipo": "cta", "kicker": "¿En qué comuna estás?",
+   "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos una foto de tu muro, los m² y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"}
+ ],
+ "captions": {
+  "instagram": "Calor en tu comuna ☀️ Hoy ~32 °C en Santiago, 34–35 °C el miércoles y el jueves 31, y en la periferia norte y sur puntos de 37–39 °C. Tus 6 claves: 1) más grados, más trabajo; 2) noches que no refrescan; 3) sol de tarde y techo al sol; 4) capacidad para tu espacio real; 5) préndelo antes del peak; 6) la que casi nadie mira: la de afuera con espacio. ¿En qué comuna estás? Comenta. Guárdalo y mándaselo a quien vive en Lampa, Colina o Buin. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #oladecalor #verano #inverter",
+  "facebook": "¿Vives en Lampa, Colina, Tiltil, Paine, Buin o Talagante? 🔥 Esta ola de calor aprieta más fuera del centro: Megatiempo (Jaime Leyton) da hoy martes cerca de 32 °C en Santiago y 34–35 °C el miércoles 30 y el jueves 31, y Meteored advierte que las comunas rurales y periféricas tienen más potencial de extremos, con puntos de 37–39 °C según el modelo GFS. ¿Qué significa para tu aire? 1) más grados afuera = la pieza se calienta más rápido; 2) noches que no refrescan; 3) sol de tarde y techo al sol en casas con patio o de un piso; 4) la capacidad se piensa con tu espacio real, no solo con los m² (se confirma al evaluar); 5) préndelo antes del peak con Timer o app, según modelo; 6) la que casi nadie mira: la unidad de afuera despejada y bien ubicada para botar el calor. Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con capacidad y ubicación pensadas para tu casa, recorrido ordenado, canaleta, tu espacio limpio y 6 meses de garantía de instalación. Mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Calor en tu comuna: ola de calor en Santiago con 35 °C en el centro y puntos de 37–39 °C en Lampa, Colina, Paine o Buin. 6 claves para que tu aire acondicionado rinda (capacidad para tu espacio, prenderlo antes del peak y la unidad exterior con espacio). Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #oladecalor #instalación #verano",
+  "linkedin": "La ola de calor de fin de año en Santiago no se vive igual en todas las comunas: Megatiempo anticipa 34–35 °C en el centro el 30 y 31 de diciembre, y Meteored advierte que las zonas periféricas del norte y sur de la RM (Lampa, Colina, Tiltil, Paine, Buin, Talagante) tienen más potencial de extremos, con puntos de 37–39 °C según el modelo GFS. Para bodegas, oficinas, consultas y locales en esas zonas, la climatización conviene pensarla con el espacio real: sol de tarde, techos expuestos, horas de uso y una unidad exterior bien ubicada y despejada. Programar el encendido antes del peak reduce el esfuerzo del equipo. En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con terminaciones limpias y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
