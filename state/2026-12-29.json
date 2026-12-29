@@ -4,7 +4,7 @@
  "correo_aprobacion": "1a2bed24b48e0c24",
  "enviado": "2026-12-28T19:43:08-03:00",
  "modo": "automatico",
- "ultima_revision": "2026-12-28T21:04:00-03:00",
+ "ultima_revision": "2026-12-29T07:05:00-03:00",
  "aprendizaje": "Semana 21–28/12 (Metricool; Instagram solo devuelve datos por Reel del 22/12 'regalo hermana': 51 vistas, 27 alcance, 6 interacciones, skip 60,7 %; posts del 28/12 aún sin datos). TIKTOK mejores: 'organiza la Navidad' 496 (fotos), 'profesiones parte 2' 472 (fotos), gimnasios B2B 436 (video), taller mecánico B2B 378 (video), costa Año Nuevo 360 (fotos), 'mamá saca las fotos' 354, 'tu 2026 en una polera' 333 (fotos), jardines B2B 318 (video). Peores: '25 con sueño' 33, hermana 43, cabañas B2B 115, perro y fuegos 153, vacaciones en pareja 168, mamá EST 182. FACEBOOK mejores: 'tu 2026 en una polera' 263, mamá EST 233, cambio de regalos 216, '25 con sueño' 195, mamá fotos 193, jardines 190; peores: pareja 0, cabañas 1, organiza Navidad 6, gimnasios 9. PATRÓN: (1) las 'partes 2' de un ganador rinden (profesiones); (2) 'tu año en una polera' gana en ambas redes; (3) B2B de oficios concretos sigue bien en TikTok, turismo no; (4) parejas y humor de fecha fallan en TikTok; (5) video vs fotos en TikTok parejo (top 8: 3 video, 5 fotos). APLICADO al 29/12: 10:00 B2B oficio nuevo (veterinarias) en video; 15:00 'parte 2: tu 2027 en una polera' en fotos; 19:30 regreso del tema egresados (mejor TikTok histórico) enfocado en la generación 2027, en video. Parejas siguen fuera.",
  "canva_ia": "sin cupo / error: el 28-12 ~19:50 generate-image (recepcionista de veterinaria con polo y termo 'PATITAS SUR') volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco + maquetas propias.",
  "investigacion": "28-12: semana de Año Nuevo (jueves 31); 13.cl/CNN Chile: comunas con fuegos artificiales y drones. g5noticias (25-12, GeoTerra Viajes): viajes grupales de verano se compran con 66 días de anticipación, ~$1.086.478 por persona, >90 % destinos nacionales. Polerón generacional de IV° medio: colegios con protocolo interno de diseño (Colegio Bajo Molle) y concurso de la U. Autónoma 2026. Música: Tengi (28-12) December Magic / Hot Cocoa Swing / December Lights (Peaceful Reveries, sin voz), Last Christmas (Instrumental), emergentes 'Unstoppable' Sia (27-12) y 'Dilhaara' OutStation; The Influencer Program (28-12) December Magic, Human Nature, Snowman slowed, Coming Up Roses (año en resumen), Summer Love; SocialPilot TikTok (15–25-12) boom clap sped up, Christmas (Cipta Santika), Everything On Fire (Maia Toakley, 'mi persona en cada etapa'); Tokchart (28-12) Last Christmas, All I Want for Christmas Is You. Competencia local: sin métricas públicas. Nota: el artículo de promotores de verano de 24horas es de 2025, no se usó.",
@@ -19,6 +19,10 @@
   {
    "fecha": "2026-12-28T21:04:00-03:00",
    "detalle": "Revisión 21:00: sin respuestas de Sara en el hilo del 29-12; las 9 publicaciones siguen programadas; nada que cambiar."
+  },
+  {
+   "fecha": "2026-12-29T07:05:00-03:00",
+   "detalle": "Revisión 07:00: sin respuestas de Sara en el hilo; las 3 publicaciones (9 posts) siguen programadas; nada que cambiar."
   }
  ],
  "publicaciones": [
