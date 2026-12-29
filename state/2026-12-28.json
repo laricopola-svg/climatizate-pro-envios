@@ -4,7 +4,7 @@
  "correo_aprobacion": "1a2b9aa4e8f15c74",
  "enviado": "2026-12-27T19:41:00-03:00",
  "modo": "automatico",
- "ultima_revision": "2026-12-28T20:08:00-03:00",
+ "ultima_revision": "2026-12-28T21:04:00-03:00",
  "aprendizaje": "Semana 20–27/12 (Metricool; posts del 27/12 sin datos aún; Instagram solo devuelve datos por Reel del 20/12 'dibujo para la tía': 30 vistas, 20 alcance, 1 interacción, skip 55 %). TIKTOK mejores: 'regálale su profesión' 595 (20/12 19:30, video), 'profesiones parte 2 / me pidieron en los comentarios' 472 (23/12 15:00, fotos), 'organiza la Navidad' 470 (24/12 10:00, fotos), gimnasios B2B 436 (22/12 15:00, video), dibujo tía 405, taller mecánico B2B 378 (24/12 15:00, video), costa Año Nuevo 357 (fotos), 'mamá saca las fotos' 353. Peores: '25 con sueño' 33, hermana atrasada 43, mamá EST 109 y cambio de regalos 143 (26/12, aún sumando), cabañas B2B 115. FACEBOOK mejores: mamá EST 227, cambio de regalos 213, dibujo tía 207, hermanos 199, '25 con sueño' 195, mamá fotos 193; peores: vacaciones en pareja 0, cabañas 1, organiza Navidad 6, gimnasios 9, hermana 29. PATRÓN: (1) series de profesiones = el formato más constante en TikTok; (2) B2B de oficios concretos (taller, gimnasio) rinde en TikTok y el taller también en FB; turismo no; (3) mamá/emoción gana en FB; (4) humor de fecha sigue bien en FB y mal en TikTok; (5) video vs fotos en TikTok sigue parejo (top 8: 4 y 4). APLICADO al 28/12: 10:00 'profesiones parte 3' con promesa de parte 4 (TikTok fotos); 15:00 B2B oficio con temporada (constructoras, dato real ManpowerGroup; TikTok video); 19:30 emoción de Año Nuevo con modelo + comentario 'en una palabra' (TikTok fotos). Parejas siguen fuera.",
  "canva_ia": "sin cupo / error: el 27-12 ~19:35 generate-image (recepcionista de veterinaria con polo y termo con logo inventado 'PATITAS SUR') volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco.",
  "investigacion": "27-12: semana de Año Nuevo (jueves 31). Meteored/Pauta/Agricultura (12–13-12): pronóstico de lluvias sobre lo normal entre Coquimbo y Los Lagos para Año Nuevo; g5noticias (12-12) destinos favoritos para recibir 2027. Pauta (10-12): encuesta ManpowerGroup, construcción e inmobiliario con 34 % de expectativa neta de contratación para el 1er trimestre 2027 (hotelería 25 %, servicios profesionales 20 %; Chile 12 %). Música: SocialPilot TikTok (15–25-12) boom clap sped-up (Charli XCX), Christmas (Cipta Santika, instrumental), Deck the Halls x Blow the Whistle, Everything On Fire (Maia Toakley); SocialPilot Reels (2–10-12) Deck The Halls (Jazz), white xmas, Easy (Commodores), Yellow (Coldplay), Three Hand Jack (Brian Withycombe); New Engen Año Nuevo (4-12): 2026 recap, Accomplishment Cakes ('What Was I Made For? (Epilogue)'), resoluciones en carrusel ('Seabird' Innovations), 'Busy Woman' Sabrina Carpenter, 12 uvas. Competencia local: solo catálogos en Mercado Libre, sin métricas públicas.",
@@ -60,29 +60,37 @@
    },
    "con_voz": true,
    "instagram_como_reel": true,
-   "estado": "programada",
+   "estado": "publicada",
    "metricool": [
     {
      "red": "instagram",
      "id": 488975795,
      "uuid": "2467981417472476846",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2467981417472476846"
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=2467981417472476846",
+     "publicUrl": "https://www.instagram.com/reel/DhfkhW1CBMO/"
     },
     {
      "red": "facebook",
      "id": 488975817,
      "uuid": "-4011638617081232786",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4011638617081232786"
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4011638617081232786",
+     "publicUrl": "https://facebook.com/reel/1922302075792498"
     },
     {
      "red": "tiktok",
      "id": 488975864,
      "uuid": "-4468611351673878175",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4468611351673878175"
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-4468611351673878175",
+     "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7724340930215496961"
     }
    ],
    "audio_ig_usado": "Hello Sunshine – Trout Recording (music, 502753367042819, 18%/100%); 'Coming Up Roses Harry Styles' solo existe como original_sound (comprobado antes), se pasó al 2.º candidato",
-   "control_voz": "mean_volume -18.6/-18.7/-18.5 dB OK"
+   "control_voz": "mean_volume -18.6/-18.7/-18.5 dB OK",
+   "urls_publicas": {
+    "instagram": "https://www.instagram.com/reel/DhfkhW1CBMO/",
+    "facebook": "https://facebook.com/reel/1922302075792498",
+    "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7724340930215496961"
+   }
   },
   {
    "numero": 2,
@@ -133,29 +141,37 @@
    },
    "con_voz": true,
    "instagram_como_reel": true,
-   "estado": "programada",
+   "estado": "publicada",
    "metricool": [
     {
      "red": "instagram",
      "id": 488976817,
      "uuid": "-2287060098167058773",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2287060098167058773"
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2287060098167058773",
+     "publicUrl": "https://www.instagram.com/reel/DhgHIQ_urIs/"
     },
     {
      "red": "facebook",
      "id": 488976831,
      "uuid": "-2272184323871453604",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2272184323871453604"
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2272184323871453604",
+     "publicUrl": "https://facebook.com/reel/2125834781382877"
     },
     {
      "red": "tiktok",
      "id": 488976845,
      "uuid": "3239973723241401746",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3239973723241401746"
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3239973723241401746",
+     "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7724418521601641749"
     }
    ],
    "audio_ig_usado": "Three Hand Jack – Brian Withycombe (music, 721036051671610, 18%/100%); 'Can I Ride SIDEPIECE' y 'Numbers TEMPOREX' solo existen como original_sound (comprobado antes), se pasó al 3.er candidato",
-   "control_voz": "mean_volume -18.6/-18.7/-18.5 dB OK"
+   "control_voz": "mean_volume -18.6/-18.7/-18.5 dB OK",
+   "urls_publicas": {
+    "instagram": "https://www.instagram.com/reel/DhgHIQ_urIs/",
+    "facebook": "https://facebook.com/reel/2125834781382877",
+    "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7724418521601641749"
+   }
   },
   {
    "numero": 3,
@@ -206,29 +222,37 @@
    },
    "con_voz": true,
    "instagram_como_reel": true,
-   "estado": "programada",
+   "estado": "publicada",
    "metricool": [
     {
      "red": "instagram",
      "id": 488976871,
      "uuid": "-238493445609930161",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-238493445609930161"
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-238493445609930161",
+     "publicUrl": "https://www.instagram.com/reel/DhglG4CM82O/"
     },
     {
      "red": "facebook",
      "id": 488976894,
      "uuid": "9199962689451673717",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=9199962689451673717"
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=9199962689451673717",
+     "publicUrl": "https://facebook.com/reel/2430475327792414"
     },
     {
      "red": "tiktok",
      "id": 488976916,
      "uuid": "-5998469541716210780",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5998469541716210780"
+     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5998469541716210780",
+     "publicUrl": "https://www.tiktok.com/@sara.vibespersonaliza/video/7724485991976766721"
     }
    ],
    "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (music, 608334931793444, 18%/100%)",
-   "control_voz": "mean_volume -18.6/-18.7/-18.5 dB OK"
+   "control_voz": "mean_volume -18.6/-18.7/-18.5 dB OK",
+   "urls_publicas": {
+    "instagram": "https://www.instagram.com/reel/DhglG4CM82O/",
+    "facebook": "https://facebook.com/reel/2430475327792414",
+    "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7724485991976766721"
+   }
   }
  ],
  "respuestas_procesadas": [],
@@ -290,6 +314,10 @@
   {
    "fecha": "2026-12-28T20:08:00-03:00",
    "detalle": "Revisión 20:00: sin respuestas de Sara en el hilo; publicaciones del 28-12 ya programadas; verificación de 'publicada' queda para la revisión de las 21:00."
+  },
+  {
+   "fecha": "2026-12-28T21:04:00-03:00",
+   "detalle": "Revisión 21:00: sin respuestas de Sara en el hilo (solo 2 mensajes enviados); Metricool: las 9 publicaciones del 28-12 (IG, FB y TikTok) PUBLISHED; marcadas \"publicada\" con URLs públicas."
   }
  ],
  "correo_programada": "1a2b9c0f090925fc"
