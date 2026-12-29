@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Verano · American Bully",
+   "title": "Tu Bully cazó una abeja… y ahora tiene cara de globo",
+   "title_size": 62,
+   "subtitle": "Qué hacer en los primeros minutos.",
+   "cta": "Desliza →"
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_021.jpg",
+   "fy": 0.3,
+   "label": "Paso 1",
+   "headline": "Llévalo a la sombra y míralo con calma",
+   "body": "Revisa hocico, labios, patas y dentro de la boca. Casi siempre pican donde «investigan»: la nariz."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_041.jpg",
+   "fy": 0.3,
+   "label": "Paso 2",
+   "headline": "¿Ves el aguijón? Ráspalo, no lo aprietes",
+   "body": "Con el borde de una tarjeta, de lado. Con pinza o dedos puedes exprimir más veneno."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_023.jpg",
+   "fy": 0.35,
+   "label": "Paso 3",
+   "headline": "Frío envuelto, 10 minutos",
+   "body": "Hielo o compresa fría dentro de un paño (nunca directo). Agua fresca y que no se rasque la zona."
+  },
+  {
+   "type": "point",
+   "photo": "banco/american-bully/bully_006.jpg",
+   "fy": 0.4,
+   "label": "Paso 4",
+   "headline": "Obsérvalo las próximas horas",
+   "body": "Sin cremas ni remedios humanos por tu cuenta. Si la hinchazón crece o lo picaron varias veces: veterinario."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "Cara muy hinchada, le cuesta respirar, vomita o está decaído = veterinario YA",
+   "body": "Picadura en la boca o garganta también es urgencia. En verano, ojo con bebederos y fruta caída: atraen abejas."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Tu Bully también persigue todo lo que vuela?",
+   "highlight": "Comenta ABEJA si el tuyo es cazador de bichos",
+   "bullets": [
+    "Guarda esto para el verano",
+    "Comparte con quien tiene patio con flores",
+    "Síguenos: humor y datos de molosos todos los días"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "clips": [
+  {
+   "photo": "marca/fichas/kopito_poster.jpg",
+   "fit": "contain",
+   "text": "POV: dijiste «BAÑO» en voz alta",
+   "sub": "Kopito (8 meses): cara de traición",
+   "dur": 2.6
+  },
+  {
+   "photo": "banco/american-bully/bully_048.jpg",
+   "fit": "contain",
+   "text": "Lo llamas con voz dulce",
+   "sub": "Él: *se hace el muerto*",
+   "dur": 2.6
+  },
+  {
+   "photo": "banco/american-bully/bully_001.jpg",
+   "fit": "contain",
+   "text": "Ve la manguera",
+   "sub": "Modo fuga: de 0 a 100 en 2 segundos",
+   "dur": 2.6
+  },
+  {
+   "photo": "banco/american-bully/bully_013.jpg",
+   "fy": 0.3,
+   "text": "Ya mojado y con shampoo",
+   "sub": "Se sacude justo al lado tuyo. Siempre.",
+   "dur": 2.6,
+   "text_y": 1300
+  },
+  {
+   "photo": "banco/american-bully/bully_034.jpg",
+   "fit": "contain",
+   "text": "Seco y perfumado",
+   "sub": "Directo a revolcarse en la tierra",
+   "dur": 2.6
+  },
+  {
+   "photo": "marca/fichas/ragnar_xl_ficha.jpg",
+   "fit": "contain",
+   "text": "Dato TeamFS",
+   "sub": "Baño cada 4-6 semanas o si se ensucia. Shampoo para perros, enjuaga TODO y seca arrugas y orejas",
+   "dur": 4.0
+  }
+ ],
+ "end": {
+  "title": "Síguenos: más POV de molosos",
+  "sub": "Cane Corso KCC · American Bully ABKC"
+ }
+}

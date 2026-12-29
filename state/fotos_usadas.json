@@ -655,6 +655,11 @@
    "fecha": "2026-12-23",
    "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-2030-pov-dijiste-bano",
+   "portada": true
   }
  ],
  "marca/fichas/krypto_vs_bella.jpg": [
@@ -854,6 +859,11 @@
    "fecha": "2026-12-08",
    "carpeta": "publicaciones/2026-12-08-1500-suelta-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-2030-pov-dijiste-bano",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_005.jpg": [
@@ -956,6 +966,11 @@
    "fecha": "2026-12-06",
    "carpeta": "publicaciones/2026-12-06-1500-fuegos-anio-nuevo-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-1100-picaduras-abejas-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_041.jpg": [
@@ -972,6 +987,11 @@
   {
    "fecha": "2026-12-08",
    "carpeta": "publicaciones/2026-12-08-1500-suelta-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-1100-picaduras-abejas-bully",
    "portada": false
   }
  ],
@@ -994,6 +1014,11 @@
   {
    "fecha": "2026-12-07",
    "carpeta": "publicaciones/2026-12-07-1100-hidratacion-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-2030-pov-dijiste-bano",
    "portada": false
   }
  ],
@@ -1198,6 +1223,11 @@
    "fecha": "2026-12-10",
    "carpeta": "publicaciones/2026-12-10-1500-sobrinos-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-2030-pov-dijiste-bano",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_014.jpg": [
@@ -1241,6 +1271,11 @@
   {
    "fecha": "2026-12-10",
    "carpeta": "publicaciones/2026-12-10-1500-sobrinos-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-2030-pov-dijiste-bano",
    "portada": false
   }
  ],
@@ -1338,6 +1373,11 @@
    "fecha": "2026-12-23",
    "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-2030-pov-dijiste-bano",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_032.jpg": [
@@ -1398,6 +1438,11 @@
   {
    "fecha": "2026-12-12",
    "carpeta": "publicaciones/2026-12-12-1500-foto-navidad-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-1100-picaduras-abejas-bully",
    "portada": false
   }
  ],
@@ -1498,6 +1543,11 @@
   {
    "fecha": "2026-12-12",
    "carpeta": "publicaciones/2026-12-12-1500-foto-navidad-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-29",
+   "carpeta": "publicaciones/2026-12-29-1100-picaduras-abejas-bully",
    "portada": false
   }
  ],
