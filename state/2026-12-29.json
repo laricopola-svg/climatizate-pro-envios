@@ -1,0 +1,137 @@
+{
+ "fecha": "2026-12-29",
+ "dia": "martes (impar: Bully 11:00 y 20:30, Cane Corso 15:00)",
+ "threadId": "1a2c12dfe1680bcb",
+ "messageId": "1a2c12dfe1680bcb",
+ "correo": "[TeamFS] Propuesta 2026-12-29 – responde OK para publicar -> fcosotog7@gmail.com",
+ "rotacion_formatos": {
+  "11:00": "carrusel foto real (28-dic Reel)",
+  "15:00": "imagen única IA (28-dic carrusel)",
+  "20:30": "Reel foto real (28-dic imagen única IA)"
+ },
+ "tendencias_usadas": [
+  "Verano Chile: picaduras abejas/avispas (tema nuevo de temporada) -> 11:00",
+  "Vacaciones de enero en carretera tras Año Nuevo -> 15:00 Guardianes cap. 43 viajar en auto",
+  "Formato viral 'POV' + baño como tragedia (guía) -> 20:30",
+  "Audios Reels dic-2026 (SocialPilot, Metricool 2-dic, Que.es 1-dic): 'You Make My Dreams' Hall & Oates solo original_sound -> se usó Get Up! 1233355067438306 (music)"
+ ],
+ "drive": "Drive TeamFS revisado 29-dic: archivos nuevos 'sem29dic' (R1,R3,R7,I4,S6,C2_01-08) son piezas ya armadas de la tanda semanal (plan-semanal-estado), no material en bruto; no se usaron. Pedido material nuevo en el correo.",
+ "coordinacion_semanal": "Tanda semanal tiene R1 hoy 21:30 (Bully) y usa bully_043/052/037/029/053 (29-dic), bully_031/002/025/036/028/005/016 (30-dic), bully_040/005/027/035/022/009/012/020/054/010/018 (31-dic) sin registrar en fotos_usadas: se evitaron. Avisado choque 20:30/21:30 en el correo.",
+ "errores": [
+  "add_repo no disponible como herramienta; clone/push funcionaron",
+  "Canva generate-image falló (respuesta sin jobId): 15:00 reutiliza IA MAHZqYnFSDQ (último uso 16-dic, 13 días; excepción a la regla de 14)",
+  "fotos.py rechazó como portada del Reel bully_048/003/013/001/034/021/041/023/006 (<30 días): portada = ficha kopito_poster",
+  "Audio IG 'You Make My Dreams' sin versión music (solo original_sound)",
+  "Canva export no descargable por proxy: imagen 15:00 enviada por URL de export a Metricool; miniatura local = thumbnail de edición"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Educativo Bully 'Tu Bully cazó una abeja… y ahora tiene cara de globo': picadura abeja/avispa en 4 pasos (sombra y revisar hocico/boca/patas; raspar aguijón con tarjeta; frío envuelto 10 min; observar, sin cremas humanas, hinchazón crece -> veterinario) + Dato cara muy hinchada/respira mal/vomita/decaído/picadura en boca -> veterinario YA; CTA ABEJA",
+   "raza": "American Bully (banco, sin nombrar)",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo banco bully_021, bully_041, bully_023, bully_006",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-29-1100-picaduras-abejas-bully",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-29-1100-picaduras-abejas-bully/slide_01.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-29-1100-picaduras-abejas-bully/slide_02.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-29-1100-picaduras-abejas-bully/slide_03.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-29-1100-picaduras-abejas-bully/slide_04.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-29-1100-picaduras-abejas-bully/slide_05.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-29-1100-picaduras-abejas-bully/slide_06.jpg",
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-29-1100-picaduras-abejas-bully/slide_07.jpg"
+   ],
+   "metricool": [
+    {
+     "id": 491730393,
+     "uuid": "-1553135630574137498",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Guardianes TeamFS Cap. 43 'Vacaciones: Queen ya se puso el cinturón': viajar en auto en 4 pasos (arnés con cinturón o caja fija atrás, nunca suelto ni adelante; cabeza adentro; paradas cada 2 h agua/sombra/pis, comida liviana horas antes; mareo -> viajes cortos y veterinario) + Dato ni 5 minutos solo en el auto; CTA CINTURÓN, síguenos cap. 44",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA ilustración 3D (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHZqYnFSDQ (CC gris en auto con arnés; último uso 16-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHfGWZxXCI (copia de DAHe6QXDaMw) https://www.canva.com/d/Gu9kufyKjFcdv5a",
+   "carpeta": "publicaciones/2026-12-29-1500-guardianes-cap43-auto (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-11711298973825329523.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 491730409,
+     "uuid": "-4763994829207482682",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Humor Bully 'POV: dijiste «BAÑO» en voz alta' (Kopito 8 meses cara de traición; se hace el muerto; huye de la manguera; se sacude al lado tuyo; seco directo a la tierra) + Dato baño cada 4-6 semanas, shampoo para perros, enjuagar todo, secar arrugas y orejas, picazón/piel roja -> veterinario; CTA 🛁 o 🏃",
+   "raza": "American Bully (Kopito + banco sin nombrar)",
+   "formato": "Reel 17,4 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real (ficha + banco)",
+   "voz": false,
+   "fuente": "repo marca/fichas/kopito_poster.jpg, ragnar_xl_ficha.jpg + banco bully_048, bully_001, bully_013, bully_034",
+   "isAiGenerated": false,
+   "audio": "IG Get Up! – ROMderful 1233355067438306 (music) audio 100/video 0; FB sin música; TikTok sonido en la app (sugerido You Make My Dreams)",
+   "carpeta": "publicaciones/2026-12-29-2030-pov-dijiste-bano",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-29-2030-pov-dijiste-bano/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-801339395310881163.mp4",
+    "https://static.metricool.com/planner/202612/7551690-file-9896569631528127185.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 491730717,
+     "uuid": "2705047363497840139",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 491730736,
+     "uuid": "-5720619993946699333",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
