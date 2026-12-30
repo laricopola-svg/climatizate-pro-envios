@@ -124,5 +124,11 @@
    "estado": "borrador"
   }
  ],
- "revisiones": []
+ "revisiones": [
+  {
+   "hora": "2026-12-30T07:06-03:00",
+   "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (solo el correo de propuesta). Sin cambios.",
+   "notas": "add_repo no disponible como herramienta; clone/push directos."
+  }
+ ]
 }
