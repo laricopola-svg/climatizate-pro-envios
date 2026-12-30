@@ -1,0 +1,128 @@
+{
+ "fecha": "2026-12-30",
+ "dia": "miércoles (par: CC 11:00 y 20:30, Bully 15:00)",
+ "threadId": "1a2c654c04da909f",
+ "messageId": "1a2c654c04da909f",
+ "correo": "[TeamFS] Propuesta 2026-12-30 – responde OK para publicar -> fcosotog7@gmail.com",
+ "rotacion_formatos": {
+  "11:00": "Reel foto real (29-dic carrusel)",
+  "15:00": "carrusel foto real (29-dic imagen única IA)",
+  "20:30": "imagen única IA (29-dic Reel)"
+ },
+ "tendencias_usadas": [
+  "Trend Año Nuevo '12 Grapes at Midnight' (New Engen, dic-2026) -> 11:00 uvas tóxicas",
+  "Mañana del 1-ene / restos de petardos (prensa Chile: Colmevet, T13 26-dic) -> 15:00 DÉJALO",
+  "Cábalas chilenas de Año Nuevo + 'resolution carousels' con humor -> 20:30 Guardianes cap. 44",
+  "Audio IG: búsqueda 'Celebration' -> Party O'Clock (Lyle Workman) 490308081502958 music"
+ ],
+ "drive": "Drive TeamFS revisado 30-dic: sin material nuevo en bruto desde 10-dic (solo piezas ya armadas sem29dic). Pedido material nuevo en el correo.",
+ "coordinacion_semanal": "Tanda semanal 30-dic usa bully_031/002/025/036/028/005/016 y C2 plan anti-fuegos 21:30: se evitaron esas fotos y el tema miedo a fuegos.",
+ "errores": [
+  "add_repo no disponible como herramienta; clone/push funcionaron",
+  "Canva generate-image falló 2 veces (respuesta sin jobId): 20:30 reutiliza IA MAHcqQzOjPM (último uso 17-dic, 13 días; excepción a la regla de 14)",
+  "Banco CC agotado para 14 días: se usaron fotos CC de publicaciones de noviembre",
+  "fotos_usadas.json no tenía registradas las fotos del Reel 28-dic 11:00 (src_1v1Mx25, src_1VxCDMOa, src_1xYZ7, src_1air127, src_1G0ZIUmY): se evitaron a mano",
+  "Commit en Canva con commit_despite_warnings (solapes propios de la plantilla: badges/botones)",
+  "Carpeta temporal de adjuntos _mail_2026-12-30 quedó en el working dir del repo principal (borrado bloqueado por chequeo de seguridad); no está en la rama teamfs-media"
+ ],
+ "publicaciones": [
+  {
+   "n": 1,
+   "hora": "11:00",
+   "tema": "Educativo CC 'Las 12 uvas son para ti, para tu Cane Corso son URGENCIA' (uvas/pasas y pan de pascua; alcohol champaña/cola de mono; huesos cocidos del asado; 1-ene revisar patio restos de petardos) + Dato si comió algo, veterinario ese mismo día",
+   "raza": "Cane Corso (sin nombrar)",
+   "formato": "Reel 18,8 s (IG+FB) + TikTok aparte (autoPublish false)",
+   "estilo": "foto real",
+   "voz": false,
+   "fuente": "repo publicaciones anteriores: drive_1rawRHX, drive_12rx4x, src_1Z6AwSf, drive_1j6d8H, drive_1zi2Cr, src_1t4WTu (Drive antiguos)",
+   "isAiGenerated": false,
+   "audio": "IG Party O'Clock – Lyle Workman 490308081502958 (music) audio 100/video 0; FB sin música; TikTok sonido en la app",
+   "carpeta": "publicaciones/2026-12-30-1100-uvas-31-cane-corso",
+   "media": [
+    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-30-1100-uvas-31-cane-corso/reel.mp4"
+   ],
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-1716042094703807960.mp4",
+    "https://static.metricool.com/planner/202612/7551690-file-9344886674007136188.mp4"
+   ],
+   "metricool": [
+    {
+     "id": 493776946,
+     "uuid": "-5443660004660196064",
+     "redes": [
+      "instagram",
+      "facebook"
+     ],
+     "draft": true
+    },
+    {
+     "id": 493776970,
+     "uuid": "3344946460674574299",
+     "redes": [
+      "tiktok"
+     ],
+     "autoPublish": false,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 2,
+   "hora": "15:00",
+   "tema": "Instructivo Bully '1 de enero: tu Bully encuentra «algo» en el patio' DÉJALO en 4 pasos (premio en puño; premio de la otra mano; sumar palabra; practicar con correa) + Dato revisar patio/vereda el 1-ene, si tragó algo veterinario; CTA DÉJALO",
+   "raza": "American Bully (banco, sin nombrar)",
+   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+   "estilo": "foto real",
+   "fuente": "repo banco bully_045, bully_039, bully_047, bully_046",
+   "isAiGenerated": false,
+   "audio": "TikTok autoAddMusic",
+   "carpeta": "publicaciones/2026-12-30-1500-dejalo-1-enero-bully",
+   "metricool": [
+    {
+     "id": 493777001,
+     "uuid": "-6984409406717344490",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  },
+  {
+   "n": 3,
+   "hora": "20:30",
+   "tema": "Guardianes TeamFS Cap. 44 'Las cábalas de Queen para recibir el 2027' (maleta temprano y con correa; calzones amarillos no/nada de disfraces que aprieten; 12 uvas para ti, 12 premios para ella; refri a las 00:00) + Dato paseo largo antes de las 20 h con correa y placa, medianoche en refugio interior; CTA cábala de tu casa, síguenos cap. 45",
+   "raza": "Cane Corso (Queen)",
+   "formato": "imagen única (Canva)",
+   "estilo": "IA ilustración 3D (reutilizada)",
+   "voz": false,
+   "fuente": "IA Canva reutilizada MAHcqQzOjPM (Queen frente al refri, calcada de cc_006; último uso 17-dic)",
+   "isAiGenerated": true,
+   "audio": "TikTok autoAddMusic",
+   "canva": "DAHfMR4DUEk (copia de DAHfATvCo3Q) https://www.canva.com/d/lXNJwYtaPvJPuAp",
+   "carpeta": "publicaciones/2026-12-30-2030-cabalas-queen-guardianes (miniatura; imagen final en Metricool)",
+   "media_metricool": [
+    "https://static.metricool.com/planner/202612/7551690-file-2387162613952756730.jpeg"
+   ],
+   "metricool": [
+    {
+     "id": 493777024,
+     "uuid": "-8808415395703730644",
+     "redes": [
+      "facebook",
+      "instagram",
+      "tiktok"
+     ],
+     "isAiGenerated": true,
+     "draft": true
+    }
+   ],
+   "estado": "borrador"
+  }
+ ],
+ "revisiones": []
+}
