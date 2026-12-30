@@ -1,0 +1,7 @@
+{"slides":[
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/zeus_cara.jpg","pos":[0.5,0.5],"chip":"Esta noche hay fuegos","titulo":"¿Tu perrito está identificado?","resaltar":["identificado"],"sub":"Antes de las 12, revisa esto"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/zeus.jpg","ajuste":"completa","chip":"Lo recomienda el Colegio Médico Veterinario","titulo":"Placa con tu teléfono y chip al día","resaltar":["placa","chip"],"sub":"Y un lugar tranquilo dentro de la casa."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/bandana_luna.jpg","ajuste":"completa","chip":"Idea","titulo":"Su bandana con su nombre y tu teléfono","resaltar":["su nombre"],"sub":"Ilustración referencial. Estampado DTF."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/poleron_suyai.jpg","ajuste":"completa","chip":"Y para regalonearlo","titulo":"Su carita en tu polerón","resaltar":["carita"],"sub":"Pedido real."},
+{"tipo":"cta","titulo":"¿Cómo se llama tu perrhijo? Coméntalo","resaltar":["perrhijo"],"sub":"Mándanos su foto por WhatsApp."}
+]}
