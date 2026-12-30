@@ -4,7 +4,7 @@
   "correo_aprobacion": "1a2bed24b48e0c24",
   "enviado": "2026-12-28T19:43:08-03:00",
   "modo": "automatico",
-  "ultima_revision": "2026-12-29T20:08:00-03:00",
+  "ultima_revision": "2026-12-29T21:04:00-03:00",
   "aprendizaje": "Semana 21–28/12 (Metricool; Instagram solo devuelve datos por Reel del 22/12 'regalo hermana': 51 vistas, 27 alcance, 6 interacciones, skip 60,7 %; posts del 28/12 aún sin datos). TIKTOK mejores: 'organiza la Navidad' 496 (fotos), 'profesiones parte 2' 472 (fotos), gimnasios B2B 436 (video), taller mecánico B2B 378 (video), costa Año Nuevo 360 (fotos), 'mamá saca las fotos' 354, 'tu 2026 en una polera' 333 (fotos), jardines B2B 318 (video). Peores: '25 con sueño' 33, hermana 43, cabañas B2B 115, perro y fuegos 153, vacaciones en pareja 168, mamá EST 182. FACEBOOK mejores: 'tu 2026 en una polera' 263, mamá EST 233, cambio de regalos 216, '25 con sueño' 195, mamá fotos 193, jardines 190; peores: pareja 0, cabañas 1, organiza Navidad 6, gimnasios 9. PATRÓN: (1) las 'partes 2' de un ganador rinden (profesiones); (2) 'tu año en una polera' gana en ambas redes; (3) B2B de oficios concretos sigue bien en TikTok, turismo no; (4) parejas y humor de fecha fallan en TikTok; (5) video vs fotos en TikTok parejo (top 8: 3 video, 5 fotos). APLICADO al 29/12: 10:00 B2B oficio nuevo (veterinarias) en video; 15:00 'parte 2: tu 2027 en una polera' en fotos; 19:30 regreso del tema egresados (mejor TikTok histórico) enfocado en la generación 2027, en video. Parejas siguen fuera.",
   "canva_ia": "sin cupo / error: el 28-12 ~19:50 generate-image (recepcionista de veterinaria con polo y termo 'PATITAS SUR') volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco + maquetas propias.",
   "investigacion": "28-12: semana de Año Nuevo (jueves 31); 13.cl/CNN Chile: comunas con fuegos artificiales y drones. g5noticias (25-12, GeoTerra Viajes): viajes grupales de verano se compran con 66 días de anticipación, ~$1.086.478 por persona, >90 % destinos nacionales. Polerón generacional de IV° medio: colegios con protocolo interno de diseño (Colegio Bajo Molle) y concurso de la U. Autónoma 2026. Música: Tengi (28-12) December Magic / Hot Cocoa Swing / December Lights (Peaceful Reveries, sin voz), Last Christmas (Instrumental), emergentes 'Unstoppable' Sia (27-12) y 'Dilhaara' OutStation; The Influencer Program (28-12) December Magic, Human Nature, Snowman slowed, Coming Up Roses (año en resumen), Summer Love; SocialPilot TikTok (15–25-12) boom clap sped up, Christmas (Cipta Santika), Everything On Fire (Maia Toakley, 'mi persona en cada etapa'); Tokchart (28-12) Last Christmas, All I Want for Christmas Is You. Competencia local: sin métricas públicas. Nota: el artículo de promotores de verano de 24horas es de 2025, no se usó.",
@@ -71,6 +71,10 @@
     {
       "fecha": "2026-12-29T20:08:00-03:00",
       "detalle": "Revisión 20:00: sin respuestas de Sara; P3 19:30 en su hora (se marcará publicada en la revisión de las 21:00). Se programaron las publicaciones del 30-12."
+    },
+    {
+      "fecha": "2026-12-29T21:04:00-03:00",
+      "detalle": "Revisión 21:00: sin respuestas de Sara en el hilo; Metricool confirma las 9 publicaciones del 29-12 PUBLISHED (IG/FB/TikTok); marcadas \"publicada\" con URLs públicas. Las 9 del 30-12 siguen PENDING (programadas)."
     }
   ],
   "publicaciones": [
@@ -123,25 +127,28 @@
       "ia": false,
       "fuente": "maquetas propias con logo inventado 'Patitas Sur' (referencial) + catálogos de piqué y polerón canguro, mejorados con IA local",
       "aviso": "Sin personas. 'Patitas Sur' es un logo de ejemplo inventado.",
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "id": 491030371,
           "uuid": "6715462933996653980",
           "red": "instagram",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6715462933996653980"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6715462933996653980",
+          "url_publica": "https://www.instagram.com/reel/DhiJUrgh1oV/"
         },
         {
           "id": 491030859,
           "uuid": "-1891609649327488328",
           "red": "facebook",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1891609649327488328"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1891609649327488328",
+          "url_publica": "https://facebook.com/reel/1961019411923084"
         },
         {
           "id": 491030886,
           "uuid": "-2217260526887157132",
           "red": "tiktok",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2217260526887157132"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2217260526887157132",
+          "url_publica": "https://www.tiktok.com/@sara.vibespersonaliza/video/7724711797273464071"
         }
       ],
       "audio_ig_usado": "Hello Sunshine – Trout Recording (502753367042819)"
@@ -195,25 +202,28 @@
       "ia": false,
       "fuente": "opciones 1 y 2: maquetas propias (frase sobre polerón liso, referencial); opción 3: pedido real con modelo (mariposa2_alta), mejorados con IA local",
       "aviso": "La modelo de espalda (polerón mariposas) es la misma foto usada el 16-12 y 25-12 (no hay fotos nuevas con personas). Sin rostro visible.",
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "id": 491032834,
           "uuid": "5284475394933869767",
           "red": "instagram",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5284475394933869767"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5284475394933869767",
+          "url_publica": "https://www.instagram.com/reel/DhisKVCRX4N/"
         },
         {
           "id": 491032850,
           "uuid": "-2441326967518507146",
           "red": "facebook",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2441326967518507146"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2441326967518507146",
+          "url_publica": "https://facebook.com/reel/1883553882683394"
         },
         {
           "id": 491032870,
           "uuid": "7600960587293871304",
           "red": "tiktok",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=7600960587293871304"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=7600960587293871304",
+          "url_publica": "https://www.tiktok.com/@sara.vibespersonaliza/video/7724789143829630216"
         }
       ],
       "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
@@ -267,25 +277,28 @@
       "ia": false,
       "fuente": "fotos reales de pedidos (Egresados 2024, gráfica 4to medio 2024), mejoradas con IA local",
       "aviso": "Se ve el nombre 'MAGALI' (pedido real de egresados) y 'MARTINA' en la gráfica de 4to medio. Sin rostros. Si no hay autorización para mostrar esos nombres, responde NO 3.",
-      "estado": "programada",
+      "estado": "publicada",
       "metricool": [
         {
           "id": 491034537,
           "uuid": "-2422041492363525561",
           "red": "instagram",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2422041492363525561"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-2422041492363525561",
+          "url_publica": "https://www.instagram.com/reel/DhjJ8tJC2zs/"
         },
         {
           "id": 491034558,
           "uuid": "3323846762158572097",
           "red": "facebook",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3323846762158572097"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=3323846762158572097",
+          "url_publica": "https://facebook.com/reel/2405595736904970"
         },
         {
           "id": 491034572,
           "uuid": "-5039345533755113003",
           "red": "tiktok",
-          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5039345533755113003"
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5039345533755113003",
+          "url_publica": "https://www.tiktok.com/@sara.vibespersonaliza/video/7724857077025328392"
         }
       ],
       "audio_ig_usado": "Romantic (Reels Sound - Photo Dump) – Sugartapes (1581803845934560)"
