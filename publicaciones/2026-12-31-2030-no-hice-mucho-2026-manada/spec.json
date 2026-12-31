@@ -1,0 +1,12 @@
+{
+ "clips": [
+  {"photo": "banco/american-bully/bully_057.jpg", "fit": "contain", "text": "Siento que no hicimos mucho este 2026…", "sub": "A ver, revisemos", "dur": 2.6},
+  {"photo": "marca/fichas/ragnar_poster.jpg", "fit": "contain", "text": "Ragnar: 60 kilos de disciplina", "sub": "Y cero kilos de dieta", "dur": 2.4},
+  {"photo": "marca/fichas/dakota_poster.jpg", "fit": "contain", "text": "Dakota: tuvo 12 cachorros", "sub": "Turno 24/7. Sin vacaciones.", "dur": 2.4},
+  {"photo": "marca/fichas/bella_poster.jpg", "fit": "contain", "text": "Bella: modelo del año", "sub": "Ni con 34° dejó de posar", "dur": 2.4},
+  {"photo": "marca/fichas/krypto_vs_bella.jpg", "fit": "contain", "text": "Krypto: salió en TODAS las fotos", "sub": "Pose de campeón incluida", "dur": 2.4},
+  {"photo": "marca/fichas/kopito_poster.jpg", "fit": "contain", "text": "Kopito: llegó a la casa", "sub": "8 meses y ya manda en el sillón", "dur": 2.4},
+  {"photo": "banco/american-bully/bully_015.jpg", "fit": "contain", "text": "Dato TeamFS", "sub": "Esta noche: paseo largo con correa antes de las 20 h, comida liviana y refugio interior acompañado", "dur": 4.0}
+ ],
+ "end": {"title": "Síguenos: en 2027 hay más manada", "sub": "Cane Corso KCC · American Bully ABKC"}
+}

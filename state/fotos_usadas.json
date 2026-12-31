@@ -363,6 +363,11 @@
    "fecha": "2026-12-12",
    "carpeta": "publicaciones/2026-12-12-1500-foto-navidad-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada",
+   "portada": true
   }
  ],
  "banco/cane-corso/cc_003.jpg": [
@@ -494,6 +499,11 @@
    "fecha": "2026-12-23",
    "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada",
+   "portada": false
   }
  ],
  "marca/fichas/dakota_poster.jpg": [
@@ -535,6 +545,11 @@
   {
    "fecha": "2026-12-23",
    "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada",
    "portada": false
   }
  ],
@@ -592,6 +607,11 @@
   {
    "fecha": "2026-12-23",
    "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada",
    "portada": false
   }
  ],
@@ -660,6 +680,11 @@
    "fecha": "2026-12-29",
    "carpeta": "publicaciones/2026-12-29-2030-pov-dijiste-bano",
    "portada": true
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada",
+   "portada": false
   }
  ],
  "marca/fichas/krypto_vs_bella.jpg": [
@@ -711,6 +736,11 @@
   {
    "fecha": "2026-12-23",
    "carpeta": "publicaciones/2026-12-23-2030-carta-viejito-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada",
    "portada": false
   }
  ],
@@ -1318,6 +1348,11 @@
    "fecha": "2026-12-14",
    "carpeta": "publicaciones/2026-12-14-1500-bano-verano-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_016.jpg": [
@@ -1647,6 +1682,11 @@
    "fecha": "2026-12-15",
    "carpeta": "publicaciones/2026-12-15-1100-exigir-antes-de-reservar",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-1100-senales-estres-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_033.jpg": [
@@ -1680,6 +1720,11 @@
   {
    "fecha": "2026-12-12",
    "carpeta": "publicaciones/2026-12-12-1500-foto-navidad-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-1100-senales-estres-bully",
    "portada": false
   }
  ],
@@ -2266,6 +2311,11 @@
    "fecha": "2026-12-16",
    "carpeta": "publicaciones/2026-12-16-1500-a-tu-lugar-bully",
    "portada": false
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-1100-senales-estres-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_059.jpg": [
@@ -2309,6 +2359,11 @@
   {
    "fecha": "2026-12-14",
    "carpeta": "publicaciones/2026-12-14-1500-bano-verano-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2026-12-31",
+   "carpeta": "publicaciones/2026-12-31-1100-senales-estres-bully",
    "portada": false
   }
  ],
@@ -3646,6 +3701,15 @@
    "carpeta": "publicaciones/2026-12-28-2030-queen-wrapped-2026",
    "portada": true,
    "nota": "IA Queen bajo la luna reutilizada (último uso 12-dic), diseño DAHfATvCo3Q"
+  }
+ ],
+ "canva:MAHceZxMPL4": [
+  {
+   "fecha": "2026-12-31",
+   "hora": "1500",
+   "carpeta": "publicaciones/2026-12-31-1500-peso-ideal-guardianes",
+   "portada": true,
+   "nota": "IA reutilizada (generate-image sin jobId), diseño DAHfSaR7VOY"
   }
  ]
 }
