@@ -4,7 +4,7 @@
  "correo_aprobacion": "1a2c3f9141b504e8",
  "enviado": "2026-12-29T19:42:00-03:00",
  "modo": "automatico",
- "ultima_revision": "2026-12-30T20:07:00-03:00",
+ "ultima_revision": "2026-12-30T21:07:00-03:00",
  "aprendizaje": "Semana 22–29/12 (Metricool; Instagram solo devuelve datos por Reel del 22/12 'regalo hermana': 52 vistas, 28 alcance, 6 interacciones, skip 58,6 %; los posts del 29/12 aún sin datos). TIKTOK mejores: 'tu 2026 en una polera' 573 (fotos, frases 1-2-3), 'organiza la Navidad' 498 (fotos), 'profesiones parte 2' 472 (fotos), gimnasios B2B 436 (video), costa Año Nuevo 391 (fotos), taller mecánico B2B 378 (video). Peores: '25 con sueño' 34, hermana 44, cabañas B2B 115, 'Bendecida' 147, constructoras B2B 155, pareja 168. FACEBOOK mejores: 'tu 2026 en una polera' 265, 'Bendecida' 263, mamá EST 233, cambio de regalos 216; peores: pareja 0, cabañas 1, organiza Navidad 6, gimnasios 9, constructoras 11 (el B2B casi no anda en FB). Ojo: apareció en TikTok un video 'Poleron Honda #motocross' (29-12 01:03, 80 vistas) que no salió de esta automatización. PATRÓN: (1) frases de fin de año con 'elige 1, 2 o 3' ganan en las dos redes; (2) temas del día (Año Nuevo en la costa) rinden; (3) B2B de comercio u oficio concreto rinde en TikTok, no en FB; (4) humor de fecha sin persona y parejas fallan; (5) TikTok fotos vs video: top 6 = 4 fotos, 2 video. APLICADO al 30/12: 10:00 cábalas de Año Nuevo en formato 'elige 1, 2 o 3' (fotos) con modelo en portada; 15:00 B2B nicho nuevo (almacenes/minimarkets) en video; 19:30 'cumpleañera de enero' con modelo, humor + 'etiqueta a' (fotos).",
  "canva_ia": "sin cupo / error: el 29-12 ~19:40 generate-image (mujer en oficina con taza, termo y cuaderno 'NOVA ESTUDIO') volvió a fallar sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) y fotos del banco + 7 maquetas propias nuevas.",
  "investigacion": "29-12: cábalas de Año Nuevo más populares en Chile: maleta, 12 uvas, lentejas, ropa interior amarilla (CNN Chile, Chilevisión, Meganoticias); Pauta 23-12: colores para el 2027 (amarillo = prosperidad y buena fortuna, rojo = amor, blanco = nuevos comienzos). Música: Tengi (29-12) Snowman Sia, December Magic y Hot Cocoa Swing (Peaceful Reveries), Last Christmas (Instrumental), Twinkling Lights (Reimagined) Auni; Virlo/CreatorDB (11-12) December Magic, Boom Clap, Me And The Devil Instrumental; SocialPilot TikTok (15–25-12) boom clap sped up, Everything On Fire, 'Christmas' Cipta Santika (instrumental). Tengi advierte que la música con licencia de Meta es para uso no comercial; las cuentas de empresa usan la biblioteca comercial. Competencia local: sin métricas públicas.",
@@ -41,7 +41,8 @@
   "17:03 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar.",
   "18:03 revisión: sin respuestas nuevas de Sara en el hilo; P3 (19:30) sigue programada en Metricool (3 posts); nada que cambiar.",
   "19:03 revisión: sin respuestas nuevas de Sara en el hilo; P3 (19:30) sigue programada en Metricool (3 posts); nada que cambiar.",
-  "20:07 revisión: sin respuestas nuevas de Sara en el hilo; nada que cambiar (las 3 del 30-12 ya pasaron su hora; se marcan publicadas en la revisión de las 21:00)."
+  "20:07 revisión: sin respuestas nuevas de Sara en el hilo; nada que cambiar (las 3 del 30-12 ya pasaron su hora; se marcan publicadas en la revisión de las 21:00).",
+  "21:07 revisión: sin respuestas nuevas de Sara; las 3 publicaciones del 30-12 (9 posts) salieron en IG/FB/TikTok → 'publicada' con URLs."
  ],
  "publicaciones": [
   {
@@ -95,7 +96,7 @@
    "ia": false,
    "fuente": "opciones 1-3: maquetas propias (frases sobre polerón liso, referencial); portada y opción 4: pedido real con modelo (colibri.jpg), mejorados con IA local",
    "aviso": "La modelo del polerón colibrí (rostro visible) ya se usó el 22-12 (reuso: no hay fotos nuevas con personas). Confirma que tienes autorización de su imagen.",
-   "estado": "programada",
+   "estado": "publicada",
    "metricool": [
     {
      "id": 493103977,
@@ -116,7 +117,12 @@
      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=721549762770585664"
     }
    ],
-   "audio_ig_usado": "Swinging (Instrumental) – Sleeping Lion (858203952327966)"
+   "audio_ig_usado": "Swinging (Instrumental) – Sleeping Lion (858203952327966)",
+   "urls_publicas": {
+    "instagram": "https://www.instagram.com/reel/DhktzzEAl-r/",
+    "facebook": "https://facebook.com/reel/1761184005427718",
+    "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7725082700146691346"
+   }
   },
   {
    "numero": 2,
@@ -169,7 +175,7 @@
    "ia": false,
    "fuente": "maquetas propias con logo inventado 'La Esquina' (referencial) + catálogos de poleras y polerón polo, mejorados con IA local",
    "aviso": "Sin personas. 'La Esquina' es un logo de ejemplo inventado.",
-   "estado": "programada",
+   "estado": "publicada",
    "metricool": [
     {
      "id": 493105237,
@@ -190,7 +196,12 @@
      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-6864649327491923341"
     }
    ],
-   "audio_ig_usado": "Get The Funk Out – Danny Peter Wolf (1438659484801027)"
+   "audio_ig_usado": "Get The Funk Out – Danny Peter Wolf (1438659484801027)",
+   "urls_publicas": {
+    "instagram": "https://www.instagram.com/reel/DhlQ-h2PBmq/",
+    "facebook": "https://facebook.com/reel/1518892426407760",
+    "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7725160766122282292"
+   }
   },
   {
    "numero": 3,
@@ -241,7 +252,7 @@
    "ia": false,
    "fuente": "opciones 1 y 2: maquetas propias (frases sobre polerón liso, referencial); portada y opción 3: pedido real con modelo (mariposa.jpg), mejorados con IA local",
    "aviso": "Se ve el rostro de la modelo y el nombre 'Vicky' (pedido real, ya publicado el 22-12). Si no hay autorización, responde NO 3.",
-   "estado": "programada",
+   "estado": "publicada",
    "metricool": [
     {
      "id": 493105783,
@@ -262,7 +273,12 @@
      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-1549054033978768636"
     }
    ],
-   "audio_ig_usado": "Belles – cloud cover (1749076469617346)"
+   "audio_ig_usado": "Belles – cloud cover (1749076469617346)",
+   "urls_publicas": {
+    "instagram": "https://www.instagram.com/reel/Dhlus4kSVE9/",
+    "facebook": "https://facebook.com/reel/2404734403645093",
+    "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7725228286003154184"
+   }
   }
  ],
  "correo_programada": "1a2c40edd98af424"
