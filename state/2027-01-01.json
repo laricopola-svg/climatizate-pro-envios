@@ -236,5 +236,9 @@
    "audio_ig_usado": "Level Up – Giulio Cercato (music, 849342490718599, 18%/100%); 'Good Thing (Instrumental) Faver' no está en la biblioteca; éxitos de sellos (WALK THE MOON, Kool & The Gang, Arctic Monkeys, The Killers) no están en la biblioteca comercial",
    "control_voz": "mean_volume ≈ -18 dB (con audio)"
   }
- ]
+ ],
+ "correo_programada": {
+  "id": "1a2ce5b03cefe82b",
+  "enviado": "2026-12-31T20:08:00-03:00"
+ }
 }
