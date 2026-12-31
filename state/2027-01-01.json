@@ -1,0 +1,175 @@
+{
+ "fecha": "2027-01-01",
+ "gmail_threadId": "1a2ce444d2843ce1",
+ "correo_aprobacion": "1a2ce444d2843ce1",
+ "enviado": "2026-12-31T19:58:00-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 24–31/12 (Metricool; Instagram solo devolvió datos por Reel de 'organiza la Navidad' 24-12: 26 vistas, 15 alcance, 1 interacción, skip 56 %; los posts del 31-12 aún sin datos). TIKTOK mejores: 'tu 2026 en una polera' 581 (fotos, frases 1-2-3), 'organiza la Navidad' 501 (fotos), 'perrito y fuegos' 404 (video), 'costa Año Nuevo' 395 (fotos), taller mecánico B2B 392 (video), 'profesiones parte 3' 359 (fotos), 'asistente de párvulos' 345 (video). Peores: '25 con sueño' 35, cuarto medio 82, almacén B2B 91, cábalas 2027 105, cumpleañera de enero 109 (los del 29–30 aún madurando), frases 2027 parte 2 178. FACEBOOK mejores: 'tu 2026' 265, 'Bendecida' 264, mamá 233, cambio de regalos 216; peores: organiza Navidad 7, constructoras 12, almacén 30, veterinarias 34 (B2B casi no anda en FB). PATRÓN: (1) gancho que nombra una identidad concreta (profesión, la que organiza, la tía, la mamá) gana; (2) tema del día exacto o dato útil del momento rinde; (3) B2B de oficio concreto rinde en TikTok en video, no en FB; (4) frases 2027 genéricas (cábalas, propósitos) bajaron → no repetir; humor sin persona falla. APLICADO al 01-01: 10:00 profesiones parte 4 'de turno el 1 de enero' (identidad + día exacto, video); 15:00 'tu amiga va a ser mamá' con modelo + etiqueta (fotos); 19:30 B2B clubes deportivos por propósitos de enero (video).",
+ "canva_ia": "sin cupo / error: el 31-12 ~19:40 generate-image (3 amigas en la playa con poleras a juego) falló sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'), 1 intento, no se reintentó. create-video (h3max, voz chilena) devolvió quota_exceeded: límite mensual de IA de Canva agotado, se reinicia el 1 de enero (UTC); no se reintentó. Voz local (tools/voz.py, Supertonic) + fotos del banco + 3 maquetas propias nuevas (Enfermera, TENS, Paramédico).",
+ "investigacion": "31-12: 1 de enero feriado irrenunciable (Ley 19.973; Meteored 29-12): cierran supermercados y malls, abren farmacias de turno, restoranes y bencineras. Que.es (31-12) audios de 'nuevo comienzo' de enero: Happy New Year 2027 Vibe (PitMoon), Happy New Year (ABBA), Celebration, Shut Up and Dance, New Year's Day, Do I Wanna Know? (gym), Dreams, End of Beginning; formato 'ChatGPT Wrapped'. CreatorDB (30-12): December Magic y Hot Cocoa Swing (instrumentales), Human Nature, Summer Love; subiendo: Dreams, Mr. Brightside, Sweater Weather. New Engen: recap, vision board, carruseles de propósitos con humor, 12 uvas. Competencia local: sin métricas públicas.",
+ "drive": "Sin archivos nuevos en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda).",
+ "personas_nota": "Personas en P1 (modelo Profesora de Diferencial en portada) y P2 (modelo con polerón Mamá). P3 (empresas) con maquetas.",
+ "respuestas_procesadas": [],
+ "cambios": [],
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "personas",
+   "formato": "reel 'me pidieron esto en los comentarios' (profesiones parte 4) + tema del día exacto (1 de enero, de turno) con modelo en portada y maquetas, con voz en off",
+   "tema": "'¿Hoy 1 de enero te tocó turno?' — homenaje a quienes trabajan hoy: enfermera, TENS, paramédico (maquetas propias) + pedido real Profesora de Diferencial; 'comenta tu profesión y la hacemos en la parte 5'",
+   "carpeta": "2027-01-01-1000-de-turno-1-enero",
+   "spec": "specs/p01_1.json",
+   "por_que": "Junta los dos patrones que más rinden: la serie de profesiones ('profesiones parte 2/3' 473 y 359 en TikTok) y el tema del día exacto (1 de enero es feriado irrenunciable, pero salud y urgencias trabajan). Gancho que nombra a quién le habla y abre con una persona.",
+   "voz_en_off": "¿Hoy, uno de enero, te tocó turno? ¡Esto es para ti! Enfermera, TENS, paramédico: tu profesión en tu polerón, con tu nombre y tu color. Comenta la tuya y la hacemos.",
+   "audio_candidatos": [
+    "Happy New Year 2027 Vibe PitMoon",
+    "Seabird Innovations",
+    "Dreams Fleetwood Mac",
+    "New Year's Day Taylor Swift",
+    "Wonderful Day Neko Fuzz"
+   ],
+   "audio_respaldo": "inspiring piano",
+   "audio_motivo": "Audios de 'nuevo comienzo' en tendencia la primera semana de enero (Que.es 31-12, New Engen); tono emotivo de homenaje, bajo la voz. Si no están en la biblioteca comercial, piano inspirador.",
+   "tiktok_formato": "video",
+   "ia": false,
+   "fuente": "mejorada con IA (pedido real Profesora de Diferencial del banco) + 3 maquetas propias nuevas (Enfermera, TENS, Paramédico; diseño de ejemplo)",
+   "avisos": "Portada y lámina 5 con la modelo del pedido real 'Profesora de Diferencial' (ya publicada el 23-12): confirmar autorización de la imagen. Maquetas sin nombres de clientes.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/4x5_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/4x5_06.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/9x16_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/9x16_06.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1000-de-turno-1-enero/portada.jpg"
+   },
+   "captions": {
+    "instagram": "Hoy, 1 de enero, mientras casi todos duermen… ¿a ti te tocó turno? 💗🩺 Esto es para ti.\n\nProfesiones, parte 4 👇\n1️⃣ Enfermera: «Cuidar es lo mío»\n2️⃣ TENS: «De turno, siempre»\n3️⃣ Paramédico: «1 de enero: presente»\n\nTu profesión en tu polerón, con tu nombre, tu frase y tu color. Adelante, en la espalda o en las mangas (como el de Profesora de Diferencial, pedido real). Te mostramos la maqueta antes de producir.\n\nComenta tu profesión y la hacemos en la parte 5 👇 Y etiqueta a quien hoy está trabajando 🙌\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #profesiones #enfermeria #poleronpersonalizado #santiagochile",
+    "facebook": "Hoy, 1 de enero, mientras casi todos duermen… ¿a ti te tocó turno? 💗🩺 Esto es para ti.\n\nProfesiones, parte 4 👇\n1️⃣ Enfermera: «Cuidar es lo mío»\n2️⃣ TENS: «De turno, siempre»\n3️⃣ Paramédico: «1 de enero: presente»\n\nTu profesión en tu polerón, con tu nombre, tu frase y tu color. Adelante, en la espalda o en las mangas (como el de Profesora de Diferencial, pedido real). Te mostramos la maqueta antes de producir.\n\nComenta tu profesión y la hacemos en la parte 5 👇 Y etiqueta a quien hoy está trabajando 🙌\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #profesiones #enfermeria #poleronpersonalizado #santiagochile",
+    "tiktok": "Hoy, 1 de enero, mientras casi todos duermen… ¿a ti te tocó turno? 💗🩺 Esto es para ti.\n\nProfesiones, parte 4 👇\n1️⃣ Enfermera: «Cuidar es lo mío»\n2️⃣ TENS: «De turno, siempre»\n3️⃣ Paramédico: «1 de enero: presente»\n\nTu profesión en tu polerón, con tu nombre, tu frase y tu color. Adelante, en la espalda o en las mangas (como el de Profesora de Diferencial, pedido real). Te mostramos la maqueta antes de producir.\n\nComenta tu profesión y la hacemos en la parte 5 👇 Y etiqueta a quien hoy está trabajando 🙌\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #profesiones #enfermeria #poleronpersonalizado #santiagochile"
+   },
+   "audio_ig": "Happy New Year 2027 Vibe PitMoon",
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "personas",
+   "formato": "reel reveal de detalle con modelo (puesto → pecho → manga → puesto) + 'etiqueta a', con voz en off",
+   "tema": "'¿Tu amiga va a ser mamá este 2027?' — regálale su primer polerón de mamá: 'Mamá' + su año adelante y el nombre de la guagua en la manga; para el baby shower; etiqueta a la futura mamá",
+   "carpeta": "2027-01-01-1500-futura-mama-2027",
+   "spec": "specs/p01_2.json",
+   "por_que": "El tema mamá rinde parejo en Facebook (233) y TikTok ('mamá ahora abuela' 726). Esta vez le habla a la AMIGA que regala (gancho de regalo + 'etiqueta a', que trae gente nueva) y engancha con el año nuevo. Abre con modelo usando el polerón.",
+   "voz_en_off": "¿Tu amiga va a ser mamá este 2027? Regálale su primer polerón de mamá: con su año adelante, y el nombre de la guagua en la manga. ¡Etiquétala aquí!",
+   "audio_candidatos": [
+    "Dreams Fleetwood Mac",
+    "Seabird Innovations",
+    "Happy New Year ABBA",
+    "Sweater Weather The Neighbourhood",
+    "Rose Petal Love (Instrumental) Shuba"
+   ],
+   "audio_respaldo": "dreamy acoustic",
+   "audio_motivo": "'Dreams' está subiendo a Reels esta semana (CreatorDB 'crossing over', Que.es 31-12); ánimo tierno y soñador para la futura mamá, bajo la voz.",
+   "tiktok_formato": "fotos",
+   "ia": false,
+   "fuente": "mejorada con IA (fotos del banco: mama_desde, mama_desde_pecho, mama_desde_manga)",
+   "avisos": "La manga muestra los nombres 'Benja, Cata, Dani' y la modelo usa el polerón 'Mamá desde 2013': confirmar que se pueden mostrar (no son menores en foto, solo nombres).",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1500-futura-mama-2027/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tu amiga va a ser mamá este 2027? 🥹💗 Regálale su primer polerón de mamá.\n\n👉 Adelante: «Mamá» y su año\n👉 En la manga: el nombre de la guagua (y de los hermanos, si los hay)\n👉 En el polerón y el color que elijas, con estampado DTF\n\nIdeal para el baby shower o para la primera salida con la guagua. Te mostramos la maqueta antes de producir.\n\nEtiqueta a la futura mamá 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #babyshower #regalospersonalizados #poleronpersonalizado #santiagochile",
+    "facebook": "¿Tu amiga va a ser mamá este 2027? 🥹💗 Regálale su primer polerón de mamá.\n\n👉 Adelante: «Mamá» y su año\n👉 En la manga: el nombre de la guagua (y de los hermanos, si los hay)\n👉 En el polerón y el color que elijas, con estampado DTF\n\nIdeal para el baby shower o para la primera salida con la guagua. Te mostramos la maqueta antes de producir.\n\nEtiqueta a la futura mamá 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #babyshower #regalospersonalizados #poleronpersonalizado #santiagochile",
+    "tiktok": "¿Tu amiga va a ser mamá este 2027? 🥹💗 Regálale su primer polerón de mamá.\n\n👉 Adelante: «Mamá» y su año\n👉 En la manga: el nombre de la guagua (y de los hermanos, si los hay)\n👉 En el polerón y el color que elijas, con estampado DTF\n\nIdeal para el baby shower o para la primera salida con la guagua. Te mostramos la maqueta antes de producir.\n\nEtiqueta a la futura mamá 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #babyshower #regalospersonalizados #poleronpersonalizado #santiagochile"
+   },
+   "audio_ig": "Dreams Fleetwood Mac",
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "empresas",
+   "formato": "reel B2B de nicho con temporada (propósitos de enero) 1-2-3 con maquetas de logo inventado, con voz en off",
+   "tema": "Clubes de running, academias de baile, estudios de yoga y escuelas deportivas: 'en enero llegan los alumnos nuevos' — polerones con el logo del club, en el color de la marca, dryfit/polerones/jockeys + botellas, vasos y termos UV DTF; comenta tu disciplina",
+   "carpeta": "2027-01-01-1930-clubes-deportivos",
+   "spec": "specs/p01_3.json",
+   "por_que": "El B2B de oficio concreto rinde en TikTok en video (gimnasios 436, taller mecánico 392) y enero es el mes de los propósitos deportivos. Nicho nuevo (no repetido en 14 días); empresas pasa a las 19:30 para rotar la hora.",
+   "voz_en_off": "¿Tienes un club de running, o una academia de baile o de yoga? En enero llegan los alumnos nuevos. Que se vean como equipo: poleras, polerones y botellas con tu logo.",
+   "audio_candidatos": [
+    "Shut Up and Dance WALK THE MOON",
+    "Celebration Kool & The Gang",
+    "Do I Wanna Know? Arctic Monkeys",
+    "Mr. Brightside The Killers",
+    "Good Thing (Instrumental) Faver"
+   ],
+   "audio_respaldo": "upbeat workout",
+   "audio_motivo": "'Do I Wanna Know?' es el audio del gym/propósitos de enero y 'Shut Up and Dance' está en alza (Que.es 31-12); energía deportiva bajo la voz. Respaldo: pista enérgica instrumental.",
+   "tiktok_formato": "video",
+   "ia": false,
+   "fuente": "maquetas propias (logos inventados 'Pulso' y 'Cerro Alto')",
+   "avisos": "Sin personas ni marcas de clientes (logos de ejemplo).",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/e6d85d8e84eabcf531362a9f12b9de2d5c6057d7/publicaciones/2027-01-01-1930-clubes-deportivos/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Tienes un club de running, una academia de baile, un estudio de yoga o una escuela deportiva? 🏃‍♀️💃 En enero llegan los alumnos nuevos (y los propósitos 2027).\n\nQue se vean como equipo 👇\n1️⃣ Polerones con el logo del club, en grande\n2️⃣ El mismo logo, en el color de tu marca\n3️⃣ Poleras dryfit, polerones y jockeys para todo el equipo\n➕ Botellas, vasos y termos con tu logo en UV DTF\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo. («Pulso» y «Cerro Alto» son logos de ejemplo.)\n\nComenta tu disciplina 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #clubderunning #merchandising #santiagochile",
+    "facebook": "¿Tienes un club de running, una academia de baile, un estudio de yoga o una escuela deportiva? 🏃‍♀️💃 En enero llegan los alumnos nuevos (y los propósitos 2027).\n\nQue se vean como equipo 👇\n1️⃣ Polerones con el logo del club, en grande\n2️⃣ El mismo logo, en el color de tu marca\n3️⃣ Poleras dryfit, polerones y jockeys para todo el equipo\n➕ Botellas, vasos y termos con tu logo en UV DTF\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo. («Pulso» y «Cerro Alto» son logos de ejemplo.)\n\nComenta tu disciplina 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #clubderunning #merchandising #santiagochile",
+    "tiktok": "¿Tienes un club de running, una academia de baile, un estudio de yoga o una escuela deportiva? 🏃‍♀️💃 En enero llegan los alumnos nuevos (y los propósitos 2027).\n\nQue se vean como equipo 👇\n1️⃣ Polerones con el logo del club, en grande\n2️⃣ El mismo logo, en el color de tu marca\n3️⃣ Poleras dryfit, polerones y jockeys para todo el equipo\n➕ Botellas, vasos y termos con tu logo en UV DTF\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo. («Pulso» y «Cerro Alto» son logos de ejemplo.)\n\nComenta tu disciplina 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #clubderunning #merchandising #santiagochile"
+   },
+   "audio_ig": "Shut Up and Dance WALK THE MOON",
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "pendiente_programar",
+   "metricool": []
+  }
+ ]
+}
