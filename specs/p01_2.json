@@ -1,7 +1,7 @@
 {"slides":[
-{"tipo":"portada","foto":"/home/claude/svmedia/banco/papa_mundo_mundial.jpg","pos":[0.5,0.45],"chip":"Navidad · para papá","titulo":"¿Cuál le regalarías a tu papá?","resaltar":["tu papá"],"sub":"Comenta 1, 2 o 3"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_mundo_mundial.jpg","pos":[0.5,0.5],"chip":"Opción 1","titulo":"El mejor papá del mundo mundial","resaltar":["mundo mundial"],"sub":"Para el papá que anda con los niños en los hombros."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_puno_nombres.jpg","pos":[0.5,0.5],"chip":"Opción 2","titulo":"Su puño y el de cada hijo","resaltar":["cada hijo"],"sub":"Con el nombre de todos (y de los nietos)."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/papa_padre_como_tu.jpg","pos":[0.5,0.45],"chip":"Opción 3","titulo":"No hay un padre como tú","resaltar":["como tú"],"sub":"En polerón canguro, para las noches frescas.","ajuste":"completa"},
-{"tipo":"cta","titulo":"¿1, 2 o 3?","resaltar":["1, 2 o 3"],"sub":"Comenta el número y etiqueta a tus hermanos para organizarse. Te mostramos la maqueta antes de estampar. Pide con tiempo."}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/mama_desde.jpg","pos":[0.5,0.3],"chip":"Primer día del 2027","titulo":"¿Tu amiga va a ser mamá este 2027?","resaltar":["mamá"],"sub":"Regálale su primer polerón de mamá"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mama_desde_pecho.jpg","ajuste":"completa","chip":"Adelante","titulo":"«Mamá» y su año","resaltar":["su año"],"sub":"En la foto dice 2013: el suyo dirá 2027."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mama_desde_manga.jpg","ajuste":"completa","chip":"En la manga","titulo":"El nombre de la guagua","resaltar":["guagua"],"sub":"Y de los hermanos, si los hay."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mama_desde.jpg","ajuste":"completa","chip":"Puesto","titulo":"Para el baby shower o la primera salida","resaltar":["baby shower"],"sub":"Estampado DTF en el polerón y el color que elijas."},
+{"tipo":"cta","titulo":"Etiqueta a la futura mamá","resaltar":["futura mamá"],"sub":"Su año, sus nombres, su color. Cotiza por WhatsApp."}
 ]}

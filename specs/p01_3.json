@@ -1,7 +1,7 @@
 {"slides":[
-{"tipo":"portada","foto":"/home/claude/svmedia/banco/matrona_real.jpg","pos":[0.5,0.4],"chip":"Jardines · consultas · pymes","titulo":"¿Tu equipo aún no tiene polerón?","resaltar":["tu equipo"],"sub":"Mismo diseño, el nombre de cada una"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/miss_pabla.jpg","pos":[0.5,0.5],"chip":"Mismo diseño","titulo":"Un nombre distinto en cada uno","resaltar":["cada uno"],"sub":"Ideal para jardines infantiles y colegios.","ajuste":"completa"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/matrona_roja.jpg","pos":[0.5,0.5],"chip":"Tu rubro","titulo":"Con la vocación de tu equipo","resaltar":["vocación"],"sub":"Frente, espalda y mangas: salud, educación, comercio.","ajuste":"completa"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/cat_pique_mujer.jpg","pos":[0.5,0.5],"chip":"Tu color","titulo":"Piqué o polerón en el color de tu marca","resaltar":["tu marca"],"sub":"Con tu logo en el pecho.","ajuste":"completa"},
-{"tipo":"cta","titulo":"Cierra el año con tu equipo uniformado","resaltar":["tu equipo"],"sub":"¿De qué rubro es tu equipo? Coméntalo. Te mostramos la maqueta antes de producir. Pide con tiempo."}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/mockups/polo_negro_pulso.jpg","pos":[0.5,0.35],"chip":"Para clubes y academias","titulo":"¿Tu club parte el 2027 con alumnos nuevos?","resaltar":["2027"],"sub":"Running, baile, yoga y escuelas deportivas"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/polo_negro_pulso.jpg","ajuste":"completa","chip":"1 · Tu logo en grande","titulo":"Polerones con el logo del club","resaltar":["logo"],"sub":"«Pulso» es un logo de ejemplo: maqueta referencial."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/polo_gris_pulso.jpg","ajuste":"completa","chip":"2 · El color de tu marca","titulo":"El mismo logo, en el color que elijas","resaltar":["color"],"sub":"Maqueta referencial con estampado DTF."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/polo_azulrey_logo.jpg","ajuste":"completa","chip":"3 · Todo el equipo","titulo":"Poleras dryfit, polerones y jockeys","resaltar":["dryfit"],"sub":"Y botellas, vasos y termos con UV DTF. Logo de ejemplo."},
+{"tipo":"cta","titulo":"Mándanos tu logo: te mostramos la maqueta","resaltar":["tu logo"],"sub":"Comenta tu disciplina. Pide con tiempo y cotiza por WhatsApp."}
 ]}

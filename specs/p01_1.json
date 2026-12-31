@@ -1,6 +1,8 @@
 {"slides":[
-{"tipo":"portada","foto":"/home/claude/svmedia/banco/nada_me_asusta_cuerpo.jpg","pos":[0.5,0.45],"chip":"Para la mamá o el papá de 3","titulo":"Si tienes 3 hijos, este polerón es tuyo","resaltar":["3 hijos"],"sub":"Nada te asusta: ya lo viviste todo"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/nada_me_asusta_cuerpo.jpg","pos":[0.5,0.42],"chip":"Tu número","titulo":"¿Tienes 1, 2, 4 o 5?","resaltar":["1, 2, 4 o 5"],"sub":"Cambia el número, la frase o agrega sus nombres."},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/nada_me_asusta.jpg","pos":[0.5,0.5],"chip":"Polerón o polera","titulo":"En la prenda que quieras","resaltar":["que quieras"],"sub":"Blanco, negro o tu color favorito. Estampado DTF.","ajuste":"completa"},
-{"tipo":"cta","titulo":"¿Cuántos hijos irían en el tuyo?","resaltar":["Cuántos hijos"],"sub":"Comenta el número y etiqueta a quien la necesita. Te mostramos la maqueta antes de estampar."}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/prof_dif_frente.jpg","pos":[0.5,0.3],"chip":"Profesiones · parte 4","titulo":"¿Hoy 1 de enero te tocó turno?","resaltar":["turno"],"sub":"Esto es para ti"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/poleron_gris_enfermera.jpg","ajuste":"completa","chip":"1 · Enfermera","titulo":"Cuidar es lo tuyo","resaltar":["Cuidar"],"sub":"Maqueta referencial: con tu nombre o tu frase."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/poleron_negro_tens.jpg","ajuste":"completa","chip":"2 · TENS","titulo":"De turno, siempre","resaltar":["siempre"],"sub":"Maqueta referencial: en el color que elijas."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/poleron_negro_paramedico.jpg","ajuste":"completa","chip":"3 · Paramédico","titulo":"Mientras todos duermen, tú estás","resaltar":["tú estás"],"sub":"Maqueta referencial con estampado DTF."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/prof_dif_modelos.jpg","ajuste":"completa","chip":"Así quedan","titulo":"Tu profesión adelante y en las mangas","resaltar":["tu profesión"],"sub":"Pedido real: Profesora de Diferencial."},
+{"tipo":"cta","titulo":"Comenta tu profesión: la hacemos en la parte 5","resaltar":["parte 5"],"sub":"Tu profesión, tu nombre y tu color. Cotiza por WhatsApp."}
 ]}
