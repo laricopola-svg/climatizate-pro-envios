@@ -155,6 +155,10 @@
     {
       "hora": "2026-12-31T14:05-03:00",
       "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La 1 (11:00) sigue en borrador sin aprobar."
+    },
+    {
+      "hora": "2026-12-31T15:05-03:00",
+      "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La 1 (11:00) sigue en borrador sin aprobar; la 2 (15:00) ya pasó su hora sin aprobación."
     }
   ]
 }
