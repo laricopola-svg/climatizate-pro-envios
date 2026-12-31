@@ -22,7 +22,7 @@
     "Canva generate-image falló 2 veces (respuesta sin jobId): 15:00 reutiliza IA MAHceZxMPL4 (último uso 19-dic, 12 días; excepción a la regla de 14)",
     "Commit en Canva con commit_despite_warnings (solapes propios de la plantilla: badges/botones)",
     "Carpeta temporal de adjuntos _mail_2026-12-31 en el working dir del repo principal (no está en la rama teamfs-media)",
-    "Revisión 12:07: git clone --depth 1 se colgó (timeout 2 min); state leído y actualizado vía gh api contents"
+    "Revisión 12:07: git clone --depth 1 completo se colgó (timeout 2 min); state leído vía gh api y push hecho desde clon sparse (solo state/)"
   ],
   "publicaciones": [
     {
