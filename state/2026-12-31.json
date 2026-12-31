@@ -1,147 +1,152 @@
 {
- "fecha": "2026-12-31",
- "dia": "jueves (impar: Bully 11:00 y 20:30, CC 15:00)",
- "threadId": "1a2cb7a61bae4662",
- "messageId": "1a2cb7a61bae4662",
- "correo": "[TeamFS] Propuesta 2026-12-31 – responde OK para publicar -> fcosotog7@gmail.com",
- "rotacion_formatos": {
-  "11:00": "carrusel foto real (30-dic Reel)",
-  "15:00": "imagen única IA (30-dic carrusel)",
-  "20:30": "Reel foto real (30-dic imagen única IA)"
- },
- "tendencias_usadas": [
-  "Prensa Chile 26-29 dic: 1 de cada 4 perros teme a los fuegos (Scientific Reports, 13.700 perros; G5 Noticias 26-dic) -> 11:00 señales de estrés",
-  "'Tongue-in-cheek resolution' / propósitos 2027 (New Engen) -> 15:00 Guardianes cap. 45 peso ideal",
-  "Recap 2026 'I feel like I haven't done much this year…' + montaje (Buffer dic-2026, Coming Up Roses) -> 20:30 manada",
-  "Audio IG: 'Time Pink Floyd' sin match exacto; 'Auld Lang Syne' -> elegido Pop The Top (Mark Rudin) 28090235627274671 music"
- ],
- "drive": "Drive TeamFS revisado 31-dic: sin material nuevo en bruto desde 10-dic (solo piezas de la tanda semanal sem29dic). Pedido material nuevo en el correo.",
- "coordinacion_semanal": "Tanda semanal 31-dic: R3 Cuenta regresiva 20:00 (bully_040/005/027/035/022/009/012/020/054/010/018): se evitaron esas fotos; avisado el choque de horario nocturno en el correo.",
- "errores": [
-  "add_repo no disponible como herramienta; clone/push funcionaron",
-  "Canva generate-image falló 2 veces (respuesta sin jobId): 15:00 reutiliza IA MAHceZxMPL4 (último uso 19-dic, 12 días; excepción a la regla de 14)",
-  "Commit en Canva con commit_despite_warnings (solapes propios de la plantilla: badges/botones)",
-  "Carpeta temporal de adjuntos _mail_2026-12-31 en el working dir del repo principal (no está en la rama teamfs-media)"
- ],
- "publicaciones": [
-  {
-   "n": 1,
-   "hora": "11:00",
-   "tema": "Educativo Bully '1 de cada 4 perros le teme a los fuegos: 4 señales de estrés que NO son mañas' (jadeo sin calor; orejas atrás/cola baja/agachado; va y viene, bostezos, lamerse; tiembla o se esconde) + Dato acompañar con calma/premios, no retar, miedo intenso -> veterinario; CTA comenta el número",
-   "raza": "American Bully (banco, sin nombrar)",
-   "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
-   "estilo": "foto real",
-   "fuente": "repo banco bully_050, bully_003, bully_044, bully_051",
-   "isAiGenerated": false,
-   "audio": "TikTok autoAddMusic",
-   "carpeta": "publicaciones/2026-12-31-1100-senales-estres-bully",
-   "metricool": [
-    {
-     "id": 495822861,
-     "uuid": "-4473340703019284404",
-     "redes": [
-      "facebook",
-      "instagram",
-      "tiktok"
-     ],
-     "draft": true
-    }
-   ],
-   "estado": "borrador"
+  "fecha": "2026-12-31",
+  "dia": "jueves (impar: Bully 11:00 y 20:30, CC 15:00)",
+  "threadId": "1a2cb7a61bae4662",
+  "messageId": "1a2cb7a61bae4662",
+  "correo": "[TeamFS] Propuesta 2026-12-31 – responde OK para publicar -> fcosotog7@gmail.com",
+  "rotacion_formatos": {
+    "11:00": "carrusel foto real (30-dic Reel)",
+    "15:00": "imagen única IA (30-dic carrusel)",
+    "20:30": "Reel foto real (30-dic imagen única IA)"
   },
-  {
-   "n": 2,
-   "hora": "15:00",
-   "tema": "Guardianes TeamFS Cap. 45 'Propósito 2027: ¿tu guardián está en su peso?' condición corporal en 4 pasos (costillas al tacto; cintura desde arriba; guata recogida de lado; peso y foto mensual misma balanza) + Dato sube/baja sin razón -> veterinario antes de cambiar comida; CTA 💪/🍗, síguenos cap. 46",
-   "raza": "Cane Corso (guardián sin nombre)",
-   "formato": "imagen única (Canva)",
-   "estilo": "IA ilustración (reutilizada)",
-   "voz": false,
-   "fuente": "IA Canva reutilizada MAHceZxMPL4 (Cane Corso negro con cepillado; último uso 19-dic)",
-   "isAiGenerated": true,
-   "audio": "TikTok autoAddMusic",
-   "canva": "DAHfSaR7VOY (copia de DAHfMR4DUEk) https://www.canva.com/d/KrAPz2mFh_ZT_FJ",
-   "carpeta": "publicaciones/2026-12-31-1500-peso-ideal-guardianes (miniatura; imagen final en Metricool)",
-   "media_metricool": [
-    "https://static.metricool.com/planner/202612/7551690-file-13619764712821298253.jpeg"
-   ],
-   "metricool": [
+  "tendencias_usadas": [
+    "Prensa Chile 26-29 dic: 1 de cada 4 perros teme a los fuegos (Scientific Reports, 13.700 perros; G5 Noticias 26-dic) -> 11:00 señales de estrés",
+    "'Tongue-in-cheek resolution' / propósitos 2027 (New Engen) -> 15:00 Guardianes cap. 45 peso ideal",
+    "Recap 2026 'I feel like I haven't done much this year…' + montaje (Buffer dic-2026, Coming Up Roses) -> 20:30 manada",
+    "Audio IG: 'Time Pink Floyd' sin match exacto; 'Auld Lang Syne' -> elegido Pop The Top (Mark Rudin) 28090235627274671 music"
+  ],
+  "drive": "Drive TeamFS revisado 31-dic: sin material nuevo en bruto desde 10-dic (solo piezas de la tanda semanal sem29dic). Pedido material nuevo en el correo.",
+  "coordinacion_semanal": "Tanda semanal 31-dic: R3 Cuenta regresiva 20:00 (bully_040/005/027/035/022/009/012/020/054/010/018): se evitaron esas fotos; avisado el choque de horario nocturno en el correo.",
+  "errores": [
+    "add_repo no disponible como herramienta; clone/push funcionaron",
+    "Canva generate-image falló 2 veces (respuesta sin jobId): 15:00 reutiliza IA MAHceZxMPL4 (último uso 19-dic, 12 días; excepción a la regla de 14)",
+    "Commit en Canva con commit_despite_warnings (solapes propios de la plantilla: badges/botones)",
+    "Carpeta temporal de adjuntos _mail_2026-12-31 en el working dir del repo principal (no está en la rama teamfs-media)",
+    "Revisión 12:07: git clone --depth 1 se colgó (timeout 2 min); state leído y actualizado vía gh api contents"
+  ],
+  "publicaciones": [
     {
-     "id": 495822560,
-     "uuid": "-5018374608372609870",
-     "redes": [
-      "facebook",
-      "instagram",
-      "tiktok"
-     ],
-     "isAiGenerated": true,
-     "draft": true
-    }
-   ],
-   "estado": "borrador"
-  },
-  {
-   "n": 3,
-   "hora": "20:30",
-   "tema": "Humor manada trend recap 'Siento que no hicimos mucho este 2026…' (Ragnar 60 kilos de disciplina/cero dieta; Dakota 12 cachorros turno 24/7; Bella modelo del año 34°; Krypto en todas las fotos; Kopito 8 meses manda en el sillón) + Dato esta noche paseo con correa antes de 20 h, comida liviana, refugio interior acompañado; CTA qué logró tu perro, síguenos 2027",
-   "raza": "American Bully (Ragnar, Dakota, Bella, Krypto, Kopito + banco)",
-   "formato": "Reel 18,6 s (IG+FB) + TikTok aparte (autoPublish false)",
-   "estilo": "foto real (fichas + banco)",
-   "voz": false,
-   "fuente": "repo marca/fichas ragnar_poster, dakota_poster, bella_poster, krypto_vs_bella, kopito_poster + banco bully_057, bully_015",
-   "isAiGenerated": false,
-   "audio": "IG Pop The Top – Mark Rudin 28090235627274671 (music) audio 100/video 0; FB sin música; TikTok sonido en la app",
-   "carpeta": "publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada",
-   "media": [
-    "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada/reel.mp4"
-   ],
-   "media_metricool": [
-    "https://static.metricool.com/planner/202612/7551690-file-12576905775091890750.mp4",
-    "https://static.metricool.com/planner/202612/7551690-file-2820181391368449363.mp4"
-   ],
-   "metricool": [
-    {
-     "id": 495823317,
-     "uuid": "1266218272708513735",
-     "redes": [
-      "instagram",
-      "facebook"
-     ],
-     "draft": true
+      "n": 1,
+      "hora": "11:00",
+      "tema": "Educativo Bully '1 de cada 4 perros le teme a los fuegos: 4 señales de estrés que NO son mañas' (jadeo sin calor; orejas atrás/cola baja/agachado; va y viene, bostezos, lamerse; tiembla o se esconde) + Dato acompañar con calma/premios, no retar, miedo intenso -> veterinario; CTA comenta el número",
+      "raza": "American Bully (banco, sin nombrar)",
+      "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+      "estilo": "foto real",
+      "fuente": "repo banco bully_050, bully_003, bully_044, bully_051",
+      "isAiGenerated": false,
+      "audio": "TikTok autoAddMusic",
+      "carpeta": "publicaciones/2026-12-31-1100-senales-estres-bully",
+      "metricool": [
+        {
+          "id": 495822861,
+          "uuid": "-4473340703019284404",
+          "redes": [
+            "facebook",
+            "instagram",
+            "tiktok"
+          ],
+          "draft": true
+        }
+      ],
+      "estado": "borrador"
     },
     {
-     "id": 495823341,
-     "uuid": "-1883535654943634445",
-     "redes": [
-      "tiktok"
-     ],
-     "autoPublish": false,
-     "draft": true
+      "n": 2,
+      "hora": "15:00",
+      "tema": "Guardianes TeamFS Cap. 45 'Propósito 2027: ¿tu guardián está en su peso?' condición corporal en 4 pasos (costillas al tacto; cintura desde arriba; guata recogida de lado; peso y foto mensual misma balanza) + Dato sube/baja sin razón -> veterinario antes de cambiar comida; CTA 💪/🍗, síguenos cap. 46",
+      "raza": "Cane Corso (guardián sin nombre)",
+      "formato": "imagen única (Canva)",
+      "estilo": "IA ilustración (reutilizada)",
+      "voz": false,
+      "fuente": "IA Canva reutilizada MAHceZxMPL4 (Cane Corso negro con cepillado; último uso 19-dic)",
+      "isAiGenerated": true,
+      "audio": "TikTok autoAddMusic",
+      "canva": "DAHfSaR7VOY (copia de DAHfMR4DUEk) https://www.canva.com/d/KrAPz2mFh_ZT_FJ",
+      "carpeta": "publicaciones/2026-12-31-1500-peso-ideal-guardianes (miniatura; imagen final en Metricool)",
+      "media_metricool": [
+        "https://static.metricool.com/planner/202612/7551690-file-13619764712821298253.jpeg"
+      ],
+      "metricool": [
+        {
+          "id": 495822560,
+          "uuid": "-5018374608372609870",
+          "redes": [
+            "facebook",
+            "instagram",
+            "tiktok"
+          ],
+          "isAiGenerated": true,
+          "draft": true
+        }
+      ],
+      "estado": "borrador"
+    },
+    {
+      "n": 3,
+      "hora": "20:30",
+      "tema": "Humor manada trend recap 'Siento que no hicimos mucho este 2026…' (Ragnar 60 kilos de disciplina/cero dieta; Dakota 12 cachorros turno 24/7; Bella modelo del año 34°; Krypto en todas las fotos; Kopito 8 meses manda en el sillón) + Dato esta noche paseo con correa antes de 20 h, comida liviana, refugio interior acompañado; CTA qué logró tu perro, síguenos 2027",
+      "raza": "American Bully (Ragnar, Dakota, Bella, Krypto, Kopito + banco)",
+      "formato": "Reel 18,6 s (IG+FB) + TikTok aparte (autoPublish false)",
+      "estilo": "foto real (fichas + banco)",
+      "voz": false,
+      "fuente": "repo marca/fichas ragnar_poster, dakota_poster, bella_poster, krypto_vs_bella, kopito_poster + banco bully_057, bully_015",
+      "isAiGenerated": false,
+      "audio": "IG Pop The Top – Mark Rudin 28090235627274671 (music) audio 100/video 0; FB sin música; TikTok sonido en la app",
+      "carpeta": "publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada",
+      "media": [
+        "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/teamfs-media/publicaciones/2026-12-31-2030-no-hice-mucho-2026-manada/reel.mp4"
+      ],
+      "media_metricool": [
+        "https://static.metricool.com/planner/202612/7551690-file-12576905775091890750.mp4",
+        "https://static.metricool.com/planner/202612/7551690-file-2820181391368449363.mp4"
+      ],
+      "metricool": [
+        {
+          "id": 495823317,
+          "uuid": "1266218272708513735",
+          "redes": [
+            "instagram",
+            "facebook"
+          ],
+          "draft": true
+        },
+        {
+          "id": 495823341,
+          "uuid": "-1883535654943634445",
+          "redes": [
+            "tiktok"
+          ],
+          "autoPublish": false,
+          "draft": true
+        }
+      ],
+      "estado": "borrador"
     }
-   ],
-   "estado": "borrador"
-  }
- ],
- "revisiones": [
-  {
-   "hora": "2026-12-31T07:05-03:00",
-   "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
-  },
-  {
-   "hora": "2026-12-31T08:06-03:00",
-   "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
-  },
-  {
-   "hora": "2026-12-31T09:05-03:00",
-   "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
-  },
-  {
-   "hora": "2026-12-31T10:06-03:00",
-   "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
-  },
-  {
-   "hora": "2026-12-31T11:06-03:00",
-   "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La 1 (11:00) sigue en borrador sin aprobar."
-  }
- ]
+  ],
+  "revisiones": [
+    {
+      "hora": "2026-12-31T07:05-03:00",
+      "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
+    },
+    {
+      "hora": "2026-12-31T08:06-03:00",
+      "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
+    },
+    {
+      "hora": "2026-12-31T09:05-03:00",
+      "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
+    },
+    {
+      "hora": "2026-12-31T10:06-03:00",
+      "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios."
+    },
+    {
+      "hora": "2026-12-31T11:06-03:00",
+      "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La 1 (11:00) sigue en borrador sin aprobar."
+    },
+    {
+      "hora": "2026-12-31T12:07-03:00",
+      "resultado": "Sin respuestas de fcosotog7@gmail.com en el hilo (1 mensaje, solo el enviado). Sin cambios. La 1 (11:00) sigue en borrador sin aprobar."
+    }
+  ]
 }
