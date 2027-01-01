@@ -119,10 +119,14 @@
       "estado": "borrador"
     }
   ],
-  "ultima_revision": "2027-01-01T07:06-03:00",
+  "ultima_revision": "2027-01-01T08:06-03:00",
   "revisiones": [
     {
       "hora": "2027-01-01T07:06-03:00",
+      "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo la propuesta). Sin cambios."
+    },
+    {
+      "hora": "2027-01-01T08:06-03:00",
       "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo la propuesta). Sin cambios."
     }
   ]
