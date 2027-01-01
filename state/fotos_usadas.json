@@ -1280,6 +1280,11 @@
    "fecha": "2026-12-14",
    "carpeta": "publicaciones/2026-12-14-1500-bano-verano-bully",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-1100-perro-perdido-fuegos-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_001.jpg": [
@@ -1545,6 +1550,11 @@
    "fecha": "2026-12-16",
    "carpeta": "publicaciones/2026-12-16-1500-a-tu-lugar-bully",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-1100-perro-perdido-fuegos-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_047.jpg": [
@@ -1659,6 +1669,11 @@
   {
    "fecha": "2026-12-16",
    "carpeta": "publicaciones/2026-12-16-1500-a-tu-lugar-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-1100-perro-perdido-fuegos-bully",
    "portada": false
   }
  ],
@@ -1814,6 +1829,11 @@
    "fecha": "2026-12-18",
    "carpeta": "publicaciones/2026-12-18-1500-paseo-sin-tirones-bully",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-1100-perro-perdido-fuegos-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_030.jpg": [
@@ -1886,6 +1906,11 @@
    "fecha": "2026-10-30",
    "carpeta": "publicaciones/2026-10-30-2030-disfraces-manada",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-2030-expectativa-realidad-2027-bully",
+   "portada": false
   }
  ],
  "publicaciones/2026-10-30-2030-disfraces-manada/drive_855259723.jpg": [
@@ -1899,6 +1924,11 @@
   {
    "fecha": "2026-10-30",
    "carpeta": "publicaciones/2026-10-30-2030-disfraces-manada",
+   "portada": false
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-2030-expectativa-realidad-2027-bully",
    "portada": false
   }
  ],
@@ -2431,6 +2461,11 @@
    "fecha": "2026-12-18",
    "carpeta": "publicaciones/2026-12-18-1500-paseo-sin-tirones-bully",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-1100-perro-perdido-fuegos-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_066.jpg": [
@@ -2633,6 +2668,11 @@
    "fecha": "2026-11-02",
    "carpeta": "publicaciones/2026-11-02-1500-olfato-bully",
    "portada": true
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-1100-perro-perdido-fuegos-bully",
+   "portada": true
   }
  ],
  "publicaciones/2026-11-02-1500-olfato-bully/src_1VbcA12RzfPBExuSyvW4On2T-yAc8rqZ8.jpg": [
@@ -2779,6 +2819,11 @@
    "fecha": "2026-11-05",
    "carpeta": "publicaciones/2026-11-05-2030-oido-selectivo-bully",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-2030-expectativa-realidad-2027-bully",
+   "portada": false
   }
  ],
  "canva:MAHZSfTgfwk": [
@@ -2891,6 +2936,11 @@
    "carpeta": "publicaciones/2026-11-08-1500-unas-sin-drama-bully",
    "portada": false,
    "drive_id": "1NqgRaujLhVJJavx7N55quh3mDrKqy7TI"
+  },
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-2030-expectativa-realidad-2027-bully",
+   "portada": false
   }
  ],
  "publicaciones/2026-11-08-1500-unas-sin-drama-bully/src_1OgC2SuWMe.jpg": [
@@ -3710,6 +3760,21 @@
    "carpeta": "publicaciones/2026-12-31-1500-peso-ideal-guardianes",
    "portada": true,
    "nota": "IA reutilizada (generate-image sin jobId), diseño DAHfSaR7VOY"
+  }
+ ],
+ "canva:MAHfYeLld7A": [
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-1500-wet-january-guardianes",
+   "portada": true,
+   "nota": "IA cómic Queen nueva (generate-image)"
+  }
+ ],
+ "canva:MAHZw3E0I7Y": [
+  {
+   "fecha": "2027-01-01",
+   "carpeta": "publicaciones/2027-01-01-1500-wet-january-guardianes",
+   "portada": false
   }
  ]
 }
