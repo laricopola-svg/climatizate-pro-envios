@@ -119,7 +119,7 @@
       "estado": "borrador"
     }
   ],
-  "ultima_revision": "2027-01-01T18:05-03:00",
+  "ultima_revision": "2027-01-01T19:06-03:00",
   "revisiones": [
     {
       "hora": "2027-01-01T07:06-03:00",
@@ -168,6 +168,10 @@
     {
       "hora": "2027-01-01T18:05-03:00",
       "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo la propuesta). Sin cambios. n1 (11:00) y n2 (15:00) vencidas: si se aprueban se reprograman a ahora+10 min."
+    },
+    {
+      "hora": "2027-01-01T19:06-03:00",
+      "resultado": "Sin respuesta de fcosotog7@gmail.com en el hilo (1 mensaje, solo la propuesta). Sin cambios."
     }
   ]
 }
