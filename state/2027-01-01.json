@@ -1,0 +1,122 @@
+{
+  "fecha": "2027-01-01",
+  "dia": "viernes (impar: Bully 11:00 y 20:30, CC 15:00)",
+  "threadId": "1a2d0a250a93cc7b",
+  "messageId": "1a2d0a250a93cc7b",
+  "correo": "[TeamFS] Propuesta 2027-01-01 – responde OK para publicar -> fcosotog7@gmail.com",
+  "rotacion_formatos": {
+    "11:00": "Reel foto real (31-dic carrusel)",
+    "15:00": "carrusel IA cómic (31-dic imagen única IA)",
+    "20:30": "carrusel foto real (31-dic Reel)"
+  },
+  "tendencias_usadas": [
+    "1-ene: perros perdidos/asustados tras fuegos (prensa Chile 26-30 dic: El Mostrador, BioBio, G5, Pauta) -> 11:00",
+    "'Dry January' -> 15:00 WET January Guardianes cap. 46",
+    "Tongue-in-cheek resolutions / expectativa vs realidad (New Engen 2027) -> 20:30",
+    "Audios tendencia (que.es 31-dic): End of Beginning (Djo), Dreams (Fleetwood Mac), Happy New Year 2027 Vibe (PitMoon) -> sin versión music/sin match en Metricool; elegido New Year Feeling (Company Money) 931663688689247"
+  ],
+  "drive": "Drive TeamFS revisado 1-ene: sin material nuevo en bruto (solo piezas sem29dic). Pedido material nuevo en el correo.",
+  "coordinacion_semanal": "Tanda semanal tiene I4 Hola 2027 hoy 21:00 IG/FB (Drive IMG_0995): avisado el choque con 20:30. Se evitaron fotos usadas por la tanda semanal 29-31 dic (no registradas en el repo).",
+  "errores": [
+    "add_repo no cargó como herramienta; clone/push funcionaron",
+    "Canva commit con commit_despite_warnings (solapes propios de la plantilla: badges/franjas)"
+  ],
+  "publicaciones": [
+    {
+      "n": 1,
+      "hora": "11:00",
+      "tema": "Educativo Bully '¿Tu perro se arrancó con los fuegos? Haz esto HOY' (buscar cerca y temprano; foto+teléfono grupos/carteles; veterinarias y municipio + microchip al día; cama/ropa en la puerta) + Dato si vuelve agua, calma, revisar patas; cojea/no come/asustado -> veterinario; CTA cómo pasó la noche",
+      "raza": "American Bully (banco, sin nombrar)",
+      "formato": "Reel 18,8 s (IG+FB) + TikTok aparte (autoPublish false)",
+      "estilo": "foto real",
+      "voz": false,
+      "fuente": "repo banco bully_026/061/014/004/055 + publicaciones/2026-11-02-1500-olfato-bully/src_1hF3zmxQ (Drive 1hF3zmxQZDH_xs47jp2uSI61De37hq8v_)",
+      "isAiGenerated": false,
+      "audio": "IG New Year Feeling (feat. Kobi Jonz) – Company Money 931663688689247 (music) audio 100/video 0; FB sin música; TikTok sonido en la app",
+      "carpeta": "publicaciones/2027-01-01-1100-perro-perdido-fuegos-bully",
+      "media_metricool": [
+        "https://static.metricool.com/planner/202701/7551690-file-15402238187970875896.mp4"
+      ],
+      "metricool": [
+        {
+          "id": 497478460,
+          "uuid": "2217301918376610185",
+          "redes": [
+            "instagram",
+            "facebook"
+          ],
+          "draft": true
+        },
+        {
+          "id": 497478944,
+          "uuid": "5576064999728171922",
+          "redes": [
+            "tiktok"
+          ],
+          "autoPublish": false,
+          "draft": true
+        }
+      ],
+      "estado": "borrador"
+    },
+    {
+      "n": 2,
+      "hora": "15:00",
+      "tema": "Guardianes TeamFS Cap. 46 'Queen no hace Dry January: hace WET January' hidratación en 4 pasos (2 bebederos sombra; agua en paseos; encías; croqueta mojada/hielo solo agua) + Dato decaído/jadeo/encías secas -> veterinario YA; CTA 💧, síguenos cap. 47",
+      "raza": "Cane Corso (Queen IA + CC real sin nombre)",
+      "formato": "carrusel 3 láminas (Canva)",
+      "estilo": "IA cómic (nueva) + foto real",
+      "voz": false,
+      "fuente": "IA Canva nueva MAHfYeLld7A (calcada de Queen cc_006) + foto real Canva MAHZw3E0I7Y",
+      "isAiGenerated": true,
+      "audio": "TikTok autoAddMusic",
+      "canva": "DAHfYTO9G-M https://www.canva.com/d/9J6jpgdulK3mh3Z",
+      "carpeta": "publicaciones/2027-01-01-1500-wet-january-guardianes (miniaturas; imágenes finales en Metricool)",
+      "media_metricool": [
+        "https://static.metricool.com/planner/202701/7551690-file-17166401857685953133.jpeg",
+        "https://static.metricool.com/planner/202701/7551690-file-3533095745175539031.jpeg",
+        "https://static.metricool.com/planner/202701/7551690-file-3248110755312713266.jpeg"
+      ],
+      "metricool": [
+        {
+          "id": 497478956,
+          "uuid": "7576544056370741363",
+          "redes": [
+            "facebook",
+            "instagram",
+            "tiktok"
+          ],
+          "isAiGenerated": true,
+          "draft": true
+        }
+      ],
+      "estado": "borrador"
+    },
+    {
+      "n": 3,
+      "hora": "20:30",
+      "tema": "Humor Bully 'Año nuevo, vida nueva, dijo tu Bully: expectativa vs realidad 2027' (trotear -> 5 minutitos más; sin tirones -> trineo por gato; no muerdo -> RIP chala; dieta -> bolsa a 3 cuadras) + Dato volver a la rutina baja estrés post fuegos; escondido/sin comer >1 día -> veterinario; CTA EXPECTATIVA o REALIDAD",
+      "raza": "American Bully (fotos Drive antiguas, sin nombrar)",
+      "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+      "estilo": "foto real",
+      "voz": false,
+      "fuente": "repo publicaciones/2026-10-30-2030-disfraces-manada drive_IMG_7855 y drive_b2107706; 2026-11-05-2030-oido-selectivo-bully drive_1yWj0Pm; 2026-11-08-1500-unas-sin-drama-bully src_1NqgRaujLh",
+      "isAiGenerated": false,
+      "audio": "TikTok autoAddMusic",
+      "carpeta": "publicaciones/2027-01-01-2030-expectativa-realidad-2027-bully",
+      "metricool": [
+        {
+          "id": 497478971,
+          "uuid": "6140735890684594958",
+          "redes": [
+            "facebook",
+            "instagram",
+            "tiktok"
+          ],
+          "draft": true
+        }
+      ],
+      "estado": "borrador"
+    }
+  ]
+}
