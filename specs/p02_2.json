@@ -1,7 +1,7 @@
 {"slides":[
-{"tipo":"portada","foto":"/home/claude/svmedia/banco/jockeys_azules.jpg","pos":[0.5,0.5],"chip":"POV · paseo de fin de año","titulo":"Eres la directiva y encargaste esto","resaltar":["la directiva"],"sub":"Un jockey con el nombre de cada uno"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/jockeys_4_azules.jpg","pos":[0.5,0.5],"chip":"Pedido real","titulo":"Nadie pierde el suyo","resaltar":["el suyo"],"sub":"Mismo jockey, un nombre distinto en cada uno.","ajuste":"completa"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/jockeys_rojos.jpg","pos":[0.5,0.5],"chip":"Opción 2","titulo":"¿Rojo?","resaltar":["Rojo"],"sub":"Para el paseo, el día de playa o las vacaciones.","ajuste":"completa"},
-{"tipo":"foto","foto":"/home/claude/svmedia/banco/jockeys_verdes.jpg","pos":[0.5,0.5],"chip":"Opción 3","titulo":"¿O verde?","resaltar":["verde"],"sub":"Para el curso, el jardín o el equipo del taller.","ajuste":"completa"},
-{"tipo":"cta","titulo":"¿Azul, rojo o verde?","resaltar":["rojo"],"sub":"Comenta 1, 2 o 3 y mándaselo al grupo del curso. Te mostramos la maqueta antes de estampar. Pide con tiempo."}
+{"tipo":"portada","foto":"/home/claude/svmedia/banco/educadora_modelo_frente.jpg","pos":[0.5,0.3],"chip":"Para las profes","titulo":"¿Eres profe y por fin llegaron las vacaciones?","resaltar":["vacaciones"],"sub":"Te lo ganaste"},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/poleron_negro_profe_vacaciones.jpg","ajuste":"completa","chip":"1 · La que desconecta","titulo":"«Profe en vacaciones»","resaltar":["vacaciones"],"sub":"(no me pregunten por las pruebas) · Maqueta referencial."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/mockups/poleron_gris_modo_vacaciones.jpg","ajuste":"completa","chip":"2 · La que avisa","titulo":"«Modo vacaciones»","resaltar":["vacaciones"],"sub":"La profe volverá en marzo · Maqueta referencial."},
+{"tipo":"foto","foto":"/home/claude/svmedia/banco/educadora_modelo_espalda.jpg","ajuste":"completa","chip":"3 · La orgullosa","titulo":"«Orgullosamente educadora»","resaltar":["educadora"],"sub":"Pedido real: frase en la espalda, ilustración y mangas."},
+{"tipo":"cta","titulo":"¿Cuál eres tú? Comenta 1, 2 o 3","resaltar":["1, 2 o 3"],"sub":"Tu nombre, tu frase y tu color. Cotiza por WhatsApp."}
 ]}
