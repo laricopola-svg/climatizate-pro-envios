@@ -1,0 +1,176 @@
+{
+ "fecha": "2027-01-02",
+ "gmail_threadId": "1a2d36b9bc8827d8",
+ "correo_aprobacion": "1a2d36b9bc8827d8",
+ "enviado": "2027-01-01T19:42-03:00",
+ "modo": "automatico",
+ "ultima_revision": null,
+ "aprendizaje": "Semana 25-12 al 01-01 (Metricool; Instagram solo devolvió datos por Reel del 25-12 '25 con sueño': 33 vistas, 25 alcance, skip 60 %; el resto sin datos por post). TIKTOK mejores: 'tu 2026 en una polera' 581 (fotos), 'perrito y fuegos 27-12' 405 (video), 'costa Año Nuevo' 395 (fotos), 'asistente de párvulos' 389 (video), 'profesiones parte 3' 359 (fotos), jardines/colegios B2B 323 (video). Peores: '25 con sueño' 35, '¿con quién recibes el 2027?' 75, pyme 31-12 77, cuarto medio 82, perrito 31-12 87 (los del 31-12 aún madurando). FACEBOOK mejores: 'tu 2026' 265, 'Bendecida' 264, mamá 234, cambio de regalos 216; peores: constructoras 12, almacén 31, veterinarias 34, '¿con quién recibes?' 43, profesiones p3 49. PATRÓN: (1) una identidad concreta en el gancho (profesión, la mamá, la tía) + reveal de detalles gana en TikTok y FB; (2) B2B solo rinde con rubro/temporada concretos y en TikTok; (3) frases genéricas de Año Nuevo y humor sin persona caen; el contenido de Año Nuevo pierde impulso desde el 2-01 (Qué!, 30-12). APLICADO al 02-01: 10:00 B2B escuelas de verano/talleres (temporada concreta, TikTok fotos); 15:00 'profe de vacaciones' (identidad + momento + humor con modelo, video); 19:30 '¿Eres matrona?' (fórmula asistente de párvulos, fotos).",
+ "canva_ia": "con cupo (se reinició el 01-01), pero sin descarga: el 01-01 ~19:45 generate-image SÍ funcionó (2 imágenes: monitores 'VERANO ACTIVO' MAHfbkQB7GI y set UV DTF MAHfbjFgEyE) y create-video h3max generó el video 'Amigas verano' (VAHfbmBWX0Y), pero www.canva.com, media.canva.com y export-download.canva.com están bloqueados por la red del entorno (403 del proxy) y el fetch web rechaza la URL firmada por larga; las URLs de descarga caducan en ~1-2 h, así que no sirven para Metricool mañana. Solo se obtuvieron miniaturas de 160 px (inutilizables). Se usó voz local (tools/voz.py) + fotos del banco + 5 maquetas propias nuevas. Para usar Canva hay que permitir esos dominios en la configuración de red.",
+ "investigacion": "01-01: Qué! (30-12): el contenido de Año Nuevo pierde impulso desde el 2-01; 'Recap your 2026' activo hasta el 6-01; sonidos Night Changes, Seasons of Love, Beautifully Unfinished (Zhenl). New Engen (1-01): trends 'Things I'm Leaving Behind in 2026', 'Vision Board vs. Reality'; canciones Mrs Magic (Strings Version), Mambo No. 5, I'm With You; cuentas business solo con audio comercial. CreatorDB (30-12): December Magic y Hot Cocoa Swing (instrumentales), Human Nature, Summer Love. Pauta (29-12): Escuela de Temporada U. de Chile 11–16 ene en 7 comunas de la RM. G5 Noticias (25-12): viajes en grupo de enero-febrero se compran con ~66 días de anticipación. Competencia local: sin métricas públicas.",
+ "drive": "Sin archivos nuevos en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda).",
+ "personas_nota": "Personas en P2 (modelo Educadora de frente y espalda) y P3 (modelo de espalda con polerón Matrona). P1 (empresas) con maquetas.",
+ "publicaciones": [
+  {
+   "numero": 1,
+   "hora": "10:00",
+   "publico": "empresas",
+   "formato": "reel B2B de nicho con temporada (escuelas de verano/talleres de enero) 1-2-3 con maquetas de logo inventado + catálogo de colores + ilustración UV DTF, con voz en off",
+   "tema": "'¿Haces talleres o escuela de verano en enero?' — logo del taller en el pecho, «Monitora» + nombre en la espalda, poleras piqué/dryfit en el color de la marca + botellas/termos/tazas UV DTF; comenta qué taller haces",
+   "carpeta": "2027-01-02-1000-escuelas-de-verano",
+   "spec": "specs/p02_1.json",
+   "por_que": "B2B de oficio/temporada concreta rinde en TikTok (jardines 323, restorán 264, taller 392). Enero es el mes de escuelas de verano y talleres (p. ej. Escuela de Temporada U. de Chile 11–16 ene). Gancho que nombra a quién le habla.",
+   "voz_en_off": "¿Haces talleres o una escuela de verano este enero? ¡Que a tu equipo lo reconozcan al tiro! Tu logo adelante, el nombre de cada monitora atrás, y botellas con tu marca.",
+   "audio_candidatos": [
+    "Summer Love Justin Timberlake",
+    "Can I Ride SIDEPIECE",
+    "Hello Sunshine Trout Recording",
+    "Shut Up and Dance WALK THE MOON",
+    "Get The Funk Out Danny Peter Wolf"
+   ],
+   "audio_respaldo": "upbeat summer",
+   "audio_motivo": "Verano/actividad: pop instrumental alegre bajo la voz; Summer Love sigue en tendencia (CreatorDB 30-12).",
+   "tiktok_formato": "fotos",
+   "ia": false,
+   "fuente": "maquetas propias (logo inventado VERANO ACTIVO) + catálogo real de colores + ilustración UV DTF propia",
+   "avisos": "Sin rostros ni marcas de clientes (logo inventado).",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/4x5_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/4x5_06.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/9x16_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/9x16_06.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1000-escuelas-de-verano/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Haces talleres, una escuela de verano o colonias este enero? ☀️🏕️ Que a tu equipo lo reconozcan al tiro 👇\n\n1️⃣ El logo de tu taller en el pecho\n2️⃣ «Monitora» o «Monitor» + el nombre de cada uno en la espalda (para que los apoderados ubiquen al equipo)\n3️⃣ Para el calor: poleras piqué, algodón o dryfit en el color de tu marca, y jockeys\n➕ UV DTF: botellas, termos y tazas con tu logo\n\nTe mostramos la maqueta antes de producir. Pide con tiempo 🙌 (Maquetas con logo inventado, referenciales.)\n\nComenta qué taller haces este verano 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #estampadodtf #santiagochile #escueladeverano",
+    "facebook": "¿Haces talleres, una escuela de verano o colonias este enero? ☀️🏕️ Que a tu equipo lo reconozcan al tiro 👇\n\n1️⃣ El logo de tu taller en el pecho\n2️⃣ «Monitora» o «Monitor» + el nombre de cada uno en la espalda (para que los apoderados ubiquen al equipo)\n3️⃣ Para el calor: poleras piqué, algodón o dryfit en el color de tu marca, y jockeys\n➕ UV DTF: botellas, termos y tazas con tu logo\n\nTe mostramos la maqueta antes de producir. Pide con tiempo 🙌 (Maquetas con logo inventado, referenciales.)\n\nComenta qué taller haces este verano 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #estampadodtf #santiagochile #escueladeverano",
+    "tiktok": "¿Haces talleres, una escuela de verano o colonias este enero? ☀️🏕️ Que a tu equipo lo reconozcan al tiro 👇\n\n1️⃣ El logo de tu taller en el pecho\n2️⃣ «Monitora» o «Monitor» + el nombre de cada uno en la espalda (para que los apoderados ubiquen al equipo)\n3️⃣ Para el calor: poleras piqué, algodón o dryfit en el color de tu marca, y jockeys\n➕ UV DTF: botellas, termos y tazas con tu logo\n\nTe mostramos la maqueta antes de producir. Pide con tiempo 🙌 (Maquetas con logo inventado, referenciales.)\n\nComenta qué taller haces este verano 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #estampadodtf #santiagochile #escueladeverano"
+   },
+   "audio_ig": "Summer Love Justin Timberlake",
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 2,
+   "hora": "15:00",
+   "publico": "personas",
+   "formato": "reel POV con humor + identidad ('profe de vacaciones') + 'elige 1, 2 o 3' con modelo (prenda puesta) y maquetas de frase, con voz en off",
+   "tema": "'¿Eres profe y por fin llegaron las vacaciones?' — 1) «Profe en vacaciones (no me pregunten por las pruebas)» 2) «Modo vacaciones: la profe volverá en marzo» 3) «Orgullosamente educadora» (pedido real); comenta 1, 2 o 3",
+   "carpeta": "2027-01-02-1500-profe-vacaciones",
+   "spec": "specs/p02_2.json",
+   "por_que": "Identidad por profesión es el patrón ganador (asistente de párvulos 389, profesiones p3 359 en TikTok) + momento exacto (primera semana de vacaciones de las profes) + humor con persona (el humor sin persona falló: '25 con sueño' 35).",
+   "voz_en_off": "¿Eres profe y por fin llegaron las vacaciones? ¡Te lo ganaste! Elige tu polerón: uno, dos o tres. Con tu nombre, tu frase y tu color. ¿Cuál eres tú?",
+   "audio_candidatos": [
+    "Mambo No. 5 Lou Bega",
+    "Human Nature Michael Jackson",
+    "Summer Love Justin Timberlake",
+    "Hot Cocoa Swing Peaceful Reveries",
+    "Good Vibes Only"
+   ],
+   "audio_respaldo": "happy",
+   "audio_motivo": "Humor veraniego: 'Mambo No. 5' aparece en tendencias de Instagram de enero (New Engen); si no está en la biblioteca comercial, pista 'happy'.",
+   "tiktok_formato": "video",
+   "ia": false,
+   "fuente": "mejorada con IA (pedido real Educadora con modelo, del banco) + 2 maquetas propias nuevas (frases de vacaciones)",
+   "avisos": "Portada y lámina 4 con la modelo del pedido 'Educadora' (ya publicada el 24-12): confirmar autorización de la imagen.",
+   "video_canva_ia": "Canva create-video (h3max, voz chilena) generó 'Sara Vibes - Amigas verano poleras a juego' (id VAHfbmBWX0Y, https://www.canva.com/V/VAHfbmBWX0Y), pero no se pudo descargar: los dominios de Canva están bloqueados por la red del entorno. NO se usa en esta publicación.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/4x5_05.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/9x16_05.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1500-profe-vacaciones/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Eres profe y por fin llegaron las vacaciones? 🏖️📚 Te lo ganaste… ahora elige tu polerón 👇\n\n1️⃣ La que desconecta: «Profe en vacaciones (no me pregunten por las pruebas)»\n2️⃣ La que avisa: «Modo vacaciones: la profe volverá en marzo»\n3️⃣ La orgullosa: «Orgullosamente educadora» con ilustración en la espalda (pedido real)\n\nCon tu nombre, tu frase y tu color. Estampado DTF adelante, atrás o en las mangas. Te mostramos la maqueta antes de producir (1 y 2 son maquetas referenciales).\n\n¿Cuál eres tú? Comenta 1, 2 o 3 y etiqueta a tu colega de vacaciones 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalospersonalizados #poleronpersonalizado #profesora #santiagochile",
+    "facebook": "¿Eres profe y por fin llegaron las vacaciones? 🏖️📚 Te lo ganaste… ahora elige tu polerón 👇\n\n1️⃣ La que desconecta: «Profe en vacaciones (no me pregunten por las pruebas)»\n2️⃣ La que avisa: «Modo vacaciones: la profe volverá en marzo»\n3️⃣ La orgullosa: «Orgullosamente educadora» con ilustración en la espalda (pedido real)\n\nCon tu nombre, tu frase y tu color. Estampado DTF adelante, atrás o en las mangas. Te mostramos la maqueta antes de producir (1 y 2 son maquetas referenciales).\n\n¿Cuál eres tú? Comenta 1, 2 o 3 y etiqueta a tu colega de vacaciones 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalospersonalizados #poleronpersonalizado #profesora #santiagochile",
+    "tiktok": "¿Eres profe y por fin llegaron las vacaciones? 🏖️📚 Te lo ganaste… ahora elige tu polerón 👇\n\n1️⃣ La que desconecta: «Profe en vacaciones (no me pregunten por las pruebas)»\n2️⃣ La que avisa: «Modo vacaciones: la profe volverá en marzo»\n3️⃣ La orgullosa: «Orgullosamente educadora» con ilustración en la espalda (pedido real)\n\nCon tu nombre, tu frase y tu color. Estampado DTF adelante, atrás o en las mangas. Te mostramos la maqueta antes de producir (1 y 2 son maquetas referenciales).\n\n¿Cuál eres tú? Comenta 1, 2 o 3 y etiqueta a tu colega de vacaciones 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #regalospersonalizados #poleronpersonalizado #profesora #santiagochile"
+   },
+   "audio_ig": "Mambo No. 5 Lou Bega",
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "pendiente_programar",
+   "metricool": []
+  },
+  {
+   "numero": 3,
+   "hora": "19:30",
+   "publico": "personas",
+   "formato": "reel reveal de detalle por identidad (frente → espalda → mangas → otra versión) con modelo de espalda, con voz en off",
+   "tema": "'¿Eres matrona?' — polerón 'Matrona con vocación y corazón' / 'Acompaño, cuido y nacen vidas' con piecitos y mamaderas en las mangas + versión negra con flores (pedidos reales); etiqueta a la matrona que admiras",
+   "carpeta": "2027-01-02-1930-matrona",
+   "spec": "specs/p02_3.json",
+   "por_que": "Repite la fórmula del mejor video de la semana ('¿Eres asistente de párvulos?': una sola identidad + reveal de detalles, 389 TikTok, 195 FB) con otra profesión de salud que tiene pedidos reales en el banco.",
+   "voz_en_off": "¿Eres matrona? ¡Esto es para ti! Tu vocación en tu polerón: tu frase en la espalda, piecitos en las mangas y tu nombre. Etiqueta a la matrona que más admiras.",
+   "audio_candidatos": [
+    "Mrs Magic (Strings Version) Strawberry Guy",
+    "December Magic Peaceful Reveries",
+    "Rose Petal Love (Instrumental) Shuba",
+    "Beautifully Unfinished Zhenl",
+    "Dreams Fleetwood Mac"
+   ],
+   "audio_respaldo": "dreamy piano",
+   "audio_motivo": "Emotivo/ternura: cuerdas suaves (Mrs Magic Strings en tendencia, New Engen) o instrumental dreamy bajo la voz.",
+   "tiktok_formato": "fotos",
+   "ia": false,
+   "fuente": "mejorada con IA (pedidos reales Matrona y Matrona 2 del banco; recortes nuevos frente/espalda/manga)",
+   "avisos": "Portada con modelo de espalda (sin rostro) del pedido 'Matrona' (reuso: 20-12). Confirmar autorización.",
+   "media": {
+    "4x5": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/4x5_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/4x5_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/4x5_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/4x5_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/4x5_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/4x5_06.jpg"
+    ],
+    "9x16": [
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/9x16_01.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/9x16_02.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/9x16_03.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/9x16_04.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/9x16_05.jpg",
+     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/9x16_06.jpg"
+    ],
+    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/reel.mp4",
+    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/9efefd6954df74db09733827ccb328728ba80297/publicaciones/2027-01-02-1930-matrona/portada.jpg"
+   },
+   "captions": {
+    "instagram": "¿Eres matrona? 💗👶 Esto es para ti.\n\n✨ Adelante: «Matrona con vocación y corazón»\n✨ En la espalda: «Acompaño, cuido y nacen vidas», a todo color\n✨ En las mangas: piecitos, mamaderas y latidos\n✨ O la versión en negro con flores y tu frase\n\nTu profesión, tu nombre y tu color, con estampado DTF. Te mostramos la maqueta antes de producir.\n\nEtiqueta a la matrona que más admiras 👇 (¿y qué profesión hacemos después?)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #matrona #poleronpersonalizado #estampadodtf #santiagochile",
+    "facebook": "¿Eres matrona? 💗👶 Esto es para ti.\n\n✨ Adelante: «Matrona con vocación y corazón»\n✨ En la espalda: «Acompaño, cuido y nacen vidas», a todo color\n✨ En las mangas: piecitos, mamaderas y latidos\n✨ O la versión en negro con flores y tu frase\n\nTu profesión, tu nombre y tu color, con estampado DTF. Te mostramos la maqueta antes de producir.\n\nEtiqueta a la matrona que más admiras 👇 (¿y qué profesión hacemos después?)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #matrona #poleronpersonalizado #estampadodtf #santiagochile",
+    "tiktok": "¿Eres matrona? 💗👶 Esto es para ti.\n\n✨ Adelante: «Matrona con vocación y corazón»\n✨ En la espalda: «Acompaño, cuido y nacen vidas», a todo color\n✨ En las mangas: piecitos, mamaderas y latidos\n✨ O la versión en negro con flores y tu frase\n\nTu profesión, tu nombre y tu color, con estampado DTF. Te mostramos la maqueta antes de producir.\n\nEtiqueta a la matrona que más admiras 👇 (¿y qué profesión hacemos después?)\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #matrona #poleronpersonalizado #estampadodtf #santiagochile"
+   },
+   "audio_ig": "Mrs Magic (Strings Version) Strawberry Guy",
+   "con_voz": true,
+   "instagram_como_reel": true,
+   "estado": "pendiente_programar",
+   "metricool": []
+  }
+ ]
+}
