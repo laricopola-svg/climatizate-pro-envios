@@ -1,251 +1,267 @@
 {
- "fecha": "2026-12-31",
- "gmail_threadId": "1a2c91d4d0a54218",
- "correo_aprobacion": "1a2c91d4d0a54218",
- "enviado": "2026-12-30T19:41:00-03:00",
- "modo": "automatico",
- "ultima_revision": "2026-12-31T19:05:00-03:00",
- "aprendizaje": "Semana 23–30/12 (Metricool, horas UTC en los datos; Instagram solo devolvió datos del Reel 'cabañas' 23-12: 21 vistas, 15 alcance, 1 interacción, skip 75 %). TIKTOK mejores: 'tu 2026 en una polera' 579 (fotos), 'organiza la Navidad' 500 (fotos), 'profesiones parte 2' 473 (fotos), 'perrito y fuegos' 403 (video), 'costa Año Nuevo' 395 (fotos), taller mecánico B2B 391 (video). Peores: '25 con sueño' 35, cuarto medio 78 y '2027 parte 2' 96 (ambos del 29, aún madurando), cabañas B2B 116, 'Honda motocross' 153 (no salió de esta automatización), pareja 168. FACEBOOK mejores: 'tu 2026' 265, 'Bendecida' 264, mamá 233, cambio de regalos 216; peores: pareja 0, cabañas 1, organiza Navidad 6, constructoras 12, veterinarias 34 (B2B casi no anda en FB). PATRÓN: (1) 'elige 1, 2 o 3' con frases de fin de año gana en las dos redes; (2) tema del día exacto y dato útil del momento (fuegos/mascotas, costa) rinden; (3) B2B de oficio concreto rinde en TikTok en video, no en FB; (4) humor sin persona y parejas solas fallan; (5) 'parte 2' de frases 2027 bajó (96) → no repetir frases 2027 mañana. APLICADO al 31/12: 10:00 B2B 'tu marca en todo para el 2027' en video (incluye UV DTF); 15:00 '¿con quién recibes el 2027?' elige 1-2-3 + etiqueta, con personas, fotos; 19:30 parte 2 del ganador perrito y fuegos, a horas de las 12, video.",
- "canva_ia": "sin cupo / error: el 30-12 ~19:45 generate-image (emprendedora con taza, termo y cuaderno 'LUNA CAFÉ') falló sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) + fotos del banco + 2 ilustraciones propias nuevas (set UV DTF 'Cerro Alto', bandana 'Luna').",
- "investigacion": "30-12: Colmevet (CNN Chile): mantener mascotas identificadas 'con microchip, placa con teléfono e inscripción en el Registro Nacional de Mascotas', lugar seguro, no amarrarlos afuera, no automedicar. Buffer (17-12) sonidos de diciembre: Underneath the Tree, Let Me Think About It (Club Mix), Time, Mambo No. 5, I'm With You, Coming Up Roses, December Magic, Most Wonderful Time of the Year, Snowman (Slowed Down), Run Rudolph Run, Human Nature. Fast Company (28-12): trend TikTok 'My 2026 exit song' / 'intro song 2027'. New Engen: recap 2026, 'Boom Clap' con confeti, outfits de Año Nuevo en carrusel, 12 uvas, transiciones pijama→fiesta. Competencia local: sin métricas públicas.",
- "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Fotos del banco + 2 ilustraciones propias.",
- "personas_nota": "Personas en P2 (pareja, tía y chica de espalda). P1 (empresas) y P3 (mascotas) sin personas: no hay fotos nuevas y Canva IA falló, por eso se cumplió 1 de 3 en vez de 2 de 3.",
- "respuestas_procesadas": [],
- "cambios": [
-  {
-   "fecha": "2026-12-30T20:07:00-03:00",
-   "detalle": "Revisión 20:00: sin respuestas de Sara en el hilo; marca SaraVibes verificada (FB/IG/TikTok de Sara). Captions con wa.me OK; videos con voz OK (mean_volume ≈ -18 dB, URLs 200). Programadas las 3 publicaciones del 31-12 (9 posts). IG: P1 'Let Me Think About It' y 'Mambo No. 5' sin match, 'Can I Ride' solo original_sound, 'Get The Funk Out' sin match → 'Good Thing (Instrumental) – Faver'; P2 'Most Wonderful Time' solo original_sound/sin match → 'Wonderful Day – Neko Fuzz'; P3 'December Magic' sin match → 'Rose Petal Love (Instrumental) – Shuba'. Correo 'Publicación programada' enviado en el hilo."
-  },
-  "21:07 revisión: sin respuestas de Sara en el hilo; 9 posts del 31-12 siguen PENDING (programados) en Metricool.",
-  "07:05 revisión: sin respuestas de Sara en el hilo; 9 posts del 31-12 siguen programados (PENDING) en Metricool, marca SaraVibes 8188736. Sin cambios.",
-  "08:05 revisión: sin respuestas de Sara en el hilo; 9 posts del 31-12 siguen programados (PENDING) en Metricool, marca SaraVibes 8188736. Sin cambios.",
-  "09:05 revisión: sin respuestas de Sara en el hilo; 9 posts del 31-12 siguen programados (PENDING) en Metricool, marca SaraVibes 8188736. Sin state del 01-01 aún. Sin cambios.",
-  "10:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 están PUBLISHING y los 6 de 15:00 y 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
-  "12:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 figuran PUBLISHED y los 6 de 15:00 y 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
-  "13:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 figuran PUBLISHED y los 6 de 15:00 y 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
-  "14:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 figuran PUBLISHED y los 6 de 15:00 y 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
-  "15:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 figuran PUBLISHED, los 3 de las 15:00 PUBLISHING y los 3 de las 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
-  "16:05 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar.",
-  "17:05 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas; sin state del 01-01 aún; nada que cambiar.",
-  "18:05 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin state del 01-01 aún; nada que cambiar.",
-  "19:05 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin state del 01-01 aún; nada que cambiar.",
-  "31-12 20:07: revisión sin cambios (publicaciones del día ya programadas; sin respuestas de Sara)."
- ],
- "publicaciones": [
-  {
-   "numero": 1,
-   "hora": "10:00",
-   "publico": "empresas",
-   "formato": "reel B2B 1-2-3 'tu marca en todo para el 2027' (maquetas + pedidos reales + ilustración UV DTF), con voz en off",
-   "tema": "Último día del año: emprendedores y pymes parten el 2027 con su marca en todo — polerones/poleras con logo, UV DTF (tazas, termos, cuadernos), jockeys",
-   "carpeta": "2026-12-31-1000-tu-marca-2027",
-   "spec": "specs/p31_1.json",
-   "por_que": "Los B2B de oficio concreto rinden en TikTok (taller mecánico 391, restoranes 264, jardines 321) y en video; cierre de año = momento de planificar 2027. Primera pieza que muestra UV DTF (merchandising) en una sola imagen.",
-   "audio_candidatos": [
-    "Let Me Think About It (Club Mix)",
-    "Mambo No. 5 (A Little Bit Of...)",
-    "Can I Ride SIDEPIECE",
-    "Numbers TEMPOREX",
-    "Get The Funk Out Danny Peter Wolf"
-   ],
-   "audio_respaldo": "upbeat",
-   "audio_motivo": "Energía de arranque de año para emprendedores; 'Let Me Think About It' y 'Mambo No. 5' en la lista de Buffer de diciembre; respaldo instrumental upbeat de la biblioteca comercial.",
-   "tiktok_formato": "video",
-   "ia": false,
-   "fuente": "mejorada con IA (pedidos reales taller y jockey) + maquetas e ilustración propias con logos inventados",
-   "voz_en_off": "¿Tienes un emprendimiento o una pyme? ¡Parte el 2027 con tu marca en todo! Poleras, polerones, jockeys, y también tazas, termos y cuadernos. Mándanos tu logo por WhatsApp y te mostramos la maqueta.",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_05.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_06.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_05.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_06.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Tienes un emprendimiento o una pyme? 🚀 Último día del 2026… y el 2027 parte con tu marca en todo 👇\n\n1️⃣ Tu equipo: polerones y poleras (algodón, piqué o dryfit) con tu logo\n2️⃣ UV DTF: tazas, termos, botellas y cuadernos con tu marca, para tu equipo o tus clientes\n3️⃣ Para el verano: jockeys con tu logo\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n(«Lumi» y «Cerro Alto» son logos de ejemplo: maquetas e ilustración referenciales. Taller y jockey: pedidos reales)\n\n¿Qué te gustaría ver con tu logo: polerón, taza o jockey? 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #merchandising #emprendimientochileno #santiagochile",
-    "facebook": "¿Tienes un emprendimiento o una pyme? 🚀 Último día del 2026… y el 2027 parte con tu marca en todo 👇\n\n1️⃣ Tu equipo: polerones y poleras (algodón, piqué o dryfit) con tu logo\n2️⃣ UV DTF: tazas, termos, botellas y cuadernos con tu marca, para tu equipo o tus clientes\n3️⃣ Para el verano: jockeys con tu logo\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n(«Lumi» y «Cerro Alto» son logos de ejemplo: maquetas e ilustración referenciales. Taller y jockey: pedidos reales)\n\n¿Qué te gustaría ver con tu logo: polerón, taza o jockey? 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #merchandising #emprendimientochileno #santiagochile",
-    "tiktok": "¿Tienes un emprendimiento o una pyme? 🚀 Último día del 2026… y el 2027 parte con tu marca en todo 👇\n\n1️⃣ Tu equipo: polerones y poleras (algodón, piqué o dryfit) con tu logo\n2️⃣ UV DTF: tazas, termos, botellas y cuadernos con tu marca, para tu equipo o tus clientes\n3️⃣ Para el verano: jockeys con tu logo\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n(«Lumi» y «Cerro Alto» son logos de ejemplo: maquetas e ilustración referenciales. Taller y jockey: pedidos reales)\n\n¿Qué te gustaría ver con tu logo: polerón, taza o jockey? 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #merchandising #emprendimientochileno #santiagochile"
-   },
-   "audio_ig": "Let Me Think About It (Club Mix)",
-   "con_voz": true,
-   "instagram_como_reel": true,
-   "estado": "programada",
-   "metricool": [
+  "fecha": "2026-12-31",
+  "gmail_threadId": "1a2c91d4d0a54218",
+  "correo_aprobacion": "1a2c91d4d0a54218",
+  "enviado": "2026-12-30T19:41:00-03:00",
+  "modo": "automatico",
+  "ultima_revision": "2026-12-31T21:05:00-03:00",
+  "aprendizaje": "Semana 23–30/12 (Metricool, horas UTC en los datos; Instagram solo devolvió datos del Reel 'cabañas' 23-12: 21 vistas, 15 alcance, 1 interacción, skip 75 %). TIKTOK mejores: 'tu 2026 en una polera' 579 (fotos), 'organiza la Navidad' 500 (fotos), 'profesiones parte 2' 473 (fotos), 'perrito y fuegos' 403 (video), 'costa Año Nuevo' 395 (fotos), taller mecánico B2B 391 (video). Peores: '25 con sueño' 35, cuarto medio 78 y '2027 parte 2' 96 (ambos del 29, aún madurando), cabañas B2B 116, 'Honda motocross' 153 (no salió de esta automatización), pareja 168. FACEBOOK mejores: 'tu 2026' 265, 'Bendecida' 264, mamá 233, cambio de regalos 216; peores: pareja 0, cabañas 1, organiza Navidad 6, constructoras 12, veterinarias 34 (B2B casi no anda en FB). PATRÓN: (1) 'elige 1, 2 o 3' con frases de fin de año gana en las dos redes; (2) tema del día exacto y dato útil del momento (fuegos/mascotas, costa) rinden; (3) B2B de oficio concreto rinde en TikTok en video, no en FB; (4) humor sin persona y parejas solas fallan; (5) 'parte 2' de frases 2027 bajó (96) → no repetir frases 2027 mañana. APLICADO al 31/12: 10:00 B2B 'tu marca en todo para el 2027' en video (incluye UV DTF); 15:00 '¿con quién recibes el 2027?' elige 1-2-3 + etiqueta, con personas, fotos; 19:30 parte 2 del ganador perrito y fuegos, a horas de las 12, video.",
+  "canva_ia": "sin cupo / error: el 30-12 ~19:45 generate-image (emprendedora con taza, termo y cuaderno 'LUNA CAFÉ') falló sin jobId ('Structured content does not match the tool's output schema: data must have required property jobId'); 1 intento, no se reintentó. create-video no se intentó (límite mensual agotado hasta 01-01-2027 según states anteriores). Voz local (tools/voz.py, Supertonic) + fotos del banco + 2 ilustraciones propias nuevas (set UV DTF 'Cerro Alto', bandana 'Luna').",
+  "investigacion": "30-12: Colmevet (CNN Chile): mantener mascotas identificadas 'con microchip, placa con teléfono e inscripción en el Registro Nacional de Mascotas', lugar seguro, no amarrarlos afuera, no automedicar. Buffer (17-12) sonidos de diciembre: Underneath the Tree, Let Me Think About It (Club Mix), Time, Mambo No. 5, I'm With You, Coming Up Roses, December Magic, Most Wonderful Time of the Year, Snowman (Slowed Down), Run Rudolph Run, Human Nature. Fast Company (28-12): trend TikTok 'My 2026 exit song' / 'intro song 2027'. New Engen: recap 2026, 'Boom Clap' con confeti, outfits de Año Nuevo en carrusel, 12 uvas, transiciones pijama→fiesta. Competencia local: sin métricas públicas.",
+  "drive": "Sin fotos nuevas en el Drive desde el 11-12 (solo Motocross.png, descartada por marca Honda). Fotos del banco + 2 ilustraciones propias.",
+  "personas_nota": "Personas en P2 (pareja, tía y chica de espalda). P1 (empresas) y P3 (mascotas) sin personas: no hay fotos nuevas y Canva IA falló, por eso se cumplió 1 de 3 en vez de 2 de 3.",
+  "respuestas_procesadas": [],
+  "cambios": [
     {
-     "id": 495150885,
-     "uuid": "-8442982864245207189",
-     "red": "instagram",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8442982864245207189"
+      "fecha": "2026-12-30T20:07:00-03:00",
+      "detalle": "Revisión 20:00: sin respuestas de Sara en el hilo; marca SaraVibes verificada (FB/IG/TikTok de Sara). Captions con wa.me OK; videos con voz OK (mean_volume ≈ -18 dB, URLs 200). Programadas las 3 publicaciones del 31-12 (9 posts). IG: P1 'Let Me Think About It' y 'Mambo No. 5' sin match, 'Can I Ride' solo original_sound, 'Get The Funk Out' sin match → 'Good Thing (Instrumental) – Faver'; P2 'Most Wonderful Time' solo original_sound/sin match → 'Wonderful Day – Neko Fuzz'; P3 'December Magic' sin match → 'Rose Petal Love (Instrumental) – Shuba'. Correo 'Publicación programada' enviado en el hilo."
+    },
+    "21:07 revisión: sin respuestas de Sara en el hilo; 9 posts del 31-12 siguen PENDING (programados) en Metricool.",
+    "07:05 revisión: sin respuestas de Sara en el hilo; 9 posts del 31-12 siguen programados (PENDING) en Metricool, marca SaraVibes 8188736. Sin cambios.",
+    "08:05 revisión: sin respuestas de Sara en el hilo; 9 posts del 31-12 siguen programados (PENDING) en Metricool, marca SaraVibes 8188736. Sin cambios.",
+    "09:05 revisión: sin respuestas de Sara en el hilo; 9 posts del 31-12 siguen programados (PENDING) en Metricool, marca SaraVibes 8188736. Sin state del 01-01 aún. Sin cambios.",
+    "10:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 están PUBLISHING y los 6 de 15:00 y 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
+    "12:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 figuran PUBLISHED y los 6 de 15:00 y 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
+    "13:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 figuran PUBLISHED y los 6 de 15:00 y 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
+    "14:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 figuran PUBLISHED y los 6 de 15:00 y 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
+    "15:05 revisión: sin respuestas de Sara en el hilo; en Metricool (marca SaraVibes 8188736) los 3 posts de las 10:00 figuran PUBLISHED, los 3 de las 15:00 PUBLISHING y los 3 de las 19:30 siguen PENDING. Sin state del 01-01 aún. Sin cambios.",
+    "16:05 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas; nada que cambiar.",
+    "17:05 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas; sin state del 01-01 aún; nada que cambiar.",
+    "18:05 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin state del 01-01 aún; nada que cambiar.",
+    "19:05 revisión: sin respuestas nuevas de Sara en el hilo; las 3 publicaciones siguen programadas (19:30 pendiente); sin state del 01-01 aún; nada que cambiar.",
+    "31-12 20:07: revisión sin cambios (publicaciones del día ya programadas; sin respuestas de Sara).",
+    "21:05 revisión: sin respuestas nuevas de Sara; las 3 publicaciones del 31-12 (9 posts) salieron en IG/FB/TikTok → 'publicada' con URLs (TikTok 19:30 figura AWAITING_CONFIRMATION en Metricool pero con id de video publicado 7725599402844260358)."
+  ],
+  "publicaciones": [
+    {
+      "numero": 1,
+      "hora": "10:00",
+      "publico": "empresas",
+      "formato": "reel B2B 1-2-3 'tu marca en todo para el 2027' (maquetas + pedidos reales + ilustración UV DTF), con voz en off",
+      "tema": "Último día del año: emprendedores y pymes parten el 2027 con su marca en todo — polerones/poleras con logo, UV DTF (tazas, termos, cuadernos), jockeys",
+      "carpeta": "2026-12-31-1000-tu-marca-2027",
+      "spec": "specs/p31_1.json",
+      "por_que": "Los B2B de oficio concreto rinden en TikTok (taller mecánico 391, restoranes 264, jardines 321) y en video; cierre de año = momento de planificar 2027. Primera pieza que muestra UV DTF (merchandising) en una sola imagen.",
+      "audio_candidatos": [
+        "Let Me Think About It (Club Mix)",
+        "Mambo No. 5 (A Little Bit Of...)",
+        "Can I Ride SIDEPIECE",
+        "Numbers TEMPOREX",
+        "Get The Funk Out Danny Peter Wolf"
+      ],
+      "audio_respaldo": "upbeat",
+      "audio_motivo": "Energía de arranque de año para emprendedores; 'Let Me Think About It' y 'Mambo No. 5' en la lista de Buffer de diciembre; respaldo instrumental upbeat de la biblioteca comercial.",
+      "tiktok_formato": "video",
+      "ia": false,
+      "fuente": "mejorada con IA (pedidos reales taller y jockey) + maquetas e ilustración propias con logos inventados",
+      "voz_en_off": "¿Tienes un emprendimiento o una pyme? ¡Parte el 2027 con tu marca en todo! Poleras, polerones, jockeys, y también tazas, termos y cuadernos. Mándanos tu logo por WhatsApp y te mostramos la maqueta.",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_05.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/4x5_06.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_05.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/9x16_06.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1000-tu-marca-2027/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Tienes un emprendimiento o una pyme? 🚀 Último día del 2026… y el 2027 parte con tu marca en todo 👇\n\n1️⃣ Tu equipo: polerones y poleras (algodón, piqué o dryfit) con tu logo\n2️⃣ UV DTF: tazas, termos, botellas y cuadernos con tu marca, para tu equipo o tus clientes\n3️⃣ Para el verano: jockeys con tu logo\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n(«Lumi» y «Cerro Alto» son logos de ejemplo: maquetas e ilustración referenciales. Taller y jockey: pedidos reales)\n\n¿Qué te gustaría ver con tu logo: polerón, taza o jockey? 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #merchandising #emprendimientochileno #santiagochile",
+        "facebook": "¿Tienes un emprendimiento o una pyme? 🚀 Último día del 2026… y el 2027 parte con tu marca en todo 👇\n\n1️⃣ Tu equipo: polerones y poleras (algodón, piqué o dryfit) con tu logo\n2️⃣ UV DTF: tazas, termos, botellas y cuadernos con tu marca, para tu equipo o tus clientes\n3️⃣ Para el verano: jockeys con tu logo\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n(«Lumi» y «Cerro Alto» son logos de ejemplo: maquetas e ilustración referenciales. Taller y jockey: pedidos reales)\n\n¿Qué te gustaría ver con tu logo: polerón, taza o jockey? 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #merchandising #emprendimientochileno #santiagochile",
+        "tiktok": "¿Tienes un emprendimiento o una pyme? 🚀 Último día del 2026… y el 2027 parte con tu marca en todo 👇\n\n1️⃣ Tu equipo: polerones y poleras (algodón, piqué o dryfit) con tu logo\n2️⃣ UV DTF: tazas, termos, botellas y cuadernos con tu marca, para tu equipo o tus clientes\n3️⃣ Para el verano: jockeys con tu logo\n\nMándanos tu logo y te mostramos la maqueta antes de producir. Pide con tiempo.\n(«Lumi» y «Cerro Alto» son logos de ejemplo: maquetas e ilustración referenciales. Taller y jockey: pedidos reales)\n\n¿Qué te gustaría ver con tu logo: polerón, taza o jockey? 👇\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #uniformesempresa #merchandising #emprendimientochileno #santiagochile"
+      },
+      "audio_ig": "Let Me Think About It (Club Mix)",
+      "con_voz": true,
+      "instagram_como_reel": true,
+      "estado": "publicada",
+      "metricool": [
+        {
+          "id": 495150885,
+          "uuid": "-8442982864245207189",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8442982864245207189"
+        },
+        {
+          "id": 495151300,
+          "uuid": "-8910525697830531768",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8910525697830531768"
+        },
+        {
+          "id": 495151331,
+          "uuid": "6669714264851631293",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6669714264851631293"
+        }
+      ],
+      "audio_ig_usado": "Good Thing (Instrumental) – Faver (546205077598768)",
+      "urls_publicas": {
+        "instagram": "https://www.instagram.com/reel/DhnTFoDBKmy/",
+        "facebook": "https://facebook.com/reel/1524086636579067",
+        "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7725453333661617428"
+      }
     },
     {
-     "id": 495151300,
-     "uuid": "-8910525697830531768",
-     "red": "facebook",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8910525697830531768"
+      "numero": 2,
+      "hora": "15:00",
+      "publico": "personas",
+      "formato": "reel 'elige 1, 2 o 3' + 'etiqueta a' con personas usando la prenda, con voz en off",
+      "tema": "'¿Con quién recibes el 2027?' — 1) con tu pareja (poleras a juego con latido) 2) con tu familia ('La mejor tía del mundo') 3) contigo misma (polerón mariposas, pedido real)",
+      "carpeta": "2026-12-31-1500-con-quien-2027",
+      "spec": "specs/p31_2.json",
+      "por_que": "Tema del día exacto (31-12) + 'elige 1, 2 o 3' + 'etiqueta a' = lo que más rindió en TikTok y FB esta semana ('tu 2026 en una polera' 579/265). Abre con personas sonriendo con la prenda puesta.",
+      "audio_candidatos": [
+        "Boom Clap Charli xcx",
+        "It's the Most Wonderful Time of the Year Andy Williams",
+        "Underneath the Tree Kelly Clarkson",
+        "Unstoppable Sia",
+        "Swinging (Instrumental)"
+      ],
+      "audio_respaldo": "happy celebration",
+      "audio_motivo": "'Boom Clap' es el audio del trend de confeti de Año Nuevo (New Engen); si no está en la biblioteca comercial, pista alegre/festiva.",
+      "tiktok_formato": "fotos",
+      "ia": false,
+      "fuente": "mejoradas con IA (fotos del banco: pareja_latido, tia, mariposa2_alta)",
+      "voz_en_off": "¿Con quién recibes el 2027? ¿Con tu pareja, con tu familia o contigo misma? Elige uno, dos o tres, y etiqueta a esa persona. ¡Feliz Año Nuevo de parte de Sara Vibes!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/portada.jpg"
+      },
+      "captions": {
+        "instagram": "Hoy se acaba el 2026 🥂✨ ¿Con quién recibes el 2027? 👇\n\n1️⃣ Con tu pareja: a juego, con un latido, para la foto de las 12 💗\n2️⃣ Con tu familia: «La mejor tía del mundo», para la tía regalona que organiza todo\n3️⃣ Contigo misma: mariposas para empezar de nuevo 🦋 (pedido real)\n\nLo hacemos con tu diseño, tu nombre o tu frase, en la prenda y el color que elijas. Te mostramos la maqueta antes de producir.\n\nElige 1, 2 o 3 y etiqueta a esa persona 👇 ¡Feliz Año Nuevo de parte de Sara Vibes! 🎆\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #añonuevo #regalospersonalizados #polerapersonalizada #santiagochile",
+        "facebook": "Hoy se acaba el 2026 🥂✨ ¿Con quién recibes el 2027? 👇\n\n1️⃣ Con tu pareja: a juego, con un latido, para la foto de las 12 💗\n2️⃣ Con tu familia: «La mejor tía del mundo», para la tía regalona que organiza todo\n3️⃣ Contigo misma: mariposas para empezar de nuevo 🦋 (pedido real)\n\nLo hacemos con tu diseño, tu nombre o tu frase, en la prenda y el color que elijas. Te mostramos la maqueta antes de producir.\n\nElige 1, 2 o 3 y etiqueta a esa persona 👇 ¡Feliz Año Nuevo de parte de Sara Vibes! 🎆\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #añonuevo #regalospersonalizados #polerapersonalizada #santiagochile",
+        "tiktok": "Hoy se acaba el 2026 🥂✨ ¿Con quién recibes el 2027? 👇\n\n1️⃣ Con tu pareja: a juego, con un latido, para la foto de las 12 💗\n2️⃣ Con tu familia: «La mejor tía del mundo», para la tía regalona que organiza todo\n3️⃣ Contigo misma: mariposas para empezar de nuevo 🦋 (pedido real)\n\nLo hacemos con tu diseño, tu nombre o tu frase, en la prenda y el color que elijas. Te mostramos la maqueta antes de producir.\n\nElige 1, 2 o 3 y etiqueta a esa persona 👇 ¡Feliz Año Nuevo de parte de Sara Vibes! 🎆\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #añonuevo #regalospersonalizados #polerapersonalizada #santiagochile"
+      },
+      "audio_ig": "Boom Clap Charli xcx",
+      "con_voz": true,
+      "instagram_como_reel": true,
+      "estado": "publicada",
+      "metricool": [
+        {
+          "id": 495152803,
+          "uuid": "-5812777341524490691",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5812777341524490691"
+        },
+        {
+          "id": 495152057,
+          "uuid": "-3465990350280701376",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3465990350280701376"
+        },
+        {
+          "id": 495152090,
+          "uuid": "-929211371901531850",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-929211371901531850"
+        }
+      ],
+      "audio_ig_usado": "Wonderful Day (feat. Sharkie J) – Neko Fuzz (856396656103525)",
+      "urls_publicas": {
+        "instagram": "https://www.instagram.com/reel/Dhn1i8_hH0F/",
+        "facebook": "https://facebook.com/reel/1206080355093880",
+        "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7725531724804787474"
+      }
     },
     {
-     "id": 495151331,
-     "uuid": "6669714264851631293",
-     "red": "tiktok",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=6669714264851631293"
+      "numero": 3,
+      "hora": "19:30",
+      "publico": "personas",
+      "formato": "reel dato útil del momento + reveal de producto (bandana de mascota) con voz en off",
+      "tema": "'Esta noche hay fuegos: ¿tu perrito está identificado?' — tip Colmevet (microchip y placa con teléfono, lugar tranquilo) + bandana con su nombre y tu teléfono + polerón con su carita",
+      "carpeta": "2026-12-31-1930-perrito-esta-noche",
+      "spec": "specs/p31_3.json",
+      "por_que": "Parte 2 de un ganador ('perrito y fuegos' del 27-12: 403 TikTok, 147 FB) justo a la hora en que la gente se prepara para las 12: útil, compartible y nuevo producto (bandana de mascota).",
+      "audio_candidatos": [
+        "December Magic Peaceful Revelries",
+        "Snowman (Slowed Down) Sia",
+        "Rose Petal Love (Instrumental) Shuba",
+        "December Lights Peaceful Reveries",
+        "Hot Cocoa Swing Peaceful Reveries"
+      ],
+      "audio_respaldo": "calm acoustic",
+      "audio_motivo": "Tono cálido y tranquilo (calma para la mascota); December Magic y Snowman en la lista de Buffer de diciembre.",
+      "tiktok_formato": "video",
+      "ia": false,
+      "fuente": "mejoradas con IA (pedidos reales Zeus y Suyai) + ilustración propia de bandana",
+      "voz_en_off": "¿Tu perrito le tiene miedo a los fuegos? Antes de las doce, revisa que tenga su placa con tu teléfono y su chip. Y si quieres, su bandana con su nombre. ¡Cuídalo mucho esta noche!",
+      "media": {
+        "4x5": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_05.jpg"
+        ],
+        "9x16": [
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_01.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_02.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_03.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_04.jpg",
+          "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_05.jpg"
+        ],
+        "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/reel.mp4",
+        "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/portada.jpg"
+      },
+      "captions": {
+        "instagram": "¿Tu perrito le tiene miedo a los fuegos artificiales? 🐶🎆 Esta noche, antes de las 12, revisa esto 👇\n\n✔️ Que esté identificado: el Colegio Médico Veterinario recomienda microchip y placa con tu teléfono\n✔️ Un lugar tranquilo dentro de la casa, nada de dejarlo amarrado afuera\n✔️ Y si quieres, su bandana con su nombre y tu teléfono (estampado DTF; ilustración referencial)\n\nY para regalonearlo después: su carita en tu polerón (pedido real) 💛\n\n¿Cómo se llama tu perrhijo? Coméntalo 👇 y comparte esto con alguien que tenga perrito.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #perrhijo #mascotaschile #añonuevo #santiagochile",
+        "facebook": "¿Tu perrito le tiene miedo a los fuegos artificiales? 🐶🎆 Esta noche, antes de las 12, revisa esto 👇\n\n✔️ Que esté identificado: el Colegio Médico Veterinario recomienda microchip y placa con tu teléfono\n✔️ Un lugar tranquilo dentro de la casa, nada de dejarlo amarrado afuera\n✔️ Y si quieres, su bandana con su nombre y tu teléfono (estampado DTF; ilustración referencial)\n\nY para regalonearlo después: su carita en tu polerón (pedido real) 💛\n\n¿Cómo se llama tu perrhijo? Coméntalo 👇 y comparte esto con alguien que tenga perrito.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #perrhijo #mascotaschile #añonuevo #santiagochile",
+        "tiktok": "¿Tu perrito le tiene miedo a los fuegos artificiales? 🐶🎆 Esta noche, antes de las 12, revisa esto 👇\n\n✔️ Que esté identificado: el Colegio Médico Veterinario recomienda microchip y placa con tu teléfono\n✔️ Un lugar tranquilo dentro de la casa, nada de dejarlo amarrado afuera\n✔️ Y si quieres, su bandana con su nombre y tu teléfono (estampado DTF; ilustración referencial)\n\nY para regalonearlo después: su carita en tu polerón (pedido real) 💛\n\n¿Cómo se llama tu perrhijo? Coméntalo 👇 y comparte esto con alguien que tenga perrito.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #perrhijo #mascotaschile #añonuevo #santiagochile"
+      },
+      "audio_ig": "December Magic Peaceful Revelries",
+      "con_voz": true,
+      "instagram_como_reel": true,
+      "estado": "publicada",
+      "metricool": [
+        {
+          "id": 495153240,
+          "uuid": "5792139904234442194",
+          "red": "instagram",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5792139904234442194"
+        },
+        {
+          "id": 495152945,
+          "uuid": "485397862545575171",
+          "red": "facebook",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=485397862545575171"
+        },
+        {
+          "id": 495152961,
+          "uuid": "-8966902505072213361",
+          "red": "tiktok",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8966902505072213361"
+        }
+      ],
+      "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)",
+      "urls_publicas": {
+        "instagram": "https://www.instagram.com/reel/DhoTkOOq7uG/",
+        "facebook": "https://facebook.com/reel/2273408769939901",
+        "tiktok": "https://www.tiktok.com/@sara.vibespersonaliza/video/7725599402844260358"
+      }
     }
-   ],
-   "audio_ig_usado": "Good Thing (Instrumental) – Faver (546205077598768)"
-  },
-  {
-   "numero": 2,
-   "hora": "15:00",
-   "publico": "personas",
-   "formato": "reel 'elige 1, 2 o 3' + 'etiqueta a' con personas usando la prenda, con voz en off",
-   "tema": "'¿Con quién recibes el 2027?' — 1) con tu pareja (poleras a juego con latido) 2) con tu familia ('La mejor tía del mundo') 3) contigo misma (polerón mariposas, pedido real)",
-   "carpeta": "2026-12-31-1500-con-quien-2027",
-   "spec": "specs/p31_2.json",
-   "por_que": "Tema del día exacto (31-12) + 'elige 1, 2 o 3' + 'etiqueta a' = lo que más rindió en TikTok y FB esta semana ('tu 2026 en una polera' 579/265). Abre con personas sonriendo con la prenda puesta.",
-   "audio_candidatos": [
-    "Boom Clap Charli xcx",
-    "It's the Most Wonderful Time of the Year Andy Williams",
-    "Underneath the Tree Kelly Clarkson",
-    "Unstoppable Sia",
-    "Swinging (Instrumental)"
-   ],
-   "audio_respaldo": "happy celebration",
-   "audio_motivo": "'Boom Clap' es el audio del trend de confeti de Año Nuevo (New Engen); si no está en la biblioteca comercial, pista alegre/festiva.",
-   "tiktok_formato": "fotos",
-   "ia": false,
-   "fuente": "mejoradas con IA (fotos del banco: pareja_latido, tia, mariposa2_alta)",
-   "voz_en_off": "¿Con quién recibes el 2027? ¿Con tu pareja, con tu familia o contigo misma? Elige uno, dos o tres, y etiqueta a esa persona. ¡Feliz Año Nuevo de parte de Sara Vibes!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1500-con-quien-2027/portada.jpg"
-   },
-   "captions": {
-    "instagram": "Hoy se acaba el 2026 🥂✨ ¿Con quién recibes el 2027? 👇\n\n1️⃣ Con tu pareja: a juego, con un latido, para la foto de las 12 💗\n2️⃣ Con tu familia: «La mejor tía del mundo», para la tía regalona que organiza todo\n3️⃣ Contigo misma: mariposas para empezar de nuevo 🦋 (pedido real)\n\nLo hacemos con tu diseño, tu nombre o tu frase, en la prenda y el color que elijas. Te mostramos la maqueta antes de producir.\n\nElige 1, 2 o 3 y etiqueta a esa persona 👇 ¡Feliz Año Nuevo de parte de Sara Vibes! 🎆\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #añonuevo #regalospersonalizados #polerapersonalizada #santiagochile",
-    "facebook": "Hoy se acaba el 2026 🥂✨ ¿Con quién recibes el 2027? 👇\n\n1️⃣ Con tu pareja: a juego, con un latido, para la foto de las 12 💗\n2️⃣ Con tu familia: «La mejor tía del mundo», para la tía regalona que organiza todo\n3️⃣ Contigo misma: mariposas para empezar de nuevo 🦋 (pedido real)\n\nLo hacemos con tu diseño, tu nombre o tu frase, en la prenda y el color que elijas. Te mostramos la maqueta antes de producir.\n\nElige 1, 2 o 3 y etiqueta a esa persona 👇 ¡Feliz Año Nuevo de parte de Sara Vibes! 🎆\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #añonuevo #regalospersonalizados #polerapersonalizada #santiagochile",
-    "tiktok": "Hoy se acaba el 2026 🥂✨ ¿Con quién recibes el 2027? 👇\n\n1️⃣ Con tu pareja: a juego, con un latido, para la foto de las 12 💗\n2️⃣ Con tu familia: «La mejor tía del mundo», para la tía regalona que organiza todo\n3️⃣ Contigo misma: mariposas para empezar de nuevo 🦋 (pedido real)\n\nLo hacemos con tu diseño, tu nombre o tu frase, en la prenda y el color que elijas. Te mostramos la maqueta antes de producir.\n\nElige 1, 2 o 3 y etiqueta a esa persona 👇 ¡Feliz Año Nuevo de parte de Sara Vibes! 🎆\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #añonuevo #regalospersonalizados #polerapersonalizada #santiagochile"
-   },
-   "audio_ig": "Boom Clap Charli xcx",
-   "con_voz": true,
-   "instagram_como_reel": true,
-   "estado": "programada",
-   "metricool": [
-    {
-     "id": 495152803,
-     "uuid": "-5812777341524490691",
-     "red": "instagram",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-5812777341524490691"
-    },
-    {
-     "id": 495152057,
-     "uuid": "-3465990350280701376",
-     "red": "facebook",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-3465990350280701376"
-    },
-    {
-     "id": 495152090,
-     "uuid": "-929211371901531850",
-     "red": "tiktok",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-929211371901531850"
-    }
-   ],
-   "audio_ig_usado": "Wonderful Day (feat. Sharkie J) – Neko Fuzz (856396656103525)"
-  },
-  {
-   "numero": 3,
-   "hora": "19:30",
-   "publico": "personas",
-   "formato": "reel dato útil del momento + reveal de producto (bandana de mascota) con voz en off",
-   "tema": "'Esta noche hay fuegos: ¿tu perrito está identificado?' — tip Colmevet (microchip y placa con teléfono, lugar tranquilo) + bandana con su nombre y tu teléfono + polerón con su carita",
-   "carpeta": "2026-12-31-1930-perrito-esta-noche",
-   "spec": "specs/p31_3.json",
-   "por_que": "Parte 2 de un ganador ('perrito y fuegos' del 27-12: 403 TikTok, 147 FB) justo a la hora en que la gente se prepara para las 12: útil, compartible y nuevo producto (bandana de mascota).",
-   "audio_candidatos": [
-    "December Magic Peaceful Revelries",
-    "Snowman (Slowed Down) Sia",
-    "Rose Petal Love (Instrumental) Shuba",
-    "December Lights Peaceful Reveries",
-    "Hot Cocoa Swing Peaceful Reveries"
-   ],
-   "audio_respaldo": "calm acoustic",
-   "audio_motivo": "Tono cálido y tranquilo (calma para la mascota); December Magic y Snowman en la lista de Buffer de diciembre.",
-   "tiktok_formato": "video",
-   "ia": false,
-   "fuente": "mejoradas con IA (pedidos reales Zeus y Suyai) + ilustración propia de bandana",
-   "voz_en_off": "¿Tu perrito le tiene miedo a los fuegos? Antes de las doce, revisa que tenga su placa con tu teléfono y su chip. Y si quieres, su bandana con su nombre. ¡Cuídalo mucho esta noche!",
-   "media": {
-    "4x5": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/4x5_05.jpg"
-    ],
-    "9x16": [
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_01.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_02.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_03.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_04.jpg",
-     "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/9x16_05.jpg"
-    ],
-    "video": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/reel.mp4",
-    "portada": "https://raw.githubusercontent.com/laricopola-svg/climatizate-pro-envios/206b54399bc796035579f5ab52e4396ddf0dc0c0/publicaciones/2026-12-31-1930-perrito-esta-noche/portada.jpg"
-   },
-   "captions": {
-    "instagram": "¿Tu perrito le tiene miedo a los fuegos artificiales? 🐶🎆 Esta noche, antes de las 12, revisa esto 👇\n\n✔️ Que esté identificado: el Colegio Médico Veterinario recomienda microchip y placa con tu teléfono\n✔️ Un lugar tranquilo dentro de la casa, nada de dejarlo amarrado afuera\n✔️ Y si quieres, su bandana con su nombre y tu teléfono (estampado DTF; ilustración referencial)\n\nY para regalonearlo después: su carita en tu polerón (pedido real) 💛\n\n¿Cómo se llama tu perrhijo? Coméntalo 👇 y comparte esto con alguien que tenga perrito.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #perrhijo #mascotaschile #añonuevo #santiagochile",
-    "facebook": "¿Tu perrito le tiene miedo a los fuegos artificiales? 🐶🎆 Esta noche, antes de las 12, revisa esto 👇\n\n✔️ Que esté identificado: el Colegio Médico Veterinario recomienda microchip y placa con tu teléfono\n✔️ Un lugar tranquilo dentro de la casa, nada de dejarlo amarrado afuera\n✔️ Y si quieres, su bandana con su nombre y tu teléfono (estampado DTF; ilustración referencial)\n\nY para regalonearlo después: su carita en tu polerón (pedido real) 💛\n\n¿Cómo se llama tu perrhijo? Coméntalo 👇 y comparte esto con alguien que tenga perrito.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #perrhijo #mascotaschile #añonuevo #santiagochile",
-    "tiktok": "¿Tu perrito le tiene miedo a los fuegos artificiales? 🐶🎆 Esta noche, antes de las 12, revisa esto 👇\n\n✔️ Que esté identificado: el Colegio Médico Veterinario recomienda microchip y placa con tu teléfono\n✔️ Un lugar tranquilo dentro de la casa, nada de dejarlo amarrado afuera\n✔️ Y si quieres, su bandana con su nombre y tu teléfono (estampado DTF; ilustración referencial)\n\nY para regalonearlo después: su carita en tu polerón (pedido real) 💛\n\n¿Cómo se llama tu perrhijo? Coméntalo 👇 y comparte esto con alguien que tenga perrito.\n\n📲 WhatsApp +56 9 7462 9490 👉 https://wa.me/56974629490?text=Hola%20Sara%20Vibes%2C%20quiero%20cotizar\n\n#saravibes #perrhijo #mascotaschile #añonuevo #santiagochile"
-   },
-   "audio_ig": "December Magic Peaceful Revelries",
-   "con_voz": true,
-   "instagram_como_reel": true,
-   "estado": "programada",
-   "metricool": [
-    {
-     "id": 495153240,
-     "uuid": "5792139904234442194",
-     "red": "instagram",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=5792139904234442194"
-    },
-    {
-     "id": 495152945,
-     "uuid": "485397862545575171",
-     "red": "facebook",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=485397862545575171"
-    },
-    {
-     "id": 495152961,
-     "uuid": "-8966902505072213361",
-     "red": "tiktok",
-     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=8188736&openWithPostUuid=-8966902505072213361"
-    }
-   ],
-   "audio_ig_usado": "Rose Petal Love (Instrumental) – Shuba (608334931793444)"
-  }
- ]
+  ]
 }
