@@ -1,0 +1,101 @@
+{
+ "tipo": "reel",
+ "id": "2027-01-01",
+ "fecha": "2027-01-01",
+ "hora": "19:00",
+ "pilar": "Errores (Esto te sube la cuenta de luz: 3 errores del primer día del año)",
+ "tema": "Esto te sube la cuenta de luz: primer día del 2027 con 33 °C… 3 errores con tu aire que pagas en enero (el 3 casi nadie lo sabe)",
+ "audio_ig": "Boom Clap Charli XCX",
+ "tiktok_title": "¿33 °C el 1 de enero? 3 errores con tu aire que te suben la cuenta de luz",
+ "ia": true,
+ "voz": true,
+ "voz_id": "M2 (Supertonic 3)",
+ "etiqueta": "Instalación real Climatízate Pro",
+ "nota": "Ubicación y capacidad según evaluación de tu espacio.",
+ "primer_comentario": "📲 ¿Cuál haces tú? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con una foto de tu muro y tu comuna.",
+ "escenas": [
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_08.jpg",
+   "pos": [
+    0.35,
+    0.25
+   ],
+   "ajuste": "auto",
+   "chip": "Esto te sube la cuenta de luz",
+   "titulo": "Hoy 33 °C: 3 errores de enero",
+   "sub": "El 3 casi nadie lo sabe.",
+   "voz": "¿Treinta y tres grados? Ojo, esto te sube la cuenta.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_06.jpg",
+   "pos": [
+    0.7,
+    0.35
+   ],
+   "ajuste": "auto",
+   "chip": "1 · La puerta",
+   "titulo": "¿La puerta abierta?",
+   "sub": "Enfrías la casa entera.",
+   "voz": "Uno: la puerta abierta… y enfrías la casa entera.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg",
+   "pos": [
+    0.6,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "2 · Los filtros",
+   "titulo": "¿Filtros con polvo?",
+   "sub": "Después de la ola de calor, revísalos.",
+   "voz": "Dos: los filtros con polvo después del calorón.",
+   "zoom": "in"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_02.jpg",
+   "pos": [
+    0.55,
+    0.2
+   ],
+   "ajuste": "auto",
+   "chip": "3 · La ubicación",
+   "titulo": "¿Mal ubicado?",
+   "sub": "Trabaja el doble y no reparte.",
+   "voz": "Y tres, ojo… si está mal ubicado, trabaja el doble.",
+   "zoom": "out"
+  },
+  {
+   "foto": "/home/claude/envios/fotos/mejoradas/foto_00.jpg",
+   "pos": [
+    0.5,
+    0.0
+   ],
+   "ajuste": "completa",
+   "chip": "Garantía de instalación 6 meses",
+   "titulo": "Bien ubicado, gasta menos",
+   "sub": "Recorrido ordenado y tu espacio limpio.",
+   "voz": "Bien ubicado… gastas menos, y con garantía.",
+   "zoom": "in"
+  },
+  {
+   "foto": null,
+   "pos": [
+    0.5,
+    0.5
+   ],
+   "ajuste": "auto",
+   "chip": "¿Cuál haces tú?",
+   "titulo": "Comenta el número",
+   "sub": "o escríbenos AIRE · +56 9 6190 7601",
+   "voz": "¿Cuál haces? Comenta el número… o escríbenos AIRE.",
+   "zoom": "out"
+  }
+ ],
+ "captions": {
+  "instagram": "Cuenta de luz y aire acondicionado en enero ⚡ ¿Primer día del 2027 con 33 °C? Ojo con estos 3 errores: 1) la puerta abierta y enfrías la casa entera; 2) filtros con polvo después de la ola de calor; 3) el que casi nadie sabe: un equipo mal ubicado trabaja el doble. ¿Cuál haces tú? Comenta el número. Mándaselo a quien tiene el aire prendido con la puerta abierta. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #cuentadeluz #oladecalor #inverter",
+  "facebook": "¿Empezaste el 2027 con el aire a full? 😅 La DMC da hasta 32–33 °C hoy viernes 1 de enero en Santiago y Meteored habla de 33 °C en Quinta Normal, después del 31 más caluroso en años. Con este calor, 3 errores te suben la cuenta de la luz de enero: 1) la puerta de la pieza abierta: el equipo trata de enfriar la casa entera; 2) los filtros con polvo después de la ola de calor: límpialos con el equipo apagado y según su manual; 3) el que casi nadie sabe: un equipo mal ubicado (al lado de la puerta, tapado o soplando donde no estás) trabaja el doble y no reparte. Por eso cuidamos dónde va cada equipo: instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con capacidad y ubicación pensadas para tu espacio, recorrido ordenado, canaleta, tu espacio limpio y 6 meses de garantía de instalación. Mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna estás y cuál haces tú? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Cuenta de luz y aire acondicionado en Santiago: 33 °C el 1 de enero y 3 errores que te suben la cuenta (puerta abierta, filtros con polvo después de la ola de calor y un equipo mal ubicado). Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #cuentadeluz #instalación #oladecalor"
+ }
+}
