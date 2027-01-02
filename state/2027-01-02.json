@@ -1,0 +1,123 @@
+{
+  "fecha": "2027-01-02",
+  "dia": "sábado (par: CC 11:00 y 20:30, Bully 15:00)",
+  "threadId": "1a2d5c8cd016211a",
+  "messageId": "1a2d5c8cd016211a",
+  "correo": "[TeamFS] Propuesta 2027-01-02 – responde OK para publicar -> fcosotog7@gmail.com",
+  "rotacion_formatos": {
+    "11:00": "carrusel foto real (1-ene Reel)",
+    "15:00": "Reel foto real (1-ene carrusel IA)",
+    "20:30": "imagen única IA cómic (1-ene carrusel)"
+  },
+  "tendencias_usadas": [
+    "Temporada incendios/calor: kit de emergencia mascotas (The Clinic 25-nov-2026, UNAB) -> 11:00",
+    "Calor >30° (El Mostrador 29-dic, G5 17-dic) -> 15:00 juegos de olfato bajo sombra",
+    "#2027predictions TikTok (que.es 30-dic, SocialPilot) -> 20:30 Guardianes cap. 47",
+    "Audios IG tendencia (que.es 31-dic): Shut Up and Dance, Do I Wanna Know?, Choosin' Texas, Celebration -> solo original_sound en catálogo business; elegido Good Vibes Only (Global Genius) 3170736766374500 music"
+  ],
+  "drive": "Drive TeamFS revisado 2-ene (modificados desde 28-dic): solo piezas sem29dic ya armadas, sin material nuevo en bruto. Pedido material nuevo en el correo.",
+  "errores": [
+    "Canva generate-image falló 2 veces (error de esquema: falta jobId) -> IA reutilizada MAHckX6hl5Y",
+    "Vercel AI Gateway imagen: sin equipos en la cuenta, no usado",
+    "Primer export Canva dio URL no pública para Metricool; re-export funcionó",
+    "Canva commit con commit_despite_warnings (solapes propios de la plantilla)",
+    "add_repo no cargó como herramienta; clone/push funcionaron"
+  ],
+  "publicaciones": [
+    {
+      "n": 1,
+      "hora": "11:00",
+      "tema": "Educativo CC 'Si mañana hay que salir corriendo, ¿dónde está la mochila de tu Cane Corso?' kit de emergencia temporada de incendios en 4 pasos (agua y comida 72 h; correa/arnés repuesto + plan quién saca a cada perro; carnet, Registro Nacional/microchip, foto; botiquín + remedios habituales, nunca humanos) + Dato humo: adentro, ventanas cerradas, tos/respira con esfuerzo -> veterinario; CTA LISTA o PENDIENTE",
+      "raza": "Cane Corso (sin nombrar)",
+      "formato": "carrusel 7 láminas (4 fotos + 3 de diseño, portada de diseño)",
+      "estilo": "foto real",
+      "voz": false,
+      "fuente": "repo publicaciones antiguas (fotos Drive): espigas src_1Tt9u, diabetes drive_16LuRk, collar-isabelino drive_IMG_9711, torsion drive_1Xj0q9",
+      "isAiGenerated": false,
+      "audio": "TikTok autoAddMusic",
+      "carpeta": "publicaciones/2027-01-02-1100-kit-emergencia-cane-corso",
+      "metricool": [
+        {
+          "id": 499159931,
+          "uuid": "4881596149585234629",
+          "redes": [
+            "facebook",
+            "instagram",
+            "tiktok"
+          ],
+          "draft": true
+        }
+      ],
+      "estado": "borrador"
+    },
+    {
+      "n": 2,
+      "hora": "15:00",
+      "tema": "Instructivo Bully 'Son las 10 de la noche, siguen 28° y tu Bully quiere jugar': 3 juegos de olfato (toalla burrito; ¿en qué vaso está?; caja sorpresa sin cinta/corchetes) + Dato sombra, agua, supervisión, tragó cartón/tela -> veterinario; CTA 1, 2 o 3",
+      "raza": "American Bully (banco, sin nombrar)",
+      "formato": "Reel 18,6 s (IG+FB) + TikTok aparte (autoPublish false)",
+      "estilo": "foto real",
+      "voz": false,
+      "fuente": "repo banco bully_031/002/025/036/028/005",
+      "isAiGenerated": false,
+      "audio": "IG Good Vibes Only – Global Genius 3170736766374500 (music) audio 100/video 0; FB sin música; TikTok sonido en la app",
+      "carpeta": "publicaciones/2027-01-02-1500-juegos-olfato-bully",
+      "media_metricool": [
+        "https://static.metricool.com/planner/202701/7551690-file-14618934274404899288.mp4"
+      ],
+      "metricool": [
+        {
+          "id": 499160584,
+          "uuid": "2217647914520494623",
+          "redes": [
+            "instagram",
+            "facebook"
+          ],
+          "draft": true
+        },
+        {
+          "id": 499160799,
+          "uuid": "-7553751171770396739",
+          "redes": [
+            "tiktok"
+          ],
+          "autoPublish": false,
+          "draft": true
+        }
+      ],
+      "estado": "borrador"
+    },
+    {
+      "n": 3,
+      "hora": "20:30",
+      "tema": "Guardianes TeamFS Cap. 47 'Las predicciones de Queen para el 2027' (ventilador suyo; comida que cae de la mesa; sillón igual; cama nueva -> alfombra) + Dato agenda vacunas y antiparasitario 2027 según veterinario; CTA número, síguenos cap. 48",
+      "raza": "Cane Corso (Queen IA)",
+      "formato": "imagen única (Canva)",
+      "estilo": "IA cómic (reutilizada)",
+      "voz": false,
+      "fuente": "IA Canva reutilizada MAHckX6hl5Y (manada frente al ventilador, Queen gris calcada de cc_006; último uso 21-dic, 12 días: excepción por fallo de generate-image)",
+      "isAiGenerated": true,
+      "audio": "TikTok autoAddMusic",
+      "canva": "DAHfeWu1OtU (copia de DAHfMR4DUEk) https://www.canva.com/d/zGeKCB1NEQAYl2u",
+      "carpeta": "publicaciones/2027-01-02-2030-predicciones-2027-guardianes (miniatura; imagen final en Metricool)",
+      "media_metricool": [
+        "https://static.metricool.com/planner/202701/7551690-file-2428158588067617623.jpeg"
+      ],
+      "metricool": [
+        {
+          "id": 499161106,
+          "uuid": "-7541332803114416854",
+          "redes": [
+            "facebook",
+            "instagram",
+            "tiktok"
+          ],
+          "isAiGenerated": true,
+          "draft": true
+        }
+      ],
+      "estado": "borrador"
+    }
+  ],
+  "revisiones": []
+}
