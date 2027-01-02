@@ -1,0 +1,50 @@
+{
+ "clips": [
+  {
+   "photo": "banco/american-bully/bully_031.jpg",
+   "fit": "contain",
+   "text": "Son las 10 de la noche, siguen 28° y tu Bully quiere jugar",
+   "sub": "Y al sol de día, ni pensarlo",
+   "dur": 2.4
+  },
+  {
+   "photo": "banco/american-bully/bully_002.jpg",
+   "fit": "contain",
+   "text": "No necesita correr",
+   "sub": "Necesita usar la NARIZ (y cansa la cabeza)",
+   "dur": 2.6
+  },
+  {
+   "photo": "banco/american-bully/bully_025.jpg",
+   "fit": "contain",
+   "text": "Juego 1: toalla burrito",
+   "sub": "Enrolla premios en una toalla y deja que la desenrolle",
+   "dur": 3.0
+  },
+  {
+   "photo": "banco/american-bully/bully_036.jpg",
+   "fit": "contain",
+   "text": "Juego 2: ¿en qué vaso está?",
+   "sub": "3 vasos boca abajo, 1 premio. Parte fácil: que te vea esconderlo",
+   "dur": 3.0
+  },
+  {
+   "photo": "banco/american-bully/bully_028.jpg",
+   "fit": "contain",
+   "text": "Juego 3: caja sorpresa",
+   "sub": "Caja de cartón con papel arrugado y premios. Sin cinta ni corchetes",
+   "dur": 3.0
+  },
+  {
+   "photo": "banco/american-bully/bully_005.jpg",
+   "fit": "contain",
+   "text": "Dato TeamFS",
+   "sub": "Juega a la sombra, con agua al lado y mirándolo. Si se tragó cartón o tela: consulta a tu veterinario",
+   "dur": 4.2
+  }
+ ],
+ "end": {
+  "title": "Síguenos: más ideas para molosos en verano",
+  "sub": "Cane Corso KCC · American Bully ABKC"
+ }
+}

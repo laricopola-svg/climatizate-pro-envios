@@ -1,0 +1,61 @@
+{
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "Verano 2027 · Cane Corso",
+   "title": "Si mañana hay que salir corriendo, ¿dónde está la mochila de tu Cane Corso?",
+   "title_size": 56,
+   "subtitle": "Temporada de incendios: arma su kit de emergencia en 4 pasos.",
+   "cta": "Desliza →"
+  },
+  {
+   "type": "point",
+   "photo": "publicaciones/2026-11-10-1100-espigas-cane-corso/src_1Tt9u-4u7k.jpg",
+   "fy": 0.35,
+   "label": "Paso 1",
+   "headline": "Agua y comida para 72 horas",
+   "body": "Su comida de siempre, agua y sus platos. Un moloso de 45 kg no se arregla con una botellita."
+  },
+  {
+   "type": "point",
+   "photo": "publicaciones/2026-11-14-1100-diabetes-cane-corso/drive_16LuRkADSx01.jpg",
+   "fy": 0.35,
+   "label": "Paso 2",
+   "headline": "Correa y arnés de repuesto + plan",
+   "body": "Deja una correa extra en la mochila y acuerda en familia QUIÉN saca a cada perro. En el apuro nadie se acuerda."
+  },
+  {
+   "type": "point",
+   "photo": "publicaciones/2026-10-30-1100-collar-isabelino-cane-corso/drive_IMG_9711.jpg",
+   "fy": 0.2,
+   "label": "Paso 3",
+   "headline": "Sus papeles, en una bolsa",
+   "body": "Carnet veterinario, comprobante del Registro Nacional de Mascotas (microchip) y una foto reciente por si se pierde."
+  },
+  {
+   "type": "point",
+   "photo": "publicaciones/2026-11-12-1100-torsion-gastrica-cane-corso/drive_1Xj0q9vSPRD6.jpg",
+   "fy": 0.5,
+   "label": "Paso 4",
+   "headline": "Botiquín y sus remedios habituales",
+   "body": "Gasa, venda, tela adhesiva, suero fisiológico, tijeras y termómetro. Si toma algo a diario, una reserva (revisa el vencimiento). Nunca remedios humanos."
+  },
+  {
+   "type": "point",
+   "label": "Dato TeamFS",
+   "big": "!",
+   "headline": "Con humo en el aire",
+   "body": "Adentro, ventanas cerradas y paseos cortos. Si tose, respira con esfuerzo o está decaído: consulta a tu veterinario."
+  },
+  {
+   "type": "cta",
+   "headline": "¿Tu Cane Corso ya tiene su mochila?",
+   "highlight": "Comenta LISTA o PENDIENTE",
+   "bullets": [
+    "Guarda esto para armarla hoy",
+    "Comparte con tu familia: el plan es de todos",
+    "Síguenos: humor y datos de molosos todos los días"
+   ]
+  }
+ ]
+}

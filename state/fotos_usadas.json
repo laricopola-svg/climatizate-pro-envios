@@ -791,6 +791,11 @@
    "fecha": "2026-12-05",
    "carpeta": "publicaciones/2026-12-05-1100-piscina-bully",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1500-juegos-olfato-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_008.jpg": [
@@ -910,6 +915,11 @@
   {
    "fecha": "2026-12-06",
    "carpeta": "publicaciones/2026-12-06-1500-fuegos-anio-nuevo-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1500-juegos-olfato-bully",
    "portada": false
   }
  ],
@@ -1071,6 +1081,11 @@
   {
    "fecha": "2026-12-05",
    "carpeta": "publicaciones/2026-12-05-1100-piscina-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1500-juegos-olfato-bully",
    "portada": false
   }
  ],
@@ -1807,6 +1822,11 @@
    "fecha": "2026-12-05",
    "carpeta": "publicaciones/2026-12-05-1100-piscina-bully",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1500-juegos-olfato-bully",
+   "portada": false
   }
  ],
  "banco/american-bully/bully_026.jpg": [
@@ -1868,6 +1888,11 @@
    "fecha": "2026-12-02",
    "carpeta": "publicaciones/2026-12-02-1100-ojos-cane-corso",
    "portada": true
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1100-kit-emergencia-cane-corso",
+   "portada": false
   }
  ],
  "publicaciones/2026-10-30-1100-collar-isabelino-cane-corso/drive_IMG_9734.jpg": [
@@ -2566,6 +2591,11 @@
    "fecha": "2026-12-03",
    "carpeta": "publicaciones/2026-12-03-2030-mitos-bully",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1500-juegos-olfato-bully",
+   "portada": true
   }
  ],
  "banco/american-bully/bully_064.jpg": [
@@ -2621,6 +2651,11 @@
   {
    "fecha": "2026-12-05",
    "carpeta": "publicaciones/2026-12-05-1100-piscina-bully",
+   "portada": false
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1500-juegos-olfato-bully",
    "portada": false
   }
  ],
@@ -3049,6 +3084,11 @@
    "fecha": "2026-12-10",
    "carpeta": "publicaciones/2026-12-10-1100-zancudos-cane-corso",
    "portada": false
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1100-kit-emergencia-cane-corso",
+   "portada": false
   }
  ],
  "publicaciones/2026-11-10-1500-arnes-bully/src_1f2npqWjXO.jpg": [
@@ -3154,6 +3194,11 @@
   {
    "fecha": "2026-11-28",
    "carpeta": "publicaciones/2026-11-28-1100-picaduras-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1100-kit-emergencia-cane-corso",
    "portada": false
   }
  ],
@@ -3391,6 +3436,11 @@
   {
    "fecha": "2026-11-30",
    "carpeta": "publicaciones/2026-11-30-1100-babas-cane-corso",
+   "portada": false
+  },
+  {
+   "fecha": "2027-01-02",
+   "carpeta": "publicaciones/2027-01-02-1100-kit-emergencia-cane-corso",
    "portada": false
   }
  ],
