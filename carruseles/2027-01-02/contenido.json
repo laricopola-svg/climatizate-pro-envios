@@ -1,0 +1,55 @@
+{
+ "tema": "¿Casa de dos pisos? El calor sube: 6 claves para climatizar arriba y abajo este verano (la 6 casi nadie la piensa)",
+ "fecha": "2027-01-02",
+ "id": "2027-01-02",
+ "pilar": "Educativo (casa de dos pisos: el calor sube)",
+ "primer_comentario": "📲 ¿Tu casa es de dos pisos? Escríbenos AIRE al WhatsApp +56 9 6190 7601 (link en la bio) con los m² de cada piso, una foto del muro y tu comuna.",
+ "slides": [
+  {"tipo": "portada", "kicker": "Guía fácil · Casa de dos pisos",
+   "titulo": "¿Arriba es un horno y <span class=c>abajo se aguanta</span>?",
+   "texto": "El calor sube. 6 claves para climatizar arriba y abajo este verano. La 6 casi nadie la piensa. Guárdalo."},
+  {"tipo": "lista", "kicker": "Por qué pasa", "titulo": "El calor <span class=c>se va para arriba</span>",
+   "items": [
+    {"icono": "🌡", "t": "1. El aire caliente sube", "d": "Se junta en el segundo piso y ahí se queda toda la tarde.", "calor": true},
+    {"icono": "☀️", "t": "2. El techo recibe el sol", "d": "Todo el día. Las piezas de arriba se calientan desde el cielo."},
+    {"icono": "🪜", "t": "3. La escalera lo lleva", "d": "Funciona como chimenea: el calor de abajo sube por ahí."}
+   ]},
+  {"tipo": "lista", "kicker": "Cómo pensarlo", "titulo": "Arriba y abajo, <span class=f>cada uno lo suyo</span>",
+   "items": [
+    {"icono": "⌖", "t": "4. Climatiza donde pasas el día", "d": "Un equipo abajo no enfría bien las piezas de arriba."},
+    {"icono": "🌙", "t": "5. ¿Duermes mal? Parte por arriba", "d": "El dormitorio del segundo piso suele ser el más caluroso."},
+    {"icono": "🧱", "t": "6. ¿Dónde va la de afuera?", "d": "En un segundo piso se evalúa el muro, el soporte y el recorrido. La que casi nadie piensa."}
+   ]},
+  {"tipo": "tabla", "kicker": "Lo que se suma en un segundo piso", "titulo": "Adicionales <span class=f>claros</span>",
+   "filas": [
+    ["Instalación básica", "Incluida: aprox. 2 m de cobre y 2 m de cordones"],
+    ["Soporte muro o piso", "$35.000"],
+    ["Canaleta blanca 100×50 (2 m)", "$35.000"],
+    ["Punto eléctrico a más de 1,5 m", "$12.000 por metro adicional"]
+   ],
+   "nota": "Bomba de condensado y extensión de tuberías se evalúan. Te lo decimos antes de perforar."},
+  {"tipo": "versus", "kicker": "Antes de elegir", "titulo": "¿Uno grande abajo o <span class=f>uno por espacio</span>?",
+   "a": {"t": "Uno grande abajo", "xs": ["Abajo frío, arriba horno", "Trabaja forzado", "Duermes mal igual"]},
+   "b": {"t": "Por espacio", "xs": ["Cada piso parejo", "Capacidad justa", "Duermes fresco"]},
+   "nota": "Capacidad se confirma al evaluar. Equipos Inverter frío/calor: climatizan todo el año."},
+  {"tipo": "foto", "foto": "/home/claude/envios/fotos/mejoradas/foto_03.jpg", "pos": "72% 20%", "ajuste": "auto",
+   "kicker": "Instalación real", "titulo": "Donde duermes, bien ubicado",
+   "texto": "Arriba y despejado, para que reparta parejo toda la pieza.",
+   "etiqueta": "Instalación real · Santiago"},
+  {"tipo": "lista", "kicker": "Así lo instalamos", "titulo": "Pensado para <span class=c>tu casa</span>",
+   "items": [
+    {"icono": "◎", "t": "Míralo antes en el simulador", "d": "Sube una foto de tu muro en climatizatepro.cl y ves cómo queda."},
+    {"icono": "⌖", "t": "Capacidad y ubicación por piso", "d": "Según tus m², el sol y dónde va la de afuera."},
+    {"icono": "🛡", "t": "6 meses de garantía de instalación", "d": "Recorrido ordenado, canaleta, terminaciones limpias y tu espacio limpio."}
+   ]},
+  {"tipo": "cta", "kicker": "¿Tu casa es de dos pisos?", "titulo": "Escríbenos <span class=f>AIRE</span> y lo vemos",
+   "texto": "Mándanos los m² de cada piso, una foto del muro y tu comuna. Equipos Inverter frío/calor, Midea Airvolution entre otros. WhatsApp +56 9 6190 7601.",
+   "boton": "Cotiza en climatizatepro.cl"}
+ ],
+ "captions": {
+  "instagram": "Aire acondicionado en casa de dos pisos 🏠 ¿Arriba es un horno y abajo se aguanta? El calor sube: 1) el aire caliente se junta arriba; 2) el techo recibe el sol todo el día; 3) la escalera lo lleva; 4) climatiza donde pasas el día; 5) ¿duermes mal? parte por arriba; 6) la que casi nadie piensa: dónde va la de afuera en un segundo piso. ¿Cuántas te pasan? Comenta el número. Guárdalo y mándaselo a quien duerme en el segundo piso. Cotiza por WhatsApp: +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #verano #casa #inverter",
+  "facebook": "¿Tu casa es de dos pisos y arriba no se puede dormir? 🥵 Meteored da hasta 32 °C hoy sábado 2 en el centro de Santiago, y en una casa de dos pisos el calor se va para arriba: el aire caliente sube, el techo recibe el sol todo el día y la escalera funciona como chimenea. Por eso un solo equipo abajo casi nunca enfría bien los dormitorios del segundo piso. Lo que conviene: climatizar donde pasas el día, partir por el dormitorio de arriba si duermes mal y pensar bien dónde va la unidad de afuera. La instalación básica viene incluida (aprox. 2 m de tubería de cobre y 2 m de cordones); en un segundo piso pueden sumarse soporte muro o piso $35.000, canaleta blanca 100×50 de 2 m $35.000 o punto eléctrico a más de 1,5 m $12.000 por metro adicional; bomba de condensado y extensión de tuberías se evalúan, y te lo decimos antes de perforar. Instalamos equipos Inverter frío/calor, Midea Airvolution entre otros, con recorrido ordenado, tu espacio limpio y 6 meses de garantía de instalación. Mira cómo queda en tu muro con el simulador de climatizatepro.cl. ¿En qué comuna está tu casa y cuántas de estas te pasan? 👇 Escríbenos AIRE 👉 https://wa.me/56961907601?text=Hola%2C%20quiero%20cotizar%20mi%20aire",
+  "tiktok": "Aire acondicionado en casa de dos pisos en Santiago: por qué arriba es un horno (el calor sube, el techo al sol, la escalera) y 6 claves para climatizar arriba y abajo. Instalación de aire acondicionado Inverter frío/calor, Midea Airvolution entre otros, con 6 meses de garantía de instalación. Cotiza por WhatsApp +56 9 6190 7601 (link en la bio). #aireacondicionado #santiago #instalación #verano #casa",
+  "linkedin": "En casas de dos pisos y en oficinas o consultas con planta alta, el calor se concentra arriba: el aire caliente sube, la cubierta recibe sol todo el día y la escalera conduce el calor entre pisos. Un equipo único en la planta baja rara vez alcanza para el nivel superior; conviene climatizar por espacio según uso y evaluar desde el inicio dónde va la unidad exterior del segundo piso (muro, soporte y recorrido). En Climatízate Pro instalamos equipos split muro Inverter frío/calor, Midea Airvolution entre otros, con capacidad y ubicación pensadas para cada espacio, adicionales informados antes de perforar y garantía de instalación de 6 meses. Cotiza en climatizatepro.cl o por WhatsApp +56 9 6190 7601."
+ }
+}
